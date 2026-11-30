@@ -1,146 +1,114 @@
-/* Funding: three whole-page layouts (study). 1 Poster, 2 Question first, 3 Mosaic. */
-.fp-study{--x:max(5%,calc((100vw - 1440px)/2));--green:#00675C;--navy:#1d2c3d;--cream:#f6f1e6;--pool:#8fc5d9;--sand:#e8d5a5}
-.fp-study main h1{margin:0}
-.fp-study main .fp-pill{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:999px;background:var(--cream);color:var(--navy);font-size:18px;font-weight:700;text-decoration:none}
-.fp-study main .fp-link{font-weight:700;font-size:17px;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:7px;border:0;background:none;padding:0;min-height:0}
-.fp-study main .fp1-note{font-size:16px;margin:16px 0 0;opacity:.85}
-.fp-study main .fp-source{font-size:14px;opacity:.75;margin:28px 0 0}
-/* open goals list */
-.fp-study main .fp-goals{padding:96px var(--x) 88px;background:var(--cream);color:var(--navy)}
-.fp-study main .fp-goals-head{display:grid;grid-template-columns:52.2% 1fr;align-items:end}
-.fp-study main .fp-goals-head h2{font-size:clamp(40px,4.1vw,60px);font-weight:600;letter-spacing:-.04em;line-height:1.03;margin:0}
-.fp-study main .fp-goals-head p{font-size:20px;line-height:1.45;max-width:36ch;margin:0}
-.fp-study main .fp-goal-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 48px;margin-top:64px}
-.fp-study main .fp-goal-list h3{font-size:28px;font-weight:700;letter-spacing:-.035em;line-height:1.08;margin:0}
-.fp-study main .fp-goal-list p{font-size:18px;line-height:1.5;margin:14px 0 18px;max-width:32ch}
-/* story: full-width photo with a cream sheet */
-.fp-study main .fp-story{position:relative;display:flex;align-items:flex-end;justify-content:flex-end;min-height:clamp(480px,46vw,660px);padding:0 var(--x) 64px;overflow:hidden}
-.fp-study main .fp-story>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;max-width:none}
-.fp-study main .fp-sheet{position:relative;max-width:540px;padding:44px 48px 48px;background:var(--cream);color:var(--navy)}
-.fp-study main .fp-quote{font-size:clamp(28px,2.9vw,40px);font-weight:600;letter-spacing:-.035em;line-height:1.08;margin:0}
-.fp-study main .fp-who{font-size:16px;margin:20px 0 18px}
-/* 1 poster */
-.fp-study main .fp1-hero{background:var(--green);color:var(--cream);padding:36px var(--x) 80px}
-.fp-study main .fp1-hero h1{font-size:22px;font-weight:600;letter-spacing:-.01em;color:var(--pool)}
-.fp-study main .fp1-num{font-size:clamp(110px,23.5vw,372px);font-weight:600;letter-spacing:-.065em;line-height:.84;margin:28px 0 0 -.04em}
-.fp-study main .fp1-row{display:grid;grid-template-columns:52.2% 1fr;align-items:end;margin-top:40px}
-.fp-study main .fp1-claim{font-size:clamp(26px,2.8vw,40px);font-weight:600;letter-spacing:-.035em;line-height:1.1;max-width:17ch;margin:0}
-/* 2 question first */
-.fp-study main .fp2-hero{display:grid;grid-template-columns:1.25fr 1fr;background:var(--navy);color:var(--cream)}
-.fp-study main .fp2-ask{padding:36px 6% 72px var(--x)}
-.fp-study main .fp2-hero h1{font-size:22px;font-weight:600;letter-spacing:-.01em;color:var(--pool)}
-.fp-study main .fp2-q{font-size:20px;margin:18px 0 26px}
-.fp-study main .fp2-tabs{display:flex;flex-direction:column;align-items:flex-start}
-.fp-study main .fp2-tab{appearance:none;border:0;background:none;padding:5px 0;font:inherit;font-size:clamp(34px,4.3vw,62px);font-weight:600;letter-spacing:-.045em;line-height:1.08;color:var(--cream);opacity:.38;text-align:left;cursor:pointer;transition:opacity .2s}
-.fp-study main .fp2-tab:hover{opacity:.75}
-.fp-study main .fp2-tab[aria-selected="true"]{opacity:1}
-.fp-study main .fp2-answer{background:var(--green);padding:72px 12% 72px 11%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.fp-study main .fp2-panel p{font-size:clamp(22px,2.1vw,29px);line-height:1.35;margin:0 0 40px;max-width:20ch}
-.fp-study main .fp2-proof{background:var(--cream);color:var(--navy);padding:80px var(--x) 72px}
-.fp-study main .fp2-proof dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:48px;margin:0}
-.fp-study main .fp2-proof dd{font-size:clamp(60px,7.4vw,112px);font-weight:600;letter-spacing:-.055em;line-height:.95;margin:0}
-.fp-study main .fp2-proof dt{font-size:19px;line-height:1.4;margin-top:16px;max-width:24ch}
-/* 3 mosaic */
-.fp-study main .fp3-mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:minmax(320px,auto) minmax(300px,auto);color:var(--navy)}
-.fp-study main .fp3-mosaic>*{padding:44px 40px;display:flex;flex-direction:column;justify-content:flex-end;margin:0;min-width:0}
-.fp-study main .fp3-photo{grid-column:1/3;grid-row:1/2;position:relative;padding:0}
-.fp-study main .fp3-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;max-width:none}
-.fp-study main .fp3-photo figcaption{position:absolute;left:18px;bottom:14px;font-size:13px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.65)}
-.fp-study main .fp3-title{grid-column:3/5;background:var(--green);color:var(--cream);justify-content:center;align-items:flex-start;padding-left:9%}
-.fp-study main .fp3-title h1{font-size:clamp(56px,6.4vw,96px);font-weight:600;letter-spacing:-.045em;line-height:1;color:var(--cream)}
-.fp-study main .fp3-title p{font-size:21px;margin:20px 0 34px}
-.fp-study main .fp3-a{background:var(--pool)}
-.fp-study main .fp3-b{background:var(--sand)}
-.fp-study main .fp3-c{grid-column:3/5;background:var(--navy);color:var(--cream);align-items:flex-start;padding-left:9%}
-.fp-study main .fp3-big{font-size:clamp(52px,6vw,90px);font-weight:600;letter-spacing:-.055em;line-height:.95;margin:0 0 14px}
-.fp-study main .fp3-a p:last-child,.fp-study main .fp3-b p:last-child{font-size:18px;line-height:1.4;margin:0;max-width:22ch}
-.fp-study main .fp3-say{font-size:clamp(26px,2.6vw,36px);font-weight:600;letter-spacing:-.035em;line-height:1.1;margin:0;max-width:18ch}
-.fp-study main .fp3-c .fp-link{text-decoration-color:var(--pool)}
+/* Funding: "SBA meets Urban Outfitters meets IBM" (study).
+   IBM: a strict twelve-column grid, lighter-weight large type, tabular figures, Signal blue for action.
+   Urban Outfitters: offset, overlapping lifestyle photographs and one tilted sticker.
+   SBA: plain task language; every goal is a row you can act on. */
+.fx-study{--x:max(5%,calc((100vw - 1440px)/2));--blue:#1B5FAF;--navy:#1d2c3d;--cream:#f6f1e6;--pool:#8fc5d9;--sand:#e8d5a5;--paper:#fdfdfd}
+.fx-study main{background:var(--paper);color:var(--navy);font-variant-numeric:tabular-nums lining-nums}
+.fx-study main h1{margin:0}
+.fx-study main .x-arw{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.fx-study main a:hover .x-arw{transform:translateX(5px)}
+.fx-study main .x-btn{display:inline-flex;align-items:center;gap:14px;min-height:58px;padding:0 26px 0 30px;border-radius:999px;background:var(--blue);color:#fff;font-size:18px;font-weight:600;text-decoration:none}
+.fx-study main .x-btn-light{background:var(--cream);color:var(--navy)}
+.fx-study main .x-link{display:inline-flex;align-items:center;gap:10px;font-size:18px;font-weight:600;color:var(--blue);text-decoration:none}
+.fx-study main .x-sticker{position:absolute;display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--sand);color:var(--navy);font-size:17px;font-weight:700;text-decoration:none;transform:rotate(-6deg);box-shadow:0 6px 18px rgba(15,28,45,.18)}
+/* 1: catalogue hero */
+.fx-study main .x1-hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:end;padding:44px var(--x) 96px}
+.fx-study main .x1-copy{grid-column:1/6;padding-bottom:28px}
+.fx-study main .x1-hero h1{font-size:clamp(72px,9.4vw,148px);font-weight:300;letter-spacing:-.055em;line-height:.9;color:var(--navy);margin-left:-.05em}
+.fx-study main .x1-lede{font-size:clamp(22px,2vw,28px);line-height:1.3;letter-spacing:-.015em;max-width:19ch;margin:36px 0 0}
+.fx-study main .x1-act{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:40px}
+.fx-study main .x1-act p{font-size:16px;margin:0;color:#495561}
+.fx-study main .x1-collage{grid-column:6/13;position:relative;aspect-ratio:1.08}
+.fx-study main .x1-collage figure{position:absolute;margin:0}
+.fx-study main .x1-collage img{display:block;width:100%;height:100%;object-fit:cover}
+.fx-study main .x1-a{left:18%;top:0;width:54%;height:74%}
+.fx-study main .x1-a img{object-position:50% 40%}
+.fx-study main .x1-a figcaption span{display:none}
+.fx-study main .x1-a figcaption{position:absolute;left:calc(100% + 16px);top:0;font-size:14px;line-height:1.35;color:#495561;white-space:nowrap}
+.fx-study main .x1-b{left:0;bottom:0;width:36%;height:44%}
+.fx-study main .x1-b img{object-position:40% 30%}
+.fx-study main .x1-c{right:0;bottom:8%;width:34%;height:36%}
+.fx-study main .x1-c img{object-position:60% 30%}
+.fx-study main .x1-collage .x-sticker{left:56%;top:60%}
+/* goals as a plain table of rows */
+.fx-study main .x-goals{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;padding:88px var(--x) 96px;background:var(--cream)}
+.fx-study main .x-goals h2{grid-column:1/5;font-size:clamp(34px,3.4vw,50px);font-weight:300;letter-spacing:-.04em;line-height:1.02;margin:0;max-width:9ch}
+.fx-study main .x-rows{grid-column:5/13;list-style:none;margin:0;padding:0}
+.fx-study main .x-rows li{margin:0}
+.fx-study main .x-rows a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) 232px;column-gap:32px;align-items:baseline;padding:20px 20px;margin:0 -20px;border-radius:6px;color:inherit;text-decoration:none;transition:background .2s}
+.fx-study main .x-rows a:hover{background:#fff}
+.fx-study main .x-name{font-size:26px;font-weight:600;letter-spacing:-.03em;line-height:1.12}
+.fx-study main .x-desc{font-size:17px;line-height:1.45;color:#3a4654}
+.fx-study main .x-go{display:inline-flex;align-items:center;justify-content:flex-end;gap:10px;font-size:16px;font-weight:600;color:var(--blue);white-space:nowrap}
+/* figures */
+.fx-study main .x-figs{background:var(--navy);color:var(--cream);padding:72px var(--x) 56px}
+.fx-study main .x-figs dl{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;margin:0}
+.fx-study main .x-figs dl>div{grid-column:span 3}
+.fx-study main .x-figs dl>div:first-child{grid-column:span 6}
+.fx-study main .x-figs dd{font-size:clamp(64px,8.2vw,124px);font-weight:300;letter-spacing:-.055em;line-height:.9;margin:0 0 0 -.04em}
+.fx-study main .x-figs dt{font-size:18px;line-height:1.35;margin-top:18px;max-width:22ch;color:var(--pool)}
+.fx-study main .x-figs>p{font-size:14px;margin:40px 0 0;color:#b6c7d6}
+/* story: two offset photographs */
+.fx-study main .x-story{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;padding:104px var(--x) 120px;background:var(--paper)}
+.fx-study main .x-story-pics{grid-column:1/8;position:relative;padding:0 0 9% 0}
+.fx-study main .x-p1{display:block;width:78%;aspect-ratio:1.3;object-fit:cover}
+.fx-study main .x-p2{position:absolute;right:0;bottom:0;width:40%;aspect-ratio:1;object-fit:cover;border:10px solid var(--paper)}
+.fx-study main .x-story-copy{grid-column:9/13}
+.fx-study main .x-quote{font-size:clamp(28px,2.9vw,42px);font-weight:300;letter-spacing:-.035em;line-height:1.1;margin:0}
+.fx-study main .x-who{font-size:16px;margin:24px 0 22px;color:#495561}
+/* 2: sentence hero */
+.fx-study main .x2-hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;background:var(--navy);color:var(--cream);padding:40px var(--x) 88px}
+.fx-study main .x2-copy{grid-column:1/9}
+.fx-study main .x2-hero h1{font-size:22px;font-weight:600;letter-spacing:-.01em;color:var(--pool)}
+.fx-study main .x2-say{font-size:clamp(36px,4.5vw,68px);font-weight:300;letter-spacing:-.05em;line-height:1.04;margin:22px 0 0}
+.fx-study main .x2-say label{display:block}
+.fx-study main .x2-select{appearance:none;-webkit-appearance:none;font:inherit;font-weight:600;letter-spacing:inherit;line-height:1.1;color:var(--pool);background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238fc5d9' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 9 7 7 7-7'/%3E%3C/svg%3E") no-repeat right .1em center/.5em;border:0;border-bottom:4px solid var(--pool);border-radius:0;padding:0 .75em .04em 0;margin:0;max-width:100%;cursor:pointer}
+.fx-study main .x2-select option{font-size:18px;color:#1d2c3d}
+.fx-study main .x2-select:focus-visible{outline:3px solid var(--pool);outline-offset:6px}
+.fx-study main .x2-ans{margin-top:40px}
+.fx-study main .x2-ans p{font-size:21px;line-height:1.45;max-width:38ch;margin:0 0 30px;min-height:3.9em}
+.fx-study main .x2-note{font-size:15px;margin:18px 0 0;color:#b6c7d6}
+.fx-study main .x2-pics{grid-column:10/13;position:relative;padding:0 0 26% 0}
+.fx-study main .x2-a{display:block;width:100%;aspect-ratio:.82;object-fit:cover;object-position:50% 40%}
+.fx-study main .x2-b{position:absolute;left:-30%;bottom:0;width:70%;aspect-ratio:1.2;object-fit:cover;border:10px solid var(--navy)}
+.fx-study main .x2-pics .x-sticker{right:-14px;top:9%;transform:rotate(7deg)}
+.fx-study main .x2-cap{position:absolute;right:0;bottom:6%;font-size:14px;margin:0;color:#b6c7d6}
 @media(max-width:900px){
-  .fp-study main .fp-goal-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fx-study main .x-rows a{grid-template-columns:1fr;row-gap:8px}
+  .fx-study main .x-go{justify-content:flex-start}
 }
 @media(max-width:700px){
-  .fp-study{--x:20px}
-  .fp-study main .fp-goals{padding:56px 20px}
-  .fp-study main .fp-goals-head,.fp-study main .fp1-row{grid-template-columns:1fr;row-gap:20px}
-  .fp-study main .fp-goals-head h2{font-size:38px}
-  .fp-study main .fp-goal-list{grid-template-columns:1fr;gap:36px;margin-top:40px}
-  .fp-study main .fp-story{display:block;min-height:0;padding:0 0 40px;background:var(--cream)}
-  .fp-study main .fp-story>img{position:static;height:auto;aspect-ratio:1.3}
-  .fp-study main .fp-sheet{margin:-48px 20px 0;padding:28px 24px 32px;max-width:none;background:var(--navy);color:var(--cream)}
-  .fp-study main .fp1-hero{padding:28px 20px 52px}
-  .fp-study main .fp1-num{font-size:25vw}
-  .fp-study main .fp2-hero{grid-template-columns:1fr}
-  .fp-study main .fp2-ask{padding:28px 20px 40px}
-  .fp-study main .fp2-tab{font-size:32px}
-  .fp-study main .fp2-answer{padding:40px 20px 44px}
-  .fp-study main .fp2-proof{padding:52px 20px}.fp-study main .fp2-proof dl{grid-template-columns:1fr;row-gap:32px}.fp-study main .fp2-proof dd{font-size:72px}
-  .fp-study main .fp3-mosaic{grid-template-columns:1fr 1fr;grid-template-rows:none}
-  .fp-study main .fp3-mosaic>*{padding:32px 20px}
-  .fp-study main .fp3-photo{grid-column:1/-1;grid-row:auto;aspect-ratio:1.3;padding:0}
-  .fp-study main .fp3-title,.fp-study main .fp3-c{grid-column:1/-1;padding-left:20px}
-  .fp-study main .fp3-title h1{font-size:56px}
-  .fp-study main .fp3-big{font-size:44px}
-}
-
-/* ---------- Wild set ---------- */
-/* W1 Type stack: six full-width colour bands, each goal set as large as the screen allows */
-.fp-study main .w1-top{background:#1d2c3d;color:#f6f1e6;padding:32px var(--x) 44px;display:flex;align-items:center;gap:40px;flex-wrap:wrap}
-.fp-study main .w1-top h1{font-size:clamp(56px,6.4vw,96px);font-weight:600;letter-spacing:-.045em;line-height:1;color:#f6f1e6}
-.fp-study main .w1-top p{font-size:24px;margin:0 auto 0 0;padding-top:18px}
-.fp-study main .w1-stack{display:block}
-.fp-study main .w1-band{display:block;padding:10px var(--x) 26px;color:#1d2c3d;text-decoration:none;overflow:hidden}
-.fp-study main .w1-word{display:inline-block;font-weight:700;letter-spacing:-.055em;line-height:.92;white-space:nowrap;text-transform:uppercase;font-size:100px}
-.fp-study main .w1-band:hover .w1-line b{text-decoration-thickness:4px}
-.fp-study main .w1-line{display:flex;justify-content:space-between;align-items:baseline;gap:32px;margin-top:14px;font-size:19px;line-height:1.4}
-.fp-study main .w1-line span{max-width:60ch}
-.fp-study main .w1-line b{white-space:nowrap;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
-.fp-study main .w1-c0{background:#00675C;color:#f6f1e6}
-.fp-study main .w1-c1{background:#8fc5d9}
-.fp-study main .w1-c2{background:#e8d5a5}
-.fp-study main .w1-c3{background:#f6f1e6}
-.fp-study main .w1-c4{background:#243b50;color:#f6f1e6}
-.fp-study main .w1-c5{background:#1d2c3d;color:#8fc5d9}
-.fp-study main .w1-proof{background:#f6f1e6;color:#1d2c3d;padding:64px var(--x) 72px;overflow:hidden}
-.fp-study main .w1-num{display:inline-block;font-weight:700;letter-spacing:-.06em;line-height:.9;white-space:nowrap;margin:0;font-size:100px}
-.fp-study main .w1-cap{font-size:24px;line-height:1.35;max-width:34ch;margin:22px 0 0}
-/* W2 Photo in the number */
-.fp-study main .w2-hero{position:relative;background:#1d2c3d;color:#f6f1e6;padding:8px 0 0;overflow:hidden}
-.fp-study main .w2-num{margin:0 0 0 -.03em;padding:0 0 0 calc(var(--x) - 1vw);font-size:26vw;font-weight:700;letter-spacing:-.07em;line-height:.9;white-space:nowrap;background:url(../assets/funding-concept/marin-auto-works-sign.jpg) 50% 42%/cover no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-.fp-study main .w2-block{position:relative;margin:-4vw var(--x) 0 auto;width:min(560px,88%);padding:44px 48px 48px;background:#00675C}
-.fp-study main .w2-block h1{font-size:clamp(48px,5vw,72px);font-weight:600;letter-spacing:-.045em;line-height:1;color:#f6f1e6}
-.fp-study main .w2-block>p:nth-of-type(1){font-size:23px;line-height:1.35;margin:18px 0 32px}
-.fp-study main .w2-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.fp-study main .w2-cap{position:absolute;left:var(--x);bottom:28px;font-size:14px;margin:0;color:#b6c7d6}
-.fp-study main .w2-hero{padding-bottom:72px}
-/* W3 Ledger of real money */
-.fp-study main .w3-hero{background:#f6f1e6;color:#1d2c3d}
-.fp-study main .w3-head{display:flex;align-items:flex-end;gap:40px;flex-wrap:wrap;padding:32px var(--x) 28px;background:#1d2c3d;color:#f6f1e6}
-.fp-study main .w3-head h1{font-size:clamp(56px,6.4vw,96px);font-weight:600;letter-spacing:-.045em;line-height:1;color:#f6f1e6}
-.fp-study main .w3-head p{font-size:24px;margin:0 auto 6px 0}
-.fp-study main .w3-head .fp-pill{margin-bottom:4px}
-.fp-study main .w3-row,.fp-study main .w3-total{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 150px;align-items:center;column-gap:36px;padding:22px var(--x);color:inherit;text-decoration:none}
-.fp-study main .w3-row:nth-child(2){background:#e8d5a5}
-.fp-study main .w3-row:nth-child(3){background:#8fc5d9}
-.fp-study main .w3-amt{font-size:clamp(72px,13.4vw,212px);font-weight:700;letter-spacing:-.065em;line-height:.88;white-space:nowrap}
-.fp-study main .w3-what b{display:block;font-size:26px;font-weight:600;letter-spacing:-.03em;line-height:1.12}
-.fp-study main .w3-what>span{display:block;font-size:17px;margin-top:10px}
-.fp-study main .w3-row img{width:150px;height:150px;object-fit:cover;border-radius:6px;transition:transform .3s}
-.fp-study main .w3-row:hover img{transform:scale(1.06) rotate(-2deg)}
-.fp-study main .w3-total{background:#00675C;color:#f6f1e6;grid-template-columns:minmax(0,1.5fr) minmax(0,1.4fr);padding-block:34px}
-@media(max-width:700px){
-  .fp-study main .w1-top{padding:24px 20px 32px;gap:16px}.fp-study main .w1-top h1{font-size:56px}.fp-study main .w1-top p{font-size:19px;padding:0;flex-basis:100%}
-  .fp-study main .w1-band{padding:14px 20px 22px}
-  .fp-study main .w1-line{display:block;font-size:16px}.fp-study main .w1-line b{display:inline-block;margin-top:10px}
-  .fp-study main .w1-proof{padding:44px 20px 52px}.fp-study main .w1-cap{font-size:19px}
-  .fp-study main .w2-num{font-size:26.5vw;padding-left:14px}
-  .fp-study main .w2-block{margin:-3vw 20px 0;width:auto;padding:30px 24px 34px}
-  .fp-study main .w2-block h1{font-size:48px}.fp-study main .w2-block>p:nth-of-type(1){font-size:19px}
-  .fp-study main .w2-cap{left:20px;bottom:20px}
-  .fp-study main .w3-head{padding:24px 20px 28px;gap:14px}.fp-study main .w3-head h1{font-size:56px}.fp-study main .w3-head p{font-size:19px;flex-basis:100%;margin:0}
-  .fp-study main .w3-row,.fp-study main .w3-total{grid-template-columns:1fr 84px;padding:22px 20px;row-gap:10px}
-  .fp-study main .w3-amt{font-size:21vw;grid-column:1/-1}
-  .fp-study main .w3-row img{width:84px;height:84px}
-  .fp-study main .w3-what b{font-size:20px}
-  .fp-study main .w3-total{grid-template-columns:1fr}
+  .fx-study{--x:20px}
+  .fx-study main .x1-hero,.fx-study main .x-goals,.fx-study main .x-story,.fx-study main .x2-hero{display:block}
+  .fx-study main .x1-hero{padding:28px 20px 56px}
+  .fx-study main .x1-hero h1{font-size:76px}
+  .fx-study main .x1-lede{font-size:21px;margin-top:22px}
+  .fx-study main .x1-act{margin-top:28px;gap:14px}
+  .fx-study main .x1-collage{margin-top:40px;aspect-ratio:1}
+  .fx-study main .x1-a{left:14%;width:62%}
+  .fx-study main .x1-a figcaption{left:0;top:auto;bottom:calc(100% + 8px);font-size:13px}
+  .fx-study main .x1-a figcaption br{display:none}
+  .fx-study main .x1-a figcaption span{display:inline}
+  .fx-study main .x1-collage{margin-top:60px!important}
+  .fx-study main .x1-c{bottom:4%}
+  .fx-study main .x-sticker{font-size:15px;min-height:40px;padding:0 16px}
+  .fx-study main .x-goals{padding:56px 20px}
+  .fx-study main .x-goals h2{font-size:36px;max-width:none;margin-bottom:28px}
+  .fx-study main .x-rows a{padding:16px 20px}
+  .fx-study main .x-go{justify-content:flex-start}
+  .fx-study main .x-name{font-size:23px}
+  .fx-study main .x-figs{padding:52px 20px 44px}
+  .fx-study main .x-figs dl{display:block}
+  .fx-study main .x-figs dl>div+div{margin-top:34px}
+  .fx-study main .x-figs dd{font-size:84px}
+  .fx-study main .x-story{padding:56px 20px 64px}
+  .fx-study main .x-story-pics{padding-bottom:16%}
+  .fx-study main .x-p1{width:86%}.fx-study main .x-p2{width:46%;border-width:6px}
+  .fx-study main .x-story-copy{margin-top:32px}
+  .fx-study main .x2-hero{padding:28px 20px 56px}
+  .fx-study main .x2-say{font-size:40px}
+  .fx-study main .x2-select{font-size:.86em}
+  .fx-study main .x2-ans p{font-size:19px;min-height:0}
+  .fx-study main .x2-pics{margin:48px 0 0 22%;padding-bottom:26%}
+  .fx-study main .x2-b{left:-28%;border-width:6px}
 }
