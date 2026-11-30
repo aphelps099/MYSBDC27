@@ -97,5 +97,5 @@
 }
 /* each headline word is its own block; collapse the spaces between them */
 .hp-study main .p-hero h1{font-size:0;line-height:0}
-.hp-study main .p-hero h1 span,.hp-study main .p-hero h1 b{font-size:clamp(54px,8.6vw,138px);line-height:.86}
+.hp-study main .p-hero h1 span,.hp-study main .p-hero h1 b{font-size:clamp(54px,7.9vw,126px);line-height:.86}
 @media(max-width:700px){.hp-study main .p-hero h1 span,.hp-study main .p-hero h1 b{font-size:13.6vw}}
