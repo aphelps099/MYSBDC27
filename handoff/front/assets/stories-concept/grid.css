@@ -29,3 +29,12 @@
 .stories-cta-pill{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:999px;background:var(--navy);color:var(--cream);font-size:18px;font-weight:700;text-decoration:none;white-space:nowrap;transition:background .2s}
 .stories-cta-pill:hover{background:#243b50;color:var(--cream)}
 @media(max-width:700px){.stories-cta{padding:44px 20px 48px;align-items:flex-start;flex-direction:column}.stories-concept .stories-cta p{font-size:18px}}
+
+/* Statement above the grid (November 30, 2026): centred headline with the berry rule, one serif line and the archive
+   link. Replaces the "More business stories." heading row. */
+.sg.is-b{padding-top:80px}
+.sg-intro{text-align:center;margin-bottom:64px}
+.stories-concept .sg-intro h2{font-size:clamp(38px,4.1vw,60px)!important;font-weight:600;letter-spacing:-.04em;line-height:1;margin:0 auto;width:fit-content;max-width:100%}
+.stories-concept .sg-intro h2::after{content:"";display:block;height:5px;background:var(--berry);margin-top:10px}
+.stories-concept .sg-intro p{font-family:var(--sera,"proxima-sera",Georgia,serif);font-size:23px;line-height:1.45;max-width:40ch;margin:30px auto 22px}
+@media(max-width:700px){.sg.is-b{padding-top:52px}.sg-intro{margin-bottom:40px}.stories-concept .sg-intro h2{font-size:38px!important}.stories-concept .sg-intro p{font-size:20px}}

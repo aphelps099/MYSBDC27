@@ -34,3 +34,15 @@
   .st-plate::before{inset:20px 0 0 20px}
   .businesses-intro{margin-bottom:18px!important}
 }
+
+/* Cleaner opening (November 30, 2026; option 5 on the Stories canvas). The pool plate stays behind the photo with a
+   smaller offset; the berry line at the photo's foot is gone and the caption sits inside the photo. */
+.st-hero{padding-bottom:96px}
+.st-grid{margin-top:56px}
+.st-plate{padding:0 30px 30px 0}
+.st-plate::before{inset:30px 0 0 30px}
+.st-plate img{border-bottom:0}
+.st-hero figure{position:relative}
+.st-hero figcaption{position:absolute;left:16px;bottom:42px;margin:0;font-size:13px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+@media(max-width:1050px){.st-hero{padding-bottom:64px}.st-grid{margin-top:40px}}
+@media(max-width:700px){.st-hero{padding-bottom:52px}.st-plate{padding:0 18px 18px 0}.st-plate::before{inset:18px 0 0 18px}.st-hero figcaption{bottom:28px;left:12px}}
