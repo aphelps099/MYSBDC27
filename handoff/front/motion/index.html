@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motion patterns — Norcal SBDC</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://use.typekit.net/pkl5rjs.css">
+<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>
+<link rel="stylesheet" href="../assets/site-motion.css"><script src="../assets/site-motion.js" defer></script><script src="../assets/site-nav.js" defer></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f1e6;color:#1d2c3d;font-family:"proxima-nova",Arial,sans-serif}
+.mp-shell{width:min(1400px,100% - 96px);margin-inline:auto}
+.mp-top{background:#1d2c3d;color:#f6f1e6;padding:72px 0 64px}
+.mp-top a{color:#b6c7d6}
+.mp-top h1{margin:16px 0 0;font-size:clamp(56px,6.4vw,96px);font-weight:700;letter-spacing:-.05em;line-height:1}
+.mp-top p{margin:20px 0 0;font-size:21px;line-height:1.5;max-width:52ch;color:#dfe6ea}
+p,li{text-wrap:pretty}h1,h2,h3{text-wrap:balance}
+.mp-list{padding:72px 0 120px;display:grid;gap:56px}
+.mp{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:6%;align-items:center}
+.mp h2{margin:0;font-size:clamp(32px,3vw,44px);font-weight:600;letter-spacing:-.04em;line-height:1}
+.mp>div:first-child>p{margin:14px 0 0;font-size:18px;line-height:1.5;max-width:40ch}
+.mp code{display:inline-block;margin-top:14px;font:600 15px/1.4 ui-monospace,Menlo,monospace;background:#e9e1d1;padding:4px 10px;border-radius:6px}
+.mp-where{font-size:15px!important;color:#5a6876}
+.mp-replay{display:inline-flex;align-items:center;min-height:44px;margin-top:20px;padding:0 22px;border:2px solid #1d2c3d;border-radius:999px;background:none;color:#1d2c3d;font:700 16px "proxima-nova",Arial,sans-serif;cursor:pointer}
+.mp-replay:hover{background:#1d2c3d;color:#f6f1e6}
+.mp-stage{position:relative;overflow:hidden;min-height:340px;border-radius:6px;background:#1d2c3d;color:#f6f1e6;padding:48px;display:flex;align-items:center}
+.mp-stage.is-cream{background:#efe7d6;color:#1d2c3d}
+.demo-plate{position:relative;display:block;width:min(320px,100%);padding:0 32px 32px 0;--m-off:32px}
+.demo-plate::before{content:"";position:absolute;inset:32px 0 0 32px;background:#8fc5d9}
+.demo-plate img{position:relative;display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:5px solid #C23C3C}
+.demo-rule{margin:0;font-size:clamp(48px,5vw,76px);font-weight:700;letter-spacing:-.05em;line-height:1;width:fit-content}
+.demo-rule::after{content:"";display:block;height:5px;background:#C23C3C;margin-top:10px}
+.demo-rise{margin:0;font-size:clamp(28px,2.6vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1.15;max-width:22ch}
+.demo-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;width:100%}
+.demo-tiles div{aspect-ratio:4/5;border-radius:6px;background:#8fc5d9}
+.demo-tiles div:nth-child(2){background:#f6f1e6}.demo-tiles div:nth-child(3){background:#243b50;outline:1px solid #8fc5d933}.demo-tiles div:nth-child(4){background:#C23C3C}
+.demo-quote{margin:0}
+.demo-quote blockquote{margin:0;font-size:clamp(26px,2.4vw,38px);font-weight:400;line-height:1.18;letter-spacing:-.02em;max-width:26ch}
+.demo-quote figcaption{margin-top:16px;font-size:15px;color:#b6c7d6}
+.demo-quote{position:static}.demo-quote .q-mark{--q-w:46%;--q-top:auto;--q-left:auto;right:-3%;bottom:-36px}
+.demo-wipe{display:block;width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:6px}
+.demo-count{margin:0;font-size:clamp(80px,9vw,140px);font-weight:700;letter-spacing:-.06em;line-height:1}
+.demo-drift svg{position:absolute;fill:#8fc5d9}
+.demo-drift svg:nth-child(1){width:42%;right:-6%;top:-10%;opacity:.35}
+.demo-drift svg:nth-child(2){width:16%;right:30%;top:40%;opacity:.6}
+.demo-drift svg:nth-child(3){width:26%;right:6%;bottom:-20%;opacity:.25}
+.demo-drift p{position:relative;font-size:24px;font-weight:600;max-width:22ch;margin:0;line-height:1.3}
+.mp-also{padding:56px 0 0;border-top:0}
+.mp-also h2{font-size:32px;margin:0;font-weight:600;letter-spacing:-.035em}
+.mp-also ul{margin:18px 0 0;padding-left:20px;font-size:18px;line-height:1.7}
+@media(max-width:900px){.mp-shell{width:calc(100% - 40px)}.mp{grid-template-columns:minmax(0,1fr);gap:24px}.mp-stage{padding:28px;min-height:260px}.demo-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="mp-top"><div class="mp-shell"><a href="../">Norcal SBDC front end</a><h1>Motion patterns</h1><p>A small set of entrances shared across the site. Each one is switched on with a data-m attribute, plays once as it scrolls into view, and stays still for anyone who has reduced motion turned on.</p></div></header>
+<main class="mp-shell mp-list">
+
+<section class="mp"><div><h2>Plate</h2><p>The pool plate slides out from behind its photo while the photo wipes in. For a featured photo on an offset plate.</p><code>data-m="plate"</code><p class="mp-where">Stories opening, the client quote on Specialty programs.</p><button class="mp-replay" type="button">Replay</button></div>
+<div class="mp-stage"><span class="demo-plate" data-m="plate"><img src="../assets/funding-concept/marin-auto-works-sign.jpg" alt="The Marin Auto Works team beside the shop’s sign"></span></div></section>
+
+<section class="mp"><div><h2>Rule</h2><p>The berry rule under a headline draws from left to right, just after the headline lands.</p><code>data-m="rule"</code><p class="mp-where">Stories opening. Fits every headline that carries the red rule.</p><button class="mp-replay" type="button">Replay</button></div>
+<div class="mp-stage"><h3 class="demo-rule" data-m="rise rule">Jump Aero</h3></div></section>
+
+<section class="mp"><div><h2>Rise</h2><p>The element fades up a short distance. The default for headlines and short blocks of copy.</p><code>data-m="rise"</code><p class="mp-where">Stories title, grid heading and closing band.</p><button class="mp-replay" type="button">Replay</button></div>
+<div class="mp-stage is-cream"><p class="demo-rise" data-m="rise">Bring it to a business advisor. One-to-one and at no fee to you.</p></div></section>
+
+<section class="mp"><div><h2>Stagger</h2><p>Each child fades up in turn. For grids, tiles and lists, so a row reads left to right.</p><code>data-m="stagger"</code><p class="mp-where">The Stories grid, the copy beside the featured story.</p><button class="mp-replay" type="button">Replay</button></div>
+<div class="mp-stage"><div class="demo-tiles" data-m="stagger"><div></div><div></div><div></div><div></div></div></div></section>
+
+<section class="mp"><div><h2>Quote</h2><p>An oversized outlined quotation mark draws itself in behind the words, cropped by the band, then the words rise and the name follows. For every client or partner quote.</p><code>data-m="quote"</code> <code>svg.q-mark</code><p class="mp-where">Yarrow Goods story, the Google grant article, Specialty programs.</p><button class="mp-replay" type="button">Replay</button></div>
+<div class="mp-stage"><figure class="demo-quote" data-m="quote"><svg class="q-mark" viewBox="-1 -1 94 82" aria-hidden="true" focusable="false"><path pathLength="1" d="M0 80V40L22 0H40L22 40H40V80Z"/><path pathLength="1" d="M52 80V40L74 0H92L74 40H92V80Z"/></svg><blockquote>We would have closed our business if it were not for the help we received from the Marin SBDC.</blockquote><figcaption>Yarrow Goods</figcaption></figure></div></section>
+
+<section class="mp"><div><h2>Wipe</h2><p>A photo is revealed from left to right. For wide photos that open a section.</p><code>data-m="wipe"</code><button class="mp-replay" type="button">Replay</button></div>
+<div class="mp-stage is-cream"><img class="demo-wipe" data-m="wipe" src="../assets/funding-concept/marin-auto-works-team.jpg" alt="The Marin Auto Works team in Mill Valley"></div></section>
+
+<section class="mp"><div><h2>Count</h2><p>A figure counts the last tenth of the way to its value, never from zero. The settled figure is the original text.</p><code>data-m="count"</code><p class="mp-where">$12M on the Stories opening. The homepage and Impact keep their odometer.</p><button class="mp-replay" type="button">Replay</button></div>
+<div class="mp-stage"><p class="demo-count" data-m="count">$250M+</p></div></section>
+
+<section class="mp"><div><h2>Drift</h2><p>Decorative shapes move at their own speed as the page scrolls. Scroll to see it.</p><code>data-drift="-80"</code><p class="mp-where">Homepage stories and Training use the same idea with GSAP.</p></div>
+<div class="mp-stage demo-drift"><svg data-drift="-60" viewBox="0 0 100 100" aria-hidden="true"><path d="M37 0h26v37h37v26H63v37H37V63H0V37h37z"/></svg><svg data-drift="-140" viewBox="0 0 100 100" aria-hidden="true"><path d="M37 0h26v37h37v26H63v37H37V63H0V37h37z"/></svg><svg data-drift="-30" viewBox="0 0 100 100" aria-hidden="true"><path d="M37 0h26v37h37v26H63v37H37V63H0V37h37z"/></svg><p>Shapes behind a band, at about five to sixty percent strength.</p></div></section>
+
+<section class="mp-also"><h2>Already in place</h2><ul>
+<li><code>home-motion.js</code> runs the headline line reveal and the figures odometer on the homepage.</li>
+<li><code>impact/numbers.js</code> runs the figures odometer on Impact.</li>
+<li><code>home-motion.js</code> and <code>training-plus.js</code> fade in and drift the plus signs on the homepage stories and on Training.</li>
+</ul></section>
+</main>
+<script>
+document.querySelectorAll('.mp-replay').forEach(function(b){b.addEventListener('click',function(){
+  var els=b.closest('.mp').querySelectorAll('[data-m]');
+  els.forEach(function(el){el.classList.remove('m-in');});
+  void document.body.offsetWidth;
+  setTimeout(function(){els.forEach(function(el){el.classList.add('m-in');if(el.matches('[data-m~="count"]')){el.textContent=el.getAttribute('aria-label')||el.textContent;}});
+    els.forEach(function(el){if(el.matches('[data-m~="count"]')){var t=el.textContent.trim(),m=t.match(/^([^\d]*)([\d,.]+)(.*)$/);if(!m)return;var f=parseFloat(m[2].replace(/,/g,'')),t0=performance.now();(function s(n){var p=Math.min(1,(n-t0)/1600),e=1-Math.pow(1-p,3);el.textContent=m[1]+Math.round(f*.9+f*.1*e).toLocaleString('en-US')+m[3];if(p<1)requestAnimationFrame(s);else el.textContent=t;})(t0);}});
+  },60);
+});});
+</script>
+</body>
+</html>

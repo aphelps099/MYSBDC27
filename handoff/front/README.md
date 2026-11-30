@@ -477,3 +477,20 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
 - No autoplay. Dots are buttons; Left and Right arrows move between them; a swipe moves one slide. Without script the
   three quotes stack. The band keeps the height of the tallest quote, so nothing jumps when the slide changes.
 - Checked at 1440, 1180, 820 and 390: each dot shows its slide, no horizontal overflow, no script errors.
+## Motion patterns (November 30, 2026)
+
+- Shared entrances in `assets/site-motion.css` and `assets/site-motion.js`, switched on per element with `data-m`:
+  plate, rule, rise, stagger, quote, wipe, count, and `data-drift` for shapes. Each plays once as it scrolls into view.
+  Nothing is hidden without JavaScript or with reduced motion: pages add one inline line in `<head>` that sets
+  `html.m-on` (with a three-second fallback that shows everything if the script never runs).
+- Live sheet with a Replay button per pattern: `motion/` (not linked from the site, noindex).
+- In use: Stories (title rise, pool plate slides out while the photo wipes in, rule draws, copy staggers, $12M counts,
+  grid staggers, closing band rises); giant quotation marks (`.q-mark`, cropped to Proxima Nova's “) with the quote
+  pattern on Yarrow Goods, the Google grant article and the Specialty programs client quote.
+- The Specialty programs hub and TFG photo-layout build (e17e6d5) was reverted on the branch at the owner's request.
+- Later: the quotation mark is now a custom squarish outline (`svg.q-mark`, two blocks with slanted tails), stroked in
+  pool on navy and navy on cream at 30% opacity, oversized and anchored to the foot of its band on the right so the
+  band crops it like a background accent. Its outline draws itself in (stroke-dashoffset) before the words rise.
+- On merging with the reworked Stories page on main (opening, "Open for business." statement, client quote
+  carousel), the motion patterns were re-applied to the new markup and the carousel got the outlined mark; each
+  carousel photo plate slides out as well. The typed quotation marks stay in every quote; the giant mark is decoration.
