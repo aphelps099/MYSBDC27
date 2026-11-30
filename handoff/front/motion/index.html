@@ -38,7 +38,7 @@ p,li{text-wrap:pretty}h1,h2,h3{text-wrap:balance}
 .demo-quote{margin:0}
 .demo-quote blockquote{margin:0;font-size:clamp(26px,2.4vw,38px);font-weight:400;line-height:1.18;letter-spacing:-.02em;max-width:26ch}
 .demo-quote figcaption{margin-top:16px;font-size:15px;color:#b6c7d6}
-.demo-quote .q-mark{font-size:clamp(240px,26vw,420px)}
+.demo-quote{position:static}.demo-quote .q-mark{--q-w:46%;--q-top:auto;--q-left:auto;right:-3%;bottom:-36px}
 .demo-wipe{display:block;width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:6px}
 .demo-count{margin:0;font-size:clamp(80px,9vw,140px);font-weight:700;letter-spacing:-.06em;line-height:1}
 .demo-drift svg{position:absolute;fill:#8fc5d9}
@@ -68,8 +68,8 @@ p,li{text-wrap:pretty}h1,h2,h3{text-wrap:balance}
 <section class="mp"><div><h2>Stagger</h2><p>Each child fades up in turn. For grids, tiles and lists, so a row reads left to right.</p><code>data-m="stagger"</code><p class="mp-where">The Stories grid, the copy beside the featured story.</p><button class="mp-replay" type="button">Replay</button></div>
 <div class="mp-stage"><div class="demo-tiles" data-m="stagger"><div></div><div></div><div></div><div></div></div></div></section>
 
-<section class="mp"><div><h2>Quote</h2><p>A giant quotation mark grows in, then the words rise and the name follows. For every client or partner quote.</p><code>data-m="quote"</code> <code>&lt;span class="q-mark"&gt;“&lt;/span&gt;</code><p class="mp-where">Yarrow Goods story, the Google grant article, Specialty programs.</p><button class="mp-replay" type="button">Replay</button></div>
-<div class="mp-stage"><figure class="demo-quote" data-m="quote"><span class="q-mark" aria-hidden="true">“</span><blockquote>We would have closed our business if it were not for the help we received from the Marin SBDC.</blockquote><figcaption>Yarrow Goods</figcaption></figure></div></section>
+<section class="mp"><div><h2>Quote</h2><p>An oversized outlined quotation mark draws itself in behind the words, cropped by the band, then the words rise and the name follows. For every client or partner quote.</p><code>data-m="quote"</code> <code>svg.q-mark</code><p class="mp-where">Yarrow Goods story, the Google grant article, Specialty programs.</p><button class="mp-replay" type="button">Replay</button></div>
+<div class="mp-stage"><figure class="demo-quote" data-m="quote"><svg class="q-mark" viewBox="-1 -1 94 82" aria-hidden="true" focusable="false"><path pathLength="1" d="M0 80V40L22 0H40L22 40H40V80Z"/><path pathLength="1" d="M52 80V40L74 0H92L74 40H92V80Z"/></svg><blockquote>We would have closed our business if it were not for the help we received from the Marin SBDC.</blockquote><figcaption>Yarrow Goods</figcaption></figure></div></section>
 
 <section class="mp"><div><h2>Wipe</h2><p>A photo is revealed from left to right. For wide photos that open a section.</p><code>data-m="wipe"</code><button class="mp-replay" type="button">Replay</button></div>
 <div class="mp-stage is-cream"><img class="demo-wipe" data-m="wipe" src="../assets/funding-concept/marin-auto-works-team.jpg" alt="The Marin Auto Works team in Mill Valley"></div></section>

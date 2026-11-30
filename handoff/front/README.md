@@ -450,3 +450,6 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
   pattern on Yarrow Goods, the Google grant article and the Specialty programs client quote. The typed opening and
   closing marks were dropped from those three quotes now that the giant mark opens them.
 - The Specialty programs hub and TFG photo-layout build (e17e6d5) was reverted on the branch at the owner's request.
+- Later: the quotation mark is now a custom squarish outline (`svg.q-mark`, two blocks with slanted tails), stroked in
+  pool on navy and navy on cream at 30% opacity, oversized and anchored to the foot of its band on the right so the
+  band crops it like a background accent. Its outline draws itself in (stroke-dashoffset) before the words rise.
