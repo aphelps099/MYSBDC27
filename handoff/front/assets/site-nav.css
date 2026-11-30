@@ -133,3 +133,13 @@ main :is(h1,h2,h3,h4){text-wrap:balance}
 .site-nav-brand{font-size:19px;letter-spacing:-.03em}
 .site-nav.is-scrolled .site-nav-brand,.site-nav.is-scrolled .site-nav-primary{font-size:17px}
 .site-nav.is-scrolled .site-nav-primary>a,.site-nav.is-scrolled .site-nav-item>a{padding-inline:14px}
+
+/* Bigger logo with more room around it at the top (November 30) */
+.site-nav:not(.is-scrolled){min-height:128px}
+.site-nav-brand::before{width:136px;height:94px}
+.site-nav:not(.is-scrolled) .site-nav-brand{min-width:136px;min-height:94px;margin-block:17px}
+@media(max-width:1100px){
+  .site-nav:not(.is-scrolled){min-height:88px}
+  .site-nav-brand::before{width:84px;height:58px}
+  .site-nav:not(.is-scrolled) .site-nav-brand{min-width:84px;min-height:58px;margin-block:15px}
+}

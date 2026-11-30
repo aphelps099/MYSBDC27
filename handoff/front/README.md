@@ -501,3 +501,5 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
   on desktop, 66×46 under 1100px). Once the page scrolls past 40px the bar shrinks and the logo crossfades to the
   "Norcal SBDC" text. Done in `site-nav.css` only (a `::before` on `.site-nav-brand`); the link text never changes.
 - Nav links: 18px, weight 600, letter-spacing -.025em (were 20px, 500, -.01em); 17px when scrolled.
+- Later: bigger logo with more room: 136×94 on desktop in a 128px bar at the top of the page (84×58 in an 88px bar
+  under 1100px). The scrolled bar is unchanged.
