@@ -437,3 +437,16 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
   newer than the $700M figure on norcalsbdc.org and the Specialty programs page. Story: Scoot Science. Apply link
   goes to techfuturesgroup.org/apply/.
 - Every ProBiz and TFG link in the nav panels and pages now points to these pages.
+
+## Motion patterns (November 30, 2026)
+
+- Shared entrances in `assets/site-motion.css` and `assets/site-motion.js`, switched on per element with `data-m`:
+  plate, rule, rise, stagger, quote, wipe, count, and `data-drift` for shapes. Each plays once as it scrolls into view.
+  Nothing is hidden without JavaScript or with reduced motion: pages add one inline line in `<head>` that sets
+  `html.m-on` (with a three-second fallback that shows everything if the script never runs).
+- Live sheet with a Replay button per pattern: `motion/` (not linked from the site, noindex).
+- In use: Stories (title rise, pool plate slides out while the photo wipes in, rule draws, copy staggers, $12M counts,
+  grid staggers, closing band rises); giant quotation marks (`.q-mark`, cropped to Proxima Nova's “) with the quote
+  pattern on Yarrow Goods, the Google grant article and the Specialty programs client quote. The typed opening and
+  closing marks were dropped from those three quotes now that the giant mark opens them.
+- The Specialty programs hub and TFG photo-layout build (e17e6d5) was reverted on the branch at the owner's request.
