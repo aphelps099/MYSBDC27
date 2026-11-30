@@ -61,7 +61,7 @@
 .ab-5 main .a5-hero h1{font-size:clamp(44px,5.2vw,78px);font-weight:600;line-height:1;letter-spacing:-.045em;margin:0;width:fit-content}
 .ab-5 main .a5-hero h1::after{content:"";display:block;height:5px;background:#C23C3C;margin-top:10px}
 .ab-5 main .a5-hero-copy>p:last-child{font-family:var(--sera,"proxima-sera",Georgia,serif);font-size:clamp(21px,1.9vw,27px);line-height:1.35;margin-top:30px;max-width:22ch}
-.ab-5 main .a5-intro{display:grid;grid-template-columns:1fr 1fr;column-gap:8%;align-items:center;padding:96px var(--a5-x);background:#cddcd0}
+.ab-5 main .a5-intro{display:grid;grid-template-columns:1fr 1fr;column-gap:8%;align-items:center;padding:96px var(--a5-x);background:#fff}
 .ab-5 main .a5-intro h2{font-size:clamp(32px,3.3vw,48px);font-weight:600;line-height:1.06;letter-spacing:-.04em;max-width:15ch}
 .ab-5 main .a5-intro p{font-size:19px;line-height:1.5;max-width:42ch;margin-top:22px}
 .ab-5 main .a5-intro h2+p{font-family:var(--sera,"proxima-sera",Georgia,serif);font-size:22px;line-height:1.4;margin-top:28px;max-width:32ch}
