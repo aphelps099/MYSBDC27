@@ -1,0 +1,35 @@
+/* Stories: client quotes (November 30, 2026; quote option 2 on the Stories canvas, as a three-quote carousel).
+   A navy band between the grid and the closing band. Each slide is a client photograph on the pool plate, as at the
+   top of the page, with the quote in serif beside it. Small dots under the quote choose the slide. Without script,
+   the three quotes simply stack. */
+.sq{--berry:#C23C3C;background:var(--navy,#1d2c3d);color:var(--cream,#f6f1e6);padding:88px 5% 72px}
+.sq-slide{margin:0;display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);column-gap:8%;align-items:center}
+.sq-slide+.sq-slide{margin-top:72px}
+.sq-plate{display:block;position:relative;padding:0 30px 30px 0}
+.sq-plate::before{content:"";position:absolute;inset:30px 0 0 30px;background:var(--pool,#8fc5d9)}
+.sq-plate img{position:relative;display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.sq blockquote{margin:0}
+.stories-concept .sq blockquote p{font-family:var(--sera,"proxima-sera",Georgia,serif);font-size:clamp(26px,2.9vw,42px);line-height:1.18;letter-spacing:-.015em;margin:0;max-width:22em}
+.sq footer{margin-top:30px;font-size:18px;line-height:1.4}
+.sq footer strong{display:block;font-weight:700}
+.sq footer span{color:var(--pool,#8fc5d9)}
+.sq-dots{display:none}
+/* with script: slides share one cell, so the band keeps the height of the tallest quote */
+.sq.is-ready .sq-slides{display:grid}
+.sq.is-ready .sq-slide{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s .45s}
+.sq.is-ready .sq-slide.is-active{opacity:1;visibility:visible;transition:opacity .45s ease}
+.sq.is-ready .sq-dots{display:flex;gap:2px;margin:26px 0 0 calc(41.4% + 4px)}
+.sq-dot{width:32px;height:32px;padding:0;border:0;background:none;display:grid;place-items:center;cursor:pointer;border-radius:50%}
+.sq-dot span{width:8px;height:8px;border-radius:50%;background:#f6f1e6;opacity:.35;transition:opacity .2s,transform .2s}
+.sq-dot:hover span{opacity:.7}
+.sq-dot[aria-pressed="true"] span{opacity:1;background:var(--pool,#8fc5d9);transform:scale(1.25)}
+.sq-dot:focus-visible{outline:2px solid var(--pool,#8fc5d9);outline-offset:0}
+@media(prefers-reduced-motion:reduce){.sq.is-ready .sq-slide,.sq-dot span{transition:none}}
+@media(max-width:700px){
+  .sq{padding:52px 20px 44px}
+  .sq-slide{grid-template-columns:1fr;row-gap:32px;align-items:start}
+  .sq-slide figure,.sq-plate{max-width:260px}
+  .sq-plate{padding:0 18px 18px 0}.sq-plate::before{inset:18px 0 0 18px}
+  .stories-concept .sq blockquote p{font-size:27px}
+  .sq.is-ready .sq-dots{margin:22px 0 0 -12px}
+}

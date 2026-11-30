@@ -465,3 +465,15 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
 - "More business stories." is replaced by a centred statement, after californiasbdc.org/impact-reports: "Open for business." with the berry rule, one serif line naming the range of the six stories, and the "All client
   stories" link. Styles at the end of `assets/stories-concept/grid.css`. The grid is unchanged.
 - Checked at 1440, 1180, 820 and 390: one h1, no horizontal overflow, no script errors, no broken images.
+
+## Stories: client quotes (November 30, 2026)
+
+- A navy band between the grid and the closing band (quote option 2 on the Stories canvas, as a carousel): three
+  client quotes, each with the client's photograph on the pool plate and the quote in serif beside it. Small dots
+  under the quote choose the slide. Files: `assets/stories-concept/quotes.css`, `assets/stories-concept/quotes.js`.
+- Quotes are from the testimonials on norcalsbdc.org, each cut to whole sentences: Mieko Scott (Hella Nuts, Oakland),
+  Tara Mel (Freeline Surf Shop, Santa Cruz), Dustin Taylor (Dick Taylor Craft Chocolate, Eureka). Photos are the
+  site's own; the Mieko and Tara portraits are matched by file name and should be confirmed.
+- No autoplay. Dots are buttons; Left and Right arrows move between them; a swipe moves one slide. Without script the
+  three quotes stack. The band keeps the height of the tallest quote, so nothing jumps when the slide changes.
+- Checked at 1440, 1180, 820 and 390: each dot shows its slide, no horizontal overflow, no script errors.
