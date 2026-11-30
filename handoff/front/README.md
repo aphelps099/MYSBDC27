@@ -437,14 +437,3 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
   newer than the $700M figure on norcalsbdc.org and the Specialty programs page. Story: Scoot Science. Apply link
   goes to techfuturesgroup.org/apply/.
 - Every ProBiz and TFG link in the nav panels and pages now points to these pages.
-
-## Specialty programs hub and TFG photo layout (November 30, 2026)
-
-- Specialty programs (`advising/programs/`): photo opening (Marin Auto Works) with an overlapping SBDC Finance Center
-  card ($250M+), then zigzag rows (direction B on the Specialty programs zigzag study): Tech Futures Group, a fun-fact
-  and A-to-Z row, ProBiz, NorCal APEX, EATS, the Hella Nuts quote, and the AWS and VBOC banners. Zigzag CSS at the end
-  of `assets/programs.css`; the old c-block and d-more styles there are now unused.
-- Tech Futures Group: the program template's photo opening (Jump Aero), an overlapping "No cost. No equity." card,
-  a figures row, and a ReJoule story card ($27M) overlapping its photo. Photo-opening CSS at the end of
-  `assets/program.css`. ProBiz keeps the navy statement opening.
-- To confirm: the fun-fact figure (764 trainings, 13,300+ entrepreneurs, "last year" on the live services page).
