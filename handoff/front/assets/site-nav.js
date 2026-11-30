@@ -68,3 +68,63 @@
     }
   });
 })();
+
+// Menu panels (November 2026): a very fast GSAP entrance each time a panel opens. The panel fades in and drops 6px,
+// then its statement and links step in 18ms apart (all settled in about 0.45s). Skipped for reduced motion or if GSAP is not on the page.
+(() => {
+  const nav = document.querySelector('[data-site-nav]');
+  if (!nav || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  nav.querySelectorAll('.site-nav-item').forEach(item => {
+    const panel = item.querySelector('.site-nav-panel');
+    if (!panel) return;
+    let open = false;
+    const play = () => {
+      if (open || !window.gsap) return;
+      open = true;
+      const bits = panel.querySelectorAll('.site-nav-panel-lede > *, .site-nav-panel-list > li');
+      window.gsap.killTweensOf([panel, ...bits]);
+      window.gsap.fromTo(panel, { opacity: 0, y: -6 }, { opacity: 1, y: 0, duration: 0.18, ease: 'power2.out', clearProps: 'opacity,transform' });
+      window.gsap.fromTo(bits, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.26, ease: 'power3.out', stagger: 0.018, delay: 0.03, clearProps: 'opacity,transform' });
+    };
+    const reset = () => { open = false; };
+    item.addEventListener('mouseenter', play);
+    item.addEventListener('focusin', play);
+    item.addEventListener('mouseleave', () => { if (!item.contains(document.activeElement)) reset(); });
+    item.addEventListener('focusout', event => { if (!item.contains(event.relatedTarget) && !item.matches(':hover')) reset(); });
+  });
+})();
+
+/* No orphans (November 27, 2026): glue the last two words of every block of copy with a no-break space, so a line never
+   ends on one stranded word whatever the width. Runs once on load, before the headline motion splits any heading.
+   Works across inline elements (links, bold), skips blocks of two words or fewer. */
+(() => {
+  const NBSP = ' ';
+  const glue = (el) => {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) nodes.push(n);
+    if (el.textContent.trim().split(/\s+/).length < 3) return;
+    let seenWord = false;
+    for (let i = nodes.length - 1; i >= 0; i--) {
+      const t = nodes[i].data;
+      const end = seenWord ? t.length : t.replace(/\s+$/, '').length;
+      for (let j = end - 1; j >= 0; j--) {
+        if (/\s/.test(t[j])) {
+          if (seenWord) {
+            if (nodes[i].previousSibling && nodes[i].previousSibling.nodeName === 'BR' && j === 0) return;
+            // Only short pairs: a long pair glued together could be wider than a narrow column.
+            const pair = (t.slice(j + 1) + ' ' + (nodes.slice(i + 1).map((n) => n.data).join(''))).trim();
+            const before = t.slice(0, j).split(/\s/).pop();
+            if ((before + pair).length > 20) return;
+            const original = t;
+            nodes[i].data = t.slice(0, j) + NBSP + t.slice(j + 1);
+            if (el.scrollWidth > el.clientWidth + 1) nodes[i].data = original;
+            return;
+          }
+        } else seenWord = true;
+      }
+    }
+  };
+  const run = () => document.querySelectorAll('main :is(p,li,dd,dt,figcaption,blockquote,h1,h2,h3,h4)').forEach(glue);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run, { once: true }); else run();
+})();
