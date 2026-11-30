@@ -1,0 +1,97 @@
+/* Homepage study after parkerici.org, in the site's colours and type: a very large two-colour capital headline with
+   client photographs scattered around it at different sizes, a dark statement band, capital section titles with a
+   coloured sub-line, and a stack of full-width colour bars for the advising topics. */
+.hp-study{--x:5%;--navy:#1d2c3d;--slate:#243b50;--cream:#f6f1e6;--pool:#8fc5d9;--sand:#e8d5a5;--sage:#cddcd0;--berry:#C23C3C}
+.hp-study .site-nav{background:var(--navy)}
+.hp-study main{background:var(--cream);color:var(--navy)}
+.hp-study main .z-pill{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;border-radius:999px;background:var(--cream);color:var(--navy);font-size:18px;font-weight:600;text-decoration:none}
+.hp-study main .z-pill-navy{background:var(--navy);color:var(--cream)}
+.hp-study main .z-link{font-weight:700;font-size:17px;text-decoration:underline;text-decoration-color:var(--berry);text-decoration-thickness:2px;text-underline-offset:7px;border:0;background:none;padding:0;min-height:0}
+.hp-study main .z-link-pool{text-decoration-color:var(--pool)}
+/* hero */
+.hp-study main .p-hero{background:var(--navy);color:var(--cream);padding:128px 0 72px}
+.hp-study main .p-top{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:end;padding-left:var(--x)}
+.hp-study main .p-hero h1{font-size:clamp(54px,8.6vw,138px);font-weight:900;letter-spacing:-.05em;line-height:.86;text-transform:uppercase;margin:0 0 0 -.04em;color:var(--cream)}
+.hp-study main .p-hero h1 span,.hp-study main .p-hero h1 b{display:block;font-weight:900}
+.hp-study main .p-hero h1 b{color:var(--pool)}
+.hp-study main .p-scatter{position:relative}
+.hp-study main .p-scatter img{position:absolute;object-fit:cover;display:block}
+.hp-study main .p-scatter-a{height:100%;min-height:clamp(320px,32vw,480px)}
+.hp-study main .p1{left:6%;bottom:14%;width:27%;aspect-ratio:.76}
+.hp-study main .p2{left:39%;top:0;width:26%;aspect-ratio:.82}
+.hp-study main .p3{right:0;top:8%;width:27%;aspect-ratio:.52}
+.hp-study main .p-mid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);padding:44px var(--x) 0}
+.hp-study main .p-lede{grid-column:2;font-family:var(--sera,"proxima-sera",Georgia,serif);font-size:clamp(22px,2.2vw,31px);line-height:1.28;margin:0 0 28px;max-width:22ch}
+.hp-study main .p-mid .z-pill{grid-column:2;justify-self:start}
+.hp-study main .p-scatter-b{height:clamp(240px,25vw,360px);margin-top:56px}
+.hp-study main .p4{left:0;top:0;width:13%;height:68%}
+.hp-study main .p5{left:16%;top:26%;width:21%;height:74%}
+.hp-study main .p6{left:40%;top:8%;width:38%;height:72%}
+.hp-study main .p7{right:0;top:28%;width:19%;height:68%}
+.hp-study main .p-cap{font-size:14px;color:#b6c7d6;margin:28px var(--x) 0;max-width:70ch}
+/* statement band with the three moves */
+.hp-study main .p-next{background:#16202c;color:var(--cream);padding:96px var(--x) 104px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);column-gap:6%}
+.hp-study main .p-next h2{font-family:var(--sera,"proxima-sera",Georgia,serif);font-size:clamp(34px,3.6vw,52px);font-weight:400;letter-spacing:-.02em;line-height:1.08;margin:0;color:var(--cream);max-width:9ch}
+.hp-study main .p-moves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:36px}
+.hp-study main .p-moves h3{font-family:var(--nova,"proxima-nova",Arial,sans-serif);font-size:26px;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:0;color:var(--pool)}
+.hp-study main .p-moves p{font-size:17px;line-height:1.5;margin:14px 0 18px;color:#d5dde5}
+/* capital section titles */
+.hp-study main .p-sec{padding:104px var(--x) 96px}
+.hp-study main .p-caps{font-size:clamp(52px,7.2vw,116px);font-weight:900;letter-spacing:-.05em;line-height:.88;text-transform:uppercase;margin:0 0 0 -.04em}
+.hp-study main .p-sub{font-size:clamp(24px,2.3vw,32px);font-weight:700;letter-spacing:-.03em;line-height:1.1;color:var(--berry);margin:0}
+.hp-study main .p-two{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);column-gap:6%;align-items:start;margin-top:44px}
+.hp-study main .p-two img{display:block;width:100%;aspect-ratio:1.45;object-fit:cover;object-position:50% 35%}
+.hp-study main .p-two div p:not(.p-sub){font-size:19px;line-height:1.5;margin:20px 0 30px;max-width:34ch}
+.hp-study main .p-two .p-note{font-size:14px!important;color:#495561;margin:18px 0 0!important}
+.hp-study main .p-bars-wrap{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);column-gap:6%;align-items:start;margin-top:88px}
+.hp-study main .p-bars a{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:84px;padding:0 28px;color:var(--navy);text-decoration:none;font-size:clamp(26px,2.9vw,40px);font-weight:900;letter-spacing:-.04em;transition:padding .2s}
+.hp-study main .p-bars a:hover{padding-left:40px}
+.hp-study main .p-bars svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.hp-study main .p-b1{background:var(--pool)}
+.hp-study main .p-b2{background:var(--sand)}
+.hp-study main .p-b3{background:var(--sage)}
+.hp-study main .p-b4{background:var(--navy);color:var(--cream)!important}
+.hp-study main .p-bars-note h3{font-family:var(--nova,"proxima-nova",Arial,sans-serif);font-size:24px;font-weight:700;letter-spacing:-.03em;margin:8px 0 0}
+.hp-study main .p-bars-note p{font-size:18px;line-height:1.5;margin:14px 0 0;max-width:34ch}
+/* wide photograph */
+.hp-study main .p-wide{position:relative;background:var(--navy);padding-bottom:88px}
+.hp-study main .p-wide>img{display:block;width:100%;aspect-ratio:2.1;object-fit:cover;object-position:50% 30%}
+.hp-study main .p-wide-card{position:absolute;right:var(--x);bottom:32px;max-width:400px;padding:30px 32px 32px;background:var(--cream);color:var(--navy)}
+.hp-study main .p-wide-card p{font-size:19px;line-height:1.4;margin:0 0 16px}
+/* impact */
+.hp-study main .p-impact{background:var(--cream)}
+.hp-study main .p-impact .p-sub{margin-top:22px}
+.hp-study main .p-impact dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:24px;margin:64px 0 0}
+.hp-study main .p-impact dd{font-size:clamp(48px,6vw,90px);font-weight:900;letter-spacing:-.05em;line-height:.95;margin:0}
+.hp-study main .p-impact dt{font-size:19px;font-weight:500;margin-top:12px}
+.hp-study main .p-impact-foot{display:flex;justify-content:space-between;align-items:center;margin-top:52px}
+.hp-study main .p-impact-foot p{font-size:15px;margin:0;color:#495561}
+@media(max-width:700px){
+  .hp-study{--x:20px}
+  .hp-study main .p-hero{padding:100px 0 48px}
+  .hp-study main .p-top{grid-template-columns:1fr;padding:0 20px}
+  .hp-study main .p-hero h1{font-size:13.6vw}
+  .hp-study main .p-scatter-a{min-height:0;height:62vw;margin-top:32px}
+  .hp-study main .p1{left:0;width:30%}.hp-study main .p2{left:35%}.hp-study main .p3{right:0;width:30%}
+  .hp-study main .p-mid{grid-template-columns:1fr;padding:36px 20px 0}
+  .hp-study main .p-lede,.hp-study main .p-mid .z-pill{grid-column:1}
+  .hp-study main .p-lede{font-size:22px}
+  .hp-study main .p-scatter-b{height:52vw;margin-top:44px}
+  .hp-study main .p4{width:20%}.hp-study main .p5{left:24%;width:30%}.hp-study main .p6{left:58%;width:42%}.hp-study main .p7{display:none}
+  .hp-study main .p-cap{font-size:13px;margin-top:20px}
+  .hp-study main .p-next{grid-template-columns:1fr;row-gap:36px;padding:56px 20px 60px}
+  .hp-study main .p-next h2{max-width:none;font-size:34px}
+  .hp-study main .p-moves{grid-template-columns:1fr;row-gap:32px}
+  .hp-study main .p-sec{padding:56px 20px 60px}
+  .hp-study main .p-caps{font-size:14vw}
+  .hp-study main .p-two,.hp-study main .p-bars-wrap{grid-template-columns:1fr;row-gap:28px;margin-top:28px}
+  .hp-study main .p-bars-wrap{margin-top:52px}
+  .hp-study main .p-bars{margin-inline:-20px}
+  .hp-study main .p-bars a{min-height:68px;padding:0 20px;font-size:26px}
+  .hp-study main .p-wide{padding-bottom:0}
+  .hp-study main .p-wide>img{aspect-ratio:1.3}
+  .hp-study main .p-wide-card{position:static;max-width:none;padding:28px 20px 32px}
+  .hp-study main .p-impact dl{grid-template-columns:1fr 1fr;gap:30px 16px;margin-top:40px}
+  .hp-study main .p-impact dd{font-size:48px}.hp-study main .p-impact dt{font-size:16px}
+  .hp-study main .p-impact-foot{display:block}.hp-study main .p-impact-foot .z-link{display:inline-block;margin-top:14px}
+}
