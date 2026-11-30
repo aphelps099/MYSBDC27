@@ -494,3 +494,10 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
 - On merging with the reworked Stories page on main (opening, "Open for business." statement, client quote
   carousel), the motion patterns were re-applied to the new markup and the carousel got the outlined mark; each
   carousel photo plate slides out as well. The typed quotation marks stay in every quote; the giant mark is decoration.
+
+## Nav: logo at the top, bolder type (November 30, 2026)
+
+- At the top of every page the brand link shows the white network logo (`assets/norcal-sbdc-logo-white.png`, 94×64
+  on desktop, 66×46 under 1100px). Once the page scrolls past 40px the bar shrinks and the logo crossfades to the
+  "Norcal SBDC" text. Done in `site-nav.css` only (a `::before` on `.site-nav-brand`); the link text never changes.
+- Nav links: 18px, weight 600, letter-spacing -.025em (were 20px, 500, -.01em); 17px when scrolled.

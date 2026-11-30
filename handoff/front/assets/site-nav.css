@@ -111,3 +111,25 @@ html.site-menu-open{overflow:hidden}
    (the browser rebalances the last lines); headings wrap "balanced". Loaded on every page with the site header. */
 main :is(p,li,dd,dt,figcaption,blockquote,summary){text-wrap:pretty}
 main :is(h1,h2,h3,h4){text-wrap:balance}
+
+/* Logo at the top of the page (November 30): on page load the brand link shows the white network logo; once the page
+   scrolls, the bar shrinks and the logo gives way to the "Norcal SBDC" wordmark text. The text stays in the link
+   throughout (hidden by colour at the top), so the link's name never changes. */
+.site-nav-brand{position:relative;transition:color .25s ease}
+.site-nav-brand::before{content:"";position:absolute;left:0;top:50%;width:94px;height:64px;transform:translateY(-50%);background:url(norcal-sbdc-logo-white.png) left center/contain no-repeat;opacity:0;pointer-events:none;transition:opacity .25s ease}
+.site-nav:not(.is-scrolled) .site-nav-brand{color:transparent;min-width:94px;min-height:64px}
+.site-nav:not(.is-scrolled) .site-nav-brand::before{opacity:1}
+@media(max-width:1100px){
+  .site-nav-brand::before{width:66px;height:46px}
+  .site-nav:not(.is-scrolled) .site-nav-brand{min-width:66px;min-height:46px}
+}
+@media(prefers-reduced-motion:reduce){.site-nav-brand,.site-nav-brand::before{transition:none}}
+
+/* Bolder, tighter, slightly smaller nav type (November 30) */
+.site-nav-primary{font-size:18px;font-weight:600;letter-spacing:-.025em}
+.site-nav-primary>a,.site-nav-item>a{padding-inline:16px}
+.site-nav-mysbdc{font-size:18px;letter-spacing:-.025em}
+.site-nav-language summary{font-size:15px;letter-spacing:0}
+.site-nav-brand{font-size:19px;letter-spacing:-.03em}
+.site-nav.is-scrolled .site-nav-brand,.site-nav.is-scrolled .site-nav-primary{font-size:17px}
+.site-nav.is-scrolled .site-nav-primary>a,.site-nav.is-scrolled .site-nav-item>a{padding-inline:14px}
