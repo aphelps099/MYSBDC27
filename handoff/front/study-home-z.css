@@ -1,0 +1,89 @@
+/* Homepage study: the section structure of the StartUp Humboldt play, in the site's own design language.
+   Navy, cream, pool and sand; semi-bold Proxima Nova headlines with the berry rule; photographs on the pool plate;
+   pill buttons; berry-underlined links; dashboard symbols. No blue, no cut shapes, no rounded tiles. */
+.hz-study{--x:5%;--navy:#1d2c3d;--slate:#243b50;--cream:#f6f1e6;--pool:#8fc5d9;--sand:#e8d5a5;--berry:#C23C3C}
+.hz-study .site-nav{background:var(--navy)}
+.hz-study main{background:var(--cream);color:var(--navy)}
+.hz-study main .y-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hz-study main h1,.hz-study main h2{font-weight:600;letter-spacing:-.045em;line-height:1;margin:0}
+.hz-study main .z-rule,.hz-study main .y-hero h1,.hz-study main .y-next h2,.hz-study main .y-close h2{width:fit-content;max-width:100%}
+.hz-study main .y-hero h1::after,.hz-study main .y-next h2::after,.hz-study main .y-close h2::after{content:"";display:block;height:5px;background:var(--berry);margin-top:10px}
+.hz-study main .z-pill{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;border-radius:999px;background:var(--cream);color:var(--navy);font-size:18px;font-weight:600;text-decoration:none;transition:background .2s}
+.hz-study main .z-pill:hover{background:#fff}
+.hz-study main .z-pill-navy{background:var(--navy);color:var(--cream)}
+.hz-study main .z-pill-navy:hover{background:var(--slate)}
+.hz-study main .z-link{font-weight:700;font-size:17px;text-decoration:underline;text-decoration-color:var(--berry);text-decoration-thickness:2px;text-underline-offset:7px;border:0;background:none;padding:0;min-height:0}
+/* hero: navy, photograph on the pool plate */
+.hz-study main .y-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.86fr);column-gap:8%;align-items:center;background:var(--navy);color:var(--cream);padding:136px var(--x) 96px}
+.hz-study main .y-hero h1{font-size:clamp(48px,5.6vw,84px);color:var(--cream)}
+.hz-study main .y-hero-copy p{font-size:22px;line-height:1.4;max-width:28ch;margin:30px 0 38px}
+.hz-study main .z-plate{margin:0}
+.hz-study main .z-plate span{display:block;position:relative;padding:0 30px 30px 0}
+.hz-study main .z-plate span::before{content:"";position:absolute;inset:30px 0 0 30px;background:var(--pool)}
+.hz-study main .z-plate img{position:relative;display:block;width:100%;aspect-ratio:1.08;object-fit:cover;object-position:50% 32%}
+.hz-study main .z-plate figcaption{font-size:14px;color:#b6c7d6;margin-top:14px}
+/* ticker */
+.hz-study main .y-ticker{background:var(--slate);color:var(--cream);overflow:hidden;padding:17px 0}
+.hz-study main .y-track{display:flex;align-items:center;gap:26px;width:max-content;animation:z-run 38s linear infinite;font-size:21px;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.hz-study main .y-ticker:hover .y-track{animation-play-state:paused}
+.hz-study main .y-star{width:16px;height:16px;flex:none;fill:none;stroke:var(--pool);stroke-width:2.4;stroke-linecap:round}
+.hz-study main .y-ticker-figs{background:var(--pool);color:var(--navy);padding:24px 0}
+.hz-study main .y-ticker-figs .y-track{font-size:34px;font-weight:600;letter-spacing:-.04em;animation-duration:46s}
+.hz-study main .y-ticker-figs .y-star{stroke:var(--navy)}
+.hz-study main .z-impact{background:var(--pool);margin:0;padding:0 var(--x) 26px;text-align:right}
+@keyframes z-run{to{transform:translateX(-33.333%)}}
+@media(prefers-reduced-motion:reduce){.hz-study main .y-track{animation:none}}
+/* three photo columns */
+.hz-study main .y-next{padding:88px var(--x) 96px;background:var(--cream)}
+.hz-study main .y-next-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.hz-study main .y-next h2{font-size:clamp(38px,4.1vw,60px)}
+.hz-study main .y-next-head p{font-size:20px;margin:0 0 8px}
+.hz-study main .y-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;margin-top:52px}
+.hz-study main .y-cols img{display:block;width:100%;aspect-ratio:.95;object-fit:cover;border-bottom:4px solid var(--berry)}
+.hz-study main .y-cols h3{display:flex;align-items:center;gap:12px;font-family:var(--nova,"proxima-nova",Arial,sans-serif);font-size:28px;font-weight:600;letter-spacing:-.035em;line-height:1.08;margin:26px 0 0}
+.hz-study main .y-cols .nx-icon{width:34px;height:34px;flex:none;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;margin:0}
+.hz-study main .y-cols .nx-icon .icon-tone{fill:var(--pool);fill-opacity:.7;stroke:none}
+.hz-study main .y-cols .nx-icon .icon-solid{fill:currentColor;stroke:none}
+.hz-study main .y-cols p{font-size:18px;line-height:1.5;margin:12px 0 18px;max-width:34ch}
+/* paired blocks, edge to edge */
+.hz-study main .y-pair{display:grid;grid-template-columns:1fr 1fr}
+.hz-study main .y-tile{padding:80px 12% 84px 10%;display:flex;flex-direction:column;align-items:flex-start}
+.hz-study main .y-tile-light{background:var(--sand);color:var(--navy)}
+.hz-study main .y-tile-blue{background:var(--navy);color:var(--cream)}
+.hz-study main .y-big{width:48px;height:48px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hz-study main .y-big .tone{fill:var(--pool);fill-opacity:.6;stroke:none}
+.hz-study main .y-tile-light .y-big .tone{fill:#fff;fill-opacity:.55}
+.hz-study main .y-tile h2{font-size:clamp(38px,4.1vw,60px);margin-top:26px;color:inherit}
+.hz-study main .y-tile p{font-size:20px;line-height:1.45;max-width:30ch;margin:20px 0 34px}
+/* stories: wide photograph with a navy card */
+.hz-study main .y-stage{position:relative;display:flex;align-items:flex-end;min-height:clamp(480px,46vw,660px);padding:0 var(--x) 64px;overflow:hidden}
+.hz-study main .y-stage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;max-width:none}
+.hz-study main .z-card{position:relative;max-width:520px;padding:44px 48px 48px;background:var(--navy);color:var(--cream);border-radius:6px}
+.hz-study main .z-card h2{font-size:clamp(34px,3.4vw,48px);color:var(--cream)}
+.hz-study main .z-card p{font-size:19px;line-height:1.45;margin:18px 0 28px}
+/* close */
+.hz-study main .y-close{display:flex;justify-content:space-between;align-items:center;gap:40px;padding:80px var(--x) 88px;background:var(--cream)}
+.hz-study main .y-close h2{font-size:clamp(38px,4.1vw,60px)}
+.hz-study main .y-close p{font-size:20px;line-height:1.45;max-width:34ch;margin:24px 0 0}
+.hz-study main .y-close .z-pill{flex:none}
+@media(max-width:700px){
+  .hz-study{--x:20px}
+  .hz-study main .y-hero{grid-template-columns:1fr;row-gap:40px;padding:104px 20px 52px}
+  .hz-study main .y-hero h1{font-size:46px}
+  .hz-study main .y-hero-copy p{font-size:19px;margin:22px 0 28px}
+  .hz-study main .z-plate span{padding:0 18px 18px 0}.hz-study main .z-plate span::before{inset:18px 0 0 18px}
+  .hz-study main .y-track{font-size:18px;gap:18px}
+  .hz-study main .y-ticker-figs .y-track{font-size:24px}
+  .hz-study main .y-next{padding:56px 20px 60px}
+  .hz-study main .y-next-head{display:block}.hz-study main .y-next-head p{font-size:18px;margin-top:18px}
+  .hz-study main .y-next h2,.hz-study main .y-tile h2,.hz-study main .y-close h2{font-size:38px}
+  .hz-study main .y-cols{grid-template-columns:1fr;row-gap:44px;margin-top:34px}
+  .hz-study main .y-cols img{aspect-ratio:1.3}
+  .hz-study main .y-pair{grid-template-columns:1fr}
+  .hz-study main .y-tile{padding:52px 20px 56px}
+  .hz-study main .y-stage{display:block;min-height:0;padding:0 0 40px;background:var(--cream)}
+  .hz-study main .y-stage>img{position:static;height:auto;aspect-ratio:1.2}
+  .hz-study main .z-card{margin:-48px 20px 0;padding:30px 26px 34px;max-width:none}
+  .hz-study main .y-close{display:block;padding:52px 20px 60px}
+  .hz-study main .y-close .z-pill{margin-top:30px}
+}
