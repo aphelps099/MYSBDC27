@@ -456,3 +456,12 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
   says it.
 - Checked at 1440, 1180, 820 and 390: one h1, no horizontal overflow, no script errors, no broken images. Three
   columns hold down to 701px; phones stack.
+
+## Stories: cleaner opening and a statement above the grid (November 30, 2026)
+
+- Opening (option 5 on the Stories canvas, with the pool plate kept): same layout as before, with a smaller plate
+  offset (30px, was 44px), no berry line at the foot of the photo, and the caption ("Aircraft visualization") inside
+  the photo. Overrides at the end of `assets/stories-concept/lead.css`.
+- "More business stories." is replaced by a centred statement, after californiasbdc.org/impact-reports: "Open for business." with the berry rule, one serif line naming the range of the six stories, and the "All client
+  stories" link. Styles at the end of `assets/stories-concept/grid.css`. The grid is unchanged.
+- Checked at 1440, 1180, 820 and 390: one h1, no horizontal overflow, no script errors, no broken images.
