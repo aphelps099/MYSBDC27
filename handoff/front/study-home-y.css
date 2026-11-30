@@ -1,0 +1,81 @@
+/* Homepage study after the StartUp Humboldt reference: a photograph in a seven-sided window, running ticker bands,
+   a dark band of three photo columns, a pair of flat colour tiles, and a photograph staged on a blue field. */
+.hy-study{--x:max(5%,calc((100vw - 1440px)/2));--blue:#1B5FAF;--navy:#1d2c3d;--ink:#16202c;--cream:#f6f1e6;--pool:#8fc5d9;--paper:#fdfdfd;--hept:polygon(50% 0%,90% 20%,100% 60%,75% 100%,25% 100%,0% 60%,10% 20%)}
+.hy-study .site-nav{background:var(--navy)}
+.hy-study main{background:var(--paper);color:var(--navy)}
+.hy-study main .y-arw{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.hy-study main a:hover .y-arw{transform:translateX(5px)}
+.hy-study main .y-link{display:inline-flex;align-items:center;gap:10px;font-size:18px;font-weight:700;color:var(--blue);text-decoration:none}
+.hy-study main .y-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* hero */
+.hy-study main .y-hero{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:clamp(520px,48vw,680px);padding:132px 0 56px var(--x);background:linear-gradient(105deg,#fdfdfd 38%,#dcebf2 100%);overflow:hidden}
+.hy-study main .y-hero h1{font-size:clamp(44px,4.9vw,74px);font-weight:500;letter-spacing:-.04em;line-height:1.02;color:var(--navy);margin:0;max-width:11ch}
+.hy-study main .y-hero-copy p{font-size:21px;line-height:1.45;max-width:30ch;margin:26px 0 30px}
+.hy-study main .y-hept{justify-self:end;width:min(46vw,640px);aspect-ratio:1;margin-right:-4vw;clip-path:var(--hept)}
+.hy-study main .y-hept img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hy-study main .y-cap{position:absolute;right:var(--x);bottom:18px;font-size:13px;margin:0;color:#3a4654}
+/* ticker */
+.hy-study main .y-ticker{background:var(--ink);color:var(--cream);overflow:hidden;padding:18px 0}
+.hy-study main .y-track{display:flex;align-items:center;gap:26px;width:max-content;animation:y-run 38s linear infinite;font-size:22px;font-weight:500;letter-spacing:.01em;white-space:nowrap}
+.hy-study main .y-ticker:hover .y-track{animation-play-state:paused}
+.hy-study main .y-star{width:18px;height:18px;flex:none;fill:none;stroke:var(--pool);stroke-width:2.2;stroke-linecap:round}
+.hy-study main .y-ticker-figs{background:var(--blue);color:#fff;padding:22px 0}
+.hy-study main .y-ticker-figs .y-track{font-size:30px;font-weight:700;letter-spacing:-.02em;animation-duration:46s}
+.hy-study main .y-ticker-figs .y-star{stroke:#fff}
+@keyframes y-run{to{transform:translateX(-33.333%)}}
+@media(prefers-reduced-motion:reduce){.hy-study main .y-track{animation:none}}
+/* three photo columns on dark */
+.hy-study main .y-next{background:var(--ink);color:var(--cream);padding:72px var(--x) 96px}
+.hy-study main .y-next-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px}
+.hy-study main .y-next h2{font-size:clamp(30px,2.8vw,40px);font-weight:500;letter-spacing:-.03em;line-height:1.05;margin:0;color:var(--cream)}
+.hy-study main .y-next-head p{font-size:17px;margin:0;color:#b6c7d6}
+.hy-study main .y-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px;margin-top:40px}
+.hy-study main .y-cols img{display:block;width:100%;aspect-ratio:.82;object-fit:cover}
+.hy-study main .y-cols h3{display:flex;align-items:center;gap:12px;font-family:var(--nova,"proxima-nova",Arial,sans-serif);font-size:25px;font-weight:600;letter-spacing:-.03em;line-height:1.1;margin:26px 0 0;color:var(--cream)}
+.hy-study main .y-cols .nx-icon{width:30px;height:30px;flex:none;fill:none;stroke:var(--pool);stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round;margin:0}
+.hy-study main .y-cols .nx-icon .icon-tone{fill:var(--pool);fill-opacity:.25;stroke:none}
+.hy-study main .y-cols .nx-icon .icon-solid{fill:var(--pool);stroke:none}
+.hy-study main .y-cols p{font-size:17px;line-height:1.5;margin:12px 0 18px;max-width:34ch;color:#d5dde5}
+.hy-study main .y-next .y-link{color:var(--pool)}
+/* pair of flat tiles */
+.hy-study main .y-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;background:var(--ink)}
+.hy-study main .y-tile{display:flex;flex-direction:column;align-items:center;text-align:center;padding:72px 12% 76px;border-radius:6px}
+.hy-study main .y-tile-light{background:var(--cream);color:var(--navy)}
+.hy-study main .y-tile-blue{background:var(--blue);color:#fff}
+.hy-study main .y-big{width:54px;height:54px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.hy-study main .y-big .tone{fill:currentColor;fill-opacity:.16;stroke:none}
+.hy-study main .y-tile h2{font-size:clamp(30px,2.8vw,40px);font-weight:600;letter-spacing:-.03em;margin:22px 0 0;color:inherit}
+.hy-study main .y-tile p{font-size:19px;line-height:1.5;max-width:34ch;margin:16px 0 26px}
+.hy-study main .y-tile-blue .y-link{color:#fff}
+/* photograph staged on a blue field */
+.hy-study main .y-stage{padding:72px var(--x);background:linear-gradient(160deg,#1B5FAF 0%,#8fc5d9 100%)}
+.hy-study main .y-stage-pic{position:relative;display:block;color:#fff;text-decoration:none;overflow:hidden}
+.hy-study main .y-stage-pic img{display:block;width:100%;aspect-ratio:2.05;object-fit:cover;object-position:50% 35%}
+.hy-study main .y-stage-pic::after{content:"";position:absolute;inset:0;background:rgba(15,28,45,.34)}
+.hy-study main .y-stage-say{position:absolute;z-index:1;left:0;right:0;top:50%;transform:translateY(-70%);text-align:center;font-size:clamp(32px,4.2vw,62px);font-weight:500;letter-spacing:-.04em;line-height:1.05;padding:0 6%}
+.hy-study main .y-stage-go{position:absolute;z-index:1;left:0;right:0;bottom:11%;display:flex;justify-content:center;align-items:center;gap:10px;font-size:18px;font-weight:700}
+/* close */
+.hy-study main .y-close{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;padding:88px var(--x) 96px}
+.hy-study main .y-close h2{font-size:clamp(34px,3.4vw,50px);font-weight:500;letter-spacing:-.04em;line-height:1.04;margin:0}
+.hy-study main .y-close p{font-size:20px;line-height:1.45;max-width:32ch;margin:20px 0 26px}
+.hy-study main .y-hept-btn{justify-self:center;display:grid;place-items:center;width:min(300px,70vw);aspect-ratio:1;clip-path:var(--hept);background:var(--blue);color:#fff;font-size:19px;font-weight:700;text-decoration:none;text-align:center;padding:0 40px;transition:background .2s}
+.hy-study main .y-hept-btn:hover{background:#174f91}
+@media(max-width:700px){
+  .hy-study{--x:20px}
+  .hy-study main .y-hero{grid-template-columns:1fr;min-height:0;padding:104px 20px 44px}
+  .hy-study main .y-hero h1{font-size:44px}
+  .hy-study main .y-hero-copy p{font-size:19px;margin:18px 0 24px}
+  .hy-study main .y-hept{justify-self:center;width:92%;margin:36px -14% 0 0}
+  .hy-study main .y-cap{position:static;margin-top:10px}
+  .hy-study main .y-track{font-size:18px;gap:18px}
+  .hy-study main .y-ticker-figs .y-track{font-size:22px}
+  .hy-study main .y-next{padding:52px 20px 60px}
+  .hy-study main .y-next-head{display:block}.hy-study main .y-next-head p{margin-top:8px}
+  .hy-study main .y-cols{grid-template-columns:1fr;row-gap:44px;margin-top:30px}
+  .hy-study main .y-cols img{aspect-ratio:1.25}
+  .hy-study main .y-pair{grid-template-columns:1fr}
+  .hy-study main .y-tile{padding:48px 24px 52px}
+  .hy-study main .y-stage{padding:36px 20px}
+  .hy-study main .y-stage-pic img{aspect-ratio:1.05}
+  .hy-study main .y-close{grid-template-columns:1fr;row-gap:40px;padding:56px 20px 64px}
+}
