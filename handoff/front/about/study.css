@@ -45,3 +45,7 @@
   .ab-study main .ab-region{padding:56px 5% 64px}.ab-study main .ab-region-head{grid-template-columns:1fr;row-gap:18px}.ab-study main .ab-region-head h2{font-size:40px}.ab-study main .ab-region-head br{display:none}
   .ab-study main .ab-region-stage{display:block;margin-top:32px}.ab-study main .ab-region-stage>img{width:100%}.ab-study main .ab-region-card{margin:-40px 16px 0;padding:28px 24px}
 }
+/* study 4: merged with the current page, so the hero headline takes the site's red rule */
+.ab-4 main .ab-hero h1{width:fit-content}
+.ab-4 main .ab-hero h1::after{content:"";display:block;height:5px;background:#C23C3C;margin-top:10px}
+.ab-4 main .ab-region{padding-bottom:88px}
