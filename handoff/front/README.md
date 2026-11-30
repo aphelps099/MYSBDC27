@@ -437,3 +437,22 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
   newer than the $700M figure on norcalsbdc.org and the Specialty programs page. Story: Scoot Science. Apply link
   goes to techfuturesgroup.org/apply/.
 - Every ProBiz and TFG link in the nav panels and pages now points to these pages.
+
+## About: colour-field layout (November 30, 2026)
+
+- The top of About is rebuilt from option 5 on the About canvas. Styles in `assets/about-concept-v5/colour-fields.css`.
+- Split hero: Laila O'Boyle at The Early Rise on the left (caption links to her story), a navy block on the right
+  with "About", the headline with the red rule, and one serif line. The navy "About" title band is gone; the
+  headline is now the page's h1.
+- Cream band: "Northern California's Small Business Development Center network." as a statement, the advisors
+  paragraph, and a three-photo collage (Freeline Surf Shop, Dick Taylor, Noyo Harbor Tours).
+- Sand band: "Local knowledge. Shared expertise." above three photo columns, one per existing point. The photos
+  (The Color Mill, a workshop pair, a forklift driver) are real client photography from norcalsbdc.org but are not
+  specific to each point and carry no captions, since names were not confirmed.
+- The eight advisor headshots are removed (the network has about 150 advisors). The image files remain in
+  `assets/about-concept-v5/people/`, unused.
+- The region section with its carousel, the pool results band, partners and the Churn close are unchanged.
+- "with one-to-one advising at no fee" was cut from the statement band, because the first photo column already
+  says it.
+- Checked at 1440, 1180, 820 and 390: one h1, no horizontal overflow, no script errors, no broken images. Three
+  columns hold down to 701px; phones stack.
