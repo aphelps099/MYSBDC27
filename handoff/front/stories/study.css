@@ -64,3 +64,34 @@
   .st-study main .sh-intro h2{font-size:38px!important}.st-study main .sh-intro p{font-size:18px}
   .st-study main .sg.is-b{padding-top:52px}
 }
+/* 4: after californiasbdc.org/impact-reports. A mosaic of client photographs running off the left edge, natural colour,
+   with the lead story on a cream sheet over its right side. 5: the current opening with the plate, rule and caption removed. */
+.st-study main .sh-4{padding:28px 0 96px}
+.st-study main .sh-4 h1{font-size:clamp(56px,6.4vw,96px);padding-inline:var(--sh-x)}
+.st-study main .sh-mosaic-stage{display:flex;align-items:center;margin-top:56px;padding-right:var(--sh-x)}
+.st-study main .sh-mosaic{flex:0 0 62%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;gap:8px}
+.st-study main .sh-mosaic img{display:block;width:100%;height:100%;aspect-ratio:1;object-fit:cover}
+.st-study main .sh-mosaic img.big{grid-column:3/5;grid-row:1/3}
+.st-study main .sh-paper{flex:1;position:relative;margin-left:-9%;padding:52px 52px 56px;background:#f6f1e6;color:#1d2c3d}
+.st-study main .sh-paper h2{color:#1d2c3d;font-size:clamp(42px,4vw,60px)!important}
+.st-study main .sh-paper .sh-link{text-decoration-color:var(--berry)}
+.st-study main .sh-intro-c{display:block;text-align:center;margin-bottom:64px}
+.st-study main .sh-intro-c h2{width:fit-content;margin-inline:auto;line-height:1}
+.st-study main .sh-intro-c h2::after{content:"";display:block;height:5px;background:var(--berry);margin-top:10px}
+.st-study main .sh-intro-c p{font-family:var(--sera,"proxima-sera",Georgia,serif);font-size:23px;line-height:1.45;max-width:40ch;margin:30px auto 22px}
+.st-study main .st-clean .st-plate{padding:0}
+.st-study main .st-clean .st-plate::before{display:none}
+.st-study main .st-clean .st-plate img{border-bottom:0;aspect-ratio:1.05}
+.st-study main .st-clean figure{position:relative}
+.st-study main .st-clean figcaption{position:absolute;left:16px;bottom:12px;margin:0;font-size:13px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.st-study main .st-clean{padding-bottom:88px}
+.st-study main .st-clean .st-grid{margin-top:56px}
+@media(max-width:1000px){.st-study main .sh-paper{padding:36px}}
+@media(max-width:700px){
+  .st-study main .sh-4{padding:24px 0 48px}
+  .st-study main .sh-4 h1{font-size:56px}
+  .st-study main .sh-mosaic-stage{display:block;margin-top:32px;padding-right:0}
+  .st-study main .sh-mosaic{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+  .st-study main .sh-paper{margin:-44px 20px 0;padding:30px 24px 34px}
+  .st-study main .sh-intro-c{margin-bottom:40px}.st-study main .sh-intro-c p{font-size:20px}
+}
