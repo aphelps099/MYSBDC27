@@ -1,0 +1,112 @@
+/* Funding: "SBA meets Urban Outfitters meets IBM" (study).
+   IBM: a strict twelve-column grid, lighter-weight large type, tabular figures, Signal blue for action.
+   Urban Outfitters: offset, overlapping lifestyle photographs and one tilted sticker.
+   SBA: plain task language; every goal is a row you can act on. */
+.fx-study{--x:max(5%,calc((100vw - 1440px)/2));--blue:#1B5FAF;--navy:#1d2c3d;--cream:#f6f1e6;--pool:#8fc5d9;--sand:#e8d5a5;--paper:#fdfdfd}
+.fx-study main{background:var(--paper);color:var(--navy);font-variant-numeric:tabular-nums lining-nums}
+.fx-study main h1{margin:0}
+.fx-study main .x-arw{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.fx-study main a:hover .x-arw{transform:translateX(5px)}
+.fx-study main .x-btn{display:inline-flex;align-items:center;gap:14px;min-height:58px;padding:0 26px 0 30px;border-radius:999px;background:var(--blue);color:#fff;font-size:18px;font-weight:600;text-decoration:none}
+.fx-study main .x-btn-light{background:var(--cream);color:var(--navy)}
+.fx-study main .x-link{display:inline-flex;align-items:center;gap:10px;font-size:18px;font-weight:600;color:var(--blue);text-decoration:none}
+.fx-study main .x-sticker{position:absolute;display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--sand);color:var(--navy);font-size:17px;font-weight:700;text-decoration:none;transform:rotate(-6deg);box-shadow:0 6px 18px rgba(15,28,45,.18)}
+/* goals as a plain table of rows */
+.fx-study main .x-goals{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;padding:88px var(--x) 96px;background:var(--cream)}
+.fx-study main .x-goals h2{grid-column:1/5;font-size:clamp(34px,3.4vw,50px);font-weight:300;letter-spacing:-.04em;line-height:1.02;margin:0;max-width:9ch}
+.fx-study main .x-rows{grid-column:5/13;list-style:none;margin:0;padding:0}
+.fx-study main .x-rows li{margin:0}
+.fx-study main .x-rows a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) 232px;column-gap:32px;align-items:baseline;padding:20px 20px;margin:0 -20px;border-radius:6px;color:inherit;text-decoration:none;transition:background .2s}
+.fx-study main .x-rows a:hover{background:#fff}
+.fx-study main .x-name{font-size:26px;font-weight:600;letter-spacing:-.03em;line-height:1.12}
+.fx-study main .x-desc{font-size:17px;line-height:1.45;color:#3a4654}
+.fx-study main .x-go{display:inline-flex;align-items:center;justify-content:flex-end;gap:10px;font-size:16px;font-weight:600;color:var(--blue);white-space:nowrap}
+/* figures */
+.fx-study main .x-figs{background:var(--navy);color:var(--cream);padding:72px var(--x) 56px}
+.fx-study main .x-figs dl{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;margin:0}
+.fx-study main .x-figs dl>div{grid-column:span 3}
+.fx-study main .x-figs dl>div:first-child{grid-column:span 6}
+.fx-study main .x-figs dd{font-size:clamp(64px,8.2vw,124px);font-weight:300;letter-spacing:-.055em;line-height:.9;margin:0 0 0 -.04em}
+.fx-study main .x-figs dt{font-size:18px;line-height:1.35;margin-top:18px;max-width:22ch;color:var(--pool)}
+.fx-study main .x-figs>p{font-size:14px;margin:40px 0 0;color:#b6c7d6}
+/* ---- homepage in the same treatment (study) ---- */
+.hx-study main .hx-hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:end;padding:56px var(--x) 104px}
+.hx-study main .hx-copy{grid-column:1/7;padding-bottom:24px}
+.hx-study main .hx-hero h1{font-size:clamp(52px,6.6vw,104px);font-weight:300;letter-spacing:-.055em;line-height:.94;color:var(--navy);margin:0 0 0 -.04em;max-width:9ch}
+.hx-study main .hx-lede{font-size:clamp(21px,1.9vw,27px);line-height:1.32;letter-spacing:-.015em;max-width:24ch;margin:34px 0 40px}
+.hx-study main .hx-collage{grid-column:7/13;position:relative;aspect-ratio:1.02}
+.hx-study main .hx-collage figure{position:absolute;margin:0}
+.hx-study main .hx-collage img{display:block;width:100%;height:100%;object-fit:cover}
+.hx-study main .hx-a{left:14%;top:0;width:58%;height:72%}
+.hx-study main .hx-a img{object-position:50% 30%}
+.hx-study main .hx-a figcaption{position:absolute;left:calc(100% + 16px);top:0;font-size:14px;line-height:1.35;color:#495561;white-space:nowrap}
+.hx-study main .hx-a figcaption span{display:none}
+.hx-study main .hx-b{left:0;bottom:0;width:40%;height:38%}
+.hx-study main .hx-b img{object-position:62% 40%}
+.hx-study main .hx-c{right:0;bottom:9%;width:36%;height:40%}
+.hx-study main .hx-collage .x-sticker{left:44%;top:62%}
+.hx-study main .x-goals h2,.hx-study main .hx-figs h2,.hx-study main .hx-stories h2,.hx-study main .hx-adv h2{font-size:clamp(34px,3.4vw,50px);font-weight:300;letter-spacing:-.04em;line-height:1.02;margin:0}
+.hx-study main .hx-figs h2{color:var(--cream);margin-bottom:56px}
+.hx-study main .hx-figs dl>div,.hx-study main .hx-figs dl>div:first-child{grid-column:span 3}
+.hx-study main .hx-figs dd{font-size:clamp(56px,6.6vw,100px)}
+.hx-study main .hx-figs-foot{display:flex;justify-content:space-between;align-items:center;margin-top:48px}
+.hx-study main .hx-figs-foot p{font-size:15px;margin:0;color:#b6c7d6}
+.hx-study main .hx-on-navy{color:var(--pool)}
+.hx-study main .hx-stories{padding:104px var(--x) 112px;background:var(--paper)}
+.hx-study main .hx-stories-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px}
+.hx-study main .hx-story-row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start;margin-top:56px}
+.hx-study main .hx-story{color:inherit;text-decoration:none;display:block}
+.hx-study main .hx-story .ph{display:block;overflow:hidden}
+.hx-study main .hx-story img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hx-study main .hx-story:hover img{transform:scale(1.04)}
+.hx-study main .hx-s1{grid-column:1/6}.hx-study main .hx-s1 .ph{aspect-ratio:.86}
+.hx-study main .hx-s2{grid-column:6/10;margin-top:96px}.hx-study main .hx-s2 .ph{aspect-ratio:1.25}
+.hx-study main .hx-s3{grid-column:10/13;margin-top:28px}.hx-study main .hx-s3 .ph{aspect-ratio:.8}
+.hx-study main .hx-name{display:block;font-size:26px;font-weight:600;letter-spacing:-.03em;margin-top:18px}
+.hx-study main .hx-meta{display:block;font-size:16px;color:#495561;margin:6px 0 12px}
+.hx-study main .hx-adv{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;padding:104px var(--x) 120px;background:var(--cream)}
+.hx-study main .hx-adv-pics{grid-column:1/7;position:relative;padding:0 0 8% 0}
+.hx-study main .hx-adv-pics .x-p1{display:block;width:78%;aspect-ratio:.92;object-fit:cover}
+.hx-study main .hx-adv-pics .x-p2{position:absolute;right:0;bottom:0;width:36%;aspect-ratio:1;object-fit:cover;border:10px solid var(--cream)}
+.hx-study main .hx-adv-copy{grid-column:8/13}
+.hx-study main .hx-adv-copy>p:first-of-type{font-size:20px;line-height:1.45;margin:24px 0 34px;max-width:32ch}
+.hx-study main .hx-note{font-size:14px;color:#495561;margin:16px 0 0}
+@media(max-width:900px){
+  .fx-study main .x-rows a{grid-template-columns:1fr;row-gap:8px}
+  .fx-study main .x-go{justify-content:flex-start}
+}
+@media(max-width:700px){
+  .fx-study{--x:20px}
+  .fx-study main .x-goals,.hx-study main .hx-hero,.hx-study main .hx-adv{display:block}
+  .fx-study main .x-sticker{font-size:15px;min-height:40px;padding:0 16px}
+  .fx-study main .x-goals{padding:56px 20px}
+  .hx-study main .x-goals h2,.hx-study main .hx-figs h2,.hx-study main .hx-stories h2,.hx-study main .hx-adv h2{font-size:36px}
+  .fx-study main .x-goals h2{max-width:none;margin-bottom:28px}
+  .fx-study main .x-rows a{padding:16px 20px}
+  .fx-study main .x-name{font-size:23px}
+  .fx-study main .x-figs{padding:52px 20px 44px}
+  .hx-study main .hx-figs h2{margin-bottom:36px}
+  .hx-study main .hx-figs dl{display:grid;grid-template-columns:1fr 1fr;gap:32px 16px}
+  .hx-study main .hx-figs dl>div,.hx-study main .hx-figs dl>div:first-child{grid-column:auto}
+  .hx-study main .hx-figs dd{font-size:52px}
+  .fx-study main .x-figs dt{font-size:16px;margin-top:10px}
+  .hx-study main .hx-hero{padding:32px 20px 60px}
+  .hx-study main .hx-hero h1{font-size:54px}
+  .hx-study main .hx-lede{font-size:20px;margin:22px 0 28px}
+  .hx-study main .hx-collage{margin-top:64px;aspect-ratio:1}
+  .hx-study main .hx-a figcaption{left:0;top:auto;bottom:calc(100% + 8px);font-size:13px}
+  .hx-study main .hx-a figcaption br{display:none}.hx-study main .hx-a figcaption span{display:inline}
+  .hx-study main .hx-collage .x-sticker{left:8%;top:66%}
+  .hx-study main .hx-stories{padding:56px 20px 64px}
+  .hx-study main .hx-stories-head{display:block}.hx-study main .hx-stories-head .x-link{margin-top:16px}
+  .hx-study main .hx-story-row{display:block;margin-top:36px}
+  .hx-study main .hx-s1{width:88%}.hx-study main .hx-s2{width:78%;margin:44px 0 0 auto}.hx-study main .hx-s3{width:64%;margin-top:44px}
+  .hx-study main .hx-adv{padding:56px 20px 64px}
+  .hx-study main .hx-adv-pics{padding-bottom:14%}
+  .hx-study main .hx-adv-pics .x-p1{width:84%}.hx-study main .hx-adv-pics .x-p2{width:40%;border-width:6px}
+  .hx-study main .hx-adv-copy{margin-top:36px}
+}
+/* the live homepage header sits transparent over the video; here it needs its own ground */
+.hx-study .site-nav{background:#1d2c3d}
+.hx-study main .hx-hero{padding-top:148px}
+@media(max-width:700px){.hx-study main .hx-hero{padding-top:104px}}
