@@ -477,3 +477,16 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
 - No autoplay. Dots are buttons; Left and Right arrows move between them; a swipe moves one slide. Without script the
   three quotes stack. The band keeps the height of the tallest quote, so nothing jumps when the slide changes.
 - Checked at 1440, 1180, 820 and 390: each dot shows its slide, no horizontal overflow, no script errors.
+
+## Funding: colour-block opening with Evergreen (November 30, 2026)
+
+- The opening is option 2 on the Funding canvas: three solid blocks. The Marin Auto Works photograph on the left; an
+  Evergreen block on the right with "Funding", a short pool dash, "Confidential advising. No fee to you." and the
+  "Talk to a funding advisor" pill; then a full-width navy band with "$503K" in large pool type, one line about the
+  loan and a link to the Marin Auto Works story. Styles in `assets/funding-concept/blocks.css`.
+- Evergreen (#00675C) is new to the public pages. It is the "growth" anchor in the brand palette at
+  brand.norcalsbdc.org/colors, approved with white or cream text. The brand guide gives it a small share of any page
+  (about 6%), so it is used here for one block only.
+- The pool plate behind the photo and the photo hanging over the next section are gone. Everything below the opening
+  is unchanged.
+- Checked at 1440, 1180, 820 and 390: one h1, no horizontal overflow, no script errors, no broken images.

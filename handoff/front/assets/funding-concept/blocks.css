@@ -1,0 +1,36 @@
+/* Funding opening as three colour blocks (November 30, 2026; option 2 on the Funding canvas).
+   Top row: the client photograph on the left and an Evergreen block on the right with the page title, one line and
+   the button. Beneath, a full-width navy band with one real result in large type. Evergreen (#00675C) is the brand
+   palette's "growth" anchor from brand.norcalsbdc.org/colors; its approved pairing is with white or cream text.
+   Replaces the navy hero with the photo on a pool plate hanging over the next section. */
+.fh{display:grid;grid-template-columns:1fr 1fr;color:#f6f1e6}
+.fh figure{margin:0;position:relative;min-height:clamp(380px,34vw,500px)}
+.fh figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;max-width:none}
+.fh figcaption{position:absolute;left:18px;bottom:14px;font-size:13px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.65)}
+.fh-block{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:56px 9%;background:#00675C}
+.funding-concept .fh h1{font-size:clamp(56px,6.4vw,96px);font-weight:600;letter-spacing:-.045em;line-height:1;margin:0;color:#f6f1e6}
+.fh-dash{display:block;width:56px;height:6px;background:#8fc5d9;margin:22px 0}
+.funding-concept .fh-block p{font-size:22px;line-height:1.4;margin:0;max-width:24ch}
+.fh-pill{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;margin-top:44px;border-radius:999px;background:#f6f1e6;color:#1d2c3d;font-size:18px;font-weight:700;text-decoration:none;transition:background .2s}
+.fh-pill:hover{background:#fff;color:#1d2c3d;text-decoration:none}
+.fh-proof{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center;background:#1d2c3d;padding:56px 5%}
+.funding-concept .fh-num{font-size:clamp(88px,13vw,196px);font-weight:600;letter-spacing:-.06em;line-height:.86;margin:0;color:#8fc5d9}
+.fh-proof>div{padding-left:18%}
+.funding-concept .fh-proof>div p{font-size:23px;line-height:1.4;max-width:26ch;margin:0}
+.fh-link{display:inline-block;margin-top:22px;font-weight:700;font-size:18px;color:inherit;text-decoration:underline;text-decoration-color:#8fc5d9;text-decoration-thickness:2px;text-underline-offset:7px}
+.fh :focus-visible{outline-color:#f6f1e6}
+@media(min-width:701px) and (max-width:1000px){
+  .fh-block{padding:44px 7%}
+  .fh-proof>div{padding-left:7%}
+}
+@media(max-width:700px){
+  .fh{grid-template-columns:1fr}
+  .fh figure{min-height:0;aspect-ratio:1.3}
+  .fh-block{padding:40px 20px 48px}
+  .funding-concept .fh h1{font-size:56px}
+  .funding-concept .fh-block p{font-size:19px}
+  .fh-pill{margin-top:30px}
+  .fh-proof{grid-template-columns:1fr;row-gap:22px;padding:44px 20px}
+  .fh-proof>div{padding-left:0}
+  .funding-concept .fh-proof>div p{font-size:19px}
+}
