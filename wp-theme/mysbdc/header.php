@@ -38,6 +38,9 @@ if ( ! $mysbdc_minimal && ! is_front_page() ) {
 	get_template_part( 'template-parts/announcement' );
 }
 ?>
+<?php if ( ! $mysbdc_minimal ) : ?>
+<?php mysbdc_front_partial( 'header' ); ?>
+<?php else : ?>
 <header class="site-header<?php echo $mysbdc_minimal ? ' signup-header' : ''; ?>"><div class="shell header-inner">
   <a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php esc_attr_e( 'NorCal SBDC home', 'mysbdc' ); ?>"><img src="<?php echo esc_url( mysbdc_asset( $mysbdc_logo[0] ) ); ?>" alt="<?php esc_attr_e( 'America’s SBDC, Northern California', 'mysbdc' ); ?>" width="<?php echo (int) $mysbdc_logo[1]; ?>" height="<?php echo (int) $mysbdc_logo[2]; ?>"><?php if ( is_front_page() ) : ?><span class="scroll-brand" aria-hidden="true">Norcal SBDC</span><?php endif; ?></a>
 <?php if ( $mysbdc_minimal ) : ?>
@@ -46,3 +49,4 @@ if ( ! $mysbdc_minimal && ! is_front_page() ) {
   <nav class="primary-nav" id="primary-nav" aria-label="Primary"><?php if ( has_nav_menu( 'primary' ) ) { mysbdc_menu_links( 'primary' ); } else { ?><details class="header-dropdown"><summary>Services</summary><div class="header-dropdown-links"><a href="https://www.norcalsbdc.org/events/">Training</a><a href="<?php echo esc_url( home_url( '/' ) ); ?>#advising">Advising</a><a href="<?php echo esc_url( home_url( '/' ) ); ?>#funding">Capital</a></div></details><details class="header-dropdown"><summary>Programs</summary><div class="header-dropdown-links"><a href="<?php echo esc_url( mysbdc_signup_url( 'tfg' ) ); ?>">Tech</a><span aria-disabled="true">Health <small>Coming soon</small></span><a href="<?php echo esc_url( mysbdc_signup_url( 'probiz' ) ); ?>">Contracting</a><a href="<?php echo esc_url( mysbdc_signup_url( 'ai' ) ); ?>">AI</a></div></details><a href="<?php echo esc_url( mysbdc_page_url( 'impact' ) ); ?>">Impact</a><a href="<?php echo esc_url( mysbdc_page_url( 'about' ) ); ?>">About</a><?php } ?></nav><div class="header-actions"><details class="header-dropdown"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg>MySBDC</summary><div class="header-dropdown-links"><a href="<?php echo esc_url( mysbdc_dashboard_url() ); ?>">Sign in</a><a href="<?php echo esc_url( mysbdc_signup_url() ); ?>">Create an account</a></div></details><details class="header-dropdown"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>English</summary><div class="header-dropdown-links"><span aria-current="true">English</span><span aria-disabled="true">More languages coming soon</span></div></details><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button></div>
 <?php endif; ?>
 </div></header>
+<?php endif; ?>

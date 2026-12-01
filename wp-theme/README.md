@@ -24,6 +24,32 @@ JavaScript files, unchanged, and prints the same HTML around them.
 Never edit `refined.css`, `impact.css`, `atlas.css` or the scripts inside the theme: the next sync
 overwrites them.
 
+## The public site comes from handoff/front (December 2026)
+
+`../handoff/front/` is now the design source for the public site: the homepage, Advising and its
+programme pages, Training, Funding, Stories and the two story pages, About, Impact, Partners,
+News and its article, and the sign-up form. `./build-front.py` copies each page into
+`mysbdc/front/pages/`, lists them in `mysbdc/front/manifest.php`, and mirrors their styles,
+scripts and images into `mysbdc/assets/front/`. `inc/front.php` serves each page at its own
+address (`/`, `/advising/`, `/funding/` and so on) straight from the theme, so a deploy is all it
+takes: no page needs to exist in WordPress, and a WordPress page at the same address is not shown.
+
+| To change | Edit | Then |
+| --- | --- | --- |
+| Any handoff page, its styles, scripts or images | `handoff/front/...` | Run `./build-front.py` |
+| The header | The `<header class="site-nav">` in every `handoff/front` page | Run `./build-front.py` |
+| The footer | The `<footer class="site-footer nf">` in every page; styles in `assets/site-footer-tone.css` | Run `./build-front.py` |
+
+- Never edit `mysbdc/front/` or `mysbdc/assets/front/` by hand; the next build overwrites them.
+  `./build-front.py --check` (also run by GitHub on every pull request) fails if they are stale.
+- Every other page of the site (editor pages, posts, Services, Success Atlas) gets the same
+  header and footer from `mysbdc/front/header.html` and `footer.html`, taken from the homepage.
+- To hold a page back, return a shorter list from the `mysbdc_front_routes` filter; links to it
+  then go to the static copy on GitHub Pages.
+- The homepage blocks, the About and Impact blocks and their templates are still in the theme but
+  are no longer shown at `/`, `/about/` or `/impact/`. Saved content is untouched.
+- Still previews, as on the static site: the newsletter form and the sign-up form send nothing.
+
 ## Install
 
 1. Zip the `mysbdc` folder, or copy it to `wp-content/themes/`.

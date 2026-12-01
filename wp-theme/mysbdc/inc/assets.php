@@ -47,6 +47,12 @@ function mysbdc_enqueue_script( $handle, $file, $deps = array() ) {
 function mysbdc_enqueue_assets() {
 	$view = mysbdc_view();
 
+	// Handoff pages bring their own styles and scripts (inc/front.php).
+	if ( null !== mysbdc_front_route() ) {
+		mysbdc_front_enqueue_page( mysbdc_front_route() );
+		return;
+	}
+
 	wp_enqueue_style( 'mysbdc-fonts', MYSBDC_FONT_KIT_URL, array(), null ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters.MissingVersion
 	mysbdc_enqueue_style( 'mysbdc-refined', 'refined.css', array( 'mysbdc-fonts' ) );
 	mysbdc_enqueue_style( 'mysbdc-theme', 'theme.css', array( 'mysbdc-refined' ) );
@@ -57,18 +63,8 @@ function mysbdc_enqueue_assets() {
 	}
 
 	mysbdc_enqueue_script( 'mysbdc-app', 'app.js' );
-	if ( in_array( $view, array( 'home', 'about', 'impact', 'services' ), true ) && ( 'impact' !== $view || mysbdc_has_impact_blocks() ) ) {
-		// The handoff footer (template-parts/home/footer.php). Its styles load late so they sit over home-design.css.
-		add_action(
-			'wp_enqueue_scripts',
-			static function () {
-				mysbdc_enqueue_style( 'mysbdc-site-footer', 'site-footer.css', array( 'mysbdc-theme' ) );
-			},
-			20
-		);
-		mysbdc_enqueue_script( 'mysbdc-site-star', 'site-star.js' );
-	}
-
+	// The shared header and footer; their styles load after the page's own.
+	add_action( 'wp_enqueue_scripts', 'mysbdc_front_enqueue_shell', 20 );
 	if ( 'home' === $view ) {
 		mysbdc_enqueue_style( 'mysbdc-home-design', 'home-design.css', array( 'mysbdc-theme' ) );
 		mysbdc_enqueue_script( 'mysbdc-home-design', 'home-design.js', array( 'mysbdc-app' ) );

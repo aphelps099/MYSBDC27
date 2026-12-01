@@ -1,0 +1,143 @@
+/* Sign-up form, SBA Form 641 (December 1, 2026): join/index.html, on <body class="concept-page home-tone sj-page">,
+   loaded after home-tone.css so it shares the homepage's nav and navy footer. Navy hero, then the form on cream:
+   a short step list beside one form column. Steps only hide each other once join.js adds .sj-js to the form, so
+   without JavaScript the whole form shows as one page. Field map for wiring: notes/join-form-641.md. */
+
+.sj-page main{background:#f6f1e6;color:#1d2c3d;overflow-x:clip}
+.sj-page main :is(h1,h2,h3,legend){font-family:"proxima-nova",Arial,sans-serif;text-transform:none;margin:0}
+.sj-page main p{margin:0}
+
+/* Hero */
+.sj-hero{background:#1d2c3d;color:#f6f1e6;padding:176px max(48px,calc((100% - 1400px) / 2)) 88px}
+.sj-hero h1{display:inline-block;font-weight:700;font-size:clamp(44px,4.6vw,72px);line-height:1;letter-spacing:-.04em;color:#f6f1e6}
+.sj-hero h1::after{content:"";display:block;height:5px;margin-top:10px;background:#C23C3C}
+.sj-lede{margin-top:32px!important;max-width:30ch;font-size:clamp(22px,2vw,28px);font-weight:500;line-height:1.3;letter-spacing:-.015em;color:#8fc5d9}
+.sj-meta{margin-top:24px!important;font-size:17px;color:#f6f1e6}
+
+/* Body: step list beside the form */
+.sj-body{display:grid;grid-template-columns:minmax(220px,.42fr) minmax(0,1fr);gap:0 88px;align-items:start;padding:88px max(48px,calc((100% - 1400px) / 2)) 120px}
+.sj-aside{position:sticky;top:132px}
+.sj-steps{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.sj-steps li{display:flex;align-items:center;gap:14px;font-size:19px;font-weight:500;color:#4f5d6b}
+.sj-steps li::before{content:"";flex:none;width:14px;height:14px;border-radius:50%;border:2px solid #1d2c3d80;box-sizing:border-box}
+.sj-steps li[aria-current="step"]{font-weight:700;color:#1d2c3d}
+.sj-steps li[aria-current="step"]::before{background:#1d2c3d;border-color:#1d2c3d}
+.sj-steps li.is-done{color:#1d2c3d}
+.sj-steps li.is-done::before{background:#8fc5d9;border-color:#8fc5d9}
+.sj-help{margin-top:56px;font-size:17px;line-height:1.5}
+.sj-help p+p{margin-top:14px!important}
+.sj-help a{font-weight:600;color:#1d2c3d;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:5px}
+.sj-count{display:none;margin-bottom:28px!important;font-size:16px;font-weight:600}
+
+/* Form */
+.sj-form{max-width:760px}
+.sj-step{margin:0;padding:0;border:0;min-width:0}
+.sj-js .sj-step:not(.is-current){display:none}
+.sj-step+.sj-step{margin-top:96px}
+.sj-js .sj-step+.sj-step{margin-top:0}
+.sj-step-head{display:block;width:100%;padding:0;margin-bottom:12px}
+.sj-step h2{font-weight:600;font-size:clamp(32px,3vw,44px);line-height:1.05;letter-spacing:-.035em}
+.sj-step h2:focus{outline:none}
+.sj-intro{margin-top:14px!important;max-width:52ch;font-size:19px;line-height:1.5;color:#3d4a57}
+.sj-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 20px;margin-top:40px}
+.sj-group{margin-top:48px}
+.sj-group+.sj-grid{margin-top:48px}
+.sj-span-2{grid-column:span 2}.sj-span-3{grid-column:span 3}.sj-span-1{grid-column:span 1}.sj-span-6{grid-column:1/-1}
+.sj-group-title{display:block;margin-bottom:4px;font-size:22px;font-weight:600;letter-spacing:-.02em}
+
+.sj-field{display:flex;flex-direction:column;min-width:0}
+.sj-field label,.sj-label{margin-bottom:10px;font-size:17px;font-weight:600;line-height:1.3}
+.sj-optional{font-weight:400;color:#4f5d6b}
+.sj-field :is(input,select,textarea){box-sizing:border-box;width:100%;min-height:56px;padding:0 18px;border:1.5px solid #747b80;border-radius:10px;background:#fffcf6;color:#1d2c3d;font:400 18px/1.4 "proxima-nova",Arial,sans-serif;transition:border-color .15s ease,box-shadow .15s ease}
+.sj-field textarea{min-height:148px;padding:16px 18px;resize:vertical}
+.sj-field select{appearance:none;padding-right:48px;background-image:linear-gradient(45deg,transparent 50%,#1d2c3d 50%),linear-gradient(135deg,#1d2c3d 50%,transparent 50%);background-position:calc(100% - 26px) 50%,calc(100% - 20px) 50%;background-size:6px 6px,6px 6px;background-repeat:no-repeat}
+.sj-field input[type="date"]{padding-right:12px}
+.sj-field :is(input,select,textarea):hover{border-color:#1d2c3d}
+.sj-field :is(input,select,textarea):focus{outline:none;border-color:#1d2c3d;box-shadow:0 0 0 4px #8fc5d9}
+.sj-hint{margin-top:8px!important;font-size:15px;line-height:1.45;color:#4f5d6b}
+.sj-error{margin-top:8px!important;font-size:15px;font-weight:600;line-height:1.4;color:#b3322f}
+.sj-error:empty{display:none}
+.sj-field [aria-invalid="true"],.sj-options[aria-invalid="true"] .sj-option{border-color:#b3322f}
+
+/* Two big choices: are you in business? */
+.sj-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px;padding:0;border:0}
+.sj-options legend{margin-bottom:14px;font-size:17px;font-weight:600}
+.sj-option{position:relative;display:flex;gap:16px;align-items:flex-start;padding:24px;border:1.5px solid #747b80;border-radius:12px;background:#fffcf6;cursor:pointer;transition:background .15s ease,border-color .15s ease,color .15s ease}
+.sj-option:hover{border-color:#1d2c3d}
+.sj-option input{position:absolute;opacity:0;width:1px;height:1px}
+.sj-option-dot{flex:none;width:22px;height:22px;margin-top:2px;border:2px solid #1d2c3d;border-radius:50%;box-sizing:border-box}
+.sj-option strong{display:block;font-size:20px;font-weight:600;letter-spacing:-.015em}
+.sj-option small{display:block;margin-top:6px;font-size:16px;line-height:1.45}
+.sj-option:has(input:checked){background:#1d2c3d;border-color:#1d2c3d;color:#f6f1e6}
+.sj-option:has(input:checked) .sj-option-dot{border-color:#8fc5d9;background:radial-gradient(circle,#8fc5d9 0 5px,transparent 6px)}
+.sj-option:has(input:focus-visible){box-shadow:0 0 0 4px #8fc5d9}
+.sj-options.is-small .sj-option{padding:18px 20px;align-items:center}
+.sj-options.is-small .sj-option strong{font-size:18px}
+.sj-options.is-small .sj-option .sj-option-dot{margin-top:0}
+
+/* Checkbox rows */
+.sj-check{display:flex;gap:14px;align-items:flex-start;cursor:pointer;font-size:18px;line-height:1.4}
+.sj-check input{flex:none;appearance:none;width:24px;height:24px;margin:0;border:1.5px solid #747b80;border-radius:6px;background:#fffcf6;cursor:pointer}
+.sj-check input:checked{border-color:#1d2c3d;background:#1d2c3d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%238fc5d9' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.sj-check input:focus-visible{outline:none;box-shadow:0 0 0 4px #8fc5d9}
+.sj-check small{display:block;margin-top:4px;font-size:15px;color:#4f5d6b}
+.sj-same{margin-top:20px}
+
+/* Conditional blocks (shown by join.js from the in-business answer) */
+.sj-js .sj-if[hidden]{display:none}
+.sj-if-note{display:none}
+.sj-form:not(.sj-js) .sj-if-note{display:block;margin-top:56px;font-size:15px;font-weight:600;color:#4f5d6b}
+
+/* The agreement */
+.sj-terms{margin-top:40px;max-height:340px;overflow:auto;padding:28px 30px;border-radius:12px;background:#ebe3d3;font-size:16px;line-height:1.6}
+.sj-terms:focus-visible{outline:3px solid #1d2c3d;outline-offset:3px}
+.sj-terms h3{font-size:17px;font-weight:700;letter-spacing:-.01em}
+.sj-terms p,.sj-terms ul{margin:12px 0 0!important}
+.sj-terms ul{padding-left:22px}
+.sj-terms .sj-terms-small{font-size:14px;color:#3d4a57}
+
+/* Buttons */
+.sj-actions{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px;margin-top:56px}
+.sj-pill{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;border:0;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font:700 18px "proxima-nova",Arial,sans-serif;cursor:pointer;text-decoration:none}
+.sj-pill:hover{background:#2a3d53}
+.sj-pill:focus-visible{outline:none;box-shadow:0 0 0 4px #8fc5d9}
+.sj-pill[disabled]{opacity:.6;cursor:progress}
+.sj-back{padding:8px 0;border:0;background:none;font:600 17px "proxima-nova",Arial,sans-serif;color:#1d2c3d;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:6px;cursor:pointer}
+.sj-back:focus-visible{outline:3px solid #8fc5d9;outline-offset:4px}
+.sj-form:not(.sj-js) .sj-actions:not(.sj-actions-last){display:none}
+.sj-form:not(.sj-js) [data-go]{display:none}
+.sj-grid+.sj-hint{margin-top:16px!important}
+.sj-options+.sj-error{margin-top:10px!important}
+.sj-error+.sj-if,.sj-error+.sj-grid,.sj-if+.sj-grid,.sj-if+.sj-if{margin-top:0}
+.sj-if>.sj-grid,.sj-if+.sj-grid{margin-top:48px}
+.sj-terms+.sj-options{margin-top:48px}
+.sj-hint+.sj-error{margin-top:4px!important}
+.sj-send-error{flex-basis:100%;font-size:16px;font-weight:600;color:#b3322f}
+.sj-send-error:empty{display:none}
+
+/* Done */
+.sj-done{max-width:640px}
+.sj-done h2{font-weight:600;font-size:clamp(36px,3.6vw,54px);line-height:1.02;letter-spacing:-.04em}
+.sj-done h2:focus{outline:none}
+.sj-done p{margin-top:20px!important;font-size:20px;line-height:1.5}
+.sj-done .sj-actions{margin-top:44px}
+.sj-link{font-size:17px;font-weight:600;color:#1d2c3d;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:6px}
+.sj-preview{margin-top:40px!important;padding-top:20px;border-top:1px solid #1d2c3d33;font-size:15px!important;color:#4f5d6b}
+
+.sj-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+@media(max-width:1100px){.sj-body{gap:0 56px}}
+@media(max-width:900px){
+  .sj-hero{padding:120px 20px 56px}
+  .sj-hero h1{font-size:40px}.sj-lede{font-size:21px}
+  .sj-body{grid-template-columns:minmax(0,1fr);padding:48px 20px 80px}
+  .sj-aside{position:static;order:2;margin-top:64px}
+  .sj-steps{display:none}.sj-help{margin-top:0}
+  .sj-count:not(:empty){display:block}
+  .sj-grid{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:32px}
+  .sj-grid>*{grid-column:1/-1}
+  .sj-options{grid-template-columns:minmax(0,1fr);margin-top:32px}
+  .sj-terms{padding:22px 20px;max-height:300px}
+  .sj-actions{margin-top:44px}
+}
+@media(prefers-reduced-motion:reduce){.sj-page *{transition:none!important}}

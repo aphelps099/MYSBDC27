@@ -1,0 +1,85 @@
+/* Site footer, tone-on-tone (December 2026): the homepage footer from home-tone.css, lifted out so every page
+   can use it. Navy ground, white logo, the ask and a pool pill, "Get in touch" links, MySBDC, icons, phone, the star.
+   Loaded after site-footer.css on every page. The ask line is set in Clarendon Text Pro. */
+
+.nf{background:#1d2c3d;color:#f6f1e6;font-family:"proxima-nova",Arial,sans-serif}
+.nf a{color:inherit;text-decoration:none}
+.nf-main{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px 8%;padding:80px max(48px,calc((100% - 1400px) / 2)) 72px}
+.nf-main>:not(.sbdc-star){position:relative;z-index:1}
+.nf .sbdc-star{width:min(620px,46vw);right:-4%;bottom:-30%;color:#8fc5d9;opacity:.09}
+.nf-left{display:flex;flex-direction:column;justify-content:space-between;gap:64px}
+.nf-logo img{display:block;width:clamp(150px,13vw,190px);height:auto}
+.nf-ask p{margin:0;font-size:clamp(24px,2.1vw,30px);font-weight:500;letter-spacing:-.02em;line-height:1.25;text-wrap:balance}
+.nf-pill{display:inline-flex;align-items:center;min-height:56px;margin-top:24px;padding:0 30px;border-radius:999px;background:#8fc5d9;color:#1d2c3d!important;font-size:18px;font-weight:700;transition:background .2s}
+.nf-pill:hover{background:#a9d2e2}
+.nf-right{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding-top:56px}
+.nf-label{margin:0 0 10px;font-size:17px;font-weight:600;color:#8fc5d9}
+.nf-links{display:flex;flex-direction:column;align-items:flex-start}
+.nf-links :is(a,button){display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;font:400 20px "proxima-nova",Arial,sans-serif;color:#f6f1e6;cursor:pointer}
+.nf-links :is(a,button):hover{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#8fc5d9}
+.nf-mysbdc{display:inline-flex;align-items:center;min-height:48px;margin:20px 0 18px;padding:0 26px;border:1.5px solid #8fc5d9;border-radius:999px;color:#8fc5d9!important;font-size:19px;font-weight:600}
+.nf-mysbdc:hover{background:#8fc5d91a}
+.nf-social{display:flex;gap:6px;margin-left:-10px}
+.nf-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;transition:background .2s}
+.nf-social a:hover{background:#ffffff14}
+.nf-social svg{width:22px;height:22px;fill:currentColor}
+.nf-social .nf-ig{fill:none}
+.nf-phone{margin-top:6px;font-size:22px;font-weight:600;letter-spacing:-.02em}
+.nf-phone:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#8fc5d9}
+.nf :focus-visible{outline:3px solid #8fc5d9;outline-offset:4px}
+.nf-credit{padding:28px max(48px,calc((100% - 1400px) / 2)) 24px;background:#f6f1e6;color:#51565a}
+.nf-credit .site-footer-marks{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.nf-credit .site-footer-marks img{height:auto;width:auto;max-height:44px;max-width:150px;filter:grayscale(1);opacity:.85;mix-blend-mode:multiply}
+.nf-legal{margin:20px 0 0;font-size:13px;line-height:1.5;max-width:110ch}
+.nf-base{display:flex;justify-content:space-between;gap:16px;margin:14px 0 0;font-size:13px}
+.nf-base span:last-child{display:flex;gap:20px}
+.nf-base a{color:#51565a}
+.nf-base a:hover{text-decoration:underline}
+.nf-credit :focus-visible{outline:3px solid #1d2c3d;outline-offset:3px}
+@media(max-width:900px){
+  .nf-main{grid-template-columns:minmax(0,1fr);padding:56px 20px 48px;gap:40px}
+  .nf-left{gap:40px}
+  .nf-right{padding-top:0}
+  .nf .sbdc-star{width:96vw;right:-40%;bottom:-12%}
+  .nf-credit{padding:24px 20px}
+  .nf-credit .site-footer-marks img{max-height:32px;max-width:110px}
+  .nf-base{flex-direction:column}
+}
+.nf-main{align-items:end;padding:56px max(48px,calc((100% - 1400px) / 2)) 52px}
+.nf-left{gap:36px}
+.nf-pill{margin-top:18px}
+.nf-right{flex-direction:row;align-items:flex-end;gap:56px;padding-top:0}
+.nf-col{display:flex;flex-direction:column;align-items:flex-start}
+.nf-label{margin-bottom:4px}
+.nf-links :is(a,button){min-height:40px;font-size:19px}
+.nf-mysbdc{margin:0 0 12px}
+.nf-phone{margin-top:4px}
+.nf-credit{padding-top:22px;padding-bottom:18px}
+.nf-legal{margin-top:14px}
+.nf-base{margin-top:8px}
+@media(max-width:900px){
+  .nf-main{padding:44px 20px 40px;gap:32px}
+  .nf-left{gap:28px}
+  .nf-right{gap:28px 40px;flex-wrap:wrap;align-items:flex-start}
+  .nf-links :is(a,button){font-size:18px}
+  .nf-credit{padding:20px 20px 16px}
+  .nf-base{flex-direction:row;flex-wrap:wrap}
+}
+@media(max-width:900px){
+  .nf-right{display:grid;grid-template-columns:auto auto;justify-content:start;gap:24px}
+  .nf-links :is(a,button){font-size:17px;min-height:38px}
+  .nf-mysbdc{min-height:44px;padding:0 20px;font-size:17px}
+  .nf-phone{font-size:18px}
+}
+@media(max-width:360px){
+  .nf-right{grid-template-columns:minmax(0,1fr)}
+}
+.nf-main{padding-top:68px;padding-bottom:62px}
+.nf-left{gap:50px}
+@media(max-width:900px){
+  .nf-main{padding-top:50px;padding-bottom:44px}
+  .nf-left{gap:34px}
+}
+
+/* Ask line in Clarendon Text Pro (Adobe Fonts project pkl5rjs); falls back to Proxima Sera, then Georgia. */
+.nf-ask p{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.01em}
