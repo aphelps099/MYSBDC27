@@ -34,3 +34,24 @@ body text, which needs a darker step.
   pill (cream at the top, berry once scrolled).
 - Footer: minimal, cream, one ink, the full-colour network logo (`assets/norcal-sbdc-logo-color.png`), the phone
   number set large across the width, one row of links, partner marks and legal in a quiet strip.
+
+## Colour audit (December 1, 2026, round 6 on the canvas)
+
+The homepage now uses four colours plus one accent:
+
+| Band | Ground | Ink | Pills |
+| --- | --- | --- | --- |
+| Nav at the top | transparent over the photo | cream, white logo | cream pill, navy text |
+| Nav once scrolled | cream | navy | navy pill, cream text |
+| Hero | photo | cream | pool pill, navy text |
+| What's your next move? | cream | navy, berry link underlines | (links) |
+| Stories statement | navy | pool, with the America's SBDC star at about 9% in the top right corner | pool pill |
+| Figures | pool | ink blue | (link) |
+| Work with an advisor | navy | pool | pool pill |
+| Footer | cream | navy, full-colour logo | navy pill |
+
+- One cream (`#f6f1e6`) everywhere; the footer's credit strip is the same cream, set off by a hairline.
+- One pool (`#8fc5d9`); pale pool is retired.
+- Berry is an accent only: link underlines and thin rules, never a band's ink.
+- Ink blue (`#2546a8`) appears once, on the pool figures band.
+- Light, dark, light, dark, light: hero photo, cream, navy, pool, navy, cream.
