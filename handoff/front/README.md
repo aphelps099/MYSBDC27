@@ -528,8 +528,8 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
 - New page at `stories/marin-auto-works/`, built from option E on the "Client story page" canvas. It uses the
   homepage's nav (cream once scrolled) and navy footer; styles in `assets/story.css` (`body.cs-page`, loaded after
   `home-tone.css`) so the next story can reuse them. Motion from `site-motion` (rule, rise, wipe, quote, stagger, count).
-- Bands: navy hero with the business name and red rule, one impact figure ($503K) and a line, the team photo bleeding
-  off the right edge and hanging into the cream; the story in labelled rows with hairlines (The challenge, The
+- Bands: navy hero with the business name, one impact figure ($503K) and a line, and a square photo with the berry
+  strip that steps into the cream (see below); the story in labelled rows with hairlines (The challenge, The
   solution); Chris's quote on navy with the outlined mark; The result on pool in ink blue ($503K, 4 jobs, $75K, the
   takeover date); the advisor credit with "Get no-fee advising" and "Read the original story"; three more stories;
   footer. No wide photo, so a story needs only one usable photo.
@@ -551,3 +551,9 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
   confirm. Until the form gets a `data-endpoint`, "Sign and send" shows the thank-you and says nothing was sent.
 - The site's "Get advising" buttons still go to the live intake until this is wired. The MySBDC app's sign-up pages
   (`handoff/signup.html`, `handoff/register.html`) are unchanged.
+- Later, the hero's design logic, so it holds for any story photo: everything sits on the 1400px shell (the photo
+  no longer bleeds off the right edge); one photo shape for every story, square up to 640px, cropped to the centre
+  and starting level with the name; the navy is its own grid row, so it ends 120px above the photo's foot (64px on
+  phones) and the photo always steps into the cream by that much, or sits inside the navy if the text is ever
+  taller; the text takes 2 parts of the row and the photo 3. One berry mark per hero: the 4px strip under the photo
+  (the same strip the story cards carry) replaces the underline under the name.
