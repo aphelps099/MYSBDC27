@@ -83,3 +83,8 @@
 
 /* Ask line in Clarendon Text Pro (Adobe Fonts project pkl5rjs); falls back to Proxima Sera, then Georgia. */
 .nf-ask p{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+
+/* Clarendon Text Pro in the footer (December 2026): MySBDC and the phone number in Bold,
+   the copyright row in Regular. */
+.site-footer.nf .nf-mysbdc,.site-footer.nf .nf-phone{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:700;letter-spacing:0}
+.site-footer.nf .nf-base{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400}
