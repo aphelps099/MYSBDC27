@@ -48,3 +48,8 @@
   .about-v5 main .a5-ways{padding:56px 5%}.about-v5 main .a5-ways h2{font-size:38px}
   .about-v5 main .a5-cols{grid-template-columns:1fr;row-gap:40px;margin-top:36px}.about-v5 main .a5-cols img{aspect-ratio:1.4}
       }
+
+/* Region section (December 2026): no headline. The sentence about the region is the statement,
+   in Clarendon Text Pro Regular with a hairline stroke so it reads as a medium weight. */
+.about-v5 main .about-region .region-summary h2.region-statement{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(30px,2.92vw,42px);line-height:1.12;letter-spacing:-.01em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill;max-width:none;text-wrap:pretty}
+.about-v5 main .about-region .region-summary h2.region-statement+p{font-size:24px;line-height:1.35;margin-top:24px!important}
