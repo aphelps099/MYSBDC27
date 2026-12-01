@@ -1,0 +1,158 @@
+<?php
+/**
+ * The handoff pages the theme can serve. Written by wp-theme/build-front.py from
+ * handoff/front/; do not edit by hand.
+ *
+ * @package MySBDC
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+return array(
+	'' => array(
+		'name'        => 'home',
+		'title'       => 'Norcal SBDC — No-fee business advising in Northern California',
+		'description' => 'One-to-one business advising, training and help finding funding for Northern California small businesses, at no fee.',
+		'body_class'  => 'concept-page home-tone',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/home-hero.css' ), array( 'asset', 'assets/home-next.css' ), array( 'asset', 'assets/home-stories.css' ), array( 'asset', 'assets/home-figures.css' ), array( 'asset', 'assets/home-advisor.css' ), array( 'asset', 'assets/home-motion.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/datalands-concept-v3/concept.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js' ), array( 'asset', 'assets/home-motion.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'head'        => '<script>if(!window.matchMedia(\'(prefers-reduced-motion: reduce)\').matches){document.documentElement.classList.add(\'hm-motion\');setTimeout(function(){if(!document.documentElement.classList.contains(\'hm-ready\'))document.documentElement.classList.remove(\'hm-motion\')},4000)}</script>',
+	),
+	'about/' => array(
+		'name'        => 'about',
+		'title'       => 'About — Norcal SBDC',
+		'description' => 'Meet Northern California’s Small Business Development Center network: local people, connected expertise, and practical support for your business.',
+		'body_class'  => 'advising-concept about-concept about-v5',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/about-concept-v5/concept.css' ), array( 'asset', 'assets/about-concept-v5/rules.css' ), array( 'asset', 'assets/about-concept-v5/colour-fields.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/about-concept-v5/concept.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'head'        => '',
+	),
+	'advising/' => array(
+		'name'        => 'advising',
+		'title'       => 'Advising — Norcal SBDC',
+		'description' => '',
+		'body_class'  => 'advising-concept',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/advising-concept-v3/advisors.css' ), array( 'asset', 'assets/advising-concept-v3/flow.css' ), array( 'asset', 'assets/advising-concept-v3/rules.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/advising-concept-v3/concept.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'head'        => '',
+	),
+	'advising/programs/' => array(
+		'name'        => 'advising--programs',
+		'title'       => 'Specialty programs — Norcal SBDC',
+		'description' => '',
+		'body_class'  => 'sp-page advising-concept',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/programs.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-motion.css' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
+	),
+	'advising/programs/probiz/' => array(
+		'name'        => 'advising--programs--probiz',
+		'title'       => 'ProBiz — Norcal SBDC',
+		'description' => 'ProBiz helps small businesses get certified, fund and win state, local and corporate contracts, with NorCal APEX Accelerator and California DGS. No cost.',
+		'body_class'  => 'sp-page advising-concept pg-page',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/programs.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/program.css' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'head'        => '',
+	),
+	'advising/programs/tech-futures-group/' => array(
+		'name'        => 'advising--programs--tech-futures-group',
+		'title'       => 'Tech Futures Group — Norcal SBDC',
+		'description' => 'Tech Futures Group is the SBDC venture platform for Northern California tech startups: fundraising, grants and strategy, at no cost and no equity.',
+		'body_class'  => 'sp-page advising-concept pg-page',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/programs.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/program.css' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'head'        => '',
+	),
+	'funding/' => array(
+		'name'        => 'funding',
+		'title'       => 'Funding — Norcal SBDC',
+		'description' => 'Explore financing options and prepare for funding with the NorCal SBDC Finance Center.',
+		'body_class'  => 'advising-concept funding-concept',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/funding-concept/concept.css' ), array( 'asset', 'assets/funding-concept/capital.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/funding-concept/concept.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'head'        => '',
+	),
+	'impact/' => array(
+		'name'        => 'impact',
+		'title'       => 'Impact — Norcal SBDC',
+		'description' => '',
+		'body_class'  => 'legacy-page',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'impact/impact.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'impact/shell.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'impact/numbers.css' ) ),
+		'scripts'     => array( array( 'asset', 'impact/impact.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'impact/numbers.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'head'        => '',
+	),
+	'join/' => array(
+		'name'        => 'join',
+		'title'       => 'Get no-fee advising — Norcal SBDC',
+		'description' => 'Sign up for no-fee business advising from the Northern California SBDC Network.',
+		'body_class'  => 'concept-page home-tone sj-page',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-motion.css' ), array( 'asset', 'assets/join.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ), array( 'asset', 'assets/join.js' ) ),
+		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
+	),
+	'news/' => array(
+		'name'        => 'news',
+		'title'       => 'News — Norcal SBDC',
+		'description' => 'Press releases and announcements from the Northern California Small Business Development Center network.',
+		'body_class'  => 'advising-concept news-page',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/news.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/news.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'head'        => '',
+	),
+	'news/sbdcs-google-grant-for-ai-training/' => array(
+		'name'        => 'news--sbdcs-google-grant-for-ai-training',
+		'title'       => 'Google Announces $10M Grant to America’s SBDCs for AI Training — Norcal SBDC',
+		'description' => 'Press releases and announcements from the Northern California Small Business Development Center network.',
+		'body_class'  => 'advising-concept news-page',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/news.css' ), array( 'asset', 'assets/news-story.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-motion.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/news-story.js' ), array( 'asset', 'assets/news.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
+	),
+	'partners/' => array(
+		'name'        => 'partners',
+		'title'       => 'Partners — Norcal SBDC',
+		'description' => 'The funders, hosts and local partners who make no-fee advising possible across Northern California.',
+		'body_class'  => 'advising-concept partners-page',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/partners.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'head'        => '',
+	),
+	'stories/' => array(
+		'name'        => 'stories',
+		'title'       => 'Stories — Norcal SBDC',
+		'description' => 'Meet the people building businesses across Northern California.',
+		'body_class'  => 'advising-concept stories-concept',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/stories-concept/concept.css' ), array( 'asset', 'assets/stories-concept/lead.css' ), array( 'asset', 'assets/stories-concept/grid.css' ), array( 'asset', 'assets/stories-concept/quotes.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-motion.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/stories-concept/quotes.js' ), array( 'asset', 'assets/stories-concept/concept.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
+	),
+	'stories/marin-auto-works/' => array(
+		'name'        => 'stories--marin-auto-works',
+		'title'       => 'Marin Auto Works — Norcal SBDC',
+		'description' => 'How Chris Aguirre bought Marin Auto Works with a $503,000 SBA loan after the big banks turned him down.',
+		'body_class'  => 'concept-page home-tone cs-page',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-motion.css' ), array( 'asset', 'assets/story.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
+	),
+	'stories/yarrow-goods/' => array(
+		'name'        => 'stories--yarrow-goods',
+		'title'       => 'Yarrow Goods — Norcal SBDC',
+		'description' => 'How Grace and Oliver Estrada secured funding to grow Yarrow Goods with Marin SBDC.',
+		'body_class'  => 'advising-concept yarrow-story',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/yarrow-story-concept/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-motion.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/yarrow-story-concept/concept.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
+	),
+	'training/' => array(
+		'name'        => 'training',
+		'title'       => 'Training — Norcal SBDC',
+		'description' => '',
+		'body_class'  => 'advising-concept tr-page',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/training.css' ), array( 'asset', 'assets/training-rules.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/training.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js' ), array( 'asset', 'assets/training-plus.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'head'        => '',
+	),
+);

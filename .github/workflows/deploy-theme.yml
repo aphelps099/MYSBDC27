@@ -15,11 +15,13 @@ on:
     paths:
       - 'wp-theme/**'
       - 'homepage-preview/**'
+      - 'handoff/front/**'
       - '.github/workflows/deploy-theme.yml'
   pull_request:
     paths:
       - 'wp-theme/**'
       - 'homepage-preview/**'
+      - 'handoff/front/**'
       - '.github/workflows/deploy-theme.yml'
   workflow_dispatch:
 
@@ -35,6 +37,8 @@ jobs:
       - uses: actions/checkout@v7
       - name: Theme styles and scripts match homepage-preview
         run: wp-theme/sync-assets.sh --check
+      - name: Theme pages match handoff/front
+        run: python3 wp-theme/build-front.py --check
       - name: PHP files have no syntax errors
         run: find wp-theme/mysbdc -name '*.php' -print0 | xargs -0 -n1 php -l
 

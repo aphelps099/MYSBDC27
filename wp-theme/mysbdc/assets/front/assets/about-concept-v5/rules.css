@@ -1,0 +1,41 @@
+/* Red rules on About (November 27, 2026): the 5px berry rule tight under the opening headline ("We're your business
+   people.") and under the closing invitation headline ("Let's work on your business."), as on Advising and the homepage. */
+.about-concept main .about-opening h2,.about-concept main .ab-invite h2{width:fit-content;max-width:100%;line-height:1;letter-spacing:-.045em}
+.about-opening h2{margin-bottom:28px}
+.about-opening h2::after,.ab-invite h2::after{content:"";display:block;height:5px;background:#C23C3C;margin-top:10px}
+.ab-invite h2::after{margin-bottom:24px}
+
+
+/* Results, "one giant figure" (November 27; option C on the About results canvas): $1.56B takes the left at full size,
+   111K and 99% stack on the right with a short navy dash between them (navy, not berry, on pool). */
+.about-results{display:grid!important;grid-template-columns:1.15fr 1fr!important;grid-template-rows:auto auto;gap:0 8%!important;align-items:end}
+.about-results>div:first-child{grid-row:span 2;align-self:end}
+.about-results>div:first-child dd:not(.result-note){font-size:clamp(120px,14vw,220px)!important;letter-spacing:-.06em}
+.about-results>div:nth-child(2){padding-bottom:30px}
+.about-results>div:nth-child(3){padding-top:30px;position:relative}
+.about-results>div:nth-child(3)::before{content:"";position:absolute;top:0;left:0;width:56px;height:6px;background:var(--navy)}
+.about-results>div:not(:first-child) dd:not(.result-note){font-size:clamp(56px,5.4vw,84px)!important}
+@media(max-width:800px){.about-results{grid-template-columns:1fr!important}.about-results>div:first-child{grid-row:auto}.about-results>div:first-child dd:not(.result-note){font-size:clamp(96px,26vw,140px)!important}.about-results>div:nth-child(2){padding:30px 0}}
+
+/* The region carousel bleeds to the screen edge; clip it there so small phones never scroll sideways (November 27). */
+.about-region{overflow-x:clip}
+
+/* Our people (November 27): a short line on local expertise beside the headline and a row of real advisor and staff
+   headshots (from the brand site's photography page), natural colour, name and role under each. One row of eight on
+   desktop, four across on tablet, a swipeable row on phone. */
+.about-v5 .people-intro{grid-column:3;align-self:end;margin:0;font-size:19px;line-height:1.5;max-width:36ch;color:#f6f1e6}
+.people-faces{grid-column:1/-1;list-style:none;margin:4px 0 8px;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:14px}
+.people-faces li{margin:0;min-width:0}
+.people-faces img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:#243b50}
+.people-faces strong{display:block;margin-top:12px;font-size:16px;line-height:1.25;font-weight:700;color:#f6f1e6}
+.people-faces span{display:block;margin-top:3px;font-size:14px;line-height:1.35;color:#b6c7d6}
+@media(min-width:701px) and (max-width:1000px){
+  .about-v5 .people-intro{grid-column:1;max-width:44ch}
+  .people-faces{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 16px}
+}
+@media(max-width:700px){
+  .about-v5 .people-intro{grid-column:1;font-size:19px;max-width:none}
+  .people-faces{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:5vw;margin-inline:-5vw;padding:0 5vw 6px;scrollbar-width:none}
+  .people-faces::-webkit-scrollbar{display:none}
+  .people-faces li{flex:0 0 42%;scroll-snap-align:start}
+}

@@ -15,6 +15,7 @@ require get_theme_file_path( 'inc/settings.php' );
 require get_theme_file_path( 'inc/urls.php' );
 require get_theme_file_path( 'inc/setup.php' );
 require get_theme_file_path( 'inc/assets.php' );
+require get_theme_file_path( 'inc/front.php' );
 require get_theme_file_path( 'inc/nav.php' );
 require get_theme_file_path( 'inc/customizer.php' );
 

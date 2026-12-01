@@ -1,7 +1,5 @@
-/* Site footer from handoff/front (direction "F4"), brought to the homepage, About, Services and Impact (December 2026).
-   Copied from handoff/front/assets/site-footer.css and site-star.css, plus the Clarendon call line at the end.
-   Replaces the .network-footer block on those pages. */
-
+/* Site footer, direction "F4" on wide screens with the call-line layout on phones (November 2026 footer study).
+   Self-contained: replaces the .network-footer block. Loaded last on every page. */
 
 .site-footer{
   --ft-navy:#1d2c3d;--ft-deep:#102032;--ft-cream:#f6f1e6;--ft-pool:#8fc5d9;--ft-soft:#b6d1dd;--ft-quiet:#dfe6ea;--ft-berry:#b3343c;--ft-gutter:4%;
@@ -96,36 +94,4 @@
 @media(prefers-reduced-motion:reduce){
   .site-footer-language summary>.site-nav-chevron{transition:none}
   .site-footer-lists .site-footer-mysbdc{transition:none}
-}
-
-
-.sbdc-star{position:absolute;z-index:0;display:block;aspect-ratio:2107/2003;pointer-events:none;user-select:none}
-.sbdc-star svg{display:block;width:100%;height:100%;overflow:visible}
-.sbdc-star path{fill:currentColor;stroke:currentColor;stroke-width:8;stroke-linejoin:round}
-.sbdc-star-ready .sbdc-star{transform:translate3d(0,48px,0) rotate(-8deg);transition:transform 1.6s cubic-bezier(.16,1,.3,1)}
-.sbdc-star-ready .sbdc-star.is-drawn{transform:none}
-.sbdc-star-ready .sbdc-star path{fill-opacity:0;stroke-dasharray:1;stroke-dashoffset:1}
-.sbdc-star-ready .sbdc-star.is-drawn path{fill-opacity:1;animation:sbdc-star-draw 1.3s cubic-bezier(.65,.05,.36,1) forwards;transition:fill-opacity .9s ease .75s}
-@keyframes sbdc-star-draw{to{stroke-dashoffset:0}}
-@media(prefers-reduced-motion:reduce){
-  .sbdc-star-ready .sbdc-star{transform:none;transition:none}
-  .sbdc-star-ready .sbdc-star path{fill-opacity:1;stroke-dashoffset:0;animation:none;transition:none}
-}
-
-/* ---------- Footer: lower right corner, on every page ---------- */
-.site-footer-main{position:relative;overflow:hidden}
-.site-footer-main>:not(.sbdc-star){position:relative;z-index:1}
-.site-footer .sbdc-star{width:min(560px,44vw);right:-6%;bottom:-26%;color:#fff;opacity:.1}
-@media(max-width:700px){
-  .site-footer .sbdc-star{width:86vw;right:-30%;bottom:-8%}
-}
-
-/* ---------- Call line in Clarendon (December 2026) ----------
-   "clarendon-text-pro" (Regular 400, Bold 700) comes from the Adobe Fonts project pkl5rjs;
-   if the kit fails to load the line falls back to Proxima Sera, then Georgia. */
-.site-footer-lead p{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(30px,2.6vw,40px);font-weight:400;letter-spacing:-.01em;line-height:1.12;color:var(--ft-cream)}
-.site-footer-lead br{display:inline}
-.site-footer-phone{margin-top:18px}
-@media(max-width:700px){
-  .site-footer-lead p{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:30px;font-weight:400;letter-spacing:-.01em;line-height:1.12}
 }

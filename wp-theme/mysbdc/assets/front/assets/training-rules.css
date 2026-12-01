@@ -1,0 +1,30 @@
+/* Training red rules (November 27, 2026): the site's 5px berry rule, 10px under the headline, with the headline at
+   line-height 1, under "Learn it. Put it to work." and "Make it work for your business." */
+.tr-hero h2,.tr-end h2{line-height:1!important;width:fit-content;max-width:100%}
+.tr-hero h2::after,.tr-end h2::after{content:"";display:block;height:5px;background:#C23C3C;margin-top:10px}
+/* Every red rule is as wide as the headline's longest line, never the full column: the headline is fit-content. */
+
+/* Two paths, after the "Next up" / "Start with" lines were cut (November 27): no forced height, the pill 44px under the line. */
+.b-path{min-height:0;justify-content:flex-start;padding-bottom:64px}
+.b-path .tr-pill{margin-top:44px}
+
+/* "See more sessions" under the calendar list (November 27): an outline pill, gone once everything is shown. */
+.tc-more{display:inline-flex;align-items:center;min-height:52px;margin-top:48px;padding:0 26px;border:2px solid var(--n);border-radius:999px;background:transparent;color:var(--n);font:700 17px/1 "proxima-nova",Arial,sans-serif;cursor:pointer}
+.tc-more:hover{background:var(--n);color:#fff}
+.tc-more[hidden]{display:none}
+
+/* "Two ways to learn" blocks removed (November 27): too much content. "Keep learning" now carries the homepage
+   stories pattern instead: three oversized plus signs along the right edge, about 5% strong, that fade and scale in
+   when the band comes into view and drift at different speeds while scrolling (training-plus.js). */
+.od{position:relative;overflow:hidden}
+.od>:not(.tr-plus){position:relative;z-index:1}
+.tr-plus{position:absolute;inset:0;z-index:0;pointer-events:none}
+.tr-plus svg{position:absolute;display:block;fill:#f6f1e6;opacity:.05}
+.tr-plus svg:nth-child(1){width:min(520px,38vw);right:-10%;top:-8%}
+.tr-plus svg:nth-child(2){width:min(180px,13vw);right:6%;top:52%}
+.tr-plus svg:nth-child(3){width:min(400px,28vw);right:-12%;top:78%}
+@media(max-width:700px){
+  .tr-plus svg:nth-child(1){width:68vw;right:-32%;top:-2%}
+  .tr-plus svg:nth-child(2){width:24vw;right:4%;top:50%}
+  .tr-plus svg:nth-child(3){width:56vw;right:-28%;top:84%}
+}

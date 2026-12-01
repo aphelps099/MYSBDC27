@@ -1,0 +1,153 @@
+/* Site navigation, direction "A7" from the November 2026 nav study.
+   Self-contained: replaces the per-page .concept-nav header. Loaded last on every page. */
+
+.site-nav{
+  --nav-navy:#1d2c3d;--nav-deep:#102032;--nav-cream:#f6f1e6;--nav-pool:#8fc5d9;--nav-soft:#b6d1dd;--nav-berry:#b3343c;--nav-gutter:4%;
+  position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:32px;min-height:96px;padding:0 var(--nav-gutter);
+  background:var(--nav-navy);color:var(--nav-cream);font-family:var(--nova,"proxima-nova",Arial,Helvetica,sans-serif);
+  transition:min-height .25s ease,background-color .25s ease
+}
+.site-nav a{color:inherit;text-decoration:none}
+.site-nav.is-scrolled{min-height:68px}
+.site-nav:has(.site-nav-item:hover),.site-nav:has(.site-nav-item:focus-within){background:var(--nav-deep)}
+.site-nav.panel-dismissed{background:var(--nav-navy)}
+
+/* Home: the bar floats over the hero until the page scrolls. */
+.concept-page .site-nav{--nav-gutter:3.5%;position:fixed;left:0;right:0;background:transparent}
+.concept-page .site-nav.is-scrolled{background:var(--nav-navy)}
+.concept-page .site-nav:has(.site-nav-item:hover),.concept-page .site-nav:has(.site-nav-item:focus-within){background:var(--nav-deep)}
+.concept-page .site-nav.panel-dismissed:not(.is-scrolled){background:transparent}
+
+.site-nav-brand{font-size:20px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px}
+
+.site-nav-primary{display:flex;align-items:stretch;align-self:stretch;gap:0;margin-left:14px;font-size:20px;font-weight:500;letter-spacing:-.01em}
+/* Links touch, so the pointer can slide from one panel to the next without a gap closing it. */
+.site-nav-primary>a,.site-nav-item>a{display:flex;align-items:center;padding-inline:18px;white-space:nowrap}
+.site-nav-item{display:flex;align-items:stretch}
+.site-nav-primary a:hover,.site-nav-mysbdc:hover,.site-nav-panel a:hover,.site-menu-links a:hover{text-decoration:underline;text-decoration-color:var(--nav-berry);text-decoration-thickness:2px;text-underline-offset:9px}
+.site-nav-primary a[aria-current="page"],.site-nav-item:hover>a,.site-nav-item:focus-within>a{text-decoration:underline;text-decoration-color:var(--nav-pool);text-decoration-thickness:2px;text-underline-offset:9px}
+
+.site-nav-utilities{position:relative;display:flex;align-items:center;gap:28px;margin-left:auto}
+.site-nav-mysbdc{display:inline-flex;align-items:center;min-height:44px;font-size:20px;font-weight:700;letter-spacing:-.01em}
+
+.site-nav-language summary{display:flex;align-items:center;gap:6px;min-height:44px;cursor:pointer;list-style:none;font-size:16px;font-weight:700;letter-spacing:.02em}
+.site-nav-language summary::-webkit-details-marker{display:none}
+.site-nav-language summary>svg{width:18px;height:18px}
+.site-nav-language summary>.site-nav-chevron{width:10px;height:10px;transition:transform .2s}
+.site-nav-language[open] .site-nav-chevron{transform:rotate(180deg)}
+.site-nav-language-options{position:absolute;right:0;top:calc(100% + 26px);width:280px;padding:22px 28px 24px;background:var(--nav-deep);color:var(--nav-cream);box-shadow:0 16px 32px #08101a47}
+.site-nav-language-options>span{display:flex;align-items:center;justify-content:space-between;font-size:22px;font-weight:500;letter-spacing:-.015em}
+.site-nav-language-options>span svg{width:18px;height:18px;color:var(--nav-pool)}
+.site-nav-language-options p{margin:12px 0 0;font-size:15px;line-height:1.45;color:var(--nav-soft)}
+
+/* The advising button joins the bar only after the hero's own button has scrolled away. */
+.site-nav-cta{display:none;align-items:center;min-height:44px;margin-left:auto;padding:0 22px;border-radius:999px;background:var(--nav-cream);color:var(--nav-navy)!important;font-size:16px;font-weight:700;white-space:nowrap}
+.site-nav.is-scrolled .site-nav-cta{display:inline-flex}
+.site-nav.is-scrolled .site-nav-utilities{display:none}
+.site-nav.is-scrolled .site-nav-brand,.site-nav.is-scrolled .site-nav-primary{font-size:18px}
+.site-nav.is-scrolled .site-nav-primary>a,.site-nav.is-scrolled .site-nav-item>a{padding-inline:16px}
+
+/* Advising panel */
+.site-nav-panel{display:none;position:absolute;left:0;right:0;top:100%;padding:40px var(--nav-gutter) 60px;background:var(--nav-deep);color:var(--nav-cream);box-shadow:0 28px 40px #08101a33;grid-template-columns:minmax(0,52.2fr) minmax(0,19.9fr) minmax(0,19.9fr);column-gap:40px;align-items:start;font-weight:400;letter-spacing:0}
+.site-nav-item:hover>.site-nav-panel,.site-nav-item:focus-within>.site-nav-panel{display:grid}
+.site-nav.panel-dismissed .site-nav-panel{display:none}
+.site-nav-panel-lede{display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.site-nav-panel-lede p{margin:0;font-size:44px;font-weight:700;letter-spacing:-.035em;line-height:1.08}
+.site-nav-panel-lede a{display:inline-flex;align-items:center;min-height:44px;font-size:18px;font-weight:700;text-decoration:underline;text-decoration-color:var(--nav-pool);text-decoration-thickness:2px;text-underline-offset:8px}
+.site-nav-panel-list{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0;padding:0;list-style:none}
+.site-nav-panel-list>li:first-child{margin-bottom:8px;font-size:15px;font-weight:500;color:var(--nav-soft)}
+.site-nav-panel-list a{display:inline-flex;align-items:center;min-height:36px;font-size:22px;font-weight:500;letter-spacing:-.015em}
+
+/* Small screens: wordmark and the word Menu */
+.site-nav-toggle,.site-menu-close{display:none;align-items:center;min-height:44px;margin-left:auto;padding:0;border:0;background:none;color:inherit;font:inherit;font-size:18px;font-weight:700;letter-spacing:-.01em;cursor:pointer}
+.site-menu-close{display:inline-flex}
+.site-menu{position:fixed;inset:0;z-index:40;display:flex;flex-direction:column;align-items:flex-start;padding:0 5% 20px;background:var(--nav-deep);color:var(--nav-cream);overflow-y:auto;overscroll-behavior:contain}
+.site-menu[hidden]{display:none}
+.site-menu-top{display:flex;align-items:center;width:100%;min-height:64px;flex:none}
+.site-menu-links{display:flex;flex-direction:column;align-items:flex-start;margin:28px 0 0 -3px;font-size:clamp(44px,14.8vw,58px);font-weight:700;letter-spacing:-.04em;line-height:1.08}
+.site-menu-links a[aria-current="page"]{color:var(--nav-pool)}
+.site-menu-links a:hover{text-decoration-thickness:3px;text-underline-offset:8px}
+.site-menu-cta{display:inline-flex;align-items:center;min-height:56px;margin-top:36px;padding:0 30px;border-radius:999px;background:var(--nav-cream);color:var(--nav-navy)!important;font-size:18px;font-weight:700}
+.site-menu-utilities{display:flex;flex-direction:column;align-items:flex-start;margin-top:32px;font-size:19px;font-weight:500}
+.site-menu-utilities>a,.site-menu-utilities>span{display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.site-menu-utilities>a:first-child{font-weight:700}
+.site-menu-utilities small{font-size:15px;font-weight:400;color:var(--nav-soft)}
+.site-menu-phone{display:inline-flex;align-items:center;min-height:44px;margin-top:auto;padding-top:20px;font-size:16px;color:var(--nav-soft)!important}
+html.site-menu-open{overflow:hidden}
+
+.site-nav :focus-visible,.site-menu :focus-visible{outline:3px solid var(--nav-pool);outline-offset:4px}
+
+/* In-page links now sit in the navy title band beside the page title. */
+.page-title-band.has-anchors{display:flex;flex-wrap:wrap;align-items:baseline}
+.page-title-band.has-anchors h1{flex:0 0 52.2vw}
+.page-anchors{display:flex;align-items:baseline;gap:36px;font-size:18px;font-weight:500;color:#b6d1dd}
+.page-anchors a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}
+.page-anchors a:hover{text-decoration:underline;text-decoration-color:#b3343c;text-decoration-thickness:2px;text-underline-offset:9px}
+
+@media(max-width:1100px){
+  .site-nav{--nav-gutter:3%;min-height:64px;gap:16px}
+  .site-nav.is-scrolled{min-height:64px}
+  .site-nav-primary,.site-nav-utilities,.site-nav .site-nav-cta,.site-nav.is-scrolled .site-nav-cta{display:none}
+  .site-nav-toggle{display:inline-flex}
+  .site-nav-brand,.site-nav.is-scrolled .site-nav-brand{font-size:19px}
+  .concept-page .site-nav{--nav-gutter:5%}
+}
+@media(max-width:1000px){
+  .page-title-band.has-anchors h1{flex-basis:100%}
+  .page-anchors{gap:28px;margin-top:6px;font-size:16px}
+}
+@media(max-width:700px){
+  .site-nav{--nav-gutter:5%}
+}
+@media(prefers-reduced-motion:reduce){
+  .site-nav,.site-nav-language summary>.site-nav-chevron{transition:none}
+}
+
+/* "Specialty programs" heading in the Advising panel links to its page but keeps the quiet heading style. */
+.site-nav-panel-list .site-nav-panel-head{display:inline;min-height:0;font-size:inherit;font-weight:inherit;letter-spacing:inherit;color:inherit;text-decoration:underline;text-decoration-color:#b6d1dd66;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.site-nav-panel-list .site-nav-panel-head:hover{text-decoration-color:currentColor}
+
+/* No orphans (November 27, 2026): a line of copy never ends on one stranded word. Paragraph-type text wraps "pretty"
+   (the browser rebalances the last lines); headings wrap "balanced". Loaded on every page with the site header. */
+main :is(p,li,dd,dt,figcaption,blockquote,summary){text-wrap:pretty}
+main :is(h1,h2,h3,h4){text-wrap:balance}
+
+/* Logo at the top of the page (November 30): on page load the brand link shows the white network logo; once the page
+   scrolls, the bar shrinks and the logo gives way to the "Norcal SBDC" wordmark text. The text stays in the link
+   throughout (hidden by colour at the top), so the link's name never changes. */
+.site-nav-brand{position:relative;transition:color .25s ease}
+.site-nav-brand::before{content:"";position:absolute;left:0;top:50%;width:94px;height:64px;transform:translateY(-50%);background:url(norcal-sbdc-logo-white.png) left center/contain no-repeat;opacity:0;pointer-events:none;transition:opacity .25s ease}
+.site-nav:not(.is-scrolled) .site-nav-brand{color:transparent;min-width:94px;min-height:64px}
+.site-nav:not(.is-scrolled) .site-nav-brand::before{opacity:1}
+@media(max-width:1100px){
+  .site-nav-brand::before{width:66px;height:46px}
+  .site-nav:not(.is-scrolled) .site-nav-brand{min-width:66px;min-height:46px}
+}
+@media(prefers-reduced-motion:reduce){.site-nav-brand,.site-nav-brand::before{transition:none}}
+
+/* Bolder, tighter, slightly smaller nav type (November 30) */
+.site-nav-primary{font-size:18px;font-weight:600;letter-spacing:-.025em}
+.site-nav-primary>a,.site-nav-item>a{padding-inline:16px}
+.site-nav-mysbdc{font-size:18px;letter-spacing:-.025em}
+.site-nav-language summary{font-size:15px;letter-spacing:0}
+.site-nav-brand{font-size:19px;letter-spacing:-.03em}
+.site-nav.is-scrolled .site-nav-brand,.site-nav.is-scrolled .site-nav-primary{font-size:17px}
+.site-nav.is-scrolled .site-nav-primary>a,.site-nav.is-scrolled .site-nav-item>a{padding-inline:14px}
+
+/* Bigger logo with more room around it at the top (November 30) */
+.site-nav:not(.is-scrolled){min-height:128px}
+.site-nav-brand::before{width:136px;height:94px}
+.site-nav:not(.is-scrolled) .site-nav-brand{min-width:136px;min-height:94px;margin-block:17px}
+@media(max-width:1100px){
+  .site-nav:not(.is-scrolled){min-height:88px}
+  .site-nav-brand::before{width:84px;height:58px}
+  .site-nav:not(.is-scrolled) .site-nav-brand{min-width:84px;min-height:58px;margin-block:15px}
+}
+
+/* MySBDC stays in the bar once scrolled (December 1); the language menu still steps aside for the advising pill. */
+@media(min-width:1101px){
+  .site-nav.is-scrolled .site-nav-utilities{display:flex}
+  .site-nav.is-scrolled .site-nav-language{display:none}
+  .site-nav.is-scrolled .site-nav-mysbdc{font-size:17px}
+  .site-nav.is-scrolled .site-nav-cta{margin-left:0}
+}
