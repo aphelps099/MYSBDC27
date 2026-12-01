@@ -145,6 +145,6 @@
 }
 
 /* ---------- Clarendon Text Pro on the homepage (December 2026) ----------
-   Bold for the three "next move" headings and the story headline; Regular for the impact sentence. */
-.home-tone .next-grid h3,.home-tone .ps-side h3{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:700;letter-spacing:-.015em}
+   Regular 400 throughout: the three "next move" headings, the story headline and the impact sentence. */
+.home-tone .next-grid h3,.home-tone .ps-side h3{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.01em}
 .home-tone .impact-intro p{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:0}
