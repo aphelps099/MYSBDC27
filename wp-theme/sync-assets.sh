@@ -16,6 +16,8 @@ files=(
   "about-brand-carousel.js:js/about-brand-carousel.js"
   "about-motion.js:js/about-motion.js"
   "footer-reveal.js:js/footer-reveal.js"
+  "site-footer.css:css/site-footer.css"
+  "site-star.js:js/site-star.js"
   "about.css:css/about.css"
   "assets/about-golden-gate.webp:img/about-golden-gate.webp"
   "assets/about-redwoods-coast.webp:img/about-redwoods-coast.webp"
