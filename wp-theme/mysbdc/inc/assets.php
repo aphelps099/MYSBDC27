@@ -57,8 +57,16 @@ function mysbdc_enqueue_assets() {
 	}
 
 	mysbdc_enqueue_script( 'mysbdc-app', 'app.js' );
-	if ( in_array( $view, array( 'home', 'about', 'impact', 'services' ), true ) ) {
-		mysbdc_enqueue_script( 'mysbdc-footer-reveal', 'footer-reveal.js' );
+	if ( in_array( $view, array( 'home', 'about', 'impact', 'services' ), true ) && ( 'impact' !== $view || mysbdc_has_impact_blocks() ) ) {
+		// The handoff footer (template-parts/home/footer.php). Its styles load late so they sit over home-design.css.
+		add_action(
+			'wp_enqueue_scripts',
+			static function () {
+				mysbdc_enqueue_style( 'mysbdc-site-footer', 'site-footer.css', array( 'mysbdc-theme' ) );
+			},
+			20
+		);
+		mysbdc_enqueue_script( 'mysbdc-site-star', 'site-star.js' );
 	}
 
 	if ( 'home' === $view ) {
