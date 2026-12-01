@@ -121,11 +121,11 @@
 }
 
 /* ---------- Call line in Clarendon (December 2026) ----------
-   "clarendon-urw" comes from the Adobe Fonts project pkl5rjs once it is added there;
-   until then the line falls back to Proxima Sera, then Georgia. */
-.site-footer-lead p{font-family:"clarendon-urw","proxima-sera",Georgia,serif;font-size:clamp(30px,2.6vw,40px);font-weight:500;letter-spacing:-.01em;line-height:1.12;color:var(--ft-cream)}
+   "clarendon-text-pro" (Regular 400, Bold 700) comes from the Adobe Fonts project pkl5rjs;
+   if the kit fails to load the line falls back to Proxima Sera, then Georgia. */
+.site-footer-lead p{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(30px,2.6vw,40px);font-weight:400;letter-spacing:-.01em;line-height:1.12;color:var(--ft-cream)}
 .site-footer-lead br{display:inline}
 .site-footer-phone{margin-top:18px}
 @media(max-width:700px){
-  .site-footer-lead p{font-family:"clarendon-urw","proxima-sera",Georgia,serif;font-size:30px;font-weight:500;letter-spacing:-.01em;line-height:1.12}
+  .site-footer-lead p{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:30px;font-weight:400;letter-spacing:-.01em;line-height:1.12}
 }
