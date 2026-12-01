@@ -519,3 +519,5 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
   partner marks (no GO-Biz bear), legal and Privacy and Careers on cream.
 - Motion kept: headline reveals (the stories statement now takes the old stories-heading slot in `home-motion.js`),
   the figures odometer, and both stars via `site-star.js`.
+- Later: hero back to 90% of the screen height; footer about a third shorter (the right side is two short columns:
+  Get in touch links, then MySBDC, icons and phone; tighter padding and legal strip).

@@ -106,3 +106,33 @@
   .home-tone .nf-credit .site-footer-marks img{max-height:32px;max-width:110px}
   .home-tone .nf-base{flex-direction:column}
 }
+
+/* Tighter footer and a taller hero (December 1) */
+.home-tone .concept-hero{height:90vh;height:90svh}
+.home-tone .nf-main{align-items:end;padding:56px max(48px,calc((100% - 1400px) / 2)) 52px}
+.home-tone .nf-left{gap:36px}
+.home-tone .nf-pill{margin-top:18px}
+.home-tone .nf-right{flex-direction:row;align-items:flex-end;gap:56px;padding-top:0}
+.home-tone .nf-col{display:flex;flex-direction:column;align-items:flex-start}
+.home-tone .nf-label{margin-bottom:4px}
+.home-tone .nf-links :is(a,button){min-height:40px;font-size:19px}
+.home-tone .nf-mysbdc{margin:0 0 12px}
+.home-tone .nf-phone{margin-top:4px}
+.home-tone .nf-credit{padding-top:22px;padding-bottom:18px}
+.home-tone .nf-legal{margin-top:14px}
+.home-tone .nf-base{margin-top:8px}
+@media(max-width:900px){
+  .home-tone .nf-main{padding:44px 20px 40px;gap:32px}
+  .home-tone .nf-left{gap:28px}
+  .home-tone .nf-right{gap:28px 40px;flex-wrap:wrap;align-items:flex-start}
+  .home-tone .nf-links :is(a,button){font-size:18px}
+  .home-tone .nf-credit{padding:20px 20px 16px}
+  .home-tone .nf-base{flex-direction:row;flex-wrap:wrap}
+}
+@media(max-width:900px){
+  .home-tone .nf-right{display:grid;grid-template-columns:auto auto;justify-content:start;gap:24px}
+  .home-tone .nf-links :is(a,button){font-size:17px;min-height:38px}
+  .home-tone .nf-mysbdc{min-height:44px;padding:0 20px;font-size:17px}
+  .home-tone .nf-phone{font-size:18px}
+}
+@media(max-width:360px){.home-tone .nf-right{grid-template-columns:minmax(0,1fr)}}
