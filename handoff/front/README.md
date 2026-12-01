@@ -521,3 +521,4 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
   the figures odometer, and both stars via `site-star.js`.
 - Later: hero back to 90% of the screen height; footer about a third shorter (the right side is two short columns:
   Get in touch links, then MySBDC, icons and phone; tighter padding and legal strip).
+- Nav (every page): MySBDC stays in the bar once scrolled, beside the "Get advising" pill; the language menu steps aside.
