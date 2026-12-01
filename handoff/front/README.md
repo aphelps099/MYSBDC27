@@ -536,3 +536,18 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
 - "Read Chris's story" on the homepage and Impact page, and the Marin tile on the Stories hub, now open this page.
 - The nav and footer are copies of the homepage's (paths one level deeper; Stories marked as the current page). When
   the homepage nav or footer changes, update this page too.
+
+## Sign-up form, SBA Form 641 (December 1, 2026)
+
+- New page at `join/` (the live intake's address is /join/): the same questions as the live norcalsbdc.org/join/
+  Gravity Form (form 9), redesigned in the site's tone-on-tone style. Styles `assets/join.css`, behaviour
+  `assets/join.js`; the homepage's nav and navy footer.
+- Navy hero ("Get no-fee advising", red rule, one line); then on cream a short step list beside the form: About you,
+  Your business (the questions change with "Are you in business today?"), The agreement (the Form 641 text in a
+  scrolling panel, the SBA mailing question, the newsletter, a typed signature). Thank-you state after sending.
+- Each step is checked before moving on (message under the field, focus on the first problem). Without JavaScript the
+  whole form shows as one page.
+- Wiring: every control carries its form 9 input id; `notes/join-form-641.md` has the field map, codes and what to
+  confirm. Until the form gets a `data-endpoint`, "Sign and send" shows the thank-you and says nothing was sent.
+- The site's "Get advising" buttons still go to the live intake until this is wired. The MySBDC app's sign-up pages
+  (`handoff/signup.html`, `handoff/register.html`) are unchanged.
