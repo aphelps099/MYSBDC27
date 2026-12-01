@@ -136,3 +136,10 @@
   .home-tone .nf-phone{font-size:18px}
 }
 @media(max-width:360px){.home-tone .nf-right{grid-template-columns:minmax(0,1fr)}}
+/* Footer: back half of the space taken out, mostly under the logo (December 1) */
+.home-tone .nf-main{padding-top:68px;padding-bottom:62px}
+.home-tone .nf-left{gap:50px}
+@media(max-width:900px){
+  .home-tone .nf-main{padding-top:50px;padding-bottom:44px}
+  .home-tone .nf-left{gap:34px}
+}
