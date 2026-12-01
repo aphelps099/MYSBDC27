@@ -34,7 +34,7 @@
   };
   const groups = [
     ['.next-section>h2', '.next-grid>article'],
-    ['.hs-intro h2', '.hs-intro>div'],
+    ['.ps-statement', '.ps-fig, .ps-side'],
     ['.impact-intro h2', '.impact-intro p'],
     ['.advising-lead h2', '.advising-description']
   ];

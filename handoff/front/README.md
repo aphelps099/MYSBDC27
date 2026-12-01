@@ -503,3 +503,19 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
 - Nav links: 18px, weight 600, letter-spacing -.025em (were 20px, 500, -.01em); 17px when scrolled.
 - Later: bigger logo with more room: 136×94 on desktop in a 128px bar at the top of the page (84×58 in an 88px bar
   under 1100px). The scrolled bar is unchanged.
+
+## Homepage in tone-on-tone colour (December 1, 2026)
+
+- Built from round 7B on the "Tone-on-tone homepage" canvas. Styles in `assets/home-tone.css`, loaded last and scoped to
+  `body.home-tone`; colour rules in `notes/tone-on-tone.md`.
+- Nav: transparent over the photo with the white logo and a cream "Get advising" pill; once scrolled, cream with navy
+  ink and a navy pill (homepage only; inner pages keep the navy bar).
+- Hero at 80% of the screen; the hero's own logo is hidden because the nav carries it; pool pill.
+- Stories: one editorial statement and one story (Marin Auto Works, $503K) on navy with pool ink, a pool pill and
+  "More client stories"; the America's SBDC star draws in at the foot of the band.
+- Figures: pool with ink blue. Advisor: the portrait chip is gone; its line opens the paragraph.
+- Footer (homepage only for now): navy, white logo, ask and pool pill, "Get in touch" links with the newsletter dialog,
+  MySBDC outline pill, LinkedIn, Instagram and Google icons, the phone number, and the star drawing in at the corner;
+  partner marks (no GO-Biz bear), legal and Privacy and Careers on cream.
+- Motion kept: headline reveals (the stories statement now takes the old stories-heading slot in `home-motion.js`),
+  the figures odometer, and both stars via `site-star.js`.
