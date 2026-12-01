@@ -522,3 +522,17 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
 - Later: hero back to 90% of the screen height; footer about a third shorter (the right side is two short columns:
   Get in touch links, then MySBDC, icons and phone; tighter padding and legal strip).
 - Nav (every page): MySBDC stays in the bar once scrolled, beside the "Get advising" pill; the language menu steps aside.
+
+## Client story page: Marin Auto Works (December 1, 2026)
+
+- New page at `stories/marin-auto-works/`, built from option E on the "Client story page" canvas. It uses the
+  homepage's nav (cream once scrolled) and navy footer; styles in `assets/story.css` (`body.cs-page`, loaded after
+  `home-tone.css`) so the next story can reuse them. Motion from `site-motion` (rule, rise, wipe, quote, stagger, count).
+- Bands: navy hero with the business name and red rule, one impact figure ($503K) and a line, the team photo bleeding
+  off the right edge and hanging into the cream; the story in labelled rows with hairlines (The challenge, The
+  solution); Chris's quote on navy with the outlined mark; The result on pool in ink blue ($503K, 4 jobs, $75K, the
+  takeover date); the advisor credit with "Get no-fee advising" and "Read the original story"; three more stories;
+  footer. No wide photo, so a story needs only one usable photo.
+- "Read Chris's story" on the homepage and Impact page, and the Marin tile on the Stories hub, now open this page.
+- The nav and footer are copies of the homepage's (paths one level deeper; Stories marked as the current page). When
+  the homepage nav or footer changes, update this page too.
