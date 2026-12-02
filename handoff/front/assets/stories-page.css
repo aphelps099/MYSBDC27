@@ -107,16 +107,16 @@
 /* ---------- Spacing audit (December 2026) ----------
    The same scale as the story page: 72px above and below a section (80 on the quotes), 36px from a heading to its
    content, and a shorter hero. The quote band gets the drawn quotation marks (site-motion), in deep blue on pool. */
-.advising-concept main.ad.st .ad-hero-photo{min-height:clamp(340px,35vw,500px)}
-.advising-concept main.ad.st .ad-hero-copy{padding-top:64px;padding-bottom:64px}
+.advising-concept main.ad.st .ad-hero-photo{min-height:clamp(380px,40vw,576px)}
+.advising-concept main.ad.st .ad-hero-copy{padding-top:88px;padding-bottom:88px}
 .advising-concept main.ad.st .ad-hero h1{margin-top:18px}
-.advising-concept main.ad.st .ad-hero .ad-lead{margin-top:28px}
-.advising-concept main.ad.st .ad-hero .ad-link{margin-top:28px}
-.advising-concept main.ad.st .st-feature figure{min-height:clamp(340px,35vw,500px)}
-.advising-concept main.ad.st .st-feature>div{padding-top:72px;padding-bottom:72px}
+.advising-concept main.ad.st .ad-hero .ad-lead{margin-top:32px}
+.advising-concept main.ad.st .ad-hero .ad-link{margin-top:36px}
+.advising-concept main.ad.st .st-feature figure{min-height:clamp(360px,39vw,560px)}
+.advising-concept main.ad.st .st-feature>div{padding-top:88px;padding-bottom:88px}
 .advising-concept main.ad.st .st-feature h2{margin-top:18px}
-.advising-concept main.ad.st .st-figure{margin-top:28px}
-.advising-concept main.ad.st .st-feature .ad-link{margin-top:28px}
+.advising-concept main.ad.st .st-figure{margin-top:36px}
+.advising-concept main.ad.st .st-feature .ad-link{margin-top:36px}
 .advising-concept main.ad.st .st-grid{padding-top:72px;padding-bottom:80px}
 .advising-concept main.ad.st .st-cards{gap:48px 40px;margin-top:36px}
 .advising-concept main.ad.st .sq{--q-c:#12395e;padding-top:80px;padding-bottom:64px}
