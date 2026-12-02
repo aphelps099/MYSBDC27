@@ -115,5 +115,14 @@
     "format": "PNG",
     "transparent": true,
     "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/business-advising-pair-grayscale.png"
+  },
+  {
+    "name": "Churn ribbon cutting — grayscale",
+    "file": "churn-ribbon-cutting-grayscale.png",
+    "width": 1320,
+    "height": 1192,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/churn-ribbon-cutting-grayscale.png"
   }
 ]
