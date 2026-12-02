@@ -557,6 +557,21 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
 
 Quadrant Notepad replaces Clarendon across the public collection, including shared navigation and footer. Proxima Nova remains the sans-serif family. The regular WOFF2 is served locally from `assets/fonts/`; `assets/site-fonts.css` registers it on every page. Font-loading gates wait for Quadrant. Rebuild the WordPress copy with `python3 wp-theme/build-front.py` after source changes.
 
+## Typography palette — December 2, 2026
+
+`assets/site-fonts.css` makes these choices available across the public site. Font faces load only when used.
+
+| Choice | Family token | Style | Utility class |
+| --- | --- | --- | --- |
+| Proxima Nova | `--font-sans` | Normal | Existing sans styles |
+| Quadrant Notepad | `--font-notepad` | Normal 400 | `type-notepad` |
+| Quadrant Text | `--font-text` | Normal 400 | `type-text` |
+| Quadrant Text Italic | `--font-text` | Italic 400 | `type-text-italic` |
+| Quadrant Text Mono | `--font-mono` | Normal 400 | `type-mono` |
+| Quadrant Text Mono Italic | `--font-mono` | Italic 400 | `type-mono-italic` |
+
+The footer invitation “Talk it through with a business advisor” uses Quadrant Text Italic. Other existing typography keeps its assigned face. These are CSS design choices, not a WordPress editor font-picker control. The Text and Mono faces come from the official Matter of Sorts specimens (https://matterofsorts.com/#quadrant and #quadrant-mono); public licensing documentation has not been provided.
+
 ## MySBDC and Get advising links; taller scrolled bar (December 2, 2026)
 
 - Every "MySBDC" link now opens the dashboard's sign-in page (`../login.html`, "Welcome back") and every

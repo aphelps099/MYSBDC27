@@ -81,10 +81,10 @@
   .nf-left{gap:34px}
 }
 
-/* Ask line in Clarendon Text Pro (Adobe Fonts project pkl5rjs); falls back to Proxima Sera, then Georgia. */
-.site-footer.nf .nf-ask p{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+/* Shared footer invitation uses Quadrant Text’s actual italic face. */
+.site-footer.nf .nf-ask p{font-family:var(--font-text);font-style:italic;font-synthesis:none;font-weight:400;letter-spacing:-.01em}
 
-/* Clarendon Text Pro in the footer (December 2026): Regular 400 throughout: MySBDC, the phone number
+/* Quadrant Notepad in the footer (December 2026): Regular 400 throughout: MySBDC, the phone number
    and the copyright row. */
 .site-footer.nf .nf-mysbdc,.site-footer.nf .nf-phone{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:0}
 .site-footer.nf .nf-base{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400}
@@ -98,7 +98,7 @@
 .site-footer.nf .ft-main a{color:inherit;text-decoration:none}
 .site-footer.nf .ft-logo{display:inline-block}
 .site-footer.nf .ft-logo img{display:block;width:auto;height:50px}
-.site-footer.nf .ft-ask{margin:26px 0 0;font-family:"Quadrant Notepad",Georgia,serif;font-weight:400;font-size:clamp(28px,2.5vw,36px);line-height:1.08;letter-spacing:-.02em;color:#C5E3EE}
+.site-footer.nf .ft-ask{margin:26px 0 0;font-family:var(--font-text);font-style:italic;font-synthesis:none;font-weight:400;font-size:clamp(28px,2.5vw,36px);line-height:1.08;letter-spacing:-.02em;color:#C5E3EE}
 .site-footer.nf .ft-pills{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}
 .site-footer.nf .ft-main a.ft-pill{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#8fc5d9;color:#1d2c3d;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;transition:background-color .25s ease,color .25s ease}
 .site-footer.nf .ft-main a.ft-pill:hover{background:#a9d2e2}
