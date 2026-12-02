@@ -148,3 +148,23 @@ body.legacy-page{background:#f6f1e6;color:#1d2c3d}
   .legacy-page .nb-story h2{font-size:88px}
   .legacy-page .nb-story .nb-story-line{font-size:21px}
 }
+
+/* ---------- Impact type, after the homepage (December 2026) ----------
+   The page title and section headings are spaced-capital lines, like the navigation. Clarendon
+   carries the scale: every number, the opening sentence and the closing line. The statement over
+   the photo band and the story line are Proxima Nova, light. */
+.legacy-page main .page-title-band h1{font-size:clamp(30px,3.6vw,52px)!important;font-weight:600!important;letter-spacing:.09em!important;line-height:1.16!important;text-transform:uppercase!important}
+.legacy-page main h2:not(.nb-story-copy h2):not(.legacy-copy h2):not(.nb-close h2){font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important}
+.legacy-page main .legacy-opening h2 br{display:none}
+.legacy-page main .nb-lead{font-size:clamp(26px,2.8vw,40px)!important;line-height:1.15!important;letter-spacing:-.02em!important}
+.legacy-page main .nb-num{font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(120px,13.6vw,224px)!important;font-weight:400!important;letter-spacing:-.03em!important}
+.legacy-page main .legacy-copy h2{font-family:"proxima-nova",Arial,sans-serif!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.12!important}
+.legacy-page main dd{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
+.legacy-page main dt{font-size:12px!important;font-weight:700!important;letter-spacing:.14em!important;line-height:1.45!important;text-transform:uppercase!important}
+.legacy-page main .nb-story-copy h2{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
+.legacy-page main .nb-story-line{font-weight:300!important;letter-spacing:-.01em!important}
+.legacy-page main .nb-story-who{font-size:11px!important;font-weight:700!important;letter-spacing:.16em!important;text-transform:uppercase!important}
+.legacy-page main .nb-close h2{font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(30px,3.6vw,52px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.08!important}
+.legacy-page main .nb-pill svg{display:none}
+@media(max-width:700px){.legacy-page main .nb-num{font-size:min(25vw,110px)!important}}
+@media(max-width:700px){.legacy-page main dd{font-size:11vw!important}}
