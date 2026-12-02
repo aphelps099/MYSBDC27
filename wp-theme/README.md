@@ -80,7 +80,13 @@ One-time setup:
 4. Delete the two key files from your computer.
 
 To publish without a new change, open the Actions tab > WordPress theme > Run workflow.
-The workflow has not yet run against WP Engine; expect to confirm the first deploy by eye.
+The workflow deploys to the demo site on WP Engine after each merge to `main`.
+
+GitHub occasionally does not start the workflow for a merge (seen on December 2, 2026: three merges
+in one afternoon got only the Pages build). After merging, check the Actions tab for a
+"WordPress theme" run on the merge commit. If there is none, the live site is still on the previous
+version: start the workflow by hand as above, or merge the next change, which carries everything
+on `main` with it.
 
 ## What you can edit in WordPress
 
