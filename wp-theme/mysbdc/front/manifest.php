@@ -65,6 +65,15 @@ return array(
 		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
 	),
+	'careers/' => array(
+		'name'        => 'careers',
+		'title'       => 'Careers — Norcal SBDC',
+		'description' => 'Open positions across the NorCal SBDC network.',
+		'body_class'  => 'sp-page advising-concept',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/programs.css' ), array( 'asset', 'assets/careers.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-motion.css' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
+	),
 	'funding/' => array(
 		'name'        => 'funding',
 		'title'       => 'Funding — Norcal SBDC',
