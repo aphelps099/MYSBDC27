@@ -141,3 +141,11 @@
   .advising-concept main.ad.st .sq-dots{margin-left:-8px}
   .advising-concept main.ad.st .sq .q-mark{--q-w:64vw;right:-14vw;bottom:-28px}
 }
+
+/* Type check (December 2026): the last items still on the old settings. The figure is a Clarendon number with a
+   caps caption, as on the homepage and the story page; the quote's name is a caps line; no faux-bold strokes. */
+.advising-concept main.ad.st .st-figure{align-items:flex-end;gap:24px}
+.advising-concept main.ad.st .st-figure strong{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;font-size:clamp(60px,6.4vw,92px);letter-spacing:-.03em!important;line-height:.95}
+.advising-concept main.ad.st .st-figure span{max-width:22em;padding-bottom:.5em;font-size:12px!important;font-weight:700;letter-spacing:.14em;line-height:1.5;text-transform:uppercase}
+.advising-concept main.ad.st :is(.st-feature h2,.sq-text){-webkit-text-stroke:0!important}
+.advising-concept main.ad.st .sq footer,.advising-concept main.ad.st .sq footer strong{font-size:13px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
