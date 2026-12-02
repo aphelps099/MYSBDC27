@@ -101,6 +101,12 @@ main :is(h1,h2,h3,h4){text-wrap:balance}
 .site-nav .site-nav-panel-list a.site-nav-panel-head{min-height:0;font-family:inherit;font-size:inherit;font-weight:inherit;letter-spacing:inherit;text-transform:uppercase;color:inherit;text-decoration:none}
 .site-nav .site-nav-panel-list a.site-nav-panel-head:hover{color:var(--nav-navy)}
 .site-nav-panel :focus-visible{outline-color:var(--nav-navy)}
+/* The link columns are as wide as their longest link, and no link wraps: the statement gives up width instead. */
+.site-nav-panel{grid-template-columns:minmax(0,1fr) max-content max-content;column-gap:clamp(36px,5vw,88px)}
+.site-nav .site-nav-panel-list a,.site-nav-panel-list>li:first-child{white-space:nowrap}
+.site-nav .site-nav-panel-list a,.site-nav .site-nav-panel-lede a{font-size:clamp(18px,1.45vw,21px)}
+.site-nav .site-nav-panel-list a.site-nav-panel-head{font-size:inherit}
+.site-nav-panel-lede p{font-size:clamp(18px,1.8vw,27px)}
 
 /* Small screens: wordmark and the word Menu */
 .site-nav-toggle,.site-menu-close{display:none;align-items:center;min-height:44px;margin-left:auto;padding:0;border:0;background:none;color:inherit;font:inherit;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
