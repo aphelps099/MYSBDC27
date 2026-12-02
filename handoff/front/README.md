@@ -584,3 +584,10 @@ The footer invitation “Talk it through with a business advisor” uses Quadran
   no longer steer the handoff pages' links.
 - The scrolled bar is taller: 80px on desktop (was 68) and 68px below 1100px (was 60). Checked at 1440,
   1180, 1000 and 390; dropdown panels still open flush under the bar.
+
+## Dropdowns: navy is the default (December 2, 2026)
+
+The desktop dropdown panel is navy on every page: statement in spaced capitals and links in the site serif, in cream,
+with pool column names and a pool underline (end of the dropdown block in `assets/site-nav.css`). Where the bar itself
+is cream (pages on `home-tone.css` once scrolled: Home, the Marin Auto Works story, Join) the panel stays cream.
+Checked on 13 pages at 1440, 1180 and 1101, at the top and scrolled: no wrapped links, no horizontal overflow.
