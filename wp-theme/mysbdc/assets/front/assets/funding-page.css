@@ -1,34 +1,42 @@
 /* Funding page (December 2026). Shares the hero, two-column, steps and button styles with the
-   Advising page (advising-page.css); this file adds what is the Funding page's own. */
+   Advising page (advising-page.css); this file adds what is the Funding page's own.
+   Colour: navy opens and cream closes the page, as on Advising. Evergreen is this page's accent
+   (the path drawing, the options heading, the results band). Type on a coloured ground is a
+   lighter or darker shade of that ground, never plain white. */
+.advising-concept main.ad.fd{--evergreen:#00675C;--mint:#D7E6E5;--deep-blue:#12395e;--deep-pool:#2e5673;--pale-pool:#C5E3EE}
 .advising-concept main.ad.fd .ad-hero-photo img{object-position:50% 35%}
-.advising-concept main.ad.fd .ad-label{color:var(--pool)}
+.advising-concept main.ad.fd .ad-hero-photo{min-height:clamp(400px,45vw,640px)}
+.advising-concept main.ad.fd .ad-hero h1{font-size:clamp(40px,5vw,72px);color:var(--pale-pool)}
 
-/* A clearer path to financing: space held for the path illustration, beside the six options. */
-.advising-concept main.ad.fd .fd-path{display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:4/5;width:100%;max-width:480px;padding:32px;border-radius:8px;background:#dfeaea}
-.advising-concept main.ad.fd .fd-path-label{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#3d4c5c}
-.advising-concept main.ad.fd .fd-path-title{margin-top:10px;max-width:16ch;font-weight:600;font-size:26px;line-height:1.15;letter-spacing:-.03em}
+/* A clearer path to financing: the path drawing beside the six options. */
+.advising-concept main.ad.fd .ad-topics{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
+.advising-concept main.ad.fd .fd-path svg{display:block;width:100%;height:auto;border-radius:8px;background:var(--evergreen)}
+.advising-concept main.ad.fd .ad-topics h2{font-size:clamp(32px,3.6vw,52px);color:var(--evergreen)}
 .advising-concept main.ad.fd .fd-options{gap:44px 48px}
 .advising-concept main.ad.fd .fd-options h3{font-size:clamp(22px,1.8vw,26px)}
 .advising-concept main.ad.fd .fd-options p{margin-top:10px;max-width:24ch;font-size:20px;line-height:1.45;color:#3d4c5c}
 
-/* Three steps: plain numerals, no dash above them. */
+/* Three steps: plain numerals in deep blue on pool. */
+.advising-concept main.ad.fd .ad-steps{color:var(--deep-blue)}
+.advising-concept main.ad.fd .ad-steps h2{font-size:clamp(32px,3.6vw,52px)}
+.advising-concept main.ad.fd .ad-steps ol{margin-top:64px}
 .advising-concept main.ad.fd .ad-steps li::before{content:none}
-.advising-concept main.ad.fd .ad-steps .ad-num{margin-top:0}
+.advising-concept main.ad.fd .ad-steps .ad-num{margin-top:0;font-size:clamp(68px,6.7vw,96px)}
 
-/* Results as one sentence. */
-.advising-concept main.ad.fd .fd-results{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:88px;align-items:end;padding:128px calc(var(--x) + 72px) 128px var(--x);background:var(--cream)}
-.advising-concept main.ad.fd .fd-results .ad-label{color:#3d4c5c}
-.advising-concept main.ad.fd .fd-statement{margin-top:24px;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(30px,3.35vw,48px);line-height:1.14;letter-spacing:-.02em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
+/* Results as one sentence, Evergreen on its own pale tint. */
+.advising-concept main.ad.fd .fd-results{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:88px;align-items:end;padding:120px calc(var(--x) + 72px) 120px var(--x);background:var(--mint)}
+.advising-concept main.ad.fd .fd-results .ad-label{color:var(--evergreen)}
+.advising-concept main.ad.fd .fd-statement{margin-top:24px;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(28px,3.05vw,44px);line-height:1.14;letter-spacing:-.02em;color:var(--evergreen);-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
 .advising-concept main.ad.fd .fd-results strong{font-weight:700}
 .advising-concept main.ad.fd .fd-results .ad-note{margin-top:20px}
 .advising-concept main.ad.fd .ad-note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 
-/* Before you apply: slate ground, cream text. */
-.advising-concept main.ad.fd .fd-faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:88px;padding:120px calc(var(--x) + 72px) 128px var(--x);background:#243b50;color:var(--cream)}
-.advising-concept main.ad.fd .fd-faq h2{font-size:clamp(34px,3.9vw,56px);color:var(--pool)}
+/* Before you apply: deep pool ground, pale pool questions, cream answers. */
+.advising-concept main.ad.fd .fd-faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:88px;padding:120px calc(var(--x) + 72px) 128px var(--x);background:var(--deep-pool);color:var(--cream)}
+.advising-concept main.ad.fd .fd-faq h2{align-self:start;font-size:clamp(32px,3.6vw,52px);color:var(--pale-pool)}
 .advising-concept main.ad.fd .fd-faq details{padding:26px 0;border:0}
 .advising-concept main.ad.fd .fd-faq details:first-child{padding-top:0}
-.advising-concept main.ad.fd .fd-faq summary{display:flex;justify-content:space-between;align-items:baseline;gap:24px;list-style:none;cursor:pointer;font-weight:600;font-size:clamp(22px,1.95vw,28px);line-height:1.15;letter-spacing:-.03em;color:inherit}
+.advising-concept main.ad.fd .fd-faq summary{display:flex;justify-content:space-between;align-items:baseline;gap:24px;list-style:none;cursor:pointer;font-weight:600;font-size:clamp(22px,1.95vw,28px);line-height:1.15;letter-spacing:-.03em;color:var(--pale-pool)}
 .advising-concept main.ad.fd .fd-faq summary::-webkit-details-marker{display:none}
 .advising-concept main.ad.fd .fd-faq summary::after{content:"+";flex:none;font-weight:400;font-size:30px;line-height:1;letter-spacing:0}
 .advising-concept main.ad.fd .fd-faq details[open] summary::after{content:"\2013"}
@@ -37,22 +45,23 @@
 .advising-concept main.ad.fd .fd-faq details p{font-size:20px;line-height:1.45}
 .advising-concept main.ad.fd .fd-faq .ad-link{margin-top:20px}
 
-/* Closing: the second red rule. */
-.advising-concept main.ad.fd .fd-close{padding:128px calc(var(--x) + 72px) 120px var(--x);background:var(--cream)}
-.advising-concept main.ad.fd .fd-close h2{font-size:clamp(38px,4.7vw,68px)}
-.advising-concept main.ad.fd .fd-close .ad-lead{margin-top:36px}
-.advising-concept main.ad.fd .fd-close-action{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px;margin-top:44px}
+/* Closing: headline and red rule on the left, the action on the right. */
+.advising-concept main.ad.fd .fd-close{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px 88px;align-items:end;padding:128px calc(var(--x) + 72px) 120px var(--x);background:var(--cream)}
+.advising-concept main.ad.fd .fd-close h2{font-size:clamp(36px,4.2vw,60px)}
+.advising-concept main.ad.fd .fd-close .ad-lead{margin-top:32px}
+.advising-concept main.ad.fd .fd-close-action{display:flex;flex-direction:column;align-items:flex-start;gap:26px;padding-bottom:6px}
 .advising-concept main.ad.fd .fd-close-action :is(.ad-btn,.ad-link){margin-top:0}
-.advising-concept main.ad.fd .fd-close .ad-note{max-width:86ch;margin-top:56px}
+.advising-concept main.ad.fd .fd-close-notes{grid-column:1/-1}
+.advising-concept main.ad.fd .fd-close .ad-note{max-width:86ch;margin-top:0}
 .advising-concept main.ad.fd .fd-close .fd-lenders{margin-top:12px}
 
 @media(max-width:1000px){
-  .advising-concept main.ad.fd :is(.fd-results,.fd-faq){gap:56px;padding-right:var(--x)}
-  .advising-concept main.ad.fd .fd-close{padding-right:var(--x)}
+  .advising-concept main.ad.fd :is(.fd-results,.fd-faq,.fd-close){column-gap:56px;padding-right:var(--x)}
 }
 @media(max-width:760px){
-  .advising-concept main.ad.fd :is(.fd-results,.fd-faq){grid-template-columns:minmax(0,1fr);gap:40px;padding:72px 5%}
-  .advising-concept main.ad.fd .fd-close{padding:72px 5%}
-  .advising-concept main.ad.fd .fd-path{max-width:320px}
+  .advising-concept main.ad.fd .ad-topics{grid-template-columns:minmax(0,1fr)}
+  .advising-concept main.ad.fd .ad-hero-photo{min-height:0}
+  .advising-concept main.ad.fd :is(.fd-results,.fd-faq,.fd-close){grid-template-columns:minmax(0,1fr);gap:40px;padding:72px 5%}
+  .advising-concept main.ad.fd .fd-path{max-width:300px}
   .advising-concept main.ad.fd .fd-options p,.advising-concept main.ad.fd .fd-faq details p{font-size:18px}
 }
