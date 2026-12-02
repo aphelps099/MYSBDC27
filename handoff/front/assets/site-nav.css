@@ -108,6 +108,17 @@ main :is(h1,h2,h3,h4){text-wrap:balance}
 .site-nav .site-nav-panel-list a.site-nav-panel-head{font-size:inherit}
 .site-nav-panel-lede p{font-size:clamp(18px,1.8vw,27px)}
 
+/* Navy is the default panel (December 2, 2026): cream type, pool column names and underline. Where the bar itself is
+   cream (pages on home-tone.css once scrolled) the panel stays cream; those rules live in home-tone.css. */
+.site-nav-panel{background:var(--nav-navy);color:var(--nav-cream);box-shadow:0 28px 40px #08101a33}
+.site-nav-panel-lede p{color:var(--nav-cream)}
+.site-nav .site-nav-panel-lede a{color:var(--nav-cream);text-decoration-color:var(--nav-pool)}
+.site-nav-panel-list>li:first-child{color:var(--nav-pool)}
+.site-nav .site-nav-panel-list a{color:var(--nav-cream)}
+.site-nav .site-nav-panel-list a:hover{color:var(--nav-pool)}
+.site-nav .site-nav-panel-list a.site-nav-panel-head:hover{color:var(--nav-cream)}
+.site-nav-panel :focus-visible{outline-color:var(--nav-cream)}
+
 /* Small screens: wordmark and the word Menu */
 .site-nav-toggle,.site-menu-close{display:none;align-items:center;min-height:44px;margin-left:auto;padding:0;border:0;background:none;color:inherit;font:inherit;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
 .site-nav-toggle{height:var(--bar);transition:height var(--speed) var(--ease)}
