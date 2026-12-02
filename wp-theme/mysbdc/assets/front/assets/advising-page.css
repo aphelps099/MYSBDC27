@@ -4,7 +4,7 @@
 .advising-concept main.ad{--x:max(48px,calc((100vw - 1400px)/2));--navy:#1d2c3d;--cream:#f6f1e6;--pool:#8fc5d9;--berry:#C23C3C;color:var(--navy);font-family:"proxima-nova",Arial,sans-serif}
 .advising-concept main.ad *{box-sizing:border-box}
 .advising-concept main.ad :is(h1,h2,h3,p,ul,ol,figure){margin:0;padding:0}
-.advising-concept main.ad :is(h1,h2){font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.04;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill;max-width:none;color:inherit;text-wrap:balance}
+.advising-concept main.ad :is(h1,h2){font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.04;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill;max-width:none;color:inherit;text-wrap:balance}
 .advising-concept main.ad :is(h1,h2)::after{content:none}
 .advising-concept main.ad h3{font-family:"proxima-nova",Arial,sans-serif;font-weight:600;font-size:clamp(24px,1.95vw,28px);line-height:1.12;letter-spacing:-.03em;color:inherit}
 .advising-concept main.ad img{display:block;max-width:100%}
@@ -30,7 +30,7 @@
 /* What's on your mind: the illustration beside the four topics. */
 .advising-concept main.ad .ad-topics{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:88px;align-items:center;padding:128px calc(var(--x) + 120px) 128px var(--x);background:var(--cream)}
 .advising-concept main.ad .ad-art img{width:min(400px,100%);height:auto}
-.advising-concept main.ad .ad-art p{margin-top:36px;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(24px,2.2vw,32px);line-height:1.22;letter-spacing:-.01em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
+.advising-concept main.ad .ad-art p{margin-top:36px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(24px,2.2vw,32px);line-height:1.22;letter-spacing:-.01em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
 .advising-concept main.ad .ad-topics h2{font-size:clamp(34px,3.9vw,56px)}
 .advising-concept main.ad .ad-topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 48px;margin-top:56px}
 .advising-concept main.ad .ad-topic-grid h3{font-size:clamp(24px,2.1vw,30px)}
@@ -130,6 +130,6 @@
 .advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-hero-copy .ad-lead{max-width:19em!important;font-size:clamp(22px,2.2vw,32px)!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.2!important}
 .advising-concept main.ad:not(.fd):not(.st):not(.tn) h2{font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
 .advising-concept main.ad:not(.fd):not(.st):not(.tn) h2 br{display:none}
-.advising-concept main.ad:not(.fd):not(.st):not(.tn) h3{font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(24px,2.1vw,30px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.12!important}
-.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-num{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
-.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-meet-copy .ad-lead{max-width:14em!important;font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(26px,2.8vw,40px)!important;letter-spacing:-.02em!important;line-height:1.14!important}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) h3{font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(24px,2.1vw,30px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.12!important}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-num{font-family:"Quadrant Notepad",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-meet-copy .ad-lead{max-width:14em!important;font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(26px,2.8vw,40px)!important;letter-spacing:-.02em!important;line-height:1.14!important}

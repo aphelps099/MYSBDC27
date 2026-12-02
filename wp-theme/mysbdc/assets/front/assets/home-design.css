@@ -154,7 +154,7 @@ html{scroll-padding-top:80px}
 .network-footer{background:#1d2c3d;color:#f6f1e6;font-family:"proxima-nova",Arial,sans-serif}
 .nf-main{padding-top:72px;padding-bottom:56px}
 .nf-top{display:grid;grid-template-columns:1.5fr .7fr 1fr;gap:60px}
-.network-footer h2{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(43px,5.4vw,80px);font-weight:400;line-height:1.04;letter-spacing:-.045em;margin:0 0 32px}
+.network-footer h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(43px,5.4vw,80px);font-weight:400;line-height:1.04;letter-spacing:-.045em;margin:0 0 32px}
 .network-footer h2 em{color:#a8cedc;font-weight:400;font-style:italic}
 .network-footer a{text-decoration:none;transition:color 220ms,background-color 220ms}
 .network-footer a:hover{color:#a8cedc;text-decoration:none}
@@ -186,7 +186,7 @@ html{scroll-padding-top:80px}
 .hero-statement{background:#f6f1e6;color:#1d2c3d}
 .homepage-header-preview{background:#f6f1e6}
 .statement-grid{grid-template-columns:1.12fr 1fr;gap:64px;padding-top:48px;padding-bottom:66px;align-items:center}
-.statement-copy h1{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(68px,7.4vw,112px);font-weight:400;line-height:1;letter-spacing:-.055em;margin-bottom:32px}
+.statement-copy h1{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(68px,7.4vw,112px);font-weight:400;line-height:1;letter-spacing:-.055em;margin-bottom:32px}
 .statement-copy h1 em{font-style:normal;color:#2b607c}
 .statement-description{font-size:21px;line-height:1.5;max-width:410px;margin-bottom:32px;color:#465363}
 .statement-cta{gap:34px;padding:17px 22px;font-size:17px}
@@ -306,10 +306,10 @@ html{scroll-padding-top:80px}
 /* testimonial-study */
 .client-testimonial{background:#f6f1e6;color:#1d2c3d;padding:76px 0}
 .testimonial-layout{display:grid;grid-template-columns:1.08fr 1fr;gap:72px;align-items:center}
-.testimonial-quote-mark{display:block;height:96px;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:176px;font-weight:400;line-height:1;color:#bb343b;user-select:none}
+.testimonial-quote-mark{display:block;height:96px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:176px;font-weight:400;line-height:1;color:#bb343b;user-select:none}
 .testimonial-copy{padding:8px 0}
 .testimonial-copy blockquote{margin:0 0 32px;padding:0;border:0}
-.testimonial-copy blockquote p{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(32px,3.5vw,48px);font-weight:400;font-style:normal;line-height:1.15;letter-spacing:-.02em;margin:0}
+.testimonial-copy blockquote p{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(32px,3.5vw,48px);font-weight:400;font-style:normal;line-height:1.15;letter-spacing:-.02em;margin:0}
 .testimonial-attribution{margin:0 0 25px;font-size:16px;line-height:1.45}
 .testimonial-attribution strong{display:block;font-weight:600}
 .testimonial-attribution span{display:block;color:#596576;font-size:14px;margin-top:3px}
@@ -335,7 +335,7 @@ html{scroll-padding-top:80px}
 .video-hero-preview .impact-statement::before{mix-blend-mode:screen;opacity:.28}
 
 .video-hero-preview .intel-copy h2{font-size:clamp(48px,5.5vw,78px)}
-.video-hero-preview .network-footer h2{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(42px,5.1vw,74px);font-weight:400;line-height:1.03;letter-spacing:-.04em}
+.video-hero-preview .network-footer h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(42px,5.1vw,74px);font-weight:400;line-height:1.03;letter-spacing:-.04em}
 .video-hero-preview .network-footer h2 em{font-style:normal;font-weight:400}
 .video-hero-preview .nf-signature{font-family:"proxima-nova",Arial,sans-serif;font-weight:600;font-size:clamp(48px,13.8vw,212px);letter-spacing:-.055em;line-height:1}
 @media(max-width:1000px){.video-hero-preview .intel-copy h2{font-size:56px}}

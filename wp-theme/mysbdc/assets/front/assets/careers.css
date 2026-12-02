@@ -3,7 +3,7 @@
    graph-paper arch that stays in view on the right. Only the differences are set here. */
 .cr-page .cr-label{padding:0 var(--g);margin-bottom:20px;font-size:clamp(15px,1.4vw,20px);font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
 .cr-page .c-block.cr-job{background:var(--c);color:var(--n)}
-.cr-page .c-block.cr-job h2{font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(22px,1.95vw,28px);line-height:1.15}
+.cr-page .c-block.cr-job h2{font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,1.95vw,28px);line-height:1.15}
 .cr-page .cr-pay{margin-top:10px;font-size:17px;line-height:1.4}
 .cr-page .cr-note{max-width:44ch;padding:0 var(--g);margin-top:28px;font-size:15px;line-height:1.5}
 .cr-page .sp-col .cr-c1{left:-2%;height:62%;z-index:3}

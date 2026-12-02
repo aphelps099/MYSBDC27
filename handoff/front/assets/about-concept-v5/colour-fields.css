@@ -13,11 +13,11 @@
 .about-v5 main .a5-page{font-size:20px!important;font-weight:600;color:#8fc5d9;margin:0 0 18px}
 .about-v5 main .a5-hero h1{font-size:clamp(44px,5.2vw,78px);font-weight:600;line-height:1;letter-spacing:-.045em;margin:0;width:fit-content}
 .about-v5 main .a5-hero h1::after{content:"";display:block;height:5px;background:#C23C3C;margin-top:10px}
-.about-v5 main .a5-hero-copy>p:last-child{font-family:var(--sera,"clarendon-text-pro","proxima-sera",Georgia,serif);font-size:clamp(21px,1.9vw,27px);line-height:1.35;margin-top:30px;max-width:22ch}
+.about-v5 main .a5-hero-copy>p:last-child{font-family:var(--sera,"Quadrant Notepad","proxima-sera",Georgia,serif);font-size:clamp(21px,1.9vw,27px);line-height:1.35;margin-top:30px;max-width:22ch}
 .about-v5 main .a5-intro{display:grid;grid-template-columns:1fr 1fr;column-gap:8%;align-items:center;padding:96px var(--a5-x);background:#f6f1e6}
 .about-v5 main .a5-intro h2{font-size:clamp(32px,3.3vw,48px);font-weight:600;line-height:1.06;letter-spacing:-.04em;max-width:15ch}
 .about-v5 main .a5-intro p{font-size:19px;line-height:1.5;max-width:42ch;margin-top:22px}
-.about-v5 main .a5-intro h2+p{font-family:var(--sera,"clarendon-text-pro","proxima-sera",Georgia,serif);font-size:22px;line-height:1.4;margin-top:28px;max-width:32ch}
+.about-v5 main .a5-intro h2+p{font-family:var(--sera,"Quadrant Notepad","proxima-sera",Georgia,serif);font-size:22px;line-height:1.4;margin-top:28px;max-width:32ch}
 .about-v5 main .a5-collage{position:relative;aspect-ratio:1.12}
 .about-v5 main .a5-collage img{position:absolute;object-fit:cover}
 .about-v5 main .a5-collage img:nth-child(1){right:0;top:6%;width:66%;height:58%;object-position:62% 40%}
@@ -51,7 +51,7 @@
 
 /* Region section (December 2026): no headline. The sentence about the region is the statement,
    in Clarendon Text Pro Regular with a hairline stroke so it reads as a medium weight. */
-.about-v5 main .about-region .region-summary h2.region-statement{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(30px,2.92vw,42px);line-height:1.12;letter-spacing:-.01em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill;max-width:none;text-wrap:pretty}
+.about-v5 main .about-region .region-summary h2.region-statement{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(30px,2.92vw,42px);line-height:1.12;letter-spacing:-.01em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill;max-width:none;text-wrap:pretty}
 .about-v5 main .about-region .region-summary h2.region-statement+p{font-size:24px;line-height:1.35;margin-top:24px!important}
 
 /* About hero (December 2026): the page label in spaced capitals, and the two accent lines
@@ -71,12 +71,12 @@
 .about-v5 main h2:not(.region-statement){max-width:26em!important;font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
 .about-v5 main h2 br{display:none}
 .about-v5 main .a5-intro>div:first-child{padding-right:20%}
-.about-v5 main .a5-intro .a5-lede{max-width:none;margin-top:0;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(26px,2.4vw,34px);font-weight:400;letter-spacing:-.02em;line-height:1.2}
+.about-v5 main .a5-intro .a5-lede{max-width:none;margin-top:0;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(26px,2.4vw,34px);font-weight:400;letter-spacing:-.02em;line-height:1.2}
 .about-v5 main .a5-intro .a5-lede+p{max-width:27em;margin-top:28px;font-size:clamp(20px,1.7vw,24px);line-height:1.45}
 .about-v5 main .a5-ways{background:#164C8C;color:#f6f1e6}
 .about-v5 main .a5-ways h2{color:#C5E3EE}
 .about-v5 main .a5-cols p{max-width:none;margin-top:24px;font-size:clamp(19px,1.7vw,24px);line-height:1.38;color:#f6f1e6}
 .about-v5 main .a5-ways .concept-link{color:#f6f1e6!important;text-decoration-color:#8fc5d9!important}
-.about-v5 main .about-impact .impact-intro h2+p{max-width:22em;font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(24px,2.4vw,34px)!important;letter-spacing:-.02em!important;line-height:1.2!important}
-.about-v5 main dd:not(.result-note),.about-v5 main .region-count strong{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
+.about-v5 main .about-impact .impact-intro h2+p{max-width:22em;font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(24px,2.4vw,34px)!important;letter-spacing:-.02em!important;line-height:1.2!important}
+.about-v5 main dd:not(.result-note),.about-v5 main .region-count strong{font-family:"Quadrant Notepad",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
 @media(max-width:760px){.about-v5 main .a5-intro>div:first-child{padding-right:0}}

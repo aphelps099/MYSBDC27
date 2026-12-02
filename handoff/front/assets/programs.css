@@ -28,7 +28,7 @@
 .c-block>*{position:relative;z-index:1}.c-block>.sp-star{position:absolute;z-index:0}
 .c-block.is-pool{background:var(--pool)}.c-block.is-navy{background:var(--n);color:var(--c)}
 .c-block .c-short{font-size:17px;font-weight:700}
-.c-block h2{margin-top:14px!important;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif!important;font-weight:500!important;font-size:clamp(40px,4vw,64px);letter-spacing:-.03em;line-height:1}
+.c-block h2{margin-top:14px!important;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-weight:500!important;font-size:clamp(40px,4vw,64px);letter-spacing:-.03em;line-height:1}
 .c-block .a-line{margin-top:16px!important;font-size:21px;font-weight:600;line-height:1.35;max-width:28ch}
 .c-block .a-body{margin-top:12px!important;font-size:18px;line-height:1.55;max-width:44ch}
 .c-fig{margin-top:auto!important;padding-top:40px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
@@ -47,7 +47,7 @@
 .d-plate::before{content:"";position:absolute;inset:26px 0 0 26px;background:var(--pool)}
 .d-plate img{position:relative;display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 30%}
 .d-quote blockquote{margin:0}
-.d-quote blockquote p{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(32px,3.4vw,52px);line-height:1.12;letter-spacing:-.02em}
+.d-quote blockquote p{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(32px,3.4vw,52px);line-height:1.12;letter-spacing:-.02em}
 .d-quote figcaption,.d-who{margin-top:28px!important;font-size:18px;line-height:1.5;color:#dfe6ea}
 .d-who b{display:block;color:var(--c);font-size:19px}
 .d-quote .sp-link{margin-top:22px;color:var(--c)!important;text-decoration-color:var(--pool)}
@@ -58,7 +58,7 @@
 .d-rows{list-style:none;padding:0;margin-top:48px!important;border-top:2px solid var(--n)}
 .d-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) 200px;gap:20px 40px;align-items:baseline;padding:30px 0}
 .d-row+.d-row{border-top:2px solid #1d2c3d1f}
-.d-row h3{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif!important;font-weight:500!important;font-size:clamp(26px,2.3vw,34px);letter-spacing:-.02em;line-height:1.1}
+.d-row h3{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-weight:500!important;font-size:clamp(26px,2.3vw,34px);letter-spacing:-.02em;line-height:1.1}
 .d-row p{font-size:18px;line-height:1.5;max-width:52ch}
 .d-row .sp-link{white-space:nowrap;justify-self:end}
 @media(max-width:1000px){.d-quote{grid-template-columns:1fr;gap:44px}.d-quote figure{max-width:440px}.d-row{grid-template-columns:1fr;gap:10px}.d-row .sp-link{justify-self:start}}
@@ -97,7 +97,7 @@
 .sp-index .sp-c3{right:-20%;height:52%;z-index:5}
 
 .sp-index .d-more h2,.sp-index .sp-close h2{font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase}
-.sp-index .d-more h2+p{max-width:22em;margin-top:20px!important;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.02em;line-height:1.22}
+.sp-index .d-more h2+p{max-width:22em;margin-top:20px!important;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.02em;line-height:1.22}
 .sp-index .d-rows,.sp-index .d-row{border:0}
 .sp-index .d-row h3{font-weight:400!important}
 
@@ -112,7 +112,7 @@
 .sp-index .sp-close h2{display:inline-block}
 .sp-index .sp-close h2 br{display:none}
 .sp-index .sp-close h2::after{content:"";display:block;height:5px;margin-top:10px;background:#C23C3C}
-.sp-index .sp-close p{max-width:17em;margin:clamp(24px,2.5vw,36px) auto 0!important;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(28px,3.05vw,44px);letter-spacing:-.02em;line-height:1.12;text-wrap:balance}
+.sp-index .sp-close p{max-width:17em;margin:clamp(24px,2.5vw,36px) auto 0!important;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(28px,3.05vw,44px);letter-spacing:-.02em;line-height:1.12;text-wrap:balance}
 
 @media(max-width:900px){
   .sp-index .sp-stage{display:flex;flex-direction:column}

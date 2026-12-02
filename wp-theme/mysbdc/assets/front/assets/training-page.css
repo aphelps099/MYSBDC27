@@ -10,7 +10,7 @@
 .advising-concept main.ad.tn .tn-hero .ad-lead{margin-top:40px;max-width:32ch}
 .advising-concept main.ad.tn .tn-next{padding:40px 40px 44px;border-radius:8px;background:var(--signal)}
 .advising-concept main.ad.tn .tn-next .ad-label{color:var(--signal-15)}
-.advising-concept main.ad.tn .tn-next-date{margin-top:20px;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(44px,4.45vw,64px);line-height:1.04;letter-spacing:-.02em;color:var(--signal-15);-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
+.advising-concept main.ad.tn .tn-next-date{margin-top:20px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(44px,4.45vw,64px);line-height:1.04;letter-spacing:-.02em;color:var(--signal-15);-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
 .advising-concept main.ad.tn .tn-next h2{margin-top:20px;font-family:"proxima-nova",Arial,sans-serif;font-weight:600;font-size:clamp(22px,1.95vw,28px);line-height:1.15;letter-spacing:-.03em;-webkit-text-stroke:0}
 .advising-concept main.ad.tn .tn-next h2 a{color:inherit;text-decoration:none}
 .advising-concept main.ad.tn .tn-next h2 a:hover{text-decoration:underline;text-underline-offset:4px}
@@ -28,7 +28,7 @@
 .advising-concept main.ad.tn .tc-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:56px;list-style:none;border:0}
 .advising-concept main.ad.tn .tc-row{display:flex;flex-direction:column;align-items:flex-start;padding:32px 32px 34px;border:0;border-radius:8px;background:#fffdf8}
 .advising-concept main.ad.tn .tc-row[hidden]{display:none}
-.advising-concept main.ad.tn .tc-date{display:block;width:auto;height:auto;padding:0;background:none;border-radius:0;text-align:left;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(34px,3.05vw,44px);line-height:1.04;letter-spacing:-.02em;color:var(--signal);-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
+.advising-concept main.ad.tn .tc-date{display:block;width:auto;height:auto;padding:0;background:none;border-radius:0;text-align:left;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(34px,3.05vw,44px);line-height:1.04;letter-spacing:-.02em;color:var(--signal);-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
 .advising-concept main.ad.tn .tc-date :is(span,b){display:inline;font:inherit;letter-spacing:inherit;text-transform:none;color:inherit}
 .advising-concept main.ad.tn .tc-date b::before{content:" "}
 .advising-concept main.ad.tn .tc-main{display:block;width:100%;margin-top:14px}
@@ -56,7 +56,7 @@
 .advising-concept main.ad.tn .od-card-title{font-weight:400;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
 .advising-concept main.ad.tn .od-card.is-pool .od-play{background:var(--deep-blue)}
 .advising-concept main.ad.tn .od-card.is-sand .od-play{background:var(--signal)}
-.advising-concept main.ad.tn .od-more h3{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.01em;color:var(--pale-pool);-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
+.advising-concept main.ad.tn .od-more h3{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.01em;color:var(--pale-pool);-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
 .advising-concept main.ad.tn .od-link{text-decoration-color:var(--berry)}
 .advising-concept main.ad.tn .tr-plus{opacity:.55}
 
@@ -93,8 +93,8 @@
 .advising-concept main.ad.tn :is(.tc-head h2,.od-head h2,.tn-close h2,.od-more h3){font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
 .advising-concept main.ad.tn .od-more h3{font-size:clamp(14px,1.1vw,16px)!important}
 .advising-concept main.ad.tn :is(.od-head h2,.tn-close h2) br{display:none}
-.advising-concept main.ad.tn .od-head p{max-width:20em!important;font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(22px,2.2vw,32px)!important;letter-spacing:-.02em!important;line-height:1.22!important}
+.advising-concept main.ad.tn .od-head p{max-width:20em!important;font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(22px,2.2vw,32px)!important;letter-spacing:-.02em!important;line-height:1.22!important}
 .advising-concept main.ad.tn .tn-close{display:flex;flex-direction:column;align-items:center;gap:0;padding:clamp(72px,8.4vw,120px) 5% clamp(80px,8.9vw,128px);text-align:center}
 .advising-concept main.ad.tn .tn-close>div:first-child{display:flex;flex-direction:column;align-items:center}
-.advising-concept main.ad.tn .tn-close .ad-lead{max-width:15em;margin-top:clamp(28px,2.8vw,40px);font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(32px,3.9vw,56px)!important;letter-spacing:-.02em!important;line-height:1.1!important;text-wrap:balance}
+.advising-concept main.ad.tn .tn-close .ad-lead{max-width:15em;margin-top:clamp(28px,2.8vw,40px);font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(32px,3.9vw,56px)!important;letter-spacing:-.02em!important;line-height:1.1!important;text-wrap:balance}
 .advising-concept main.ad.tn .tn-close-action{align-items:center;margin-top:clamp(36px,3.6vw,52px);padding:0}

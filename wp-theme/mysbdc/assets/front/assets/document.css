@@ -16,7 +16,7 @@
 .dc-meta{margin-top:28px;font-size:12px;letter-spacing:.14em;opacity:.85}
 .dc-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:48px}
 .dc-facts dt{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-.dc-facts dd{margin-top:6px;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(20px,1.7vw,24px);letter-spacing:-.02em;line-height:1.2}
+.dc-facts dd{margin-top:6px;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(20px,1.7vw,24px);letter-spacing:-.02em;line-height:1.2}
 .dc-deadline{margin-top:40px;font-size:19px;line-height:1.45}
 .dc-actions{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px;margin-top:36px}
 .dc .dc-actions .ad-btn{display:inline-flex;align-items:center;background:var(--n);color:var(--c);text-decoration:none}
@@ -24,7 +24,7 @@
 .dc-body{max-width:calc(72ch + 2 * 5vw);padding:clamp(56px,6.4vw,96px) var(--g) clamp(72px,8vw,120px);font-size:19px;line-height:1.6}
 .dc-body h2{margin-top:72px;font-size:clamp(15px,1.4vw,20px);font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
 .dc-body>h2:first-child{margin-top:0}
-.dc-body h3{margin-top:44px;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(22px,2vw,28px);font-weight:400;letter-spacing:-.02em;line-height:1.2;text-wrap:balance}
+.dc-body h3{margin-top:44px;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,2vw,28px);font-weight:400;letter-spacing:-.02em;line-height:1.2;text-wrap:balance}
 .dc-body h3.dc-label{font-family:"proxima-nova",Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
 .dc-body p{margin-top:18px}
 .dc-body h3 :is(strong,b){font-weight:inherit}

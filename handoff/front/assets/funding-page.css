@@ -26,7 +26,7 @@
 /* Results as one sentence, Evergreen on its own pale tint. */
 .advising-concept main.ad.fd .fd-results{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:88px;align-items:end;padding:120px calc(var(--x) + 72px) 120px var(--x);background:var(--mint)}
 .advising-concept main.ad.fd .fd-results .ad-label{color:var(--evergreen)}
-.advising-concept main.ad.fd .fd-statement{margin-top:24px;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(28px,3.05vw,44px);line-height:1.14;letter-spacing:-.02em;color:var(--evergreen);-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
+.advising-concept main.ad.fd .fd-statement{margin-top:24px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(28px,3.05vw,44px);line-height:1.14;letter-spacing:-.02em;color:var(--evergreen);-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
 .advising-concept main.ad.fd .fd-results strong{font-weight:700}
 .advising-concept main.ad.fd .fd-results .ad-note{margin-top:20px}
 .advising-concept main.ad.fd .ad-note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
@@ -76,8 +76,8 @@
 .advising-concept main.ad.fd .ad-hero-copy .ad-lead{max-width:19em!important;font-size:clamp(22px,2.2vw,32px)!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.2!important}
 .advising-concept main.ad.fd h2{font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
 .advising-concept main.ad.fd h2 br{display:none}
-.advising-concept main.ad.fd :is(.fd-options,.ad-steps) h3{font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(24px,2.2vw,32px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.12!important}
-.advising-concept main.ad.fd .ad-num{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
+.advising-concept main.ad.fd :is(.fd-options,.ad-steps) h3{font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(24px,2.2vw,32px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.12!important}
+.advising-concept main.ad.fd .ad-num{font-family:"Quadrant Notepad",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
 
 /* The pair beside the six options. */
 .advising-concept main.ad.fd .ad-topics{position:relative;overflow:hidden;grid-template-columns:minmax(0,6fr) minmax(0,6fr);padding:120px var(--x)}
@@ -86,12 +86,12 @@
 .advising-concept main.ad.fd .fd-path-circle{position:absolute;left:4%;top:24%;width:27%;aspect-ratio:1;border-radius:50%;background:#8fc5d999}
 .advising-concept main.ad.fd .fd-path img{position:absolute;left:-9%;bottom:0;width:auto;max-width:none;height:min(70%,37vw)}
 .advising-concept main.ad.fd .fd-path figcaption{position:absolute;left:var(--x);top:clamp(40px,5vw,72px);z-index:2;color:var(--navy);font-size:13px;font-weight:700;letter-spacing:.16em;line-height:1.6;text-transform:uppercase}
-.advising-concept main.ad.fd .fd-path figcaption b{display:block;margin-top:6px;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(22px,2.1vw,30px);font-weight:400;letter-spacing:-.02em;line-height:1.1;text-transform:none}
+.advising-concept main.ad.fd .fd-path figcaption b{display:block;margin-top:6px;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,2.1vw,30px);font-weight:400;letter-spacing:-.02em;line-height:1.1;text-transform:none}
 
 /* Closing: a narrow left-aligned column, indented, with the halftone figure behind. */
 .advising-concept main.ad.fd .fd-close{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:clamp(72px,7.2vw,104px) var(--x) clamp(64px,6.4vw,92px) clamp(48px,17vw,260px)}
 .advising-concept main.ad.fd .fd-close>:is(div){position:relative;z-index:2;width:min(100%,clamp(340px,34vw,500px))}
-.advising-concept main.ad.fd .fd-close .ad-lead{margin-top:clamp(24px,2.4vw,34px);font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(30px,3.05vw,44px)!important;letter-spacing:-.02em!important;line-height:1.1!important;text-wrap:balance}
+.advising-concept main.ad.fd .fd-close .ad-lead{margin-top:clamp(24px,2.4vw,34px);font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(30px,3.05vw,44px)!important;letter-spacing:-.02em!important;line-height:1.1!important;text-wrap:balance}
 .advising-concept main.ad.fd .fd-close-action{margin-top:clamp(32px,3vw,44px);padding:0}
 .advising-concept main.ad.fd .fd-close-notes{margin-top:clamp(40px,4vw,56px)}
 .advising-concept main.ad.fd .fd-close-figure{position:absolute;right:0;bottom:0;top:0;width:52%;margin:0;pointer-events:none}
