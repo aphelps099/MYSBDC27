@@ -88,3 +88,37 @@
    and the copyright row. */
 .site-footer.nf .nf-mysbdc,.site-footer.nf .nf-phone{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:0}
 .site-footer.nf .nf-base{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400}
+
+/* ---------- Upper footer (December 2026) ----------
+   Smaller and quieter: a small logo, the ask, two pills; at the right the phone number, three caps
+   links and the social icons. No dividing lines. The sub-footer (.nf-credit) is unchanged. */
+.site-footer.nf .ft-main{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 72px;align-items:end;padding:52px max(48px,calc((100% - 1400px)/2)) 48px;background:#1d2c3d;color:#f6f1e6;font-family:"proxima-nova",Arial,sans-serif}
+.site-footer.nf .ft-main>:not(.sbdc-star){position:relative;z-index:1}
+.site-footer.nf .ft-main .sbdc-star{width:min(380px,34vw);right:-3%;top:-14%;bottom:auto;color:#C5E3EE;opacity:.07}
+.site-footer.nf .ft-main a{color:inherit;text-decoration:none}
+.site-footer.nf .ft-logo{display:inline-block}
+.site-footer.nf .ft-logo img{display:block;width:auto;height:50px}
+.site-footer.nf .ft-ask{margin:26px 0 0;font-family:"clarendon-text-pro",Georgia,serif;font-weight:400;font-size:clamp(28px,2.5vw,36px);line-height:1.08;letter-spacing:-.02em;color:#C5E3EE}
+.site-footer.nf .ft-pills{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}
+.site-footer.nf .ft-main a.ft-pill{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#8fc5d9;color:#1d2c3d;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;transition:background-color .25s ease,color .25s ease}
+.site-footer.nf .ft-main a.ft-pill:hover{background:#a9d2e2}
+.site-footer.nf .ft-main a.ft-pill.is-line{background:none;box-shadow:inset 0 0 0 1.5px #8fc5d9;color:#8fc5d9}
+.site-footer.nf .ft-main a.ft-pill.is-line:hover{background:#8fc5d9;color:#1d2c3d}
+.site-footer.nf .ft-reach{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.site-footer.nf .ft-phone{font-family:"clarendon-text-pro",Georgia,serif;font-size:24px;letter-spacing:-.01em;min-height:44px;display:inline-flex;align-items:center}
+.site-footer.nf .ft-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 28px}
+.site-footer.nf .ft-main .ft-links :is(a,button){display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:#b6d1dd;font:700 12px "proxima-nova",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:color .25s ease}
+.site-footer.nf .ft-main .ft-links :is(a,button):hover{color:#f6f1e6}
+.site-footer.nf .ft-social{display:flex;gap:8px;margin-right:-11px}
+.site-footer.nf .ft-main .ft-social a{display:grid;place-items:center;width:44px;height:44px;color:#f6f1e6;transition:color .25s ease}
+.site-footer.nf .ft-main .ft-social a:hover{color:#8fc5d9}
+.site-footer.nf .ft-social svg{width:22px;height:22px;fill:currentColor}
+.site-footer.nf .ft-social .nf-ig{fill:none}
+.site-footer.nf .ft-main :focus-visible{outline:3px solid #8fc5d9;outline-offset:3px}
+@media(max-width:820px){
+  .site-footer.nf .ft-main{grid-template-columns:minmax(0,1fr);padding:44px 20px 36px}
+  .site-footer.nf .ft-main .sbdc-star{width:70vw;right:-22%;top:-6%}
+  .site-footer.nf .ft-reach{align-items:flex-start;gap:6px}
+  .site-footer.nf .ft-links{justify-content:flex-start}
+  .site-footer.nf .ft-social{margin:0 0 0 -11px}
+}
