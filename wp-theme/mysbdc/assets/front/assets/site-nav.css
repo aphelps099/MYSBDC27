@@ -183,6 +183,9 @@ main :is(.ad-hero-photo figcaption,.st-feature figcaption,.ps-fig figcaption,.a5
   .site-nav a.site-nav-mysbdc:hover,.concept-page .site-nav:not(.is-scrolled) a.site-nav-mysbdc:hover{background:none;color:var(--nav-pool)!important}
   .site-nav-cta{height:48px;margin:calc((var(--bar) - 48px)/2) 0 0 26px;padding:0 26px;border-radius:2px;background:var(--nav-cream);color:var(--nav-navy)!important}
   .site-nav-cta:hover{background:#fff}
+  /* Scrolled: Get advising becomes a fine dotted outline, and fills on hover. A trial, December 2026. */
+  .site-nav.is-scrolled .site-nav-cta{border:.5px dotted currentColor;background:transparent;color:var(--nav-cream)!important;transition:background-color .28s ease,color .28s ease,border-color .28s ease,margin-top var(--speed) var(--ease)}
+  .site-nav.is-scrolled .site-nav-cta:hover{border-style:solid;border-color:var(--nav-cream);background:var(--nav-cream);color:var(--nav-navy)!important}
 }
 
 main :is(.ad-btn,.concept-button,.ps-pill,.tr-pill,.tc-more,.sj-pill,.pg-pill,.sp-pill,.nb-pill,.cs-pill,.bl-button,.pa-button),.site-footer.nf .ft-main a.ft-pill{min-height:64px!important;padding:0 36px!important;border-radius:2px!important;border:0;box-shadow:none;transition:background-color .28s ease,color .28s ease,filter .28s ease}

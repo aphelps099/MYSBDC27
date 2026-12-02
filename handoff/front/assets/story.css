@@ -109,14 +109,14 @@
 /* ---------- Tighter spacing (December 2026) ----------
    One scale for the page: 72px above and below each section, 36px between a heading and its
    content, 24px between rows. The hero starts closer to the navigation, the photograph rises with
-   it and hangs 88px into the story, and the story begins 64px below the photograph. */
-.cs-hero{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:72px;padding-top:148px}
+   it and hangs 88px into the story, and the story begins 84px below the photograph. The photograph takes a little under half the hero's width. */
+.cs-hero{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:72px;padding-top:148px}
 .cs-copy{padding-bottom:72px}
 .cs-fig{margin-top:40px!important}
 .cs-fig-line{margin-top:16px!important}
 .cs-meta{margin-top:28px!important}
 .cs-photo{margin-bottom:-88px}
-.cs-story{padding-top:152px;padding-bottom:72px}
+.cs-story{padding-top:172px;padding-bottom:72px}
 .cs-row{padding:0}
 .cs-row+.cs-row{margin-top:36px}
 .cs-quote{padding-top:80px;padding-bottom:80px}
@@ -130,7 +130,7 @@
   .cs-hero{grid-template-columns:minmax(0,1fr);gap:0;padding-top:104px}
   .cs-copy{padding-bottom:40px}
   .cs-photo{margin-bottom:-72px}
-  .cs-story{padding-top:112px;padding-bottom:56px}
+  .cs-story{padding-top:128px;padding-bottom:56px}
   .cs-row+.cs-row{margin-top:28px}
   .cs-quote{padding-top:56px;padding-bottom:56px}
   .cs-results{padding-top:56px;padding-bottom:56px}
