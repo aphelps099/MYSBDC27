@@ -65,3 +65,23 @@
    the rest of the site's headlines do. */
 .bl-serif,.news-page main :is(h2,h3).bl-h,.cv-word{font-family:"proxima-nova",Arial,sans-serif;font-weight:600;letter-spacing:-.035em}
 .cv-word{line-height:1;letter-spacing:-.04em}
+
+/* ---------- News type, after the homepage (December 2026) ----------
+   The page title is one line of spaced capitals. Clarendon carries the headlines and the words on
+   the cover tiles; dates, "Keep reading" and the closing heading use the navigation's spaced
+   capitals. These classes are shared with the article page, which takes the same type. */
+.news-page main .b-intro h1{font-size:clamp(30px,3.6vw,52px)!important;font-weight:600!important;letter-spacing:.09em!important;line-height:1.16!important;text-transform:uppercase!important}
+.news-page main .bl-meta{font-size:12px!important;font-weight:700!important;letter-spacing:.14em!important;line-height:1.5!important;text-transform:uppercase}
+.news-page main :is(h2,h3).bl-h,.news-page main .cv-word{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.02em!important}
+.news-page main :is(h2,h3).bl-h{line-height:1.1}
+.news-page main .b-post :is(h2,h3).bl-h{font-size:clamp(28px,2.9vw,42px)}
+.news-page main .b-post.is-small :is(h2,h3).bl-h{font-size:clamp(24px,2.2vw,32px)}
+.news-page main .b-post .cv-word{font-size:clamp(36px,4.2vw,60px);line-height:1.02}
+.news-page main .bl-more{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration-color:#C23C3C;text-underline-offset:8px}
+.news-page main .bl-close h2{font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase}
+.news-page main .bl-close h2 br{display:none}
+.news-page main .bl-close p:not(:has(a)){max-width:20em;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.02em;line-height:1.22}
+.news-page main .bl-mail{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.news-page main .bl-close-grid{align-items:start}
+/* Article page: the headline joins the Clarendon headlines of the index. */
+.news-page main .a-art h1{font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(34px,4.2vw,60px);font-weight:400;letter-spacing:-.02em;line-height:1.08}
