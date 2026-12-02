@@ -52,6 +52,17 @@
     background().forEach(element => { element.inert = open; });
     (open ? close : toggle)?.focus();
   }
+  // Phones: each section's links open from its plus button, one section at a time.
+  menu?.querySelectorAll('.site-menu-more').forEach(button => {
+    button.addEventListener('click', () => {
+      const section = button.closest('.site-menu-section');
+      const open = !section.classList.contains('is-open');
+      menu.querySelectorAll('.site-menu-section').forEach(other => {
+        other.classList.toggle('is-open', open && other === section);
+        other.querySelector('.site-menu-more').setAttribute('aria-expanded', String(open && other === section));
+      });
+    });
+  });
   toggle?.addEventListener('click', () => setMenu(true));
   close?.addEventListener('click', () => setMenu(false));
   menu?.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
@@ -69,7 +80,7 @@
       return;
     }
     if (event.key === 'Tab' && menu && !menu.hidden) {
-      const items = [...menu.querySelectorAll('a[href], button')];
+      const items = [...menu.querySelectorAll('a[href], button')].filter(item => item.offsetParent !== null);
       const first = items[0], last = items[items.length - 1];
       if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
       else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
