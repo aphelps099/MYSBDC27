@@ -251,3 +251,12 @@ main .tc-more{min-height:52px!important}
 main :is(.ad-link,.concept-link,.ps-more,.tr-link,.od-link,.tc-reg,.sp-link,.pg-link,.nb-link,.cs-link,.sj-link){display:inline-flex!important;align-items:center;min-height:44px;padding-bottom:0!important;border-bottom:0!important;background-image:none!important;text-decoration:underline!important;text-decoration-thickness:2px!important;text-underline-offset:8px!important;text-decoration-color:#C23C3C!important;transition:color .25s ease,text-decoration-color .25s ease}
 main :is(.ad-link,.concept-link,.ps-more,.tr-link,.od-link,.tc-reg,.sp-link,.pg-link,.nb-link,.cs-link,.sj-link).on-dark{text-decoration-color:#8fc5d9!important}
 main :is(.ad-link,.concept-link,.ps-more,.tr-link,.od-link,.tc-reg,.sp-link,.pg-link,.nb-link,.cs-link,.sj-link):hover{text-decoration-color:currentColor!important}
+
+
+/* ---------- Text arrives in its final position (December 2026) ----------
+   A one-line script in each page's <head> holds the page back (html.wf-wait) until Proxima Nova and Clarendon have
+   loaded, for at most 1.6 seconds, then the page fades in already set in its real fonts. Nothing is ever shown in a
+   fallback face and then re-wrapped. Without script the class is never added and the page shows at once. */
+html.wf-wait body{opacity:0}
+html:not(.wf-wait) body{transition:opacity .28s ease}
+@media(prefers-reduced-motion:reduce){html:not(.wf-wait) body{transition:none}}

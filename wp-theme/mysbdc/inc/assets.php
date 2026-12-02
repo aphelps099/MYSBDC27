@@ -126,7 +126,9 @@ add_action( 'enqueue_block_assets', 'mysbdc_enqueue_editor_fonts' );
  */
 function mysbdc_resource_hints( $urls, $relation_type ) {
 	if ( 'preconnect' === $relation_type ) {
-		$urls[] = 'https://use.typekit.net';
+		$urls[] = array( 'href' => 'https://use.typekit.net', 'crossorigin' => 'anonymous' );
+		// The font files themselves come from this second host.
+		$urls[] = array( 'href' => 'https://p.typekit.net', 'crossorigin' => 'anonymous' );
 	}
 
 	return $urls;
