@@ -45,7 +45,7 @@
     "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/dick-taylor-chocolate.png"
   },
   {
-    "name": "Jonathan\u2019s Fish & Chips",
+    "name": "Jonathan’s Fish & Chips",
     "file": "jonathans-fish-and-chips.png",
     "width": 1024,
     "height": 1536,
@@ -99,12 +99,21 @@
     "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/mendocino-grain-project.png"
   },
   {
-    "name": "Hella Nuts \u2014 Mieko Scott",
+    "name": "Hella Nuts — Mieko Scott",
     "file": "hella-nuts.png",
     "width": 1271,
     "height": 1237,
     "format": "PNG",
     "transparent": true,
     "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/hella-nuts.png"
+  },
+  {
+    "name": "Business advising pair — grayscale",
+    "file": "business-advising-pair-grayscale.png",
+    "width": 1356,
+    "height": 1159,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/business-advising-pair-grayscale.png"
   }
 ]
