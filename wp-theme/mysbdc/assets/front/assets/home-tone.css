@@ -11,16 +11,24 @@
    Loaded last on index.html; scoped to body.home-tone. */
 
 /* ---------- Nav ---------- */
-.home-tone .site-nav.is-scrolled{background:#f6f1e6;color:#1d2c3d;box-shadow:inset 0 -1px 0 #1d2c3d26}
-.home-tone .site-nav.is-scrolled:has(.site-nav-item:hover),.home-tone .site-nav.is-scrolled:has(.site-nav-item:focus-within){background:#f6f1e6}
-.home-tone .site-nav.is-scrolled .site-nav-panel{background:#f6f1e6;color:#1d2c3d;box-shadow:0 18px 30px #1d2c3d1f,inset 0 1px 0 #1d2c3d1a}
-.home-tone .site-nav.is-scrolled .site-nav-panel *{color:#1d2c3d}
-.home-tone .site-nav.is-scrolled :focus-visible{outline-color:#1d2c3d}
+/* Once scrolled, the bar turns cream with navy type and the navy logo. */
+.home-tone .site-nav.is-scrolled{color:#1d2c3d}
+.home-tone .site-nav.is-scrolled::before,.home-tone .site-nav.is-scrolled:has(.site-nav-item:hover)::before,.home-tone .site-nav.is-scrolled:has(.site-nav-item:focus-within)::before{background:#f6f1e6;box-shadow:0 1px 0 #1d2c3d26,0 10px 30px #1d2c3d14}
+.home-tone .site-nav.is-scrolled .site-nav-brand::before{background-image:url(norcal-sbdc-logo-navy-400.png)}
+.home-tone .site-nav.is-scrolled .site-nav-primary>a::after,.home-tone .site-nav.is-scrolled .site-nav-item>a::after{background:#1d2c3d}
+.home-tone .site-nav.is-scrolled .site-nav-primary:has(.site-nav-item:hover) .site-nav-item:not(:hover)>a,.home-tone .site-nav.is-scrolled .site-nav-primary:has(>a:hover)>a:not(:hover),.home-tone .site-nav.is-scrolled .site-nav-primary:has(>a:hover) .site-nav-item>a,.home-tone .site-nav.is-scrolled .site-nav-primary:has(.site-nav-item:hover)>a{color:#1d2c3d99}
+.home-tone .site-nav.is-scrolled .site-nav-language summary{color:#3d4c5c}
+.home-tone .site-nav.is-scrolled .site-nav-language summary:hover,.home-tone .site-nav.is-scrolled .site-nav-language[open] summary{color:#1d2c3d}
+.home-tone .site-nav.is-scrolled .site-nav-utilities::after{background:#1d2c3d33}
+.home-tone .site-nav.is-scrolled .site-nav-mysbdc{box-shadow:inset 0 0 0 1.5px #1d2c3d;color:#1d2c3d!important}
+.home-tone .site-nav.is-scrolled .site-nav-mysbdc:hover{background:#1d2c3d;color:#f6f1e6!important}
 .home-tone .site-nav.is-scrolled .site-nav-cta{background:#1d2c3d;color:#f6f1e6!important}
 .home-tone .site-nav.is-scrolled .site-nav-cta:hover{background:#243b50}
-@media(min-width:1101px){
-  .home-tone .site-nav:not(.is-scrolled) .site-nav-cta{display:inline-flex;margin-left:28px}
-}
+.home-tone .site-nav.is-scrolled .site-nav-panel{background:#f6f1e6;color:#1d2c3d;box-shadow:0 18px 30px #1d2c3d1f,inset 0 1px 0 #1d2c3d1a}
+.home-tone .site-nav.is-scrolled .site-nav-panel *{color:#1d2c3d}
+.home-tone .site-nav.is-scrolled .site-nav-panel-list>li:first-child{color:#3d4c5c}
+.home-tone .site-nav.is-scrolled .site-nav-panel-list a:hover{color:#164C8C}
+.home-tone .site-nav.is-scrolled :focus-visible{outline-color:#1d2c3d}
 
 /* ---------- Hero: 80% of the screen; the logo lives in the nav ---------- */
 .home-tone .concept-hero{height:80vh;height:80svh;min-height:560px}

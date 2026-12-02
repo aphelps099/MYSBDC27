@@ -1,72 +1,102 @@
-/* Site navigation, direction "A7" from the November 2026 nav study.
-   Self-contained: replaces the per-page .concept-nav header. Loaded last on every page. */
+/* Site navigation (rebuilt December 2026). Loaded last on every page.
+
+   Why it no longer jumps: the header's own box keeps one height for the life of the page, so the
+   content below never moves when the bar tightens. Only the painted bar (a pseudo-element) and the
+   items inside it change height, and they ease between the two sizes. Nothing appears or disappears
+   on scroll; the logo, the links and the right-hand cluster stay where they are and get smaller. */
 
 .site-nav{
-  --nav-navy:#1d2c3d;--nav-deep:#102032;--nav-cream:#f6f1e6;--nav-pool:#8fc5d9;--nav-soft:#b6d1dd;--nav-berry:#b3343c;--nav-gutter:4%;
-  position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:32px;min-height:96px;padding:0 var(--nav-gutter);
-  background:var(--nav-navy);color:var(--nav-cream);font-family:var(--nova,"proxima-nova",Arial,Helvetica,sans-serif);
-  transition:min-height .25s ease,background-color .25s ease
+  --nav-navy:#1d2c3d;--nav-deep:#16222f;--nav-cream:#f6f1e6;--nav-pool:#8fc5d9;--nav-soft:#b6d1dd;--nav-berry:#C23C3C;
+  --nav-gutter:max(48px,calc((100vw - 1400px)/2));
+  --bar-tall:112px;--bar-tight:68px;--bar:var(--bar-tall);--logo-w:122px;--logo-h:84px;
+  --ease:cubic-bezier(.22,.7,.2,1);--speed:.42s;
+  position:sticky;top:0;z-index:30;display:flex;align-items:flex-start;gap:0;height:var(--bar-tall);padding:0 var(--nav-gutter);
+  color:var(--nav-cream);font-family:var(--nova,"proxima-nova",Arial,Helvetica,sans-serif);
+  pointer-events:none
 }
+.site-nav.is-scrolled{--bar:var(--bar-tight);--logo-w:74px;--logo-h:50px}
 .site-nav a{color:inherit;text-decoration:none}
-.site-nav.is-scrolled{min-height:68px}
-.site-nav:has(.site-nav-item:hover),.site-nav:has(.site-nav-item:focus-within){background:var(--nav-deep)}
-.site-nav.panel-dismissed{background:var(--nav-navy)}
+/* The painted bar. */
+.site-nav::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:0;height:var(--bar);background:var(--nav-navy);transition:height var(--speed) var(--ease),background-color .3s ease,box-shadow .3s ease}
+.site-nav.is-scrolled::before{box-shadow:0 1px 0 #ffffff14,0 10px 30px #08101a2e}
+.site-nav:has(.site-nav-item:hover)::before,.site-nav:has(.site-nav-item:focus-within)::before{background:var(--nav-deep)}
+.site-nav.panel-dismissed::before{background:var(--nav-navy)}
+.site-nav>:not(.site-menu){pointer-events:auto}
 
 /* Home: the bar floats over the hero until the page scrolls. */
-.concept-page .site-nav{--nav-gutter:3.5%;position:fixed;left:0;right:0;background:transparent}
-.concept-page .site-nav.is-scrolled{background:var(--nav-navy)}
-.concept-page .site-nav:has(.site-nav-item:hover),.concept-page .site-nav:has(.site-nav-item:focus-within){background:var(--nav-deep)}
-.concept-page .site-nav.panel-dismissed:not(.is-scrolled){background:transparent}
+.concept-page .site-nav{position:fixed;left:0;right:0}
+.concept-page .site-nav::before{background:transparent}
+.concept-page .site-nav.is-scrolled::before{background:var(--nav-navy)}
+.concept-page .site-nav:has(.site-nav-item:hover)::before,.concept-page .site-nav:has(.site-nav-item:focus-within)::before{background:var(--nav-deep)}
+.concept-page .site-nav.panel-dismissed:not(.is-scrolled)::before{background:transparent}
 
-.site-nav-brand{font-size:20px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px}
+/* Logo: always the network mark; it scales down with the bar. The link keeps its text name. */
+.site-nav-brand{position:relative;flex:none;display:block;width:var(--logo-w);height:var(--bar);overflow:hidden;color:transparent;font-size:0;white-space:nowrap;transition:width var(--speed) var(--ease),height var(--speed) var(--ease)}
+.site-nav-brand::before{content:"";position:absolute;left:0;top:50%;width:var(--logo-w);height:var(--logo-h);transform:translateY(-50%);background:url(norcal-sbdc-logo-white.png) left center/contain no-repeat;transition:width var(--speed) var(--ease),height var(--speed) var(--ease)}
 
-.site-nav-primary{display:flex;align-items:stretch;align-self:stretch;gap:0;margin-left:14px;font-size:20px;font-weight:500;letter-spacing:-.01em}
+/* Primary links: spaced capitals, with a line that draws in from the left. */
+.site-nav-primary{display:flex;align-items:stretch;height:var(--bar);margin-left:44px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:height var(--speed) var(--ease)}
 /* Links touch, so the pointer can slide from one panel to the next without a gap closing it. */
-.site-nav-primary>a,.site-nav-item>a{display:flex;align-items:center;padding-inline:18px;white-space:nowrap}
+.site-nav-primary>a,.site-nav-item>a{position:relative;display:flex;align-items:center;padding-inline:17px;white-space:nowrap;transition:color .25s ease}
 .site-nav-item{display:flex;align-items:stretch}
-.site-nav-primary a:hover,.site-nav-mysbdc:hover,.site-nav-panel a:hover,.site-menu-links a:hover{text-decoration:underline;text-decoration-color:var(--nav-berry);text-decoration-thickness:2px;text-underline-offset:9px}
-.site-nav-primary a[aria-current="page"],.site-nav-item:hover>a,.site-nav-item:focus-within>a{text-decoration:underline;text-decoration-color:var(--nav-pool);text-decoration-thickness:2px;text-underline-offset:9px}
+.site-nav-primary>a::after,.site-nav-item>a::after{content:"";position:absolute;left:17px;right:calc(17px + .14em);top:calc(50% + 15px);height:2px;background:var(--nav-pool);transform:scaleX(0);transform-origin:0 50%;transition:transform .38s var(--ease)}
+.site-nav-primary>a:hover::after,.site-nav-item:hover>a::after,.site-nav-item:focus-within>a::after,.site-nav-primary a[aria-current="page"]::after{transform:scaleX(1)}
+.site-nav-primary:has(a:hover) a[aria-current="page"]:not(:hover)::after{transform:scaleX(0)}
+.site-nav-primary:has(.site-nav-item:hover) .site-nav-item:not(:hover)>a,.site-nav-primary:has(>a:hover)>a:not(:hover),.site-nav-primary:has(>a:hover) .site-nav-item>a,.site-nav-primary:has(.site-nav-item:hover)>a{color:#f6f1e6a6}
 
-.site-nav-utilities{position:relative;display:flex;align-items:center;gap:28px;margin-left:auto}
-.site-nav-mysbdc{display:inline-flex;align-items:center;min-height:44px;font-size:20px;font-weight:700;letter-spacing:-.01em}
-
-.site-nav-language summary{display:flex;align-items:center;gap:6px;min-height:44px;cursor:pointer;list-style:none;font-size:16px;font-weight:700;letter-spacing:.02em}
+/* Right side: language, then MySBDC and the advising button as a pair of matching pills. */
+.site-nav-utilities{position:relative;display:flex;align-items:center;gap:22px;height:var(--bar);margin-left:auto;transition:height var(--speed) var(--ease)}
+.site-nav-language summary{display:flex;align-items:center;gap:7px;min-height:44px;cursor:pointer;list-style:none;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--nav-soft);transition:color .25s ease}
+.site-nav-language summary:hover,.site-nav-language[open] summary{color:var(--nav-cream)}
 .site-nav-language summary::-webkit-details-marker{display:none}
-.site-nav-language summary>svg{width:18px;height:18px}
-.site-nav-language summary>.site-nav-chevron{width:10px;height:10px;transition:transform .2s}
+.site-nav-language summary>svg{width:16px;height:16px}
+.site-nav-language summary>.site-nav-chevron{width:9px;height:9px;transition:transform .25s var(--ease)}
 .site-nav-language[open] .site-nav-chevron{transform:rotate(180deg)}
-.site-nav-language-options{position:absolute;right:0;top:calc(100% + 26px);width:280px;padding:22px 28px 24px;background:var(--nav-deep);color:var(--nav-cream);box-shadow:0 16px 32px #08101a47}
-.site-nav-language-options>span{display:flex;align-items:center;justify-content:space-between;font-size:22px;font-weight:500;letter-spacing:-.015em}
+.site-nav-language-options{position:absolute;right:0;top:calc(100% - 6px);width:280px;padding:22px 28px 24px;border-radius:8px;background:var(--nav-deep);color:var(--nav-cream);box-shadow:0 16px 32px #08101a47}
+.site-nav-language-options>span{display:flex;align-items:center;justify-content:space-between;font-size:20px;font-weight:600;letter-spacing:-.015em}
 .site-nav-language-options>span svg{width:18px;height:18px;color:var(--nav-pool)}
 .site-nav-language-options p{margin:12px 0 0;font-size:15px;line-height:1.45;color:var(--nav-soft)}
+.site-nav-utilities::after{content:"";width:1px;height:20px;order:1;background:#f6f1e633}
+.site-nav-mysbdc,.site-nav-cta{display:inline-flex;align-items:center;height:40px;padding:0 20px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;transition:background-color .25s ease,color .25s ease,box-shadow .25s ease}
+.site-nav-mysbdc{order:2;box-shadow:inset 0 0 0 1.5px var(--nav-pool);color:var(--nav-pool)!important}
+.site-nav-mysbdc:hover{background:var(--nav-pool);color:var(--nav-navy)!important}
+.site-nav-cta{flex:none;margin:calc((var(--bar) - 40px)/2) 0 0 10px;background:var(--nav-cream);color:var(--nav-navy)!important;transition:margin-top var(--speed) var(--ease),background-color .25s ease}
+.site-nav-cta:hover{background:#fff}
 
-/* The advising button joins the bar only after the hero's own button has scrolled away. */
-.site-nav-cta{display:none;align-items:center;min-height:44px;margin-left:auto;padding:0 22px;border-radius:999px;background:var(--nav-cream);color:var(--nav-navy)!important;font-size:16px;font-weight:700;white-space:nowrap}
-.site-nav.is-scrolled .site-nav-cta{display:inline-flex}
-.site-nav.is-scrolled .site-nav-utilities{display:none}
-.site-nav.is-scrolled .site-nav-brand,.site-nav.is-scrolled .site-nav-primary{font-size:18px}
-.site-nav.is-scrolled .site-nav-primary>a,.site-nav.is-scrolled .site-nav-item>a{padding-inline:16px}
+/* Panels: fade and settle in; a short grace period before closing forgives a wandering pointer. */
+.site-nav-panel{position:absolute;left:0;right:0;top:var(--bar);display:grid;grid-template-columns:minmax(0,52.2fr) minmax(0,19.9fr) minmax(0,19.9fr);column-gap:40px;align-items:start;padding:44px var(--nav-gutter) 60px;background:var(--nav-deep);color:var(--nav-cream);box-shadow:0 28px 40px #08101a33;font-size:16px;font-weight:400;letter-spacing:0;text-transform:none;
+  visibility:hidden;opacity:0;transform:translateY(-10px);pointer-events:none;
+  transition:opacity .2s ease,transform .2s ease,visibility 0s linear .2s,top var(--speed) var(--ease)}
+.site-nav-item:hover>.site-nav-panel,.site-nav-item:focus-within>.site-nav-panel{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:opacity .32s ease .06s,transform .5s var(--ease) .06s,visibility 0s linear .06s,top var(--speed) var(--ease)}
+.site-nav.panel-dismissed .site-nav-panel{visibility:hidden;opacity:0;pointer-events:none}
+.site-nav-panel-lede{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+.site-nav-panel-lede p{margin:0;font-family:"clarendon-text-pro",Georgia,serif;font-size:40px;font-weight:400;letter-spacing:-.02em;line-height:1.1;color:#C5E3EE;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
+.site-nav-panel-lede a{display:inline-flex;align-items:center;min-height:44px;padding-bottom:1px;font-size:17px;font-weight:600;background:linear-gradient(var(--nav-berry) 0 0) 0 calc(50% + 15px)/100% 2px no-repeat}
+.site-nav-panel-list{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:0;padding:0;list-style:none}
+.site-nav-panel-list>li:first-child{margin-bottom:10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--nav-soft)}
+.site-nav-panel-list a{display:inline-flex;align-items:center;min-height:38px;font-size:20px;font-weight:600;letter-spacing:-.02em;transition:color .22s ease,transform .32s var(--ease)}
+.site-nav-panel-list a:hover{color:var(--nav-pool);transform:translateX(5px)}
+/* "Specialty programs" heading in the Advising panel links to its page but keeps the quiet heading style. */
+.site-nav-panel-list .site-nav-panel-head{display:inline;min-height:0;font-size:inherit;font-weight:inherit;letter-spacing:inherit;color:inherit;text-decoration:underline;text-decoration-color:#b6d1dd66;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.site-nav-panel-list .site-nav-panel-head:hover{color:inherit;transform:none;text-decoration-color:currentColor}
 
-/* Advising panel */
-.site-nav-panel{display:none;position:absolute;left:0;right:0;top:100%;padding:40px var(--nav-gutter) 60px;background:var(--nav-deep);color:var(--nav-cream);box-shadow:0 28px 40px #08101a33;grid-template-columns:minmax(0,52.2fr) minmax(0,19.9fr) minmax(0,19.9fr);column-gap:40px;align-items:start;font-weight:400;letter-spacing:0}
-.site-nav-item:hover>.site-nav-panel,.site-nav-item:focus-within>.site-nav-panel{display:grid}
-.site-nav.panel-dismissed .site-nav-panel{display:none}
-.site-nav-panel-lede{display:flex;flex-direction:column;align-items:flex-start;gap:20px}
-.site-nav-panel-lede p{margin:0;font-size:44px;font-weight:700;letter-spacing:-.035em;line-height:1.08}
-.site-nav-panel-lede a{display:inline-flex;align-items:center;min-height:44px;font-size:18px;font-weight:700;text-decoration:underline;text-decoration-color:var(--nav-pool);text-decoration-thickness:2px;text-underline-offset:8px}
-.site-nav-panel-list{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0;padding:0;list-style:none}
-.site-nav-panel-list>li:first-child{margin-bottom:8px;font-size:15px;font-weight:500;color:var(--nav-soft)}
-.site-nav-panel-list a{display:inline-flex;align-items:center;min-height:36px;font-size:22px;font-weight:500;letter-spacing:-.015em}
+/* No orphans (November 27, 2026): a line of copy never ends on one stranded word. Paragraph-type text wraps "pretty"
+   (the browser rebalances the last lines); headings wrap "balanced". Loaded on every page with the site header. */
+main :is(p,li,dd,dt,figcaption,blockquote,summary){text-wrap:pretty}
+main :is(h1,h2,h3,h4){text-wrap:balance}
+
 
 /* Small screens: wordmark and the word Menu */
-.site-nav-toggle,.site-menu-close{display:none;align-items:center;min-height:44px;margin-left:auto;padding:0;border:0;background:none;color:inherit;font:inherit;font-size:18px;font-weight:700;letter-spacing:-.01em;cursor:pointer}
+.site-nav-toggle,.site-menu-close{display:none;align-items:center;min-height:44px;margin-left:auto;padding:0;border:0;background:none;color:inherit;font:inherit;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.site-nav-toggle{height:var(--bar);transition:height var(--speed) var(--ease)}
 .site-menu-close{display:inline-flex}
-.site-menu{position:fixed;inset:0;z-index:40;display:flex;flex-direction:column;align-items:flex-start;padding:0 5% 20px;background:var(--nav-deep);color:var(--nav-cream);overflow-y:auto;overscroll-behavior:contain}
+.site-menu{pointer-events:auto;position:fixed;inset:0;z-index:40;display:flex;flex-direction:column;align-items:flex-start;padding:0 5% 20px;background:var(--nav-deep);color:var(--nav-cream);overflow-y:auto;overscroll-behavior:contain}
 .site-menu[hidden]{display:none}
 .site-menu-top{display:flex;align-items:center;width:100%;min-height:64px;flex:none}
+.site-menu .site-nav-brand{--logo-w:74px;--logo-h:50px;height:64px}
 .site-menu-links{display:flex;flex-direction:column;align-items:flex-start;margin:28px 0 0 -3px;font-size:clamp(44px,14.8vw,58px);font-weight:700;letter-spacing:-.04em;line-height:1.08}
 .site-menu-links a[aria-current="page"]{color:var(--nav-pool)}
-.site-menu-links a:hover{text-decoration-thickness:3px;text-underline-offset:8px}
+.site-menu-links a:hover{text-decoration:underline;text-decoration-color:var(--nav-berry);text-decoration-thickness:3px;text-underline-offset:8px}
 .site-menu-cta{display:inline-flex;align-items:center;min-height:56px;margin-top:36px;padding:0 30px;border-radius:999px;background:var(--nav-cream);color:var(--nav-navy)!important;font-size:18px;font-weight:700}
 .site-menu-utilities{display:flex;flex-direction:column;align-items:flex-start;margin-top:32px;font-size:19px;font-weight:500}
 .site-menu-utilities>a,.site-menu-utilities>span{display:inline-flex;align-items:center;gap:10px;min-height:44px}
@@ -74,6 +104,7 @@
 .site-menu-utilities small{font-size:15px;font-weight:400;color:var(--nav-soft)}
 .site-menu-phone{display:inline-flex;align-items:center;min-height:44px;margin-top:auto;padding-top:20px;font-size:16px;color:var(--nav-soft)!important}
 html.site-menu-open{overflow:hidden}
+
 
 .site-nav :focus-visible,.site-menu :focus-visible{outline:3px solid var(--nav-pool);outline-offset:4px}
 
@@ -84,70 +115,33 @@ html.site-menu-open{overflow:hidden}
 .page-anchors a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}
 .page-anchors a:hover{text-decoration:underline;text-decoration-color:#b3343c;text-decoration-thickness:2px;text-underline-offset:9px}
 
+@media(max-width:1240px){
+  .site-nav-primary{margin-left:28px}
+  .site-nav-primary>a,.site-nav-item>a{padding-inline:12px}
+  .site-nav-primary>a::after,.site-nav-item>a::after{left:12px;right:calc(12px + .14em)}
+  .site-nav-utilities{gap:16px}
+}
 @media(max-width:1100px){
-  .site-nav{--nav-gutter:3%;min-height:64px;gap:16px}
-  .site-nav.is-scrolled{min-height:64px}
-  .site-nav-primary,.site-nav-utilities,.site-nav .site-nav-cta,.site-nav.is-scrolled .site-nav-cta{display:none}
+  .site-nav{--nav-gutter:5%;--bar-tall:84px;--bar-tight:60px;--logo-w:84px;--logo-h:58px}
+  .site-nav.is-scrolled{--logo-w:64px;--logo-h:44px}
+  .site-nav-primary,.site-nav-utilities,.site-nav .site-nav-cta{display:none}
   .site-nav-toggle{display:inline-flex}
-  .site-nav-brand,.site-nav.is-scrolled .site-nav-brand{font-size:19px}
-  .concept-page .site-nav{--nav-gutter:5%}
 }
 @media(max-width:1000px){
   .page-title-band.has-anchors h1{flex-basis:100%}
   .page-anchors{gap:28px;margin-top:6px;font-size:16px}
 }
-@media(max-width:700px){
-  .site-nav{--nav-gutter:5%}
-}
 @media(prefers-reduced-motion:reduce){
-  .site-nav,.site-nav-language summary>.site-nav-chevron{transition:none}
+  .site-nav,.site-nav *,.site-nav::before,.site-nav *::before,.site-nav *::after{transition-duration:.01s!important;transition-delay:0s!important}
 }
-
-/* "Specialty programs" heading in the Advising panel links to its page but keeps the quiet heading style. */
-.site-nav-panel-list .site-nav-panel-head{display:inline;min-height:0;font-size:inherit;font-weight:inherit;letter-spacing:inherit;color:inherit;text-decoration:underline;text-decoration-color:#b6d1dd66;text-decoration-thickness:1.5px;text-underline-offset:4px}
-.site-nav-panel-list .site-nav-panel-head:hover{text-decoration-color:currentColor}
 
 /* No orphans (November 27, 2026): a line of copy never ends on one stranded word. Paragraph-type text wraps "pretty"
    (the browser rebalances the last lines); headings wrap "balanced". Loaded on every page with the site header. */
 main :is(p,li,dd,dt,figcaption,blockquote,summary){text-wrap:pretty}
 main :is(h1,h2,h3,h4){text-wrap:balance}
 
-/* Logo at the top of the page (November 30): on page load the brand link shows the white network logo; once the page
-   scrolls, the bar shrinks and the logo gives way to the "Norcal SBDC" wordmark text. The text stays in the link
-   throughout (hidden by colour at the top), so the link's name never changes. */
-.site-nav-brand{position:relative;transition:color .25s ease}
-.site-nav-brand::before{content:"";position:absolute;left:0;top:50%;width:94px;height:64px;transform:translateY(-50%);background:url(norcal-sbdc-logo-white.png) left center/contain no-repeat;opacity:0;pointer-events:none;transition:opacity .25s ease}
-.site-nav:not(.is-scrolled) .site-nav-brand{color:transparent;min-width:94px;min-height:64px}
-.site-nav:not(.is-scrolled) .site-nav-brand::before{opacity:1}
-@media(max-width:1100px){
-  .site-nav-brand::before{width:66px;height:46px}
-  .site-nav:not(.is-scrolled) .site-nav-brand{min-width:66px;min-height:46px}
-}
-@media(prefers-reduced-motion:reduce){.site-nav-brand,.site-nav-brand::before{transition:none}}
-
-/* Bolder, tighter, slightly smaller nav type (November 30) */
-.site-nav-primary{font-size:18px;font-weight:600;letter-spacing:-.025em}
-.site-nav-primary>a,.site-nav-item>a{padding-inline:16px}
-.site-nav-mysbdc{font-size:18px;letter-spacing:-.025em}
-.site-nav-language summary{font-size:15px;letter-spacing:0}
-.site-nav-brand{font-size:19px;letter-spacing:-.03em}
-.site-nav.is-scrolled .site-nav-brand,.site-nav.is-scrolled .site-nav-primary{font-size:17px}
-.site-nav.is-scrolled .site-nav-primary>a,.site-nav.is-scrolled .site-nav-item>a{padding-inline:14px}
-
-/* Bigger logo with more room around it at the top (November 30) */
-.site-nav:not(.is-scrolled){min-height:128px}
-.site-nav-brand::before{width:136px;height:94px}
-.site-nav:not(.is-scrolled) .site-nav-brand{min-width:136px;min-height:94px;margin-block:17px}
-@media(max-width:1100px){
-  .site-nav:not(.is-scrolled){min-height:88px}
-  .site-nav-brand::before{width:84px;height:58px}
-  .site-nav:not(.is-scrolled) .site-nav-brand{min-width:84px;min-height:58px;margin-block:15px}
-}
-
-/* MySBDC stays in the bar once scrolled (December 1); the language menu still steps aside for the advising pill. */
-@media(min-width:1101px){
-  .site-nav.is-scrolled .site-nav-utilities{display:flex}
-  .site-nav.is-scrolled .site-nav-language{display:none}
-  .site-nav.is-scrolled .site-nav-mysbdc{font-size:17px}
-  .site-nav.is-scrolled .site-nav-cta{margin-left:0}
-}
+/* Home, before scrolling: the bar sits on a photograph, so the quiet right-hand items go to full cream. */
+.concept-page .site-nav:not(.is-scrolled) .site-nav-language summary{color:var(--nav-cream)}
+.concept-page .site-nav:not(.is-scrolled) .site-nav-mysbdc{box-shadow:inset 0 0 0 1.5px var(--nav-cream);color:var(--nav-cream)!important}
+.concept-page .site-nav:not(.is-scrolled) .site-nav-mysbdc:hover{background:var(--nav-cream);color:var(--nav-navy)!important}
+.concept-page .site-nav:not(.is-scrolled) .site-nav-utilities::after{background:#f6f1e666}

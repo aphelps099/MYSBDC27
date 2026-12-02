@@ -3,9 +3,17 @@
   const nav = document.querySelector('[data-site-nav]');
   if (!nav) return;
 
-  // Past the hero, the bar tightens and swaps language/MySBDC for the advising button.
-  const updateScrolled = () => nav.classList.toggle('is-scrolled', window.scrollY > 40);
-  window.addEventListener('scroll', updateScrolled, { passive: true });
+  // Past the top of the page, the bar tightens. Its own box keeps its height, so nothing below it moves.
+  // Two thresholds, so the bar cannot flip back and forth while the page rests near the line.
+  let scrolled = false, queued = false;
+  const updateScrolled = () => {
+    queued = false;
+    const y = window.scrollY;
+    if (!scrolled && y > 56) scrolled = true;
+    else if (scrolled && y < 16) scrolled = false;
+    nav.classList.toggle('is-scrolled', scrolled);
+  };
+  window.addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(updateScrolled); } }, { passive: true });
   window.addEventListener('pageshow', updateScrolled);
   updateScrolled();
 
@@ -69,8 +77,7 @@
   });
 })();
 
-// Menu panels (November 2026): a very fast GSAP entrance each time a panel opens. The panel fades in and drops 6px,
-// then its statement and links step in 18ms apart (all settled in about 0.45s). Skipped for reduced motion or if GSAP is not on the page.
+// Menu panels: the panel itself fades and settles in with CSS; here its statement and links step in 28ms apart. Skipped for reduced motion or if GSAP is not on the page.
 (() => {
   const nav = document.querySelector('[data-site-nav]');
   if (!nav || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -82,9 +89,8 @@
       if (open || !window.gsap) return;
       open = true;
       const bits = panel.querySelectorAll('.site-nav-panel-lede > *, .site-nav-panel-list > li');
-      window.gsap.killTweensOf([panel, ...bits]);
-      window.gsap.fromTo(panel, { opacity: 0, y: -6 }, { opacity: 1, y: 0, duration: 0.18, ease: 'power2.out', clearProps: 'opacity,transform' });
-      window.gsap.fromTo(bits, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.26, ease: 'power3.out', stagger: 0.018, delay: 0.03, clearProps: 'opacity,transform' });
+      window.gsap.killTweensOf([...bits]);
+      window.gsap.fromTo(bits, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.42, ease: 'power3.out', stagger: 0.028, delay: 0.08, clearProps: 'opacity,transform' });
     };
     const reset = () => { open = false; };
     item.addEventListener('mouseenter', play);
