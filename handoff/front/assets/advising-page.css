@@ -122,3 +122,16 @@
 .advising-concept main.ad .rv-line>span{display:block;will-change:transform}
 .advising-concept main.ad .ad-rule.rv-rule::after{transform:scaleX(0);transform-origin:0 50%;transition:transform .9s cubic-bezier(.2,.7,.2,1) .35s}
 .advising-concept main.ad .ad-rule.rv-rule.is-in::after{transform:none}
+
+/* ---------- Advising type, after the homepage (December 2026) ----------
+   Advising page only (Funding, Stories and Training set their own in their page files). The hero
+   headline is the one large line of spaced capitals; section headings are small spaced-capital
+   lines. Clarendon carries the topic names, the step numbers and headings, the specialist areas
+   and the closing sentence. */
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-hero-copy h1{font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(30px,3.6vw,52px)!important;font-weight:600!important;letter-spacing:.09em!important;line-height:1.16!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-hero-copy .ad-lead{max-width:19em!important;font-size:clamp(22px,2.2vw,32px)!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.2!important}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) h2{font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) h2 br{display:none}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) h3{font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(24px,2.1vw,30px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.12!important}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-num{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-meet-copy .ad-lead{max-width:14em!important;font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(26px,2.8vw,40px)!important;letter-spacing:-.02em!important;line-height:1.14!important}
