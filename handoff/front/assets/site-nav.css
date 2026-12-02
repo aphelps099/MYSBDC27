@@ -70,14 +70,15 @@
 .site-nav-item:hover>.site-nav-panel,.site-nav-item:focus-within>.site-nav-panel{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:opacity .32s ease .06s,transform .5s var(--ease) .06s,visibility 0s linear .06s,top var(--speed) var(--ease)}
 .site-nav.panel-dismissed .site-nav-panel{visibility:hidden;opacity:0;pointer-events:none}
 .site-nav-panel-lede{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
-.site-nav-panel-lede p{margin:0;font-family:"clarendon-text-pro",Georgia,serif;font-size:40px;font-weight:400;letter-spacing:-.02em;line-height:1.1;color:#C5E3EE;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
-.site-nav-panel-lede a{display:inline-flex;align-items:center;min-height:44px;padding-bottom:1px;font-size:17px;font-weight:600;background:linear-gradient(var(--nav-berry) 0 0) 0 calc(50% + 15px)/100% 2px no-repeat}
+.site-nav-panel-lede p{margin:0;font-family:"clarendon-text-pro",Georgia,serif;font-size:34px;font-weight:400;letter-spacing:-.02em;line-height:1.1;color:#C5E3EE}
+.site-nav .site-nav-panel-lede a{display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--nav-pool);text-underline-offset:8px;transition:text-decoration-color .25s ease}
+.site-nav .site-nav-panel-lede a:hover{text-decoration-color:currentColor}
 .site-nav-panel-list{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:0;padding:0;list-style:none}
-.site-nav-panel-list>li:first-child{margin-bottom:10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--nav-soft)}
-.site-nav-panel-list a{display:inline-flex;align-items:center;min-height:38px;font-size:20px;font-weight:600;letter-spacing:-.02em;transition:color .22s ease,transform .32s var(--ease)}
+.site-nav-panel-list>li:first-child{margin-bottom:12px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--nav-soft)}
+.site-nav-panel-list a{display:inline-flex;align-items:center;min-height:40px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:color .22s ease,transform .32s var(--ease)}
 .site-nav-panel-list a:hover{color:var(--nav-pool);transform:translateX(5px)}
 /* "Specialty programs" heading in the Advising panel links to its page but keeps the quiet heading style. */
-.site-nav-panel-list .site-nav-panel-head{display:inline;min-height:0;font-size:inherit;font-weight:inherit;letter-spacing:inherit;color:inherit;text-decoration:underline;text-decoration-color:#b6d1dd66;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.site-nav-panel-list .site-nav-panel-head{display:inline;min-height:0;font-size:inherit;font-weight:inherit;letter-spacing:inherit;color:inherit;text-decoration:underline;text-decoration-color:var(--nav-pool);text-decoration-thickness:2px;text-underline-offset:7px}
 .site-nav-panel-list .site-nav-panel-head:hover{color:inherit;transform:none;text-decoration-color:currentColor}
 
 /* No orphans (November 27, 2026): a line of copy never ends on one stranded word. Paragraph-type text wraps "pretty"
