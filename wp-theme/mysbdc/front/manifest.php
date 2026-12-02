@@ -74,6 +74,15 @@ return array(
 		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
 		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
 	),
+	'careers/administrative-coordinator/' => array(
+		'name'        => 'careers--administrative-coordinator',
+		'title'       => 'Administrative Coordinator — Careers — Norcal SBDC',
+		'description' => 'Administrative Coordinator, Bay Area. A NorCal SBDC job announcement.',
+		'body_class'  => 'dc-page advising-concept',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/document.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-motion.css' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
+	),
 	'funding/' => array(
 		'name'        => 'funding',
 		'title'       => 'Funding — Norcal SBDC',
@@ -127,6 +136,15 @@ return array(
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/partners.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
 		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
+	),
+	'privacy/' => array(
+		'name'        => 'privacy',
+		'title'       => 'Privacy policy — Norcal SBDC',
+		'description' => 'How NorCal SBDC collects, uses and protects personal information.',
+		'body_class'  => 'dc-page advising-concept',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/document.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-motion.css' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
 	),
 	'stories/' => array(
 		'name'        => 'stories',
