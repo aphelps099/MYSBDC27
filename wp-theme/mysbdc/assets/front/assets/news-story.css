@@ -41,3 +41,53 @@
 /* No Proxima Sera on News (November 27): the article headline and pull quotes take Proxima Nova. */
 .a-art h1,.st-pull p,.a-art blockquote p{font-family:"proxima-nova",Arial,sans-serif;font-weight:600;letter-spacing:-.035em;line-height:1.05}
 .st-pull p,.a-art blockquote p{line-height:1.15;letter-spacing:-.025em}
+
+
+/* ---------- Article page in the homepage type (December 2026) ----------
+   Navy hero with the headline in spaced capitals over a red rule and the story's number on a pool field; one reading
+   column; the pull quote as a pale pool band with the drawn quote marks; the organisations on sand; no closing section. */
+.na{--x:max(48px,calc((100vw - 1400px)/2))}
+.na-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);background:#1d2c3d;color:#f6f1e6}
+.na-hero-copy{padding:40px clamp(32px,5vw,88px) 72px var(--x)}
+.news-page main .na-hero .st-back{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#f6f1e6;text-decoration-color:#8fc5d9;text-underline-offset:8px}
+.news-page main .na-hero .bl-meta{margin-top:56px;color:#8fc5d9}
+.news-page main .na-hero h1{display:table;margin:20px 0 0;padding-bottom:10px;border-bottom:5px solid #C23C3C;font-family:"proxima-nova",Arial,sans-serif;font-size:clamp(26px,2.9vw,42px);font-weight:600;letter-spacing:.09em;line-height:1.16;text-transform:uppercase;color:#f6f1e6;max-width:19em;text-wrap:balance}
+.news-page main .na-hero .a-stand{margin-top:32px!important;max-width:24em;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(20px,1.9vw,27px);letter-spacing:-.02em;line-height:1.28;color:#C5E3EE}
+.na-stat{display:flex;flex-direction:column;justify-content:flex-end;margin:0;padding:56px var(--x) 64px clamp(32px,4vw,64px);background:#8fc5d9;color:#1d2c3d}
+.na-stat-label,.na-stat figcaption{font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.6;text-transform:uppercase}
+.na-stat-num{margin:10px 0 18px -.04em!important;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(88px,12vw,190px);font-weight:400;letter-spacing:-.04em;line-height:.9}
+.na-stat figcaption{max-width:26em}
+.na .a-text{margin-top:72px}
+.na .a-text>p{font-size:19px;line-height:1.68}
+.news-page main .na .st-source{margin-bottom:24px!important;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5b6876}
+.na .a-text>.st-source+p{font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(21px,1.8vw,25px);letter-spacing:-.02em;line-height:1.42}
+.na-quote{position:relative;overflow:hidden;margin:72px 0 0;padding:80px var(--x);background:#C5E3EE;color:#1d2c3d}
+.na-quote .q-mark{--q-c:#8fc5d9;--q-w:min(460px,38vw);--q-top:auto;--q-left:auto;right:var(--x);bottom:-40px}
+.na-quote-in{width:min(740px,100%);margin:0 auto}
+.na-quote blockquote{margin:0}
+.news-page main .na-quote blockquote p{font-family:"proxima-nova",Arial,sans-serif;font-size:clamp(30px,3.6vw,52px);font-weight:300;letter-spacing:-.02em;line-height:1.12}
+.na-quote figcaption{margin-top:24px;font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.6;text-transform:uppercase}
+.na .st-share{margin-top:48px}
+.na .st-share h2,.na .st-share a,.na .st-share button{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.na .st-share h2{color:#5b6876}
+.na .st-share a,.na .st-share button{text-decoration-color:#C23C3C;text-underline-offset:8px}
+.na-about{margin-top:72px;padding:72px var(--x);background:#e6dfd0}
+.na .na-about .st-about{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(40px,6vw,96px);margin:0;padding:0;border-radius:0;background:none}
+.na .st-about h2{font-size:clamp(15px,1.4vw,20px);font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.na .st-about p{margin-top:18px!important;font-size:17px;line-height:1.6}
+.news-page main .st-more{padding-top:72px;padding-bottom:88px}
+.news-page main .st-more>h2.bl-h{font-family:"proxima-nova",Arial,sans-serif;font-size:clamp(15px,1.4vw,20px);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.news-page main .st-more h3.bl-h{font-family:"clarendon-text-pro",Georgia,serif;font-weight:400;letter-spacing:-.02em}
+@media(max-width:900px){
+  .na{--x:5%}
+  .na-hero{grid-template-columns:1fr}
+  .na-hero-copy{padding:28px var(--x) 56px}
+  .news-page main .na-hero .bl-meta{margin-top:36px}
+  .na-stat{padding:44px var(--x) 48px}
+  .na-stat-num{font-size:clamp(88px,30vw,150px)}
+  .na .a-text{margin-top:56px}
+  .na-quote{margin-top:56px;padding:64px var(--x) 72px}
+  .na-quote .q-mark{--q-w:64vw;right:-14vw;bottom:-28px}
+  .na-about{margin-top:56px;padding:56px var(--x)}
+  .na .na-about .st-about{grid-template-columns:1fr}
+}
