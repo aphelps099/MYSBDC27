@@ -9,7 +9,7 @@
 .sq-plate::before{content:"";position:absolute;inset:30px 0 0 30px;background:var(--pool,#8fc5d9)}
 .sq-plate img{position:relative;display:block;width:100%;aspect-ratio:1;object-fit:cover}
 .sq blockquote{margin:0}
-.stories-concept .sq blockquote p{font-family:var(--sera,"proxima-sera",Georgia,serif);font-size:clamp(26px,2.9vw,42px);line-height:1.18;letter-spacing:-.015em;margin:0;max-width:22em}
+.stories-concept .sq blockquote p{font-family:var(--sera,"clarendon-text-pro","proxima-sera",Georgia,serif);font-size:clamp(26px,2.9vw,42px);line-height:1.18;letter-spacing:-.015em;margin:0;max-width:22em}
 .sq footer{margin-top:30px;font-size:18px;line-height:1.4}
 .sq footer strong{display:block;font-weight:700}
 .sq footer span{color:var(--pool,#8fc5d9)}
