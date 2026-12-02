@@ -37,3 +37,18 @@
   .dc-body{font-size:18px}
   .dc-body h2{margin-top:56px}
 }
+
+/* Job postings: the Apply button sits at the bottom right of the title block, then stays at the
+   top of a right-hand column while the announcement scrolls. */
+.dc-job{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start}
+.dc-job .dc-head{grid-column:1/-1}
+.dc-job .dc-body{grid-column:1;grid-row:2}
+.dc-job .dc-apply{grid-column:2;grid-row:2;position:sticky;top:96px;z-index:2;display:flex;flex-direction:column;align-items:flex-end;gap:18px;margin-top:-144px;padding:0 5vw 40px 24px}
+.dc-job .dc-apply .ad-btn{display:inline-flex;align-items:center;justify-content:center;min-height:64px;padding:0 36px;border-radius:2px;background:var(--n);color:var(--c);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.dc-job .dc-apply .ad-btn:hover{filter:brightness(1.15)}
+.dc-job .dc-apply .ad-link{color:var(--n);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:#C23C3C;text-underline-offset:8px;white-space:nowrap}
+@media(max-width:900px){
+  .dc-job{display:block}
+  .dc-job .dc-apply{position:sticky;top:64px;flex-direction:row;align-items:center;justify-content:space-between;gap:16px;margin:0;padding:12px 5vw;background:var(--pool)}
+  .dc-job .dc-apply .ad-btn{min-height:48px;padding:0 24px}
+}
