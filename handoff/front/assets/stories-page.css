@@ -46,7 +46,7 @@
 .advising-concept main.ad.st .sq-slide img{width:100%;aspect-ratio:1;object-fit:cover}
 .advising-concept main.ad.st .sq blockquote{margin:0;padding:0;border:0}
 .advising-concept main.ad.st .sq .ad-label{color:var(--deep-blue)}
-.advising-concept main.ad.st .sq-text{margin-top:24px;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(26px,3.05vw,44px);line-height:1.16;letter-spacing:-.015em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
+.advising-concept main.ad.st .sq-text{margin-top:24px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(26px,3.05vw,44px);line-height:1.16;letter-spacing:-.015em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
 .advising-concept main.ad.st .sq footer{margin-top:32px;font-size:clamp(19px,1.55vw,22px);line-height:1.4}
 .advising-concept main.ad.st .sq footer strong{font-weight:700}
 .advising-concept main.ad.st .sq-dots{display:none;gap:4px;margin-top:32px;margin-left:calc((100% - 88px)/3 + 88px - 8px)}
@@ -99,8 +99,8 @@
 .advising-concept main.ad.st .ad-hero-copy .ad-lead{max-width:19em!important;font-size:clamp(22px,2.2vw,32px)!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.2!important}
 .advising-concept main.ad.st .st-grid-head h2{font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
 .advising-concept main.ad.st .st-grid-head h2 br{display:none}
-.advising-concept main.ad.st .st-grid-head .ad-lead{max-width:20em!important;font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(22px,2.2vw,32px)!important;letter-spacing:-.02em!important;line-height:1.22!important}
-.advising-concept main.ad.st h3{font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(24px,2.1vw,30px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.12!important}
+.advising-concept main.ad.st .st-grid-head .ad-lead{max-width:20em!important;font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(22px,2.2vw,32px)!important;letter-spacing:-.02em!important;line-height:1.22!important}
+.advising-concept main.ad.st h3{font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(24px,2.1vw,30px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.12!important}
 .advising-concept main.ad.st .sq-text{font-family:"proxima-nova",Arial,sans-serif!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.16!important}
 
 
@@ -145,7 +145,7 @@
 /* Type check (December 2026): the last items still on the old settings. The figure is a Clarendon number with a
    caps caption, as on the homepage and the story page; the quote's name is a caps line; no faux-bold strokes. */
 .advising-concept main.ad.st .st-figure{align-items:flex-end;gap:24px}
-.advising-concept main.ad.st .st-figure strong{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;font-size:clamp(60px,6.4vw,92px);letter-spacing:-.03em!important;line-height:.95}
+.advising-concept main.ad.st .st-figure strong{font-family:"Quadrant Notepad",Georgia,serif!important;font-weight:400!important;font-size:clamp(60px,6.4vw,92px);letter-spacing:-.03em!important;line-height:.95}
 .advising-concept main.ad.st .st-figure span{max-width:22em;padding-bottom:.5em;font-size:12px!important;font-weight:700;letter-spacing:.14em;line-height:1.5;text-transform:uppercase}
 .advising-concept main.ad.st :is(.st-feature h2,.sq-text){-webkit-text-stroke:0!important}
 .advising-concept main.ad.st .sq footer,.advising-concept main.ad.st .sq footer strong{font-size:13px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}

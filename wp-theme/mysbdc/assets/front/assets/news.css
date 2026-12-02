@@ -6,7 +6,7 @@
 .news-page main a{color:inherit}
 .news-page main :is(h2,h3) a{text-decoration:none}
 .news-page main :is(h2,h3) a:hover{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:6px}
-.bl-serif,.news-page main :is(h2,h3).bl-h{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:500;letter-spacing:-.02em}
+.bl-serif,.news-page main :is(h2,h3).bl-h{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:500;letter-spacing:-.02em}
 .bl-meta{font-size:15px;font-weight:600;color:var(--q)}
 .bl-ex{font-size:18px;line-height:1.5;max-width:58ch}
 .bl-more{display:inline-block;margin-top:16px;font-size:17px;font-weight:700;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:7px}
@@ -18,7 +18,7 @@
 .cv{position:relative;display:flex;align-items:flex-end;overflow:hidden;border-radius:6px;aspect-ratio:4/3;padding:7%;text-decoration:none;color:var(--n)}
 .cv{color:var(--n)!important}.cv-navy{background:var(--n);color:var(--c)!important}.cv-slate{background:var(--slate);color:var(--c)!important}
 .cv-pool{background:var(--pool)}.cv-sand{background:var(--sand)}.cv-sage{background:var(--sage)}
-.cv-word{position:relative;z-index:1;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(28px,3vw,44px);line-height:1.02;letter-spacing:-.02em;max-width:9ch}
+.cv-word{position:relative;z-index:1;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(28px,3vw,44px);line-height:1.02;letter-spacing:-.02em;max-width:9ch}
 .cv-star{position:absolute;right:-18%;top:-22%;width:78%;aspect-ratio:2107/2003;color:#fff;opacity:.08}
 .cv-star svg{width:100%;height:100%;display:block}.cv-star path{fill:currentColor}
 .cv-photo{padding:0}.cv-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
@@ -72,7 +72,7 @@
    capitals. These classes are shared with the article page, which takes the same type. */
 .news-page main .b-intro h1{font-size:clamp(30px,3.6vw,52px)!important;font-weight:600!important;letter-spacing:.09em!important;line-height:1.16!important;text-transform:uppercase!important}
 .news-page main .bl-meta{font-size:12px!important;font-weight:700!important;letter-spacing:.14em!important;line-height:1.5!important;text-transform:uppercase}
-.news-page main :is(h2,h3).bl-h,.news-page main .cv-word{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.02em!important}
+.news-page main :is(h2,h3).bl-h,.news-page main .cv-word{font-family:"Quadrant Notepad",Georgia,serif!important;font-weight:400!important;letter-spacing:-.02em!important}
 .news-page main :is(h2,h3).bl-h{line-height:1.1}
 .news-page main .b-post :is(h2,h3).bl-h{font-size:clamp(28px,2.9vw,42px)}
 .news-page main .b-post.is-small :is(h2,h3).bl-h{font-size:clamp(24px,2.2vw,32px)}
@@ -80,8 +80,8 @@
 .news-page main .bl-more{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration-color:#C23C3C;text-underline-offset:8px}
 .news-page main .bl-close h2{font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase}
 .news-page main .bl-close h2 br{display:none}
-.news-page main .bl-close p:not(:has(a)){max-width:20em;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.02em;line-height:1.22}
+.news-page main .bl-close p:not(:has(a)){max-width:20em;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.02em;line-height:1.22}
 .news-page main .bl-mail{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
 .news-page main .bl-close-grid{align-items:start}
 /* Article page: the headline joins the Clarendon headlines of the index. */
-.news-page main .a-art h1{font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(34px,4.2vw,60px);font-weight:400;letter-spacing:-.02em;line-height:1.08}
+.news-page main .a-art h1{font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(34px,4.2vw,60px);font-weight:400;letter-spacing:-.02em;line-height:1.08}

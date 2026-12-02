@@ -553,6 +553,10 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
 - The site's "Get advising" buttons still go to the live intake until this is wired. The MySBDC app's sign-up pages
   (`handoff/signup.html`, `handoff/register.html`) are unchanged.
 
+## Quadrant site serif — December 2, 2026
+
+Quadrant Notepad replaces Clarendon across the public collection, including shared navigation and footer. Proxima Nova remains the sans-serif family. The regular WOFF2 is served locally from `assets/fonts/`; `assets/site-fonts.css` registers it on every page. Font-loading gates wait for Quadrant. Rebuild the WordPress copy with `python3 wp-theme/build-front.py` after source changes.
+
 ## MySBDC and Get advising links; taller scrolled bar (December 2, 2026)
 
 - Every "MySBDC" link now opens the dashboard's sign-in page (`../login.html`, "Welcome back") and every

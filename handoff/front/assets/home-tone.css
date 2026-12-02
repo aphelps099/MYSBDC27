@@ -156,8 +156,8 @@
 
 /* ---------- Clarendon Text Pro on the homepage (December 2026) ----------
    Regular 400 throughout: the three "next move" headings, the story headline and the impact sentence. */
-.home-tone .next-grid h3,.home-tone .ps-side h3{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.01em}
-.home-tone .impact-intro p{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:0}
+.home-tone .next-grid h3,.home-tone .ps-side h3{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+.home-tone .impact-intro p{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:0}
 
 /* ---------- Homepage type, after the navigation (December 2026) ----------
    Section headlines become small spaced-capital lines, like the navigation; the hero headline is the
@@ -168,8 +168,8 @@
 .home-tone main :is(.next-section,.impact-intro,.advising-lead) h2 br{display:none}
 .home-tone main .next-section h3{font-size:clamp(34px,3.6vw,52px)!important}
 .home-tone main .impact-intro p{max-width:16em!important;font-size:clamp(26px,2.8vw,40px)!important;line-height:1.15!important}
-.home-tone main .advising-description{font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(22px,2.2vw,32px)!important;line-height:1.25!important;letter-spacing:-.015em!important}
+.home-tone main .advising-description{font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(22px,2.2vw,32px)!important;line-height:1.25!important;letter-spacing:-.015em!important}
 .home-tone main .ps-statement{font-weight:300!important;letter-spacing:-.02em!important}
-.home-tone main .concept-metrics dd{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
+.home-tone main .concept-metrics dd{font-family:"Quadrant Notepad",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
 @media(max-width:600px){.home-tone main .concept-metrics dd{font-size:11.5vw!important}}
 @media(max-width:600px){.home-tone main .impact-bottom{flex-wrap:wrap;gap:12px 24px}}
