@@ -89,6 +89,11 @@ githubstatus.com when it happens). After merging, check the Actions tab for a
 version: start the workflow by hand as above, or merge the next change, which carries everything
 on `main` with it.
 
+Delayed runs can also arrive out of order. Each run deploys the commit it was started for, so an
+older run that finishes last puts an older theme back on the site. After an outage, confirm that the
+most recent "WordPress theme" run in the Actions tab is the one for the newest commit on `main`; if
+it is not, run the workflow once more.
+
 ## What you can edit in WordPress
 
 - **Menus** (Appearance > Menus): the header menu and the first two footer columns. Each footer
