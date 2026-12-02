@@ -571,3 +571,16 @@ Quadrant Notepad replaces Clarendon across the public collection, including shar
 | Quadrant Text Mono Italic | `--font-mono` | Italic 400 | `type-mono-italic` |
 
 The footer invitation “Talk it through with a business advisor” uses Quadrant Text Italic. Other existing typography keeps its assigned face. These are CSS design choices, not a WordPress editor font-picker control. The Text and Mono faces come from the official Matter of Sorts specimens (https://matterofsorts.com/#quadrant and #quadrant-mono); public licensing documentation has not been provided.
+
+## MySBDC and Get advising links; taller scrolled bar (December 2, 2026)
+
+- Every "MySBDC" link now opens the dashboard's sign-in page (`../login.html`, "Welcome back") and every
+  "Get advising" / "Get no-fee advising" button opens its create-your-account page (`../signup.html`,
+  "Let's get you started"), which leads into the SBA Form 641 intake (`../register.html`). Program
+  queries such as `?program=PROBIZ` are kept on the link. These are still static design pages: nothing
+  signs anyone in, and the site cannot tell a returning client from a new one.
+- In the WordPress theme these links leave the site for the static copy on GitHub Pages, because the
+  dashboard is not part of the theme. The Customizer's "MySBDC dashboard address" and "Get started link"
+  no longer steer the handoff pages' links.
+- The scrolled bar is taller: 80px on desktop (was 68) and 68px below 1100px (was 60). Checked at 1440,
+  1180, 1000 and 390; dropdown panels still open flush under the bar.
