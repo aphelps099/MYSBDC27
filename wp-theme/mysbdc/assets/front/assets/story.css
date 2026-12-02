@@ -74,3 +74,34 @@
   .cs-more{padding:64px 20px 72px}.cs-advisor{padding-bottom:44px;margin-bottom:44px}
   .cs-more-grid{grid-template-columns:minmax(0,1fr);gap:40px;margin-top:32px}
 }
+
+/* ---------- Story type and layout, after the homepage (December 2026) ----------
+   The business name is the one line of spaced capitals. Clarendon carries the figures and the
+   card headlines; row labels and captions use spaced capitals; the quote is Proxima Nova, light.
+   The hero photograph is 4:5 and still bleeds off the right edge. No dividing lines: the story
+   runs straight into the quote, then the result on pool blue. */
+.cs-hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.cs-hero h1{font-size:clamp(30px,3.6vw,52px);font-weight:600;letter-spacing:.09em;line-height:1.16;text-transform:uppercase!important}
+.cs-hero h1::after{margin-top:12px}
+.cs-fig{font-family:"clarendon-text-pro",Georgia,serif;font-weight:400;letter-spacing:-.03em;line-height:.95}
+.cs-fig-line{font-weight:300;font-size:clamp(22px,2.1vw,30px);letter-spacing:-.02em;line-height:1.2}
+.cs-meta{font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.5;text-transform:uppercase}
+.cs-photo img{aspect-ratio:4/5;object-position:50% 50%}
+.cs-row,.cs-row:last-child{border:0}
+.cs-row{padding:32px 0 36px}
+.cs-story{padding-bottom:88px}
+.cs-page main .cs-row h2,.cs-page main .cs-results h2,.cs-page main .cs-more-head h2{font-size:clamp(15px,1.4vw,20px);font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
+.cs-quote .q-mark{display:none}
+.cs-quote blockquote p{max-width:26em;font-weight:300;font-size:clamp(28px,3.2vw,46px);letter-spacing:-.02em;line-height:1.16}
+.cs-quote figcaption{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.cs-results dd{font-family:"clarendon-text-pro",Georgia,serif;font-weight:400;letter-spacing:-.03em}
+.cs-results dt{font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.45;text-transform:uppercase}
+.cs-advisor{border-bottom:0;padding-bottom:0;margin-bottom:88px}
+.cs-page main .cs-card h3{font-family:"clarendon-text-pro",Georgia,serif;font-weight:400;font-size:clamp(22px,1.8vw,26px);letter-spacing:-.02em;line-height:1.15}
+.cs-card p{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:900px){
+  .cs-hero{grid-template-columns:minmax(0,1fr)}
+  .cs-hero h1{font-size:30px}
+  .cs-row{padding:24px 0 28px}
+  .cs-advisor{margin-bottom:56px}
+}
