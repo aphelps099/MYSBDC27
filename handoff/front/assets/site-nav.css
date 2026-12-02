@@ -87,6 +87,21 @@ main :is(p,li,dd,dt,figcaption,blockquote,summary){text-wrap:pretty}
 main :is(h1,h2,h3,h4){text-wrap:balance}
 
 
+/* Dropdowns, inverse type on cream (December 2026): the statement takes the bar's spaced capitals and the links take
+   lowercase Clarendon, the same pairing as the open menu on smaller windows. The panel is a cream sheet dropping from
+   the navy bar: navy type, deep pool column names, one red rule under the lead link. */
+.site-nav-panel{background:#f6f1e6;color:var(--nav-navy);box-shadow:0 28px 40px #08101a24}
+.site-nav:has(.site-nav-item:hover)::before,.site-nav:has(.site-nav-item:focus-within)::before{background:var(--nav-navy)}
+.site-nav-panel-lede{gap:26px}
+.site-nav-panel-lede p{font-family:inherit;font-size:clamp(20px,1.9vw,27px);font-weight:600;letter-spacing:.09em;line-height:1.22;text-transform:uppercase;color:var(--nav-navy)}
+.site-nav .site-nav-panel-lede a{font-family:"clarendon-text-pro",Georgia,serif;font-size:21px;font-weight:400;letter-spacing:-.02em;text-transform:none;color:var(--nav-navy);text-decoration-color:var(--nav-berry);text-underline-offset:7px}
+.site-nav-panel-list>li:first-child{margin-bottom:10px;font-size:13px;letter-spacing:.16em;color:#2e5673}
+.site-nav .site-nav-panel-list a{min-height:38px;font-family:"clarendon-text-pro",Georgia,serif;font-size:21px;font-weight:400;letter-spacing:-.02em;text-transform:none;color:var(--nav-navy)}
+.site-nav .site-nav-panel-list a:hover{color:#2e5673}
+.site-nav .site-nav-panel-list a.site-nav-panel-head{min-height:0;font-family:inherit;font-size:inherit;font-weight:inherit;letter-spacing:inherit;text-transform:uppercase;color:inherit;text-decoration:none}
+.site-nav .site-nav-panel-list a.site-nav-panel-head:hover{color:var(--nav-navy)}
+.site-nav-panel :focus-visible{outline-color:var(--nav-navy)}
+
 /* Small screens: wordmark and the word Menu */
 .site-nav-toggle,.site-menu-close{display:none;align-items:center;min-height:44px;margin-left:auto;padding:0;border:0;background:none;color:inherit;font:inherit;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
 .site-nav-toggle{height:var(--bar);transition:height var(--speed) var(--ease)}
