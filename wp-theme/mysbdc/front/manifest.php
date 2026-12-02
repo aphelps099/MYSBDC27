@@ -17,7 +17,7 @@ return array(
 		'description' => 'One-to-one business advising, training and help finding funding for Northern California small businesses, at no fee.',
 		'body_class'  => 'concept-page home-tone',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/home-hero.css' ), array( 'asset', 'assets/home-next.css' ), array( 'asset', 'assets/home-stories.css' ), array( 'asset', 'assets/home-figures.css' ), array( 'asset', 'assets/home-advisor.css' ), array( 'asset', 'assets/home-motion.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ) ),
-		'scripts'     => array( array( 'asset', 'assets/datalands-concept-v3/concept.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js' ), array( 'asset', 'assets/home-motion.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'scripts'     => array( array( 'asset', 'assets/datalands-concept-v3/concept.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js' ), array( 'asset', 'assets/home-motion.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '<script>if(!window.matchMedia(\'(prefers-reduced-motion: reduce)\').matches){document.documentElement.classList.add(\'hm-motion\');setTimeout(function(){if(!document.documentElement.classList.contains(\'hm-ready\'))document.documentElement.classList.remove(\'hm-motion\')},4000)}</script>',
 	),
 	'about/' => array(
@@ -26,7 +26,7 @@ return array(
 		'description' => 'Meet Northern California’s Small Business Development Center network: local people, connected expertise, and practical support for your business.',
 		'body_class'  => 'advising-concept about-concept about-v5',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/about-concept-v5/concept.css' ), array( 'asset', 'assets/about-concept-v5/rules.css' ), array( 'asset', 'assets/about-concept-v5/colour-fields.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
-		'scripts'     => array( array( 'asset', 'assets/about-concept-v5/concept.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'scripts'     => array( array( 'asset', 'assets/about-concept-v5/concept.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
 	),
 	'advising/' => array(
@@ -35,7 +35,7 @@ return array(
 		'description' => '',
 		'body_class'  => 'advising-concept',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/advising-page.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
-		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/ad-reveal.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/ad-reveal.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
 	),
 	'advising/programs/' => array(
@@ -44,7 +44,7 @@ return array(
 		'description' => '',
 		'body_class'  => 'sp-page advising-concept',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/programs.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-motion.css' ) ),
-		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
 		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
 	),
 	'advising/programs/probiz/' => array(
@@ -53,7 +53,7 @@ return array(
 		'description' => 'ProBiz helps small businesses get certified, fund and win state, local and corporate contracts, with NorCal APEX Accelerator and California DGS. No cost.',
 		'body_class'  => 'sp-page advising-concept pg-page',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/programs.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/program.css' ) ),
-		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
 	),
 	'advising/programs/tech-futures-group/' => array(
@@ -62,7 +62,7 @@ return array(
 		'description' => 'Tech Futures Group is the SBDC venture platform for Northern California tech startups: fundraising, grants and strategy, at no cost and no equity.',
 		'body_class'  => 'sp-page advising-concept pg-page',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/programs.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/program.css' ) ),
-		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
 	),
 	'funding/' => array(
@@ -71,7 +71,7 @@ return array(
 		'description' => 'Explore financing options and prepare for funding with the NorCal SBDC Finance Center.',
 		'body_class'  => 'advising-concept funding-concept',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/advising-page.css' ), array( 'asset', 'assets/funding-page.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
-		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/ad-reveal.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/ad-reveal.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
 	),
 	'impact/' => array(
@@ -80,7 +80,7 @@ return array(
 		'description' => '',
 		'body_class'  => 'legacy-page',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'impact/impact.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'impact/shell.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'impact/numbers.css' ) ),
-		'scripts'     => array( array( 'asset', 'impact/impact.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'impact/numbers.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'scripts'     => array( array( 'asset', 'impact/impact.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'impact/numbers.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
 	),
 	'join/' => array(
@@ -89,7 +89,7 @@ return array(
 		'description' => 'Sign up for no-fee business advising from the Northern California SBDC Network.',
 		'body_class'  => 'concept-page home-tone sj-page',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-motion.css' ), array( 'asset', 'assets/join.css' ) ),
-		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ), array( 'asset', 'assets/join.js' ) ),
+		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ), array( 'asset', 'assets/join.js' ) ),
 		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
 	),
 	'news/' => array(
@@ -98,7 +98,7 @@ return array(
 		'description' => 'Press releases and announcements from the Northern California Small Business Development Center network.',
 		'body_class'  => 'advising-concept news-page',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/news.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
-		'scripts'     => array( array( 'asset', 'assets/news.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'scripts'     => array( array( 'asset', 'assets/news.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
 	),
 	'news/sbdcs-google-grant-for-ai-training/' => array(
@@ -107,7 +107,7 @@ return array(
 		'description' => 'Press releases and announcements from the Northern California Small Business Development Center network.',
 		'body_class'  => 'advising-concept news-page',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/news.css' ), array( 'asset', 'assets/news-story.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-motion.css' ) ),
-		'scripts'     => array( array( 'asset', 'assets/news-story.js' ), array( 'asset', 'assets/news.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'scripts'     => array( array( 'asset', 'assets/news-story.js' ), array( 'asset', 'assets/news.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
 		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
 	),
 	'partners/' => array(
@@ -116,7 +116,7 @@ return array(
 		'description' => 'The funders, hosts and local partners who make no-fee advising possible across Northern California.',
 		'body_class'  => 'advising-concept partners-page',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/partners.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
-		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
 	),
 	'stories/' => array(
@@ -125,7 +125,7 @@ return array(
 		'description' => 'Meet the people building businesses across Northern California.',
 		'body_class'  => 'advising-concept stories-concept',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/advising-page.css' ), array( 'asset', 'assets/stories-page.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
-		'scripts'     => array( array( 'asset', 'assets/stories-concept/quotes.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/ad-reveal.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'scripts'     => array( array( 'asset', 'assets/stories-concept/quotes.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/ad-reveal.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
 	),
 	'stories/marin-auto-works/' => array(
@@ -134,7 +134,7 @@ return array(
 		'description' => 'How Chris Aguirre bought Marin Auto Works with a $503,000 SBA loan after the big banks turned him down.',
 		'body_class'  => 'concept-page home-tone cs-page',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-motion.css' ), array( 'asset', 'assets/story.css' ) ),
-		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
 		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
 	),
 	'stories/yarrow-goods/' => array(
@@ -143,7 +143,7 @@ return array(
 		'description' => 'How Grace and Oliver Estrada secured funding to grow Yarrow Goods with Marin SBDC.',
 		'body_class'  => 'advising-concept yarrow-story',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/yarrow-story-concept/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-motion.css' ) ),
-		'scripts'     => array( array( 'asset', 'assets/yarrow-story-concept/concept.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ) ),
+		'scripts'     => array( array( 'asset', 'assets/yarrow-story-concept/concept.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
 		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
 	),
 	'training/' => array(
@@ -152,7 +152,7 @@ return array(
 		'description' => '',
 		'body_class'  => 'advising-concept tr-page',
 		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/training.css' ), array( 'asset', 'assets/training-rules.css' ), array( 'asset', 'assets/advising-page.css' ), array( 'asset', 'assets/training-page.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
-		'scripts'     => array( array( 'asset', 'assets/training.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/ad-reveal.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js' ), array( 'asset', 'assets/training-plus.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'scripts'     => array( array( 'asset', 'assets/training.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/ad-reveal.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js' ), array( 'asset', 'assets/training-plus.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '',
 	),
 );

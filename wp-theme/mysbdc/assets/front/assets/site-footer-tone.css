@@ -122,3 +122,24 @@
   .site-footer.nf .ft-links{justify-content:flex-start}
   .site-footer.nf .ft-social{margin:0 0 0 -11px}
 }
+
+/* Larger logo and ask (twice the size); the three links stay on one line. */
+.site-footer.nf .ft-main{grid-template-columns:minmax(0,1fr) auto;padding-top:64px;padding-bottom:60px}
+.site-footer.nf .ft-logo img{height:100px}
+.site-footer.nf .ft-ask{margin-top:36px;font-size:clamp(38px,5vw,72px);line-height:1.04}
+.site-footer.nf .ft-pills{margin-top:32px}
+.site-footer.nf .ft-main .sbdc-star{width:min(520px,40vw);top:-10%}
+.site-footer.nf .ft-links{flex-wrap:nowrap;white-space:nowrap}
+@media(max-width:820px){
+  .site-footer.nf .ft-main{grid-template-columns:minmax(0,1fr);padding-top:48px;padding-bottom:40px}
+  .site-footer.nf .ft-logo img{height:76px}
+  .site-footer.nf .ft-ask{font-size:min(38px,8.4vw)}
+  .site-footer.nf .ft-links{gap:4px 22px}
+}
+@media(max-width:400px){
+  .site-footer.nf .ft-main .ft-links :is(a,button){font-size:11px;letter-spacing:.1em}
+  .site-footer.nf .ft-links{gap:4px 16px}
+}
+/* Footer entrance (site-footer-motion.js): lines of the ask rise from behind a mask. */
+.site-footer.nf .ft-ask .ft-line{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
+.site-footer.nf .ft-ask .ft-line>span{display:block;white-space:nowrap;will-change:transform}
