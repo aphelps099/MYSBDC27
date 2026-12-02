@@ -102,3 +102,23 @@
   .advising-concept main.ad .ad-advisors strong{font-size:16px}
   .advising-concept main.ad .ad-advisors span{margin-top:5px;font-size:10px;letter-spacing:.12em}
 }
+
+/* The advisor grid is larger than its column and runs off the right edge of the page. */
+.advising-concept main.ad .ad-hero-team{grid-template-columns:minmax(0,6.4fr) minmax(0,5.6fr);overflow:clip}
+.advising-concept main.ad .ad-hero-team .ad-hero-copy{padding-right:72px}
+.advising-concept main.ad .ad-hero-team .ad-advisors{margin-right:-72px;padding-block:28px}
+@media(max-width:1000px){
+  .advising-concept main.ad .ad-hero-team .ad-hero-copy{padding-right:40px}
+  .advising-concept main.ad .ad-hero-team .ad-advisors{margin-right:-48px}
+}
+@media(max-width:760px){
+  .advising-concept main.ad .ad-hero-team{grid-template-columns:minmax(0,1fr)}
+  .advising-concept main.ad .ad-hero-team .ad-hero-copy{padding-right:5%}
+  .advising-concept main.ad .ad-hero-team .ad-advisors{margin-right:-40px;padding-block:6px}
+}
+
+/* Line-by-line reveal (ad-reveal.js). Text is visible unless the script is running. */
+.advising-concept main.ad .rv-line{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
+.advising-concept main.ad .rv-line>span{display:block;will-change:transform}
+.advising-concept main.ad .ad-rule.rv-rule::after{transform:scaleX(0);transform-origin:0 50%;transition:transform .9s cubic-bezier(.2,.7,.2,1) .35s}
+.advising-concept main.ad .ad-rule.rv-rule.is-in::after{transform:none}
