@@ -124,9 +124,9 @@ return array(
 		'title'       => 'Stories — Norcal SBDC',
 		'description' => 'Meet the people building businesses across Northern California.',
 		'body_class'  => 'advising-concept stories-concept',
-		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/stories-concept/concept.css' ), array( 'asset', 'assets/stories-concept/lead.css' ), array( 'asset', 'assets/stories-concept/grid.css' ), array( 'asset', 'assets/stories-concept/quotes.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-motion.css' ) ),
-		'scripts'     => array( array( 'asset', 'assets/stories-concept/quotes.js' ), array( 'asset', 'assets/stories-concept/concept.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-motion.js' ) ),
-		'head'        => '<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/advising-page.css' ), array( 'asset', 'assets/stories-page.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ) ),
+		'scripts'     => array( array( 'asset', 'assets/stories-concept/quotes.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ) ),
+		'head'        => '',
 	),
 	'stories/marin-auto-works/' => array(
 		'name'        => 'stories--marin-auto-works',
