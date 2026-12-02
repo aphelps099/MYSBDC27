@@ -36,5 +36,5 @@
 .sg-intro{text-align:center;margin-bottom:64px}
 .stories-concept .sg-intro h2{font-size:clamp(38px,4.1vw,60px)!important;font-weight:600;letter-spacing:-.04em;line-height:1;margin:0 auto;width:fit-content;max-width:100%}
 .stories-concept .sg-intro h2::after{content:"";display:block;height:5px;background:var(--berry);margin-top:10px}
-.stories-concept .sg-intro p{font-family:var(--sera,"clarendon-text-pro","proxima-sera",Georgia,serif);font-size:23px;line-height:1.45;max-width:40ch;margin:30px auto 22px}
+.stories-concept .sg-intro p{font-family:var(--sera,"Quadrant Notepad","proxima-sera",Georgia,serif);font-size:23px;line-height:1.45;max-width:40ch;margin:30px auto 22px}
 @media(max-width:700px){.sg.is-b{padding-top:52px}.sg-intro{margin-bottom:40px}.stories-concept .sg-intro h2{font-size:38px!important}.stories-concept .sg-intro p{font-size:20px}}

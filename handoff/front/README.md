@@ -552,3 +552,7 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
   confirm. Until the form gets a `data-endpoint`, "Sign and send" shows the thank-you and says nothing was sent.
 - The site's "Get advising" buttons still go to the live intake until this is wired. The MySBDC app's sign-up pages
   (`handoff/signup.html`, `handoff/register.html`) are unchanged.
+
+## Quadrant site serif — December 2, 2026
+
+Quadrant Notepad replaces Clarendon across the public collection, including shared navigation and footer. Proxima Nova remains the sans-serif family. The regular WOFF2 is served locally from `assets/fonts/`; `assets/site-fonts.css` registers it on every page. Font-loading gates wait for Quadrant. Rebuild the WordPress copy with `python3 wp-theme/build-front.py` after source changes.

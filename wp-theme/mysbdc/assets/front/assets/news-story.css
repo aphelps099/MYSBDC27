@@ -8,7 +8,7 @@
 .st-source{font-size:16px;font-weight:600;color:var(--q);margin-bottom:28px!important}
 .st-pull{margin:48px 0}
 .st-pull blockquote{margin:0}
-.st-pull p{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(34px,3.4vw,48px);line-height:1.1;letter-spacing:-.02em}
+.st-pull p{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(34px,3.4vw,48px);line-height:1.1;letter-spacing:-.02em}
 .st-pull figcaption{margin-top:16px;font-size:16px;font-weight:600;color:var(--q)}
 .st-about{display:grid;gap:28px;padding:36px 36px 40px;border-radius:6px;background:var(--sand)}
 .st-about h2{font-family:"proxima-nova",Arial,sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em}
@@ -26,7 +26,7 @@
 
 .a-art{width:min(1120px,100% - 2*var(--g));margin:0 auto;padding:56px 0 0}
 .a-art .bl-meta{margin-top:48px}
-.a-art h1{margin:18px 0 0;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(42px,5vw,76px);line-height:1.1;letter-spacing:-.015em;color:var(--n);max-width:22ch;text-wrap:balance}
+.a-art h1{margin:18px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(42px,5vw,76px);line-height:1.1;letter-spacing:-.015em;color:var(--n);max-width:22ch;text-wrap:balance}
 .a-stand{margin-top:30px!important;font-size:24px;line-height:1.5;max-width:46ch}
 .a-coverwrap{width:min(1120px,100% - 2*var(--g));margin:72px auto 0}
 .st-cover{aspect-ratio:16/7}.st-cover .cv-word{font-size:clamp(56px,7vw,120px)}
@@ -52,15 +52,15 @@
 .news-page main .na-hero .st-back{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#f6f1e6;text-decoration-color:#8fc5d9;text-underline-offset:8px}
 .news-page main .na-hero .bl-meta{margin-top:56px;color:#8fc5d9}
 .news-page main .na-hero h1{display:table;margin:20px 0 0;padding-bottom:10px;border-bottom:5px solid #C23C3C;font-family:"proxima-nova",Arial,sans-serif;font-size:clamp(26px,2.9vw,42px);font-weight:600;letter-spacing:.09em;line-height:1.16;text-transform:uppercase;color:#f6f1e6;max-width:19em;text-wrap:balance}
-.news-page main .na-hero .a-stand{margin-top:32px!important;max-width:24em;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(20px,1.9vw,27px);letter-spacing:-.02em;line-height:1.28;color:#C5E3EE}
+.news-page main .na-hero .a-stand{margin-top:32px!important;max-width:24em;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(20px,1.9vw,27px);letter-spacing:-.02em;line-height:1.28;color:#C5E3EE}
 .na-stat{display:flex;flex-direction:column;justify-content:flex-end;margin:0;padding:56px var(--x) 64px clamp(32px,4vw,64px);background:#8fc5d9;color:#1d2c3d}
 .na-stat-label,.na-stat figcaption{font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.6;text-transform:uppercase}
-.na-stat-num{margin:10px 0 18px -.04em!important;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(88px,12vw,190px);font-weight:400;letter-spacing:-.04em;line-height:.9}
+.na-stat-num{margin:10px 0 18px -.04em!important;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(88px,12vw,190px);font-weight:400;letter-spacing:-.04em;line-height:.9}
 .na-stat figcaption{max-width:26em}
 .na .a-text{margin-top:72px}
 .na .a-text>p{font-size:19px;line-height:1.68}
 .news-page main .na .st-source{margin-bottom:24px!important;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5b6876}
-.na .a-text>.st-source+p{font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(21px,1.8vw,25px);letter-spacing:-.02em;line-height:1.42}
+.na .a-text>.st-source+p{font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(21px,1.8vw,25px);letter-spacing:-.02em;line-height:1.42}
 .na-quote{position:relative;overflow:hidden;margin:72px 0 0;padding:80px var(--x);background:#C5E3EE;color:#1d2c3d}
 .na-quote .q-mark{--q-c:#8fc5d9;--q-w:min(460px,38vw);--q-top:auto;--q-left:auto;right:var(--x);bottom:-40px}
 .na-quote-in{width:min(740px,100%);margin:0 auto}
@@ -77,7 +77,7 @@
 .na .st-about p{margin-top:18px!important;font-size:17px;line-height:1.6}
 .news-page main .st-more{padding-top:72px;padding-bottom:88px}
 .news-page main .st-more>h2.bl-h{font-family:"proxima-nova",Arial,sans-serif;font-size:clamp(15px,1.4vw,20px);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-.news-page main .st-more h3.bl-h{font-family:"clarendon-text-pro",Georgia,serif;font-weight:400;letter-spacing:-.02em}
+.news-page main .st-more h3.bl-h{font-family:"Quadrant Notepad",Georgia,serif;font-weight:400;letter-spacing:-.02em}
 @media(max-width:900px){
   .na{--x:5%}
   .na-hero{grid-template-columns:1fr}

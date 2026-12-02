@@ -18,7 +18,7 @@ body.legacy-page{background:#f6f1e6;color:#1d2c3d}
 .nb-shell{width:min(1400px,100% - 96px);margin-inline:auto}
 .nb-open{padding:104px 24px 72px;text-align:center}
 .nb-open h2{font-size:clamp(60px,6.6vw,108px)}
-.nb-lead{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-size:clamp(24px,2.1vw,30px);line-height:1.4;max-width:30ch;margin:30px auto 0}
+.nb-lead{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(24px,2.1vw,30px);line-height:1.4;max-width:30ch;margin:30px auto 0}
 
 /* Grid and photo band on cream, natural colour */
 .legacy-grid,.legacy-photo-band{background:#f6f1e6}
@@ -41,18 +41,18 @@ body.legacy-page{background:#f6f1e6;color:#1d2c3d}
 .nb-ch{padding:112px 0}
 .nb-ch .nb-shell{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:7%;align-items:center}
 .nb-ch.is-flip .nb-num{order:2;text-align:right}
-.nb-num{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(150px,17vw,280px);line-height:.86;letter-spacing:-.05em;margin:0;white-space:nowrap;color:#1d2c3d}
+.nb-num{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(150px,17vw,280px);line-height:.86;letter-spacing:-.05em;margin:0;white-space:nowrap;color:#1d2c3d}
 .nb-navy .nb-num{color:#8fc5d9}
 .nb-ch h2{font-size:clamp(40px,4vw,60px)}
 .nb-ch p:not(.nb-num):not(.nb-note){font-size:21px;line-height:1.5;margin:22px 0 0;max-width:38ch}
 .nb-also{display:flex;flex-wrap:wrap;gap:24px 48px;margin:40px 0 0}
 .nb-also div{margin:0}
-.nb-also dd{margin:0;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(52px,4.6vw,72px);line-height:1;letter-spacing:-.03em}
+.nb-also dd{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(52px,4.6vw,72px);line-height:1;letter-spacing:-.03em}
 .nb-also dt{margin-top:8px;font-size:17px;max-width:22ch}
 .nb-ch .nb-note{margin-top:30px}
 
 /* The blue parallax statement band, cream Sera on the collage */
-.legacy-page .legacy-statement h2{font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:500;color:#f6f1e6;font-size:clamp(40px,4vw,60px);line-height:1.08;letter-spacing:-.02em;max-width:20ch;margin-inline:auto;text-align:center}
+.legacy-page .legacy-statement h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:500;color:#f6f1e6;font-size:clamp(40px,4vw,60px);line-height:1.08;letter-spacing:-.02em;max-width:20ch;margin-inline:auto;text-align:center}
 
 /* Three years */
 .nb-years{padding:120px 0 112px}
@@ -60,7 +60,7 @@ body.legacy-page{background:#f6f1e6;color:#1d2c3d}
 .nb-years h2{font-size:clamp(44px,4.4vw,68px)}
 .nb-years dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 8%;margin:0}
 .nb-years dl div{margin:0}
-.nb-years dd{margin:0;font-family:"clarendon-text-pro","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(72px,7vw,116px);line-height:1;letter-spacing:-.04em;color:#8fc5d9}
+.nb-years dd{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:500;font-size:clamp(72px,7vw,116px);line-height:1;letter-spacing:-.04em;color:#8fc5d9}
 .nb-years dt{margin-top:12px;font-size:19px}
 .nb-years .nb-note{grid-column:2}
 
@@ -157,14 +157,14 @@ body.legacy-page{background:#f6f1e6;color:#1d2c3d}
 .legacy-page main h2:not(.nb-story-copy h2):not(.legacy-copy h2):not(.nb-close h2){font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important}
 .legacy-page main .legacy-opening h2 br{display:none}
 .legacy-page main .nb-lead{font-size:clamp(26px,2.8vw,40px)!important;line-height:1.15!important;letter-spacing:-.02em!important}
-.legacy-page main .nb-num{font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(120px,13.6vw,224px)!important;font-weight:400!important;letter-spacing:-.03em!important}
+.legacy-page main .nb-num{font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(120px,13.6vw,224px)!important;font-weight:400!important;letter-spacing:-.03em!important}
 .legacy-page main .legacy-copy h2{font-family:"proxima-nova",Arial,sans-serif!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.12!important}
-.legacy-page main dd{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
+.legacy-page main dd{font-family:"Quadrant Notepad",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
 .legacy-page main dt{font-size:12px!important;font-weight:700!important;letter-spacing:.14em!important;line-height:1.45!important;text-transform:uppercase!important}
-.legacy-page main .nb-story-copy h2{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
+.legacy-page main .nb-story-copy h2{font-family:"Quadrant Notepad",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
 .legacy-page main .nb-story-line{font-weight:300!important;letter-spacing:-.01em!important}
 .legacy-page main .nb-story-who{font-size:11px!important;font-weight:700!important;letter-spacing:.16em!important;text-transform:uppercase!important}
-.legacy-page main .nb-close h2{font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(30px,3.6vw,52px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.08!important}
+.legacy-page main .nb-close h2{font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(30px,3.6vw,52px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.08!important}
 .legacy-page main .nb-pill svg{display:none}
 @media(max-width:700px){.legacy-page main .nb-num{font-size:min(25vw,110px)!important}}
 @media(max-width:700px){.legacy-page main dd{font-size:11vw!important}}
