@@ -144,6 +144,27 @@ main :is(h1,h2,h3,h4){text-wrap:balance}
   .site-menu-local{display:none!important}
   .site-menu-base{padding-bottom:14px}
 }
+/* Cream, tone on tone (December 2026): the open menu is a warm cream field with a sand star barely darker than the
+   ground, navy type and one thin red rule, so the site is not navy from top to bottom. */
+.site-menu{background:#f6f1e6;color:var(--nav-navy)}
+.site-menu .sbdc-star{color:#e6dfd0;opacity:.9}
+.site-nav .site-menu .site-nav-brand::before{background-image:url(norcal-sbdc-logo-navy-400.png)!important}
+.site-menu .site-menu-close{color:var(--nav-navy)}
+.site-menu-head{color:#2e5673!important}
+.site-menu-head:hover,.site-menu-head[aria-current="page"]{color:var(--nav-navy)!important}
+.site-menu-section li a:hover{color:#2e5673}
+.site-menu-ask p{color:var(--nav-navy)}
+.site-menu-cta{background:var(--nav-navy);color:var(--nav-cream)!important}
+.site-menu-cta:hover{background:#12395e}
+.site-menu-base{color:#5b6876}
+.site-menu-base a:hover{color:var(--nav-navy)}
+.site-menu a.site-menu-mysbdc{color:var(--nav-navy);text-decoration-color:var(--nav-berry)}
+.site-menu :focus-visible{outline-color:var(--nav-navy)}
+@media(max-width:600px){
+  .site-menu-section.is-open .site-menu-head{color:var(--nav-navy)!important}
+  .site-menu-more{color:#2e5673}
+  .site-menu-more[aria-expanded="true"]{color:var(--nav-navy)}
+}
 html.site-menu-open{overflow:hidden}
 
 
