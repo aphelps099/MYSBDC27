@@ -76,6 +76,17 @@ should support the content and the next action.
   details follow the milestone forms: a compact color context panel beside a white reading sheet.
   Reveal decorative arrows only on hover or keyboard focus.
 
+## Account access pages (December 2, 2026)
+
+Sign in, create your account and the password pages (`.gate-editorial`) depart from the rules above, by the
+owner's choice of option D on the concepts canvas. They are open and light: flat cream, no panels, no white
+sheet, no navy bar and no star. The doorway mark opens the welcome column; the headline is Proxima Nova 600
+in spaced capitals, the lead is Proxima Nova Light, and the promise line is Clarendon Text Pro, not Proxima
+Sera. Buttons are square (2px) with caps labels, links are caps on a 2px red underline, and the language
+choice is two words with a red underline on the current one. There is no pool offset plate and no 6px radius
+on these pages. Styles sit at the end of `assets/mysbdc.css`. The dashboard Home is to follow the same type
+when it is rebuilt.
+
 ## Shared navy tokens
 
 Use the variables in `assets/mysbdc.css` instead of introducing near-duplicate colours.
