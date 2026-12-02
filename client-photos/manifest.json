@@ -1,0 +1,89 @@
+{
+  "title": "MySBDC client photo cutouts",
+  "format": "PNG",
+  "background": "transparent",
+  "treatment": "grayscale",
+  "processing": "AI-assisted background removal and grayscale editing from supplied client photographs.",
+  "images": [
+    {
+      "file": "rancher-and-dog-grayscale.png",
+      "width": 1246,
+      "height": 1263,
+      "description": "rancher and dog",
+      "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/client-photos/rancher-and-dog-grayscale.png",
+      "source": "https://photos.google.com/share/AF1QipM8zv6kusXURG4ZGrKUgOUWnMaWWcMBg1rhvpb8uilgZ769Y4fi8C6ehJdQcprUXg/photo/AF1QipPU54YMP1_e3jkELTeC2Uwd18XK0IdMzLVse6pT?key=ZHc5cGRhRXo1cUlfS0NKd3F3ZjJ5YlM1M29KOUdn"
+    },
+    {
+      "file": "peas-of-mind-products-grayscale.png",
+      "width": 1457,
+      "height": 1080,
+      "description": "peas of mind products",
+      "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/client-photos/peas-of-mind-products-grayscale.png",
+      "source": "https://photos.google.com/share/AF1QipM8zv6kusXURG4ZGrKUgOUWnMaWWcMBg1rhvpb8uilgZ769Y4fi8C6ehJdQcprUXg/photo/AF1QipONX9VqPplkhXymTGl8b2RbHNRE8eyxjv6W13fM?key=ZHc5cGRhRXo1cUlfS0NKd3F3ZjJ5YlM1M29KOUdn"
+    },
+    {
+      "file": "electronics-owner-grayscale.png",
+      "width": 1482,
+      "height": 1061,
+      "description": "electronics owner",
+      "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/client-photos/electronics-owner-grayscale.png",
+      "source": "https://photos.google.com/share/AF1QipM8zv6kusXURG4ZGrKUgOUWnMaWWcMBg1rhvpb8uilgZ769Y4fi8C6ehJdQcprUXg/photo/AF1QipOMs3kirxOFpvVRCSRYiVY9_2MqUeaYWO93_Tgj?key=ZHc5cGRhRXo1cUlfS0NKd3F3ZjJ5YlM1M29KOUdn"
+    },
+    {
+      "file": "pottery-owner-grayscale.png",
+      "width": 1122,
+      "height": 1402,
+      "description": "pottery owner",
+      "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/client-photos/pottery-owner-grayscale.png",
+      "source": "https://photos.google.com/share/AF1QipM8zv6kusXURG4ZGrKUgOUWnMaWWcMBg1rhvpb8uilgZ769Y4fi8C6ehJdQcprUXg/photo/AF1QipMWBqhF4TaNGqiKL-w2ApBW-F7tReZT_XVV0NS9?key=ZHc5cGRhRXo1cUlfS0NKd3F3ZjJ5YlM1M29KOUdn"
+    },
+    {
+      "file": "seated-owner-grayscale.png",
+      "width": 1122,
+      "height": 1402,
+      "description": "seated owner",
+      "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/client-photos/seated-owner-grayscale.png",
+      "source": "https://photos.google.com/share/AF1QipM8zv6kusXURG4ZGrKUgOUWnMaWWcMBg1rhvpb8uilgZ769Y4fi8C6ehJdQcprUXg/photo/AF1QipOYZslqk3t1RdQOqGhJIv7dW6ZmSc6lT0NuhFCn?key=ZHc5cGRhRXo1cUlfS0NKd3F3ZjJ5YlM1M29KOUdn"
+    },
+    {
+      "file": "restaurant-owner-grayscale.png",
+      "width": 1431,
+      "height": 1099,
+      "description": "restaurant owner",
+      "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/client-photos/restaurant-owner-grayscale.png",
+      "source": "https://photos.google.com/share/AF1QipM8zv6kusXURG4ZGrKUgOUWnMaWWcMBg1rhvpb8uilgZ769Y4fi8C6ehJdQcprUXg/photo/AF1QipP4XITwKsaF4l83md_Ir5XGbKh6OTohZrfsvnxB?key=ZHc5cGRhRXo1cUlfS0NKd3F3ZjJ5YlM1M29KOUdn"
+    },
+    {
+      "file": "distillery-pair-and-dog-grayscale.png",
+      "width": 1343,
+      "height": 1171,
+      "description": "distillery pair and dog",
+      "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/client-photos/distillery-pair-and-dog-grayscale.png",
+      "source": "https://photos.google.com/share/AF1QipM8zv6kusXURG4ZGrKUgOUWnMaWWcMBg1rhvpb8uilgZ769Y4fi8C6ehJdQcprUXg/photo/AF1QipNGsYYk5jgDTmUDBFSs5w-Hx_XRGq7A_D0dX7vr?key=ZHc5cGRhRXo1cUlfS0NKd3F3ZjJ5YlM1M29KOUdn"
+    },
+    {
+      "file": "pet-care-owner-and-dog-grayscale.png",
+      "width": 1319,
+      "height": 1192,
+      "description": "pet care owner and dog",
+      "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/client-photos/pet-care-owner-and-dog-grayscale.png",
+      "source": "https://photos.google.com/share/AF1QipM8zv6kusXURG4ZGrKUgOUWnMaWWcMBg1rhvpb8uilgZ769Y4fi8C6ehJdQcprUXg/photo/AF1QipNcAaZypK6pAhNKwIrDGma6ti5r0kja4WH5XtDd?key=ZHc5cGRhRXo1cUlfS0NKd3F3ZjJ5YlM1M29KOUdn"
+    },
+    {
+      "file": "business-partner-pair-grayscale.png",
+      "width": 1442,
+      "height": 1091,
+      "description": "business partner pair",
+      "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/client-photos/business-partner-pair-grayscale.png",
+      "source": "https://photos.google.com/share/AF1QipM8zv6kusXURG4ZGrKUgOUWnMaWWcMBg1rhvpb8uilgZ769Y4fi8C6ehJdQcprUXg/photo/AF1QipMeK_ydLhxHL8aENIhugdCzuC24oG6T3TLvSRgY?key=ZHc5cGRhRXo1cUlfS0NKd3F3ZjJ5YlM1M29KOUdn"
+    },
+    {
+      "file": "pizza-business-pair-grayscale.png",
+      "width": 1254,
+      "height": 1254,
+      "description": "pizza business pair",
+      "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/client-photos/pizza-business-pair-grayscale.png",
+      "source": "https://photos.google.com/share/AF1QipM8zv6kusXURG4ZGrKUgOUWnMaWWcMBg1rhvpb8uilgZ769Y4fi8C6ehJdQcprUXg/photo/AF1QipPrVSKj6EsigHkVhgwNQ-yJiZwigJfNuxOTML_p?key=ZHc5cGRhRXo1cUlfS0NKd3F3ZjJ5YlM1M29KOUdn"
+    }
+  ]
+}
