@@ -604,3 +604,6 @@ Checked on 13 pages at 1440, 1180 and 1101, at the top and scrolled: no wrapped 
   World photo is the 532px file from the live page; replace it when a larger original is found.
 - Buttons go to `signup.html?program=FC`. The sign-up and 641 pages do not read the code yet.
 - ProBiz and Tech Futures Group still use the earlier `assets/program.css`; they move to this template next.
+- Opening revised the same day ("B" on the canvas): the opening photo is greyscale with navy shadows and white
+  highlights (CSS filter and a navy screen layer, no new image file), and the left panel is cut to the label, name,
+  claim and button.
