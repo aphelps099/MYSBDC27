@@ -117,9 +117,7 @@
   .advising-concept main.ad .ad-hero-team .ad-advisors{margin-right:-40px;padding-block:6px}
 }
 
-/* Line-by-line reveal (ad-reveal.js). Text is visible unless the script is running. */
-.advising-concept main.ad .rv-line{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
-.advising-concept main.ad .rv-line>span{display:block;will-change:transform}
+/* Headline entrance (ad-reveal.js): the text fades up in place; here the red rule draws once it is in. */
 .advising-concept main.ad .ad-rule.rv-rule::after{transform:scaleX(0);transform-origin:0 50%;transition:transform .9s cubic-bezier(.2,.7,.2,1) .35s}
 .advising-concept main.ad .ad-rule.rv-rule.is-in::after{transform:none}
 
