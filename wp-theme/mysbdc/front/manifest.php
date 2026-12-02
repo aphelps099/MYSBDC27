@@ -47,6 +47,15 @@ return array(
 		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
 		'head'        => '<script>(function(d){var h=d.documentElement,done=function(){h.classList.remove(\'wf-wait\')};if(!d.fonts||!d.fonts.load)return;h.classList.add(\'wf-wait\');setTimeout(done,1600);d.addEventListener(\'DOMContentLoaded\',function(){Promise.all([\'300\',\'400\',\'600\',\'700\'].map(function(w){return d.fonts.load(w+\' 1em proxima-nova\')}).concat(d.fonts.load(\'400 1em "Quadrant Notepad"\'))).then(done,done)})})(document)</script><script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
 	),
+	'advising/programs/finance-center/' => array(
+		'name'        => 'advising--programs--finance-center',
+		'title'       => 'SBDC Finance Center — Norcal SBDC',
+		'description' => 'The SBDC Finance Center helps small businesses find the right capital to start, grow, buy a business or buy equipment and real estate. No cost.',
+		'body_class'  => 'sp-page advising-concept pf-page',
+		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/concept-page-headers.css' ), array( 'asset', 'assets/programs.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/program-open.css' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
+		'head'        => '<script>(function(d){var h=d.documentElement,done=function(){h.classList.remove(\'wf-wait\')};if(!d.fonts||!d.fonts.load)return;h.classList.add(\'wf-wait\');setTimeout(done,1600);d.addEventListener(\'DOMContentLoaded\',function(){Promise.all([\'300\',\'400\',\'600\',\'700\'].map(function(w){return d.fonts.load(w+\' 1em proxima-nova\')}).concat(d.fonts.load(\'400 1em "Quadrant Notepad"\'))).then(done,done)})})(document)</script>',
+	),
 	'advising/programs/probiz/' => array(
 		'name'        => 'advising--programs--probiz',
 		'title'       => 'ProBiz — Norcal SBDC',
