@@ -70,7 +70,7 @@
    The hero headline is the one large line of spaced capitals; section headings are small
    spaced-capital lines. Clarendon carries the six funding types, the step numbers and headings,
    and the closing sentence. Two black-and-white client cutouts bring people into the page: a pair
-   bleeding off the left of "A clearer path to financing", and a faded halftone figure behind the
+   bleeding off the left of "A clearer path to financing", and a faded figure behind the
    closing section, whose text is left-aligned in a narrow, indented column. */
 .advising-concept main.ad.fd .ad-hero-copy h1{font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(30px,3.6vw,52px)!important;font-weight:600!important;letter-spacing:.09em!important;line-height:1.16!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
 .advising-concept main.ad.fd .ad-hero-copy .ad-lead{max-width:19em!important;font-size:clamp(22px,2.2vw,32px)!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.2!important}
@@ -95,7 +95,7 @@
 .advising-concept main.ad.fd .fd-close-action{margin-top:clamp(32px,3vw,44px);padding:0}
 .advising-concept main.ad.fd .fd-close-notes{margin-top:clamp(40px,4vw,56px)}
 .advising-concept main.ad.fd .fd-close-figure{position:absolute;right:0;bottom:0;top:0;width:52%;margin:0;pointer-events:none}
-.advising-concept main.ad.fd .fd-close-figure img{position:absolute;right:-4%;bottom:0;width:auto;max-width:none;height:min(84%,36vw);opacity:.72;-webkit-mask:radial-gradient(circle,#000 0 50%,transparent 58%) 0 0/6px 6px;mask:radial-gradient(circle,#000 0 50%,transparent 58%) 0 0/6px 6px}
+.advising-concept main.ad.fd .fd-close-figure img{position:absolute;right:-4%;bottom:0;width:auto;max-width:none;height:min(84%,36vw);opacity:.7}
 .advising-concept main.ad.fd .fd-close-figure figcaption{position:absolute;right:24px;bottom:20px;color:var(--navy);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 @media(max-width:760px){
   .advising-concept main.ad.fd .ad-topics{grid-template-columns:minmax(0,1fr);padding:72px 5% 0}
