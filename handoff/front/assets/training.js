@@ -1,12 +1,12 @@
 /* Training calendar (November 27, 2026): the format filter, the empty message, and "See more sessions".
-   The first three sessions that match the filter show; the button reveals the rest and disappears when there are none. */
+   The first six sessions that match the filter show; the button reveals the rest and disappears when there are none. */
 (() => {
   const group = document.querySelector('.tc-chips[data-group="format"]');
   const rows = [...document.querySelectorAll('.tc-row')];
   if (!rows.length) return;
   const empty = document.querySelector('.tc-empty');
   const more = document.querySelector('.tc-more');
-  const FIRST = 3;
+  const FIRST = 6;
   let filter = 'all';
   let expanded = false;
   const render = () => {
