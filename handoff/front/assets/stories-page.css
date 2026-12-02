@@ -149,3 +149,13 @@
 .advising-concept main.ad.st .st-figure span{max-width:22em;padding-bottom:.5em;font-size:12px!important;font-weight:700;letter-spacing:.14em;line-height:1.5;text-transform:uppercase}
 .advising-concept main.ad.st :is(.st-feature h2,.sq-text){-webkit-text-stroke:0!important}
 .advising-concept main.ad.st .sq footer,.advising-concept main.ad.st .sq footer strong{font-size:13px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
+
+/* Hero: a little more room above and below, a semi-bold lead, and the link scrolls to the businesses on this page. */
+.advising-concept main.ad.st .ad-hero-copy{padding-top:104px;padding-bottom:112px}
+.advising-concept main.ad.st .ad-hero-photo{min-height:clamp(400px,43vw,620px)}
+.advising-concept main.ad.st .ad-hero-copy .ad-lead{font-weight:600!important}
+.advising-concept main.ad.st #businesses{scroll-margin-top:68px}
+@media(max-width:860px){
+  .advising-concept main.ad.st .ad-hero-copy{padding-top:56px;padding-bottom:64px}
+  .advising-concept main.ad.st .ad-hero-photo{min-height:0}
+}
