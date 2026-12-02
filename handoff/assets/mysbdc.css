@@ -1479,3 +1479,61 @@ dialog.ms-confirm::backdrop{background:#0f1c2dbf}
 }
 @media (max-width:400px){.ms-confirm-rows{grid-template-columns:1fr}}
 .ms-atlas-hint{max-width:34em;margin:0 0 14px;font-size:1rem;color:var(--ink-3);text-wrap:pretty}
+
+/* ---------- Account access, open cream (December 2026) ----------
+   Option D from the concepts canvas: no panels, no white sheet, no navy bar. The doorway mark, a spaced-capitals
+   headline, a light lead and a Clarendon promise sit on flat cream beside the form. Square caps buttons, caps links
+   on a red underline, 2px corners. Covers sign in, create your account and the password pages. */
+body:has(.gate-editorial){background:var(--mysbdc-brand-cream)}
+.gate-editorial .gate-bar{min-height:72px;background:var(--mysbdc-brand-cream);color:#1d2c3d}
+.gate-editorial .wordmark{color:#1d2c3d}
+.gate-editorial .wordmark b{color:#2e5673}
+.gate-editorial .wordmark small{color:#4F5767}
+.gate-editorial .gate-back{font:600 13px/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:#1d2c3d}
+.gate-editorial .gate-back:hover{color:#1d2c3d;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:#C23C3C;text-underline-offset:8px}
+.gate-editorial .lang{padding:0;border-radius:0;background:none}
+.gate-editorial .lang button{padding-inline:10px;border-radius:0;background:none;font:600 13px/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:#4F5767}
+.gate-editorial .lang button[aria-pressed=true]{background:none;color:#1d2c3d;box-shadow:inset 0 -2px 0 #C23C3C}
+.gate-editorial .gate-main{align-items:start;gap:96px;max-width:1120px;padding:88px 40px 56px}
+.gate-editorial .gate-say{padding:0;border-radius:0;background:none;color:#1d2c3d}
+.gate-editorial .gate-say .ms-label,.gate-editorial .gate-form-label{font:600 13px/1.3 var(--font-sans);letter-spacing:.16em;color:#2e5673}
+.gate-editorial .gate-form-label{color:#1d2c3d}
+.gate-editorial .gate-say h1{margin-top:28px;font:600 clamp(2.2rem,3.4vw,3rem)/1.12 var(--font-sans);letter-spacing:.09em;text-transform:uppercase;color:#1d2c3d}
+.gate-editorial .gate-say .lead{max-width:21em;margin-top:26px;font:300 1.5rem/1.35 var(--font-sans);color:#1d2c3d}
+.gate-editorial .welcome-mark{order:-1;width:64px;height:64px;margin:0 0 30px;color:#2e5673}
+.gate-editorial .welcome-mark .icon-tone{fill:#8fc5d9;fill-opacity:.55}
+.gate-editorial .gate-promise{max-width:22em;margin-top:56px;color:#3d4c5c}
+.gate-editorial .gate-promise .gate-promise-title{margin-bottom:12px;font:400 1.5rem/1.15 "clarendon-text-pro",Georgia,serif;letter-spacing:-.02em;color:#1d2c3d}
+.gate-editorial .gate-promise p{font-size:1.0625rem}
+.gate-editorial .gate-promise span{margin-top:22px;font:600 12px/1.4 var(--font-sans);letter-spacing:.16em;text-transform:uppercase;color:#2e5673}
+.gate-editorial .gate-card{align-items:flex-start;padding:0;border-radius:0;background:none}
+.gate-editorial .btn-provider{min-height:60px;border:1.5px solid #1d2c3d;border-radius:2px;background:none;font:600 13px/1.3 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:#1d2c3d}
+.gate-editorial .btn-provider:hover{background:#fffdf8}
+.gate-editorial .divider{margin:32px 0 20px;font:600 12px/1.3 var(--font-sans);letter-spacing:.16em;text-transform:uppercase;color:#4F5767}
+.gate-editorial .field label{font:600 12px/1.3 var(--font-sans);letter-spacing:.16em;text-transform:uppercase}
+.gate-editorial .gate-card input[type=email],.password-access .gate-card input{min-height:60px;border:1.5px solid #1d2c3d;border-radius:2px;background:#fff}
+.gate-editorial .btn-navy{min-height:64px;border-radius:2px;background:#1d2c3d;color:#f6f1e6;font:600 13px/1.3 var(--font-sans);letter-spacing:.16em;text-transform:uppercase}
+.gate-editorial .btn-navy:hover{background:#2e5673}
+.gate-editorial .link{display:inline-block;padding-bottom:5px;border-bottom:2px solid #C23C3C;font:600 12.5px/1.3 var(--font-sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:#1d2c3d}
+.gate-editorial .link:hover{color:#C23C3C}
+.gate-editorial .gate-alt .link,.gate-editorial .gate-alt+p .link{min-height:0}
+.gate-editorial .gate-alt{margin-top:32px;font-size:1rem}
+.gate-editorial .gate-alt .link{margin-left:8px;font-weight:600}
+.gate-editorial .gate-alt+p{margin-top:22px}
+.gate-editorial .receipt{border-radius:2px;background:#C5E3EE}
+.gate-editorial.password-access .password-forgot{min-height:0;margin-top:-6px}
+.gate-editorial.password-access .link{font-size:12.5px}
+.gate-editorial.password-access .gate-card h2{font-size:1.75rem}
+.gate-editorial.password-access .gate-alt .link{margin-left:0}
+.gate-editorial .password-input button{border-radius:2px;font:600 12px/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+.gate-editorial .gate-card h2{font:600 1.75rem/1.15 var(--font-sans);letter-spacing:.09em;text-transform:uppercase}
+@media(max-width:999px){.gate-editorial .gate-main{gap:56px;padding:56px 28px 40px}.gate-editorial .gate-say,.gate-editorial .gate-card{padding:0}.gate-editorial .gate-say h1{font-size:2.2rem}}
+@media(max-width:759px){
+  .gate-editorial .gate-main{gap:36px;padding:28px 24px 36px}
+  .gate-editorial .gate-say,.gate-editorial .gate-card{padding:0}
+  .gate-editorial .gate-say h1{margin-top:16px;font-size:1.9rem}
+  .gate-editorial .gate-say .lead{margin-top:16px;font-size:1.25rem}
+  .gate-editorial .gate-say .welcome-mark{display:block;width:46px;height:46px;margin:0 0 18px}
+  .gate-editorial .gate-alt .link{margin-left:0;margin-top:10px}
+}
+@media(max-width:359px){.gate-editorial .gate-say h1{font-size:1.6rem}}

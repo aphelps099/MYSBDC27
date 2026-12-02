@@ -552,3 +552,16 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
   confirm. Until the form gets a `data-endpoint`, "Sign and send" shows the thank-you and says nothing was sent.
 - The site's "Get advising" buttons still go to the live intake until this is wired. The MySBDC app's sign-up pages
   (`handoff/signup.html`, `handoff/register.html`) are unchanged.
+
+## MySBDC and Get advising links; taller scrolled bar (December 2, 2026)
+
+- Every "MySBDC" link now opens the dashboard's sign-in page (`../login.html`, "Welcome back") and every
+  "Get advising" / "Get no-fee advising" button opens its create-your-account page (`../signup.html`,
+  "Let's get you started"), which leads into the SBA Form 641 intake (`../register.html`). Program
+  queries such as `?program=PROBIZ` are kept on the link. These are still static design pages: nothing
+  signs anyone in, and the site cannot tell a returning client from a new one.
+- In the WordPress theme these links leave the site for the static copy on GitHub Pages, because the
+  dashboard is not part of the theme. The Customizer's "MySBDC dashboard address" and "Get started link"
+  no longer steer the handoff pages' links.
+- The scrolled bar is taller: 80px on desktop (was 68) and 68px below 1100px (was 60). Checked at 1440,
+  1180, 1000 and 390; dropdown panels still open flush under the bar.

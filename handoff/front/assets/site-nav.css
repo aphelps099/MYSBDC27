@@ -8,7 +8,7 @@
 .site-nav{
   --nav-navy:#1d2c3d;--nav-deep:#16222f;--nav-cream:#f6f1e6;--nav-pool:#8fc5d9;--nav-soft:#b6d1dd;--nav-berry:#C23C3C;
   --nav-gutter:max(48px,calc((100vw - 1400px)/2));
-  --bar-tall:112px;--bar-tight:68px;--bar:var(--bar-tall);--logo-w:122px;--logo-h:84px;
+  --bar-tall:112px;--bar-tight:80px;--bar:var(--bar-tall);--logo-w:122px;--logo-h:84px;
   --ease:cubic-bezier(.22,.7,.2,1);--speed:.42s;
   position:sticky;top:0;z-index:30;display:flex;align-items:flex-start;gap:0;height:var(--bar-tall);padding:0 var(--nav-gutter);
   color:var(--nav-cream);font-family:var(--nova,"proxima-nova",Arial,Helvetica,sans-serif);
@@ -209,7 +209,7 @@ html.site-menu-open{overflow:hidden}
   .site-nav-utilities{gap:16px}
 }
 @media(max-width:1100px){
-  .site-nav{--nav-gutter:5%;--bar-tall:84px;--bar-tight:60px;--logo-w:84px;--logo-h:58px}
+  .site-nav{--nav-gutter:5%;--bar-tall:84px;--bar-tight:68px;--logo-w:84px;--logo-h:58px}
   .site-nav.is-scrolled{--logo-w:64px;--logo-h:44px}
   .site-nav-primary,.site-nav-utilities{display:none}
   /* Get advising stays in the bar beside Menu until the window is phone-sized. */
