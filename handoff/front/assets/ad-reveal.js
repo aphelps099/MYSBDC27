@@ -12,6 +12,7 @@
   const targets = [...root.querySelectorAll(SELECTOR)].filter((el) => {
     const top = el.getBoundingClientRect().top;
     if (top < window.innerHeight) return false; // already in view: stays exactly where it is
+    if (el.closest('[data-m]')) return false; // has its own entrance (site-motion)
     return true;
   });
   targets.forEach((el) => {
