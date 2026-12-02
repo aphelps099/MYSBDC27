@@ -13,15 +13,15 @@
 /* ---------- Nav ---------- */
 /* Once scrolled, the bar turns cream with navy type and the navy logo. */
 .home-tone .site-nav.is-scrolled{color:#1d2c3d}
-.home-tone .site-nav.is-scrolled::before,.home-tone .site-nav.is-scrolled:has(.site-nav-item:hover)::before,.home-tone .site-nav.is-scrolled:has(.site-nav-item:focus-within)::before{background:#f6f1e6;box-shadow:0 1px 0 #1d2c3d26,0 10px 30px #1d2c3d14}
+.home-tone .site-nav.is-scrolled::before,.home-tone .site-nav.is-scrolled:has(.site-nav-item:hover)::before,.home-tone .site-nav.is-scrolled:has(.site-nav-item:focus-within)::before{background:#f6f1e6;box-shadow:0 10px 30px #1d2c3d14}
 .home-tone .site-nav.is-scrolled .site-nav-brand::before{background-image:url(norcal-sbdc-logo-navy-400.png)}
 .home-tone .site-nav.is-scrolled .site-nav-primary>a::after,.home-tone .site-nav.is-scrolled .site-nav-item>a::after{background:#1d2c3d}
 .home-tone .site-nav.is-scrolled .site-nav-primary:has(.site-nav-item:hover) .site-nav-item:not(:hover)>a,.home-tone .site-nav.is-scrolled .site-nav-primary:has(>a:hover)>a:not(:hover),.home-tone .site-nav.is-scrolled .site-nav-primary:has(>a:hover) .site-nav-item>a,.home-tone .site-nav.is-scrolled .site-nav-primary:has(.site-nav-item:hover)>a{color:#1d2c3d99}
 .home-tone .site-nav.is-scrolled .site-nav-language summary{color:#3d4c5c}
 .home-tone .site-nav.is-scrolled .site-nav-language summary:hover,.home-tone .site-nav.is-scrolled .site-nav-language[open] summary{color:#1d2c3d}
 .home-tone .site-nav.is-scrolled .site-nav-utilities::after{background:#1d2c3d33}
-.home-tone .site-nav.is-scrolled .site-nav-mysbdc{background:#e6dfd0;box-shadow:none;color:#1d2c3d!important}
-.home-tone .site-nav.is-scrolled .site-nav-mysbdc:hover{background:#d9d0bc;color:#1d2c3d!important}
+.home-tone .site-nav.is-scrolled a.site-nav-mysbdc{background:none;box-shadow:none;color:#1d2c3d!important;text-decoration-color:#C23C3C}
+.home-tone .site-nav.is-scrolled a.site-nav-mysbdc:hover{background:none;color:#1d2c3d!important;text-decoration-color:#1d2c3d}
 .home-tone .site-nav.is-scrolled .site-nav-cta{background:#1d2c3d;color:#f6f1e6!important}
 .home-tone .site-nav.is-scrolled .site-nav-cta:hover{background:#243b50}
 .home-tone .site-nav.is-scrolled .site-nav-panel{background:#f6f1e6;color:#1d2c3d;box-shadow:0 18px 30px #1d2c3d1f,inset 0 1px 0 #1d2c3d1a}

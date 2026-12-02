@@ -134,3 +134,12 @@
   const run = () => document.querySelectorAll('main :is(p,li,dd,dt,figcaption,blockquote,h1,h2,h3,h4)').forEach(glue);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run, { once: true }); else run();
 })();
+
+// Text links on a dark ground take a pool underline instead of the red one (see site-nav.css).
+(() => {
+  const mark = () => document.querySelectorAll('main :is(.ad-link,.concept-link,.ps-more,.tr-link,.od-link,.tc-reg,.sp-link,.pg-link,.nb-link,.cs-link,.sj-link)').forEach((a) => {
+    const m = getComputedStyle(a).color.match(/[\d.]+/g);
+    if (m && (0.299 * m[0] + 0.587 * m[1] + 0.114 * m[2]) > 165) a.classList.add('on-dark');
+  });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mark, { once: true }); else mark();
+})();
