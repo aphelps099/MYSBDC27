@@ -591,3 +591,16 @@ The desktop dropdown panel is navy on every page: statement in spaced capitals a
 with pool column names and a pool underline (end of the dropdown block in `assets/site-nav.css`). Where the bar itself
 is cream (pages on `home-tone.css` once scrolled: Home, the Marin Auto Works story, Join) the panel stays cream.
 Checked on 13 pages at 1440, 1180 and 1101, at the top and scrolled: no wrapped links, no horizontal overflow.
+
+## Finance Center page, open program template (December 2, 2026)
+
+- New page `advising/programs/finance-center/index.html` with `assets/program-open.css` ("New 2" on the concepts
+  canvas). The Specialty programs hub now links its Finance Center block here instead of to Funding.
+- Only the opening carries a program colour, from the site palette (pool for the Finance Center), set as
+  `--pf-ground`, `--pf-ink` and `--pf-dash` on `<main>`. No sage, and no colours from the old program sites.
+- The body is ordinary site sections. Two moments use 3px navy rules by the owner's choice: the figures plate
+  (a full box with 56px inside each cell) and the three steps. Nothing else on the page is ruled.
+- Content condensed from norcalsbdc.org/sbdc-finance-center. "$250M" is rounded from $250,418,653. The Tapa the
+  World photo is the 532px file from the live page; replace it when a larger original is found.
+- Buttons go to `signup.html?program=FC`. The sign-up and 641 pages do not read the code yet.
+- ProBiz and Tech Futures Group still use the earlier `assets/program.css`; they move to this template next.
