@@ -60,3 +60,23 @@
 .about-v5 main .a5-hero-copy>p:last-child,.about-v5 main .a5-intro h2+p{-webkit-text-stroke:.012em currentColor;paint-order:stroke fill;letter-spacing:-.01em}
 .about-v5 main .a5-hero-copy>p:last-child{font-size:clamp(24px,2.1vw,30px);line-height:1.3;max-width:24ch}
 .about-v5 main .a5-intro h2+p{font-size:clamp(24px,1.8vw,26px);line-height:1.3}
+
+/* ---------- About type, after the homepage (December 2026) ----------
+   The hero headline is the one large line of spaced capitals; section headings are small
+   spaced-capital lines. Clarendon carries the opening sentence, the sentence beside the numbers and
+   every number. "Local knowledge. Shared expertise." sits on deep Signal blue, with larger text
+   under each photograph and no sub-headings. The page ends on the numbers: no partners section and
+   no closing call to action of its own. */
+.about-v5 main .a5-hero-copy h1{font-size:clamp(30px,3.6vw,52px)!important;font-weight:600!important;letter-spacing:.09em!important;line-height:1.16!important;text-transform:uppercase!important}
+.about-v5 main h2:not(.region-statement){max-width:26em!important;font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
+.about-v5 main h2 br{display:none}
+.about-v5 main .a5-intro>div:first-child{padding-right:20%}
+.about-v5 main .a5-intro .a5-lede{max-width:none;margin-top:0;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(26px,2.4vw,34px);font-weight:400;letter-spacing:-.02em;line-height:1.2}
+.about-v5 main .a5-intro .a5-lede+p{max-width:27em;margin-top:28px;font-size:clamp(20px,1.7vw,24px);line-height:1.45}
+.about-v5 main .a5-ways{background:#164C8C;color:#f6f1e6}
+.about-v5 main .a5-ways h2{color:#C5E3EE}
+.about-v5 main .a5-cols p{max-width:none;margin-top:24px;font-size:clamp(19px,1.7vw,24px);line-height:1.38;color:#f6f1e6}
+.about-v5 main .a5-ways .concept-link{color:#f6f1e6!important;text-decoration-color:#8fc5d9!important}
+.about-v5 main .about-impact .impact-intro h2+p{max-width:22em;font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(24px,2.4vw,34px)!important;letter-spacing:-.02em!important;line-height:1.2!important}
+.about-v5 main dd:not(.result-note),.about-v5 main .region-count strong{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
+@media(max-width:760px){.about-v5 main .a5-intro>div:first-child{padding-right:0}}
