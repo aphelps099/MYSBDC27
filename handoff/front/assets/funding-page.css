@@ -65,3 +65,47 @@
   .advising-concept main.ad.fd .fd-path{max-width:300px}
   .advising-concept main.ad.fd .fd-options p,.advising-concept main.ad.fd .fd-faq details p{font-size:18px}
 }
+
+/* ---------- Funding type and people, after the homepage (December 2026) ----------
+   The hero headline is the one large line of spaced capitals; section headings are small
+   spaced-capital lines. Clarendon carries the six funding types, the step numbers and headings,
+   and the closing sentence. Two black-and-white client cutouts bring people into the page: a pair
+   bleeding off the left of "A clearer path to financing", and a faded halftone figure behind the
+   closing section, whose text is left-aligned in a narrow, indented column. */
+.advising-concept main.ad.fd .ad-hero-copy h1{font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(30px,3.6vw,52px)!important;font-weight:600!important;letter-spacing:.09em!important;line-height:1.16!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
+.advising-concept main.ad.fd .ad-hero-copy .ad-lead{max-width:19em!important;font-size:clamp(22px,2.2vw,32px)!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.2!important}
+.advising-concept main.ad.fd h2{font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
+.advising-concept main.ad.fd h2 br{display:none}
+.advising-concept main.ad.fd :is(.fd-options,.ad-steps) h3{font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(24px,2.2vw,32px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.12!important}
+.advising-concept main.ad.fd .ad-num{font-family:"clarendon-text-pro",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
+
+/* The pair beside the six options. */
+.advising-concept main.ad.fd .ad-topics{position:relative;overflow:hidden;grid-template-columns:minmax(0,6fr) minmax(0,6fr);padding:120px var(--x)}
+.advising-concept main.ad.fd .fd-path{position:static;min-height:clamp(380px,36vw,520px)}
+.advising-concept main.ad.fd .fd-path-grid{position:absolute;left:0;top:0;bottom:0;width:46%;background-image:linear-gradient(#1d2c3d12 1.5px,transparent 1.5px),linear-gradient(90deg,#1d2c3d12 1.5px,transparent 1.5px);background-size:44px 44px;-webkit-mask:linear-gradient(90deg,#000 55%,transparent);mask:linear-gradient(90deg,#000 55%,transparent)}
+.advising-concept main.ad.fd .fd-path-circle{position:absolute;left:4%;top:24%;width:27%;aspect-ratio:1;border-radius:50%;background:#8fc5d999}
+.advising-concept main.ad.fd .fd-path img{position:absolute;left:-9%;bottom:0;width:auto;max-width:none;height:min(70%,37vw)}
+.advising-concept main.ad.fd .fd-path figcaption{position:absolute;left:var(--x);top:clamp(40px,5vw,72px);z-index:2;color:var(--navy);font-size:13px;font-weight:700;letter-spacing:.16em;line-height:1.6;text-transform:uppercase}
+.advising-concept main.ad.fd .fd-path figcaption b{display:block;margin-top:6px;font-family:"clarendon-text-pro",Georgia,serif;font-size:clamp(22px,2.1vw,30px);font-weight:400;letter-spacing:-.02em;line-height:1.1;text-transform:none}
+
+/* Closing: a narrow left-aligned column, indented, with the halftone figure behind. */
+.advising-concept main.ad.fd .fd-close{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:clamp(72px,7.2vw,104px) var(--x) clamp(64px,6.4vw,92px) clamp(48px,17vw,260px)}
+.advising-concept main.ad.fd .fd-close>:is(div){position:relative;z-index:2;width:min(100%,clamp(340px,34vw,500px))}
+.advising-concept main.ad.fd .fd-close .ad-lead{margin-top:clamp(24px,2.4vw,34px);font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(30px,3.05vw,44px)!important;letter-spacing:-.02em!important;line-height:1.1!important;text-wrap:balance}
+.advising-concept main.ad.fd .fd-close-action{margin-top:clamp(32px,3vw,44px);padding:0}
+.advising-concept main.ad.fd .fd-close-notes{margin-top:clamp(40px,4vw,56px)}
+.advising-concept main.ad.fd .fd-close-figure{position:absolute;right:0;bottom:0;top:0;width:52%;margin:0;pointer-events:none}
+.advising-concept main.ad.fd .fd-close-figure img{position:absolute;right:-4%;bottom:0;width:auto;max-width:none;height:min(84%,36vw);opacity:.72;-webkit-mask:radial-gradient(circle,#000 0 50%,transparent 58%) 0 0/6px 6px;mask:radial-gradient(circle,#000 0 50%,transparent 58%) 0 0/6px 6px}
+.advising-concept main.ad.fd .fd-close-figure figcaption{position:absolute;right:24px;bottom:20px;color:var(--navy);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+@media(max-width:760px){
+  .advising-concept main.ad.fd .ad-topics{grid-template-columns:minmax(0,1fr);padding:72px 5% 0}
+  .advising-concept main.ad.fd .fd-path{position:relative;max-width:none;min-height:0;height:78vw;margin:0 -5.6%;overflow:hidden}
+  .advising-concept main.ad.fd .fd-path-grid{width:100%}
+  .advising-concept main.ad.fd .fd-path-circle{left:8%;top:22%;width:52%}
+  .advising-concept main.ad.fd .fd-path img{left:-6%;height:74%}
+  .advising-concept main.ad.fd .fd-path figcaption{left:5.6%;top:0}
+  .advising-concept main.ad.fd .fd-close{padding:72px 5% 0}
+  .advising-concept main.ad.fd .fd-close>:is(div){width:100%}
+  .advising-concept main.ad.fd .fd-close-figure{position:relative;width:auto;height:74vw;align-self:stretch;margin:40px -5.6% 0}
+  .advising-concept main.ad.fd .fd-close-figure img{right:-10%;height:100%}
+}
