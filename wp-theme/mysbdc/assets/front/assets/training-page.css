@@ -83,3 +83,18 @@
 @media(max-width:560px){
   .advising-concept main.ad.tn .tc-list{grid-template-columns:minmax(0,1fr)}
 }
+
+/* ---------- Training type, after the homepage (December 2026) ----------
+   The hero headline is the one large line of spaced capitals; section headings are small
+   spaced-capital lines. Clarendon carries the dates, the webinar titles, the sentence beside
+   "Keep learning" and the closing sentence. The closing section is centred, with one button. */
+.advising-concept main.ad.tn .tn-hero-copy h1{font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(30px,3.6vw,52px)!important;font-weight:600!important;letter-spacing:.09em!important;line-height:1.16!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
+.advising-concept main.ad.tn .tn-hero-copy .ad-lead{max-width:19em!important;font-size:clamp(22px,2.2vw,32px)!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.2!important}
+.advising-concept main.ad.tn :is(.tc-head h2,.od-head h2,.tn-close h2,.od-more h3){font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
+.advising-concept main.ad.tn .od-more h3{font-size:clamp(14px,1.1vw,16px)!important}
+.advising-concept main.ad.tn :is(.od-head h2,.tn-close h2) br{display:none}
+.advising-concept main.ad.tn .od-head p{max-width:20em!important;font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(22px,2.2vw,32px)!important;letter-spacing:-.02em!important;line-height:1.22!important}
+.advising-concept main.ad.tn .tn-close{display:flex;flex-direction:column;align-items:center;gap:0;padding:clamp(72px,8.4vw,120px) 5% clamp(80px,8.9vw,128px);text-align:center}
+.advising-concept main.ad.tn .tn-close>div:first-child{display:flex;flex-direction:column;align-items:center}
+.advising-concept main.ad.tn .tn-close .ad-lead{max-width:15em;margin-top:clamp(28px,2.8vw,40px);font-family:"clarendon-text-pro",Georgia,serif!important;font-size:clamp(32px,3.9vw,56px)!important;letter-spacing:-.02em!important;line-height:1.1!important;text-wrap:balance}
+.advising-concept main.ad.tn .tn-close-action{align-items:center;margin-top:clamp(36px,3.6vw,52px);padding:0}
