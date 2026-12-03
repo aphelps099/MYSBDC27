@@ -127,3 +127,8 @@
   .sp-index .d-quote{grid-template-columns:1fr;gap:0;min-height:0;padding:0 var(--g) 64px}
   .sp-index .d-cut{min-height:0;height:78vw;max-height:480px;margin-bottom:40px}
 }
+
+/* Specialty programs, closing ask tightened (December 3, 2026). */
+.sp-index .sp-close{padding-top:64px;padding-bottom:72px}
+.sp-index .sp-close .sp-pill{margin-top:32px}
+@media(max-width:700px){.sp-index .sp-close{padding-top:52px;padding-bottom:56px}}

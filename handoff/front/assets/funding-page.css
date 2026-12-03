@@ -123,3 +123,18 @@
   .advising-concept main.ad.fd .fd-path .fd-path-photo{left:-6%;height:74%}
   .advising-concept main.ad.fd .fd-path .fd-path-photo img{left:auto;height:100%}
 }
+
+/* Questions band, tightened (December 3, 2026): less padding above, below and between the questions, and the
+   open/close mark is a small pale pool box with a navy plus (cream with a minus when open). */
+.advising-concept main.ad.fd .fd-faq{padding-top:72px;padding-bottom:80px}
+.advising-concept main.ad.fd .fd-faq details{padding:12px 0}
+.advising-concept main.ad.fd .fd-faq details:first-child{padding-top:0}
+.advising-concept main.ad.fd .fd-faq summary{align-items:center;min-height:44px}
+.advising-concept main.ad.fd .fd-faq summary::after,.advising-concept main.ad.fd .fd-faq details[open] summary::after{content:"";width:32px;height:32px;border-radius:2px;background:linear-gradient(#1d2c3d,#1d2c3d) center/14px 2px no-repeat,linear-gradient(#1d2c3d,#1d2c3d) center/2px 14px no-repeat,#C5E3EE;transition:background-color .2s ease}
+.advising-concept main.ad.fd .fd-faq details[open] summary::after{background:linear-gradient(#1d2c3d,#1d2c3d) center/14px 2px no-repeat,#f6f1e6}
+.advising-concept main.ad.fd .fd-faq summary:hover::after{background-color:#f6f1e6}
+.advising-concept main.ad.fd .fd-faq details>div{margin-top:8px;padding-bottom:10px}
+@media(max-width:860px){
+  .advising-concept main.ad.fd .fd-faq{padding-top:56px;padding-bottom:60px;gap:28px}
+  .advising-concept main.ad.fd .fd-faq summary::after,.advising-concept main.ad.fd .fd-faq details[open] summary::after{width:28px;height:28px}
+}
