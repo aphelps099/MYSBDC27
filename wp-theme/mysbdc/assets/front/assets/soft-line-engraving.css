@@ -1,0 +1,51 @@
+/* Soft Line Engraving (approved on the Funding page, December 2026). A reusable image treatment:
+   the photograph stays clearly visible beneath fine horizontal lines. No edge fade.
+
+   Rectangular photograph:
+     <figure class="soft-line-engraving"><img src="photo.jpg" alt="..."></figure>
+   Transparent cutout (the backing takes the image's own silhouette, so shapes behind do not show through faces):
+     <figure class="soft-line-engraving soft-line-engraving--cutout" style="--sle-cutout:url('cutout.webp')">
+       <img src="cutout.webp" alt="..."></figure>
+
+   Variables, with the approved defaults:
+     --sle-pitch: 3.4px          line spacing            --sle-pitch-small: 2.8px   (760px and under)
+     --sle-line: 1.4px           full-opacity part       --sle-line-small: 1.2px    (760px and under)
+     --sle-strength: .18         how far the rest of each line is screened back (leaves 82% of the photo)
+     --sle-backing: #f6f1e6      paper colour under the screened image
+     --sle-cutout: none          cutouts only: the same image file, as url(...)
+
+   Where masking is not supported the image shows normally, with no filter and no backing. */
+.soft-line-engraving{
+  --sle-pitch:3.4px;--sle-line:1.4px;--sle-pitch-small:2.8px;--sle-line-small:1.2px;
+  --sle-strength:.18;--sle-backing:#f6f1e6;--sle-cutout:none;
+  --sle-p:var(--sle-pitch);--sle-l:var(--sle-line);
+  position:relative;display:block;margin:0;
+}
+.soft-line-engraving>img{display:block;width:100%;height:auto}
+@media (max-width:760px){
+  .soft-line-engraving{--sle-p:var(--sle-pitch-small);--sle-l:var(--sle-line-small)}
+}
+@supports (mask-composite: intersect) {
+  .soft-line-engraving{background:var(--sle-backing)}
+  .soft-line-engraving>img{
+    position:relative;
+    filter:contrast(1.1) saturate(.75);
+    -webkit-mask-image:linear-gradient(to bottom,#000 0 var(--sle-l),rgb(0 0 0 / calc(1 - var(--sle-strength))) var(--sle-l) var(--sle-p));
+    mask-image:linear-gradient(to bottom,#000 0 var(--sle-l),rgb(0 0 0 / calc(1 - var(--sle-strength))) var(--sle-l) var(--sle-p));
+    -webkit-mask-size:var(--sle-p) var(--sle-p);
+    mask-size:var(--sle-p) var(--sle-p);
+    -webkit-mask-repeat:repeat;
+    mask-repeat:repeat;
+    mask-composite:intersect;
+  }
+  .soft-line-engraving--cutout{background:none}
+  .soft-line-engraving--cutout::before{
+    content:"";position:absolute;inset:0;background:var(--sle-backing);pointer-events:none;
+    -webkit-mask-image:var(--sle-cutout);
+    mask-image:var(--sle-cutout);
+    -webkit-mask-size:100% 100%;
+    mask-size:100% 100%;
+    -webkit-mask-repeat:no-repeat;
+    mask-repeat:no-repeat;
+  }
+}

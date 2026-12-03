@@ -615,3 +615,16 @@ Checked on 13 pages at 1440, 1180 and 1101, at the top and scrolled: no wrapped 
   checklist, event row), each labelled with its number and name. Sample copy only.
 - It is not linked from any menu or page and carries `noindex,nofollow` (in the page, and from `inc/front.php` in the
   theme for the `styles/` address). It is a reference to build from, not an approval to use rules on every page.
+
+## Soft Line Engraving, shared image treatment (December 3, 2026)
+
+- `assets/soft-line-engraving.css` holds the treatment approved on the Funding page's Dick Taylor portrait (PR 116):
+  class `soft-line-engraving` on a wrapper around the image, plus `soft-line-engraving--cutout` and
+  `--sle-cutout:url(...)` for transparent cutouts. Variables and approved defaults: `--sle-pitch` 3.4px, `--sle-line`
+  1.4px, `--sle-pitch-small` 2.8px and `--sle-line-small` 1.2px (760px and under), `--sle-strength` .18 (leaves 82%),
+  `--sle-backing` #f6f1e6. Filter `contrast(1.1) saturate(.75)`, no edge fade, normal image where masking is
+  unsupported.
+- The Funding page now uses the shared class; its portrait renders pixel for pixel as before at 1440px and 390px.
+- Documented on the hidden `styles/` page with original and treated examples (the Dick Taylor cutout and the Marin
+  Auto Works shop photograph), markup, variables and guidance. Use for editorial portraits and business photography;
+  not for logos or images with essential text.
