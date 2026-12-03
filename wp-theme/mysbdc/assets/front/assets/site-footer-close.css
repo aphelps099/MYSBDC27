@@ -49,3 +49,26 @@
 @media(max-width:820px){
   .site-footer.nf .fc-main .sbdc-star{left:50%;bottom:-12%;width:110vw;margin-left:-55vw;opacity:.14}
 }
+
+/* Approved top-edge engraving vignette — December 3, 2026. */
+/* Isolated footer preview: same horizontal engraving as the Advising hero. */
+.site-footer.nf .fc-main{isolation:isolate}
+.site-footer.nf .fc-main::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  opacity:.11;
+  background:repeating-linear-gradient(to bottom,#8fc5d9 0 1px,transparent 1px 4px);
+}
+@media(max-width:820px){
+  .site-footer.nf .fc-main::before{background-size:auto 3px;background-image:repeating-linear-gradient(to bottom,#8fc5d9 0 1px,transparent 1px 3px)}
+}
+
+/* Engraving at the upper corners, fading toward the middle and lower edge. */
+.site-footer.nf .fc-main::before{
+  opacity:.18;
+  -webkit-mask-image:radial-gradient(ellipse 65% 100% at 0 0,#000 0%,#0009 35%,transparent 85%),radial-gradient(ellipse 65% 100% at 100% 0,#000 0%,#0009 35%,transparent 85%);
+  mask-image:radial-gradient(ellipse 65% 100% at 0 0,#000 0%,#0009 35%,transparent 85%),radial-gradient(ellipse 65% 100% at 100% 0,#000 0%,#0009 35%,transparent 85%);
+}
