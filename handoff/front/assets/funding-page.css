@@ -138,3 +138,38 @@
   .advising-concept main.ad.fd .fd-faq{padding-top:56px;padding-bottom:60px;gap:28px}
   .advising-concept main.ad.fd .fd-faq summary::after,.advising-concept main.ad.fd .fd-faq details[open] summary::after{width:28px;height:28px}
 }
+
+
+/* ---------- Funding, December 3 (later) ----------
+   Results as the styles page's figures plate, in the section's evergreen: two large numbers in a 3px box.
+   Question marks as open boxes with a cream stroke. The closing figure: a larger neutral-grey cutout in front of a
+   pool rectangle and a graph-paper rectangle. */
+.advising-concept main.ad.fd .fd-results{display:block;padding:72px var(--x) 76px;color:var(--evergreen)}
+.advising-concept main.ad.fd .fd-figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px;border:3px solid var(--evergreen)}
+.advising-concept main.ad.fd .fd-figs>div{padding:44px clamp(24px,4vw,56px) 40px}
+.advising-concept main.ad.fd .fd-figs>div+div{border-left:3px solid var(--evergreen)}
+.advising-concept main.ad.fd .fd-big{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(72px,10.5vw,160px);font-weight:400;letter-spacing:-.03em;line-height:1}
+.advising-concept main.ad.fd .fd-figs .fd-big+p{margin-top:14px;font-size:clamp(17px,1.5vw,21px);line-height:1.45;color:var(--navy)}
+.advising-concept main.ad.fd .fd-results .ad-note{margin-top:22px;color:var(--navy)}
+
+.advising-concept main.ad.fd .fd-faq summary::after,.advising-concept main.ad.fd .fd-faq details[open] summary::after{box-sizing:border-box;border:1.5px solid #f6f1e6;background:linear-gradient(#f6f1e6,#f6f1e6) center/14px 1.5px no-repeat,linear-gradient(#f6f1e6,#f6f1e6) center/1.5px 14px no-repeat,transparent;transition:background-color .2s ease}
+.advising-concept main.ad.fd .fd-faq details[open] summary::after{background:linear-gradient(#f6f1e6,#f6f1e6) center/14px 1.5px no-repeat,transparent}
+.advising-concept main.ad.fd .fd-faq summary:hover::after{background:linear-gradient(#1d2c3d,#1d2c3d) center/14px 1.5px no-repeat,linear-gradient(#1d2c3d,#1d2c3d) center/1.5px 14px no-repeat,#f6f1e6}
+.advising-concept main.ad.fd .fd-faq details[open] summary:hover::after{background:linear-gradient(#1d2c3d,#1d2c3d) center/14px 1.5px no-repeat,#f6f1e6}
+
+.advising-concept main.ad.fd .fd-close-figure{width:50%}
+.advising-concept main.ad.fd .fd-close-pool{position:absolute;right:0;top:16%;bottom:0;width:66%;background:#8fc5d9}
+.advising-concept main.ad.fd .fd-close-grid{position:absolute;right:38%;top:7%;width:46%;height:64%;background-color:#f6f1e6;background-image:linear-gradient(#1d2c3d2e 1.5px,transparent 1.5px),linear-gradient(90deg,#1d2c3d2e 1.5px,transparent 1.5px);background-size:36px 36px;box-shadow:inset 0 0 0 1.5px #1d2c3d2e}
+.advising-concept main.ad.fd .fd-close-figure img{right:4%;height:min(97%,46vw);opacity:1;filter:contrast(1.04)}
+.advising-concept main.ad.fd .fd-close-figure figcaption{z-index:2}
+@media(max-width:860px){
+  .advising-concept main.ad.fd .fd-results{padding:52px 5% 56px}
+  .advising-concept main.ad.fd .fd-figs{grid-template-columns:minmax(0,1fr)}
+  .advising-concept main.ad.fd .fd-figs>div{padding:26px 22px 24px}
+  .advising-concept main.ad.fd .fd-figs>div+div{border-left:0;border-top:3px solid var(--evergreen)}
+  .advising-concept main.ad.fd .fd-big{font-size:clamp(64px,19vw,96px)}
+  .advising-concept main.ad.fd .fd-close-figure{width:auto;height:92vw}
+  .advising-concept main.ad.fd .fd-close-pool{top:18%;width:74%}
+  .advising-concept main.ad.fd .fd-close-grid{right:auto;left:5%;top:6%;width:56%;height:60%}
+  .advising-concept main.ad.fd .fd-close-figure img{right:4%;height:98%}
+}
