@@ -1648,3 +1648,105 @@ body.site-menu-active .menu-help{--eng-fill:#14253A;--eng-ink:rgb(143 197 217 / 
   background:radial-gradient(140% 110% at 0% 0%,var(--eng-fill) 38%,transparent 100%),
     repeating-linear-gradient(to bottom,var(--eng-ink) 0 1px,transparent 1px var(--eng-pitch)),var(--eng-fill)}
 @media(max-width:759px){.home .home-biz,.home .home-adv .mysbdc-client-counselor-overview{--eng-pitch:3px}}
+
+/* 13e — Training, in the Home version 4 type. Flat cream ground, spaced-caps page headline, months
+   under 3px navy rules with 2px rules between sessions, square caps controls, flush course tiles. */
+body:has(.training),body:has(main.ms-page){background:#f6f1e6}
+.training{--r:3px solid #1d2c3d;--d:"Quadrant Notepad",var(--font-serif)}
+.training .ms-index-mark{display:none}
+.training-eyebrow{font:700 .8125rem/1.3 var(--font-sans);letter-spacing:.16em}
+.training-head{align-items:end}
+.training-head h1{margin-top:20px;font:700 clamp(1.875rem,3.4vw,3.125rem)/1.1 var(--font-sans);letter-spacing:.09em;text-transform:uppercase}
+.training-intro{font-size:clamp(1.125rem,1.5vw,1.375rem);font-weight:300;line-height:1.4;color:var(--ink)}
+.training-section-head h2{font:400 clamp(2rem,3.2vw,2.875rem)/1.05 var(--d);letter-spacing:-.03em}
+.training-section-head>.lib-meta,.training .lib-month>div>h3+p,.training .session-act .lib-meta,.training .session .lib-kicker,.course-meta{font:700 .6875rem/1.5 var(--font-sans)!important;letter-spacing:.14em!important;text-transform:uppercase;color:var(--ink-3)}
+.training .pill{min-height:44px;padding:0 16px;border-radius:2px;font:700 .75rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+.training .pill[aria-pressed=true]{background:#1d2c3d;color:#f6f1e6}
+.training .lib-month{grid-template-columns:200px minmax(0,1fr);gap:0;margin-top:0;border-top:var(--r)}
+.training .lib-filters+.lib-month{margin-top:36px}
+.training .lib-month:last-of-type{border-bottom:var(--r)}
+.training .lib-month>div:first-child{padding:32px 24px 32px 0}
+.training .lib-month>div>h3{font:400 2rem/1.05 var(--d)}
+.training .lib-stack{border-left:var(--r)}
+.training .session,.training .session:nth-child(odd of .session:not([hidden])){background:none;border-radius:0;padding:30px 0 22px 36px;gap:28px}
+.training .session+.session{border-top:2px solid #1d2c3d}
+.training .schedule-date{width:64px}
+.training .schedule-date b{font:400 2.75rem/1 var(--d);letter-spacing:-.03em}
+.training .schedule-date span{letter-spacing:.14em;font-size:.6875rem}
+.training .session h4{font:600 clamp(1.1875rem,1.6vw,1.4375rem)/1.22 var(--font-sans);letter-spacing:-.012em}
+.training .session-body>.lib-meta{font-size:1rem;color:var(--ink)}
+.training .more summary{min-height:40px;color:var(--ink);font:700 .6875rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:7px}
+.training .session-act .btn{min-height:46px;border:2px solid #1d2c3d;border-radius:2px;background:none;font:700 .75rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:#1d2c3d}
+.training .session-act .btn[aria-pressed=true]{background:#C5E3EE;border-color:#C5E3EE}
+.training-courses{gap:0}
+.course-card{border-radius:0;min-height:300px;padding:28px}
+.course-card.course-finance{background:#e6dfd0}.course-card.course-marketing{background:#C5E3EE}.course-card.course-operations{background:#8fc5d9}
+.course-card.course-capital{--f:#243B50;background:radial-gradient(140% 110% at 0% 0%,var(--f) 38%,transparent 100%),repeating-linear-gradient(to bottom,rgb(143 197 217 / .26) 0 1px,transparent 1px 4px),var(--f)}
+.course-top .training-eyebrow{font-size:.6875rem;letter-spacing:.14em}
+.training .course-card h3{font:400 clamp(1.375rem,1.8vw,1.625rem)/1.12 var(--d)}
+.course-capital .course-meta{color:var(--mysbdc-on-navy-muted)}
+.course-foot{font:700 .6875rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:899px){.training .lib-month{grid-template-columns:1fr}.training .lib-month>div:first-child{padding:22px 0 18px}.training .lib-stack{border-left:0;border-top:2px solid #1d2c3d}.training .session,.training .session:nth-child(odd of .session:not([hidden])){padding:24px 0 16px}}
+
+/* 13f — Milestones page and milestone forms. The page is set like the Home milestones section. The
+   form sits between two 3px navy rules with its colour panel joined at the left: choices are ruled
+   rows, fields have 2px navy outlines, the selected choice fills pale pool. */
+.ms-page{--d:"Quadrant Notepad",var(--font-serif);--r:3px solid #1d2c3d}
+.ms-page .ms-label{font:700 .75rem/1.3 var(--font-sans)!important;letter-spacing:.16em!important;text-transform:uppercase}
+/* Milestones page */
+.milestone-index-head h1{font:400 clamp(2.25rem,4vw,3.5rem)/1 var(--d);letter-spacing:-.03em}
+.milestone-index-intro>p:first-child{font-size:clamp(1.125rem,1.5vw,1.375rem);font-weight:300;line-height:1.4;color:var(--ink)}
+.milestone-index-meta{font:700 .6875rem/1.5 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.milestone-index .ms-grid{gap:0}
+.milestone-index .ms-action{border-radius:0;min-height:300px;padding:28px}
+.milestone-index .ms-beginning{--ms-field:#243B50}
+.milestone-index .ms-action-copy strong{font:400 clamp(1.25rem,1.75vw,1.5rem)/1.1 var(--d);letter-spacing:-.02em}
+.milestone-index .ms-action-copy>span{font:700 .6875rem/1.4 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+/* Milestone forms */
+.ms-editorial .ms-back{font:700 .6875rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+.ms-editorial .ms-back .link-label{text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:7px}
+.ms-workspace{gap:0;border-top:var(--r);border-bottom:var(--r)}
+.ms-context{border-radius:0;min-height:0;align-self:stretch!important;position:static;padding:36px 28px}
+.ms-context-title{font:400 2.25rem/1.02 var(--d);letter-spacing:-.03em}
+.ms-context-foot p,.ms-context-foot span{font:700 .6875rem/1.5 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+.ms-editorial .ms-card{background:none;border-radius:0;padding:36px 0 40px clamp(28px,3.5vw,48px)}
+.ms-editorial .steps li{width:28px;height:3px;border-radius:0}
+.ms-editorial .steps .count{font:700 .6875rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+.ms-editorial .ms-card .step-panel h1{font:400 clamp(2rem,3.2vw,2.75rem)/1.05 var(--d);letter-spacing:-.03em}
+.ms-editorial .ms-card .step-panel .lead{font-size:1.125rem;font-weight:300;color:var(--ink)}
+.ms-editorial .options{gap:0;border-bottom:2px solid #1d2c3d}
+.ms-editorial .ms-card .options .option,.ms-editorial .ms-card .options .option:has(input:checked){min-height:64px;padding:16px 18px;border:0;border-top:2px solid #1d2c3d;border-radius:0;background:none}
+.ms-editorial .ms-card .options .option:has(input:checked){background:#C5E3EE}
+.ms-editorial .ms-card .option strong{font-size:1.125rem;font-weight:600}
+.ms-editorial .ms-card .option input{border:2px solid #1d2c3d;background:transparent}
+.ms-editorial .ms-card .option input:checked{background:#1d2c3d;border-color:#1d2c3d}
+.ms-editorial .ms-card .pills{gap:0}
+.ms-editorial .ms-card .pills .option,.ms-editorial .ms-card .pills .option:has(input:checked){border:2px solid #1d2c3d;border-radius:0;background:none;margin:0 -2px -2px 0}
+.ms-editorial .ms-card .pills .option:has(input:checked){background:#C5E3EE}
+.ms-editorial .ms-card .field label,.ms-editorial .ms-card legend{font:700 .75rem/1.4 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+.ms-editorial .ms-card .optional{letter-spacing:.08em}
+.ms-editorial .ms-card input[type=text],.ms-editorial .ms-card select,.ms-editorial .ms-card textarea{border:2px solid #1d2c3d;border-radius:2px;background-color:#fffdf8}
+.ms-editorial .ms-tip{font-size:1rem}
+.ms-editorial .ms-card .btn-primary{min-height:52px;border-radius:2px;background:#1d2c3d;color:#f6f1e6;font:700 .8125rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+.ms-editorial .ms-card .link{font:700 .6875rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:7px}
+.ms-editorial .ms-review{border-radius:0;background:#C5E3EE}
+.ms-editorial .ms-review .ms-sentence{font-family:var(--d);font-size:1.625rem;line-height:1.3}
+.ms-form-privacy{margin:20px 0 0 clamp(28px,3.5vw,48px)}
+@media(max-width:899px){.ms-editorial .ms-card{padding:28px 0 32px}.ms-form-privacy{margin-left:0}}
+.ms-form-main{padding-bottom:32px}
+.ms-editorial .ms-card .ms-attest{padding:0;background:none;border-radius:0}
+.ms-editorial .ms-card .ms-attest-agree,.ms-editorial .ms-card .ms-attest-agree:has(input:checked){border:2px solid #1d2c3d;border-radius:0;background:none}
+.ms-editorial .ms-card .ms-attest-agree:has(input:checked){background:#C5E3EE}
+.ms-editorial .stepper{padding:0;border:2px solid #1d2c3d;border-radius:2px;background:#fffdf8}
+.ms-editorial .stepper button{border-radius:0}
+.ms-editorial .ms-card .stepper input{font-family:var(--d);border-radius:0;background:none}
+/* Milestone shared */
+.ms-editorial-done .ms-card{border-radius:0;border-top:var(--r);border-bottom:var(--r);background:none}
+.ms-editorial-done h1{font-family:var(--d)}
+.ms-editorial-done .lead{font-weight:300;color:var(--ink)}
+.ms-editorial-done .btn-primary{border-radius:2px;background:#1d2c3d;color:#f6f1e6;font:700 .8125rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+.ms-editorial-done .link{font:700 .6875rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:7px}
+.ms-editorial-done .ms-more h2{font-family:var(--d)}
+.ms-editorial-done .ms-more ul{gap:0}
+.ms-editorial-done .ms-more a{border-radius:0;font:400 1.25rem/1.2 var(--d)}
+.ms-editorial-done .ms-more li:nth-child(4) a{background:#243B50}
