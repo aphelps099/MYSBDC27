@@ -17,6 +17,21 @@ function mysbdc_sanitize_checkbox( $value ) {
 	return (bool) $value;
 }
 
+/** The colours the announcement bar can take. */
+function mysbdc_announcement_colors() {
+	return array(
+		'cream' => __( 'Cream', 'mysbdc' ),
+		'pool'  => __( 'Pool blue', 'mysbdc' ),
+		'navy'  => __( 'Deep navy', 'mysbdc' ),
+		'berry' => __( 'Berry red', 'mysbdc' ),
+	);
+}
+
+/** Keep the colour to one on the list. */
+function mysbdc_sanitize_announcement_color( $value ) {
+	return array_key_exists( (string) $value, mysbdc_announcement_colors() ) ? (string) $value : 'cream';
+}
+
 /** Keep only the digits of a phone number, for the tel: link. */
 function mysbdc_sanitize_phone_number( $value ) {
 	return preg_replace( '/[^0-9+]/', '', (string) $value );
@@ -45,6 +60,7 @@ function mysbdc_customize_register( $wp_customize ) {
 				'announcement_text'       => array( __( 'Message', 'mysbdc' ), 'text' ),
 				'announcement_link_label' => array( __( 'Link text', 'mysbdc' ), 'text' ),
 				'announcement_link_url'   => array( __( 'Link address', 'mysbdc' ), 'url' ),
+				'announcement_color'      => array( __( 'Colour', 'mysbdc' ), 'select' ),
 			),
 		),
 		'mysbdc_links'        => array(
@@ -80,6 +96,7 @@ function mysbdc_customize_register( $wp_customize ) {
 		'url'      => 'esc_url_raw',
 		'email'    => 'sanitize_email',
 		'tel'      => 'mysbdc_sanitize_phone_number',
+		'select'   => 'mysbdc_sanitize_announcement_color',
 	);
 	$defaults   = mysbdc_setting_defaults();
 
@@ -110,6 +127,7 @@ function mysbdc_customize_register( $wp_customize ) {
 					'description' => $field[2] ?? '',
 					'section'     => $section_id,
 					'type'        => $type,
+					'choices'     => 'select' === $type ? mysbdc_announcement_colors() : array(),
 				)
 			);
 		}

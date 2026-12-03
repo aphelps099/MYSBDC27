@@ -121,7 +121,9 @@ function mysbdc_front_announcement() {
 	$key   = substr( md5( $text . '|' . $label . '|' . $url ), 0, 8 );
 	$link  = ( '' !== $label && '' !== $url ) ? '<a href="' . esc_url( $url ) . '">' . esc_html( $label ) . '</a>' : '';
 
-	return '<aside class="site-announce" aria-label="' . esc_attr__( 'Announcement', 'mysbdc' ) . '" data-announce="' . esc_attr( $key ) . '">'
+	$color = mysbdc_sanitize_announcement_color( mysbdc_setting( 'announcement_color' ) );
+
+	return '<aside class="site-announce is-' . esc_attr( $color ) . '" aria-label="' . esc_attr__( 'Announcement', 'mysbdc' ) . '" data-announce="' . esc_attr( $key ) . '">'
 		. '<p><span>' . esc_html( $text ) . '</span>' . $link . '</p>'
 		. '<button class="site-announce-close" type="button" aria-label="' . esc_attr__( 'Close announcement', 'mysbdc' ) . '"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="m2.5 2.5 7 7m0-7-7 7"/></svg></button>'
 		. '</aside>'

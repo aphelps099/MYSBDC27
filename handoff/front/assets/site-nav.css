@@ -320,6 +320,15 @@ html:not(.wf-wait) body{transition:opacity .28s ease}
 .site-announce p{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:2px 14px;margin:0;text-align:center}
 .site-announce a{color:inherit;font-weight:700;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
 .site-announce a:hover{text-decoration-color:#C23C3C}
+/* Serif message (Quadrant Notepad), and the colours the Customizer offers. */
+.site-announce p{font-family:"Quadrant Notepad",Georgia,serif;font-size:17px;letter-spacing:-.015em;line-height:1.3}
+.site-announce.is-pool{background:#8fc5d9}
+.site-announce.is-navy{background:#16222f;color:#f6f1e6}
+.site-announce.is-berry{background:#C23C3C;color:#fffdf8}
+.site-announce:is(.is-pool,.is-berry) a:hover{text-decoration-color:#1d2c3d}
+.site-announce.is-navy a:hover{text-decoration-color:#8fc5d9}
+.site-announce:is(.is-navy,.is-berry) .site-announce-close:hover svg{background:#f6f1e6;color:#16222f}
+.site-announce:is(.is-navy,.is-berry) .site-announce-close:focus-visible{outline-color:#f6f1e6}
 .site-announce-close{position:absolute;right:max(16px,calc(var(--nav-gutter,48px) - 12px));top:50%;display:grid;place-items:center;width:44px;height:44px;margin-top:-22px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
 .site-announce-close svg{box-sizing:border-box;width:22px;height:22px;padding:4px;border:1.5px solid currentColor;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:square;transition:background-color .2s ease,color .2s ease}
 .site-announce-close:hover svg{background:#1d2c3d;color:#f6f1e6}
@@ -327,6 +336,41 @@ html:not(.wf-wait) body{transition:opacity .28s ease}
 .site-announce.is-closing{opacity:0;pointer-events:none}
 .site-nav,.concept-page .site-nav{top:var(--announce-h,0px)}
 .site-nav{transition:top .32s cubic-bezier(.2,.7,.2,1)}
-@media(max-width:700px){.site-announce{justify-content:flex-start;padding:9px 56px 9px 20px;font-size:13.5px}.site-announce p{justify-content:flex-start;text-align:left}.site-announce-close{right:6px}}
+@media(max-width:700px){.site-announce{justify-content:flex-start;padding:9px 56px 9px 20px;font-size:13.5px}.site-announce p{justify-content:flex-start;text-align:left;font-size:15.5px}.site-announce-close{right:6px}}
 @media(prefers-reduced-motion:reduce){.site-announce,.site-nav{transition:none}}
 @media print{.site-announce{display:none}}
+
+/* Sleek page headers (Advising, Funding, Stories and the specialty program pages): one 400px band, no button.
+   Label, headline with its rule, one sentence, picture. The first call to action is the one in the bar above. */
+.advising-concept main.ad .ad-hero,.pf-page main>section.pf-open{height:400px;min-height:0;overflow:hidden}
+.advising-concept main.ad .ad-hero :is(.ad-btn,.ad-link),.pf-open .pf-btn{display:none!important}
+.advising-concept main.ad .ad-hero .ad-hero-copy,.advising-concept main.ad .ad-hero-collage .ad-hero-copy{align-self:center;padding:0 56px 0 var(--x)!important}
+.advising-concept main.ad .ad-hero h1,.advising-concept main.ad.fd .ad-hero-copy h1,.advising-concept main.ad.st .ad-hero-copy h1{margin-top:16px!important;font-size:clamp(30px,3.3vw,48px)!important}
+.advising-concept main.ad .ad-hero .ad-lead,html .advising-concept main.ad .ad-hero.ad-hero-collage .ad-hero-copy p.ad-lead,.advising-concept main.ad.fd .ad-hero-copy .ad-lead,.advising-concept main.ad.st .ad-hero-copy .ad-lead{margin-top:26px!important;max-width:24em!important;font-size:clamp(18px,1.5vw,22px)!important;line-height:1.35!important;font-weight:300!important;letter-spacing:-.01em!important}
+.advising-concept main.ad .ad-hero-photo,.advising-concept main.ad.fd .ad-hero-photo,.advising-concept main.ad .ad-hero-conversation{min-height:0!important;height:400px;aspect-ratio:auto!important}
+.advising-concept main.ad .ad-hero-conversation img{width:auto!important;height:98%!important;left:auto!important;right:3%!important}
+.advising-concept main.ad .ad-hero-conversation::before{top:14%!important;left:auto!important;right:-8%!important;width:auto!important;height:150%!important}
+.advising-concept main.ad .ad-hero-collage{grid-template-columns:minmax(0,7fr) minmax(0,5fr)!important}
+.pf-open .pf-open-copy{padding-block:0!important}
+.pf-page main .pf-open h1{margin-top:16px!important}
+@media(min-width:901px){.pf-page main .pf-open h1{font-size:clamp(34px,3.6vw,54px)!important}}
+.pf-open h1:after{margin-top:18px!important}
+.pf-open .pf-claim{margin-top:20px!important;font-size:clamp(20px,1.8vw,26px)!important;max-width:none!important}
+.pf-open figure img{min-height:0!important;object-position:50% 0!important}
+.pf-open .finance-collage:not(.pm-collage) .finance-collage-person{top:-50%!important;bottom:auto!important;left:50%!important;width:auto!important;height:205%!important;aspect-ratio:3/2;transform:translateX(-50%)}
+.pf-open .finance-collage:not(.pm-collage) .finance-collage-person>img{width:100%!important;height:100%!important}
+.pf-open .finance-collage::after{top:12%!important}
+.pf-open figure,.pf-open .finance-collage{height:400px;min-height:0!important}
+@media(max-width:900px){
+  .advising-concept main.ad .ad-hero,.pf-page main>section.pf-open{height:auto}
+  .advising-concept main.ad .ad-hero .ad-hero-copy,.advising-concept main.ad .ad-hero-collage .ad-hero-copy{padding:40px 5% 36px!important}
+  .advising-concept main.ad .ad-hero-collage{grid-template-columns:minmax(0,1fr)!important}
+  .advising-concept main.ad .ad-hero-photo,.advising-concept main.ad.fd .ad-hero-photo,.advising-concept main.ad .ad-hero-conversation,.pf-open figure,.pf-open .finance-collage{height:56vw}
+  .pf-open .finance-collage:not(.pm-collage) .finance-collage-person{height:180%!important}
+  .pf-open figure,.pf-open .finance-collage{width:100%}
+  .pf-open .pf-open-copy{padding:40px 20px 32px!important}
+}
+.pf-open .pm-collage .finance-collage-person{left:auto!important;right:2%!important;bottom:0!important;width:auto!important;height:96%!important}
+.pf-page main .pf-open .pm-collage .finance-collage-person>img{width:auto!important;height:100%!important;max-width:none}
+@media(max-width:900px){.pf-page main .pf-open h1{font-size:clamp(26px,8vw,40px)!important}}
+@media(max-width:900px){.pf-page main .pf-open.pm-long h1{font-size:clamp(20px,6.2vw,40px)!important}}
