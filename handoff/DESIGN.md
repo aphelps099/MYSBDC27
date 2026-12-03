@@ -117,3 +117,10 @@ for new pages; refresh them deliberately when those forms are in scope. Keep unr
 Review new work at desktop and phone widths. Preserve readable contrast, visible keyboard focus,
 clear labels, comfortable touch targets, and reduced-motion support. The design should stay calm
 and usable when content grows, the sidebar expands, or the layout becomes a mobile view.
+
+## Home, version 4
+
+Approved December 2026: Home takes the public website's type and flat colour fields (square corners,
+no offset plate, caps labels, the website serif for names and dates). See the note in
+[README.md](README.md). Where this differs from the guidance above, version 4 governs Home only;
+the other app pages keep the earlier standard until they are redesigned.

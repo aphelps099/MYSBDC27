@@ -327,3 +327,14 @@ See [DESIGN.md](DESIGN.md) for the approved direction as pages are developed or 
 - **Spanish.** The language control is designed; no Spanish copy is included.
 
 All names, dates, numbers and the advisor are sample content. Photos are the repository's existing preview images.
+
+## Home, version 4 (December 2026)
+
+Home (`dashboard.html`, `dashboard-new.html`) now follows the approved "version 4, welcome moved up"
+board: the greeting sits apart across the full width in spaced capitals (`.home-hello`, a new wrapper
+before `.home-main`), and the next step and the business card start on one line beneath it. The next
+step is a flat pale pool field, section names are caps labels, names and dates use the website serif
+(Quadrant Notepad, loaded from `front/assets/fonts/`), links are caps on a red underline, and the navy
+business card joins the sand advisor card. Milestone tiles keep their colours and sit edge to edge.
+All of it is the block "13b — Home, version 4" at the end of `assets/mysbdc.css`; other app pages are
+unchanged.

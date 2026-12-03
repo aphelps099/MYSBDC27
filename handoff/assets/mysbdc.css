@@ -1537,3 +1537,81 @@ body:has(.gate-editorial){background:var(--mysbdc-brand-cream)}
   .gate-editorial .gate-alt .link{margin-left:0;margin-top:10px}
 }
 @media(max-width:359px){.gate-editorial .gate-say h1{font-size:1.6rem}}
+
+/* 13b — Home, version 4 (approved December 2026): the public website's type and flat colour fields.
+   The greeting sits apart across the full width in spaced capitals; the next step and the business card
+   start on one line beneath it. Section names are caps labels, names and dates are in the website serif,
+   links are caps on a red underline. The business (navy) joins the advisor (sand). No shadows, no gradients. */
+@font-face{font-family:"Quadrant Notepad";src:url("../front/assets/fonts/quadrant-notepad-regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+body:has(main.home){background:#f6f1e6}
+.home{--font-display:"Quadrant Notepad",var(--font-serif);--ink:#1d2c3d;--ink-3:#4a5565;--side:340px;grid-template-areas:"hello hello" "main side" "ms ms";padding-top:clamp(28px,4vw,56px)}
+.home-hello{grid-area:hello;min-width:0;margin-bottom:clamp(40px,6vw,84px)}
+.hello{font:700 clamp(1.75rem,3.35vw,3rem)/1.08 var(--font-sans);letter-spacing:.09em;word-spacing:0;text-transform:uppercase;color:var(--ink);text-wrap:balance}
+.hello-sub{margin-top:clamp(16px,2vw,26px);font-size:clamp(1.25rem,1.75vw,1.5625rem);font-weight:300;letter-spacing:-.01em;color:var(--ink)}
+.home .kicker,.home h2.sec{font:700 .8125rem/1.4 var(--font-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.home .link{min-height:44px;font:700 .8125rem/1.2 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:8px}
+.home .link:hover{color:#2e5673}
+
+.home .mysbdc-client-next-steps-overview{margin-top:0;padding:clamp(24px,3vw,44px) clamp(22px,2.8vw,40px) clamp(20px,2.6vw,36px);border-radius:0;background:#C5E3EE;box-shadow:none}
+.home .mysbdc-client-next-steps-overview>.kicker{color:var(--ink)}
+.home .memo{max-width:21em;margin-top:clamp(14px,1.6vw,22px);font:400 clamp(1.5rem,2.25vw,2rem)/1.18 var(--font-display);letter-spacing:-.02em}
+.home .memo-from{margin-top:clamp(18px,2vw,26px);font:700 .75rem/1.4 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.home .memo-from strong{font-weight:700}
+.home .memo-from .ph{background:#f6f1e6;color:var(--ink)}
+.home .memo-links{margin-top:clamp(14px,1.8vw,24px)}
+
+.home .home-biz{padding:clamp(28px,3vw,44px) clamp(24px,2.4vw,32px) clamp(24px,2.6vw,36px);border-radius:0;background:#1d2c3d;color:#f6f1e6}
+.home .home-biz .kicker{color:#8fc5d9;font-size:.8125rem;letter-spacing:.16em}
+.home .home-biz .h-name{margin-top:clamp(18px,2vw,26px);font:400 clamp(2rem,2.8vw,2.5rem)/1 var(--font-display);letter-spacing:-.02em;color:#C5E3EE}
+.home .home-biz .where{margin-top:18px;font:700 .75rem/1.5 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:#f6f1e6}
+.home .biz-facts{gap:12px;margin-top:28px}
+.home .biz-facts dt{font:700 .6875rem/1.4 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:#f6f1e6}
+.home .biz-facts dd{font:400 1.1875rem/1.2 var(--font-display);letter-spacing:-.01em}
+.home .home-biz .link{margin-top:22px;color:#f6f1e6;text-decoration-color:#8fc5d9;text-decoration-thickness:2px;text-underline-offset:8px}
+.home .home-biz .link:hover{color:#C5E3EE}
+.home .home-biz .link .ms-arrow{display:none}
+
+.home .home-adv{gap:0;margin-top:0}
+.home .home-adv .mysbdc-client-counselor-overview{padding:clamp(28px,3vw,40px) clamp(24px,2.4vw,32px);border-radius:0;background:#e6dfd0}
+.home .adv{margin-top:18px}
+.home .adv .h-name{font:400 1.625rem/1.1 var(--font-display);letter-spacing:-.02em}
+.home .home-adv p{color:var(--ink)}
+.home .adv p{margin-top:6px}
+.home .adv-actions{margin-top:16px}
+.home .adv-picks{margin-top:28px}
+.home .picks{margin-top:8px}
+.home .picks strong{font:400 1.25rem/1.2 var(--font-display);letter-spacing:-.015em;color:var(--ink);text-decoration:none}
+.home .picks a:hover strong{text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:6px}
+.home .picks span{margin-top:8px;font:700 .6875rem/1.4 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.home .home-adv>.private{margin-top:clamp(28px,3vw,40px);color:var(--ink)}
+
+.home .home-more{margin-top:clamp(48px,6vw,80px)}
+.home .sec-head{align-items:center}
+.home .rows{gap:clamp(22px,2.4vw,30px);margin-top:clamp(14px,2vw,26px)}
+.home .row{grid-template-columns:64px minmax(0,1fr) auto;gap:4px 16px}
+.home .schedule-date b{font:400 2.75rem/1 var(--font-display);letter-spacing:-.03em}
+.home .schedule-date span{margin-top:8px;font-size:.6875rem;letter-spacing:.14em}
+.home .row h3{font:400 clamp(1.25rem,1.7vw,1.5rem)/1.2 var(--font-display);letter-spacing:-.02em}
+.home .row .meta{gap:2px 18px;margin-top:8px;font:700 .6875rem/1.5 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.home .row .ok{color:var(--mysbdc-brand-evergreen)}
+.home .sec-sub{color:var(--ink)}
+
+.home .milestones{margin-top:clamp(64px,8vw,120px)}
+.home .milestones .ms-eyebrow{font-size:.8125rem;letter-spacing:.16em}
+.home .milestones h2{font:400 clamp(2rem,3.4vw,3rem)/.98 var(--font-display);letter-spacing:-.03em}
+.home .ms-prompt{max-width:22em;color:var(--ink);font-size:clamp(1.25rem,1.65vw,1.5rem);font-weight:300;line-height:1.38;letter-spacing:-.01em}
+.home .ms-prompt .ms-reassurance{margin-top:14px;font:700 .6875rem/1.5 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.home .ms-grid{gap:0;margin-top:clamp(24px,2.6vw,36px)}
+.home .ms-action{min-height:300px;padding:28px;border-radius:0}
+.home .ms-beginning{--ms-field:#243B50}
+.home .ms-action-copy{gap:10px}
+.home .ms-action-copy strong{font:400 clamp(1.25rem,1.75vw,1.5rem)/1.1 var(--font-display);letter-spacing:-.02em}
+.home .ms-action-copy>span{font:700 .6875rem/1.4 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:1099px){.home{--side:300px}.home .ms-action{min-height:148px;padding:24px 36px 24px 24px}}
+@media(max-width:939px){
+  .home-hello{order:0;margin-bottom:clamp(28px,5vw,44px)}
+  .home .home-biz{margin-top:0}
+  .home .home-more{margin-top:clamp(44px,7vw,64px)}
+  .home .home-adv{margin-top:clamp(44px,7vw,64px)}
+}
+@media(max-width:599px){.home .ms-action{min-height:112px;padding:18px 32px 18px 18px}}
