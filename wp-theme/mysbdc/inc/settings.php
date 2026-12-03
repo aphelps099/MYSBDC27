@@ -28,6 +28,7 @@ function mysbdc_setting_defaults() {
 		'announcement_text'       => 'Practical workshops. Fresh ideas.',
 		'announcement_link_label' => 'Explore training',
 		'announcement_link_url'   => 'https://www.norcalsbdc.org/events/',
+		'announcement_color'      => 'cream',
 		'dashboard_url'           => MYSBDC_DASHBOARD_PREVIEW_URL,
 		'signup_url'              => '',
 		'contact_email'           => 'info@norcalsbdc.org',
