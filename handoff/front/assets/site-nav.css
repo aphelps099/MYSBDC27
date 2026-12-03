@@ -343,7 +343,7 @@ html:not(.wf-wait) body{transition:opacity .28s ease}
 /* Sleek page headers (Advising, Funding, Stories and the specialty program pages): one 400px band, no button.
    Label, headline with its rule, one sentence, picture. The first call to action is the one in the bar above. */
 .advising-concept main.ad .ad-hero,.pf-page main>section.pf-open{height:400px;min-height:0;overflow:hidden}
-.advising-concept main.ad .ad-hero :is(.ad-btn,.ad-link),.pf-open .pf-btn{display:none!important}
+.pf-open .pf-btn{display:none!important}
 .advising-concept main.ad .ad-hero .ad-hero-copy,.advising-concept main.ad .ad-hero-collage .ad-hero-copy{align-self:center;padding:0 56px 0 var(--x)!important}
 .advising-concept main.ad .ad-hero h1,.advising-concept main.ad.fd .ad-hero-copy h1,.advising-concept main.ad.st .ad-hero-copy h1{margin-top:16px!important;font-size:clamp(30px,3.3vw,48px)!important}
 .advising-concept main.ad .ad-hero .ad-lead,html .advising-concept main.ad .ad-hero.ad-hero-collage .ad-hero-copy p.ad-lead,.advising-concept main.ad.fd .ad-hero-copy .ad-lead,.advising-concept main.ad.st .ad-hero-copy .ad-lead{margin-top:26px!important;max-width:24em!important;font-size:clamp(18px,1.5vw,22px)!important;line-height:1.35!important;font-weight:300!important;letter-spacing:-.01em!important}
@@ -397,4 +397,25 @@ html:not(.wf-wait) body{transition:opacity .28s ease}
   .advising-concept main.ad.tn .tn-next h2{margin-top:12px;font-size:clamp(19px,1.6vw,23px)}
   .advising-concept main.ad.tn .tn-next-time{margin-top:6px;font-size:17px}
   .advising-concept main.ad.tn .tn-next .ad-btn{margin-top:20px}
+}
+
+/* Main page headers, one standard (Advising, Training, Funding, Stories, About). Program pages keep the 400px band.
+   Band: 60% of the window on load. Caps headline at one size, a Proxima 400 lead at one size, and one outline button. */
+:root{--hero-h:clamp(460px,60vh,640px)}
+@media(min-width:901px){
+  .advising-concept main.ad .ad-hero,.advising-concept main.ad.tn .tn-hero,.about-v5 main .a5-hero{height:var(--hero-h);min-height:0;overflow:hidden}
+  .advising-concept main.ad .ad-hero-photo,.advising-concept main.ad.fd .ad-hero-photo,.advising-concept main.ad .ad-hero-conversation,.about-v5 main .a5-hero figure{height:var(--hero-h)!important;min-height:0!important}
+}
+html body #main :is(.ad-hero-copy,.tn-hero-copy,.a5-hero-copy) h1{margin-top:16px!important;color:#f6f1e6!important;font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(30px,3.6vw,52px)!important;font-weight:600!important;letter-spacing:.09em!important;line-height:1.16!important;text-transform:uppercase!important}
+html body #main :is(.ad-hero-copy,.tn-hero-copy,.a5-hero-copy)>p:is(.ad-lead,.hero-lead){margin-top:28px!important;max-width:27em!important;font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(18px,1.5vw,22px)!important;font-weight:400!important;letter-spacing:0!important;line-height:1.45!important;color:inherit!important;-webkit-text-stroke:0!important;text-wrap:pretty}
+html body #main :is(.ad-hero-copy,.tn-hero-copy,.a5-hero-copy)>a.hero-stroke{display:inline-flex!important;align-items:center;min-height:48px!important;height:48px!important;margin-top:44px!important;padding:0 26px!important;border:2px solid currentColor!important;border-radius:4px!important;background:none!important;color:#f6f1e6!important;font-family:"proxima-nova",Arial,sans-serif!important;font-size:13px!important;font-weight:700!important;letter-spacing:.14em!important;line-height:1!important;text-transform:uppercase!important;text-decoration:none!important;filter:none!important;transition:background-color .2s ease,color .2s ease}
+html body #main :is(.ad-hero-copy,.tn-hero-copy,.a5-hero-copy)>a.hero-stroke::after,html body #main :is(.ad-hero-copy,.tn-hero-copy,.a5-hero-copy)>a.hero-stroke::before{content:none!important}
+html body #main :is(.ad-hero-copy,.tn-hero-copy,.a5-hero-copy)>a.hero-stroke:hover{background:#f6f1e6!important;color:#1d2c3d!important}
+html body #main a.hero-stroke:focus-visible{outline:3px solid #8fc5d9;outline-offset:3px}
+@media(max-width:900px){html body #main :is(.ad-hero-copy,.tn-hero-copy,.a5-hero-copy)>a.hero-stroke{margin-top:32px!important}}
+@media(min-width:901px){
+  .advising-concept main.ad .ad-hero-conversation img{height:96%!important}
+}
+@media(max-width:900px){
+  .advising-concept main.ad .ad-hero-conversation{height:62vw!important}
 }
