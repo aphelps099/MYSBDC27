@@ -93,7 +93,7 @@
         pin.on('keypress', (event) => { if (event.originalEvent.key === 'Enter') go(key); });
         pins.set(key, pin);
       });
-      const fit = () => map.fitBounds(territory ? territory.getBounds() : bounds, { paddingTopLeft: [44, 104], paddingBottomRight: [44, 60] });
+      const fit = () => map.fitBounds(territory ? territory.getBounds() : bounds, { paddingTopLeft: [8, 84], paddingBottomRight: [8, 16] });
       fit();
       tiles.once('load', () => { page.classList.add('has-map'); });
       if ('ResizeObserver' in window) new ResizeObserver(() => { map.invalidateSize(); }).observe(holder);

@@ -173,3 +173,14 @@
   .advising-concept main.ad.fd .fd-close-grid{right:auto;left:5%;top:6%;width:56%;height:60%}
   .advising-concept main.ad.fd .fd-close-figure img{right:4%;height:98%}
 }
+
+/* Closing figure cropped at the waist (December 3, later): the cutout is enlarged so the section's lower edge cuts
+   him above the hips, like a portrait, instead of showing him standing full length. */
+.advising-concept main.ad.fd .fd-close-figure img{right:-6%;bottom:auto;top:7%;height:min(178%,84vw)}
+.advising-concept main.ad.fd .fd-close-pool{top:22%;width:70%}
+.advising-concept main.ad.fd .fd-close-grid{right:44%;top:9%;width:44%;height:58%}
+@media(max-width:860px){
+  .advising-concept main.ad.fd .fd-close-figure{height:86vw}
+  .advising-concept main.ad.fd .fd-close-figure img{right:-4%;top:6%;height:178%}
+  .advising-concept main.ad.fd .fd-close-grid{right:auto;left:5%;top:8%;width:50%;height:60%}
+}

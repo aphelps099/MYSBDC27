@@ -77,3 +77,7 @@
 .fo-page .fo-zip button:focus-visible{outline:3px solid #12395e;outline-offset:3px}
 .fo-page .fo-zip-note{min-height:1.5em;margin-top:10px;font-size:16px;line-height:1.5}
 @media(max-width:480px){.fo-page .fo-zip-row{flex-direction:column}.fo-page .fo-zip input{flex:none;width:100%}}
+
+/* Half and half (December 3, later): the offices and the map share the stage equally. */
+.fo-page.sp-index .sp-stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.fo-page.sp-index .sp-hero-copy{padding-right:clamp(24px,5vw,72px)}
