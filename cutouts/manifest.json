@@ -124,5 +124,16 @@
     "format": "PNG",
     "transparent": true,
     "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/churn-ribbon-cutting-grayscale.png"
+  },
+  {
+    "name": "Finance Center greenhouse client",
+    "file": "finance-greenhouse-client.png",
+    "width": 1535,
+    "height": 1024,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/finance-greenhouse-client.png",
+    "source": "handoff/front/assets/program/finance-greenhouse.jpg",
+    "note": "AI-assisted extraction; identity and fine details should be compared with the original before publication."
   }
 ]
