@@ -1,0 +1,37 @@
+/* Find your SBDC (December 2026). Reuses the Specialty programs stage: a pool-blue field with the
+   headline and the offices as cream plates on the left, and a map of Northern California that stays
+   in view on the right. Pointing at an office lights its dot; choosing a dot goes to its office. */
+.fo-page .cr-label{padding:0 var(--g);margin-bottom:20px;font-size:clamp(15px,1.4vw,20px);font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
+.fo-page .fo-more-label{margin-top:clamp(48px,5vw,72px)}
+.fo-page .c-block.fo-office{align-items:flex-end;padding:26px 36px;background:var(--c);color:var(--n);scroll-margin-top:96px;transition:background-color .25s ease}
+.fo-page .c-block.fo-office.is-on,.fo-page .c-block.fo-office:target{background:#fffdf8}
+.fo-page .c-block.fo-office h2{font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,1.95vw,28px);line-height:1.15}
+.fo-page .fo-addr{max-width:30em;margin-top:10px;font-size:17px;line-height:1.4}
+.fo-page .fo-phone{margin-top:4px;font-size:17px;line-height:1.4}
+.fo-page .fo-phone a{display:inline-flex;align-items:center;min-height:32px;font-weight:700;text-decoration:none}
+.fo-page .fo-phone a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.fo-page .c-block.fo-program{background:var(--n);color:var(--c)}
+.fo-page .c-block.fo-program .sp-link{text-decoration-color:var(--pool)}
+/* The map. */
+.fo-page .fo-col{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px clamp(16px,3vw,48px) 20px 0}
+.fo-page .fo-map{display:block;width:100%;max-width:560px;height:auto;max-height:calc(100% - 76px);overflow:visible}
+/* One pale shape: the counties share their fill and outline, so no boundary lines show. */
+.fo-page .fo-land{fill:#C5E3EE;stroke:#C5E3EE;stroke-width:1.2;stroke-linejoin:round}
+.fo-page .fo-dot{cursor:pointer;outline:none}
+.fo-page .fo-dot circle:first-child{fill:#1d2c3d;fill-opacity:0;transition:fill-opacity .2s ease}
+.fo-page .fo-dot circle:last-child{fill:#1d2c3d;stroke:#f6f1e6;stroke-width:2.5;transition:fill .2s ease,r .2s ease}
+.fo-page .fo-dot:hover circle:first-child,.fo-page .fo-dot.is-on circle:first-child,.fo-page .fo-dot:focus-visible circle:first-child{fill-opacity:.16}
+.fo-page .fo-dot:hover circle:last-child,.fo-page .fo-dot.is-on circle:last-child,.fo-page .fo-dot:focus-visible circle:last-child{fill:#C23C3C;r:9px}
+.fo-page .fo-pick{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:60px;margin-top:16px;text-align:center}
+.fo-page .fo-pick-city{font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase;color:#12395e}
+.fo-page .fo-pick-name{font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(20px,1.8vw,26px);letter-spacing:-.02em;line-height:1.1}
+@media(max-width:900px){
+  .fo-page .cr-label{order:3;margin:28px 0 0}
+  .fo-page .c-grid{order:4;padding-top:16px;padding-bottom:0}
+  .fo-page .fo-more-label{order:5;margin-top:40px}
+  .fo-page .fo-more-label+.c-grid{order:6;padding-bottom:72px}
+  .fo-page .fo-col{height:auto;max-height:none;padding:8px var(--g) 8px}
+  .fo-page .fo-map{max-width:420px;max-height:none}
+  .fo-page .fo-pick{min-height:52px}
+  .fo-page .c-block.fo-office{align-items:flex-start;padding:24px 24px 18px}
+}
