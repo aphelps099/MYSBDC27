@@ -35,11 +35,19 @@
 .pf-page main .pm-people .pm-lead{font-size:clamp(24px,2.2vw,30px);line-height:1.2;max-width:20ch}
 .pm-people .pf-link{margin-top:22px}
 
+/* The story band keeps room above and below its words when they run taller than the photo (TFG's quote, source
+   and result line), so the label and the link never touch the band's edges. */
+.pf-page main .pf-story>div{padding-block:72px}
+.pf-page main .pf-story img{height:100%;min-height:100%}
+.pf-page main>section.pf-story{align-items:stretch}
+.pf-page main .pf-story>div{align-self:center}
 /* Story result line (TFG). */
 .pf-page main .pf-story .pm-result{margin-top:18px;font-size:18px;line-height:1.5;max-width:36ch;color:#dfe6ea}
 .pf-page main .pf-story .pf-who-line+.pm-result+.pf-link{margin-top:30px}
 
 @media(max-width:900px){
+  .pf-page main .pf-story>div{padding-block:0}
+  .pf-page main .pf-story img{height:auto;min-height:0}
   /* A long program name must fit a phone without being cut off. */
   .pf-page main .pm-dark h1{font-size:clamp(26px,8.2vw,40px);letter-spacing:.07em}
   .pf-page main>section.pm-buyers{padding:56px 20px;gap:36px}
