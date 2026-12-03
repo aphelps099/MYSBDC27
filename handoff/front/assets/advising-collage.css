@@ -1,0 +1,30 @@
+/* Advising collage study: a working-session cutout and graph-paper circle. */
+.advising-concept main.ad .ad-hero-collage{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);overflow:hidden}
+.advising-concept main.ad .ad-hero-collage .ad-hero-copy{padding:88px 40px 88px var(--x);position:relative;z-index:1}
+.advising-concept main.ad .ad-meet{grid-template-columns:repeat(12,minmax(0,1fr));overflow:hidden;padding-right:0}
+.advising-concept main.ad .ad-meet-copy{grid-column:1/6;padding-right:40px}
+.advising-concept main.ad .ad-conversation-collage{grid-column:9/13;align-self:end;isolation:isolate;min-height:0;aspect-ratio:1.05;overflow:hidden;background:var(--cream)}
+.advising-concept main.ad :is(.ad-conversation-collage,.ad-hero-conversation)::before{content:"";position:absolute;top:16%;left:9%;width:112%;aspect-ratio:1;border-radius:50%;background-color:#c7dde1;background-image:linear-gradient(#1d2c3d1c 1px,transparent 1px),linear-gradient(90deg,#1d2c3d1c 1px,transparent 1px);background-size:36px 36px;z-index:0}
+.advising-concept main.ad .ad-conversation-collage img{position:absolute;inset:auto;bottom:0;left:0;width:100%;max-width:none;height:auto;object-fit:contain;filter:grayscale(1) contrast(1.03) brightness(.96);z-index:1}
+@media(max-width:760px){
+ .advising-concept main.ad :is(.ad-hero-collage,.ad-meet){grid-template-columns:minmax(0,1fr)}
+ .advising-concept main.ad .ad-hero-collage .ad-hero-copy{padding:56px 5% 28px}
+ .advising-concept main.ad .ad-meet{padding-right:0}
+ .advising-concept main.ad .ad-meet-copy{grid-column:1;padding:56px 5% 32px}
+ .advising-concept main.ad .ad-conversation-collage{grid-column:1;justify-self:end;width:72%;margin:28px 5% 0;min-height:0;aspect-ratio:1.05}
+ .advising-concept main.ad .ad-conversation-collage img{width:100%;left:0}
+}
+
+.advising-concept main.ad .ad-hero-conversation{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(540px,52vw,760px)}
+.advising-concept main.ad .ad-hero-conversation img{position:absolute;bottom:0;left:5%;width:102%;max-width:none;height:auto;filter:grayscale(1) contrast(1.03) brightness(.96);z-index:1}
+@media(max-width:760px){
+ .advising-concept main.ad .ad-hero-conversation{min-height:0;aspect-ratio:1.05}
+ .advising-concept main.ad .ad-hero-conversation img{width:97%;left:6%}
+}
+
+/* Enlarge the community composition and crop its grid flush with the browser edge. */
+.advising-concept main.ad .ad-community-cta{grid-column:6/13;align-self:end;position:relative;min-height:0;overflow:hidden;margin:64px 0 24px}
+.advising-concept main.ad .ad-community-cta img{position:relative;inset:auto;width:120%;max-width:none;height:auto;object-fit:contain;filter:none}
+@media(max-width:760px){
+ .advising-concept main.ad .ad-community-cta{grid-column:1;justify-self:end;width:100%;margin:28px 0 24px;aspect-ratio:auto}
+}

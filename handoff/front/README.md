@@ -650,3 +650,7 @@ to the styles page go to Funding.
   (`pm--navy`, `pm--deep`, `pm--pool`, `pm--pale`, `pm--sand`), with `pm--mini` for the letters alone. Documented on
   `styles/` (`#program-mark-ruled`, `#program-mark-solid`). Not yet used on any public page. The letters (Fc, Tf, Pb,
   Ea, Aw, R4) and the one-line descriptions are drafts awaiting approval.
+
+## Advising collages — December 2, 2026
+
+The hero uses the existing grayscale working-session cutout over a CSS graph-paper circle, scaled to bleed off the right edge. The closing CTA uses the existing client-community editorial collage, enlarged and cropped so its right grid meets the browser edge. Sources remain in cutouts/; unchanged copies are in assets/cutouts/ and assets/collages/. Styling is isolated in assets/advising-collage.css. These are illustrative compositions, not named advisor portraits.
