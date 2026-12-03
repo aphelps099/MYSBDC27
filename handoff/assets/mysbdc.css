@@ -1750,3 +1750,12 @@ body:has(.training),body:has(main.ms-page){background:#f6f1e6}
 .ms-editorial-done .ms-more ul{gap:0}
 .ms-editorial-done .ms-more a{border-radius:0;font:400 1.25rem/1.2 var(--d)}
 .ms-editorial-done .ms-more li:nth-child(4) a{background:#243B50}
+/* The Milestones page keeps its shorter tiles on smaller windows. */
+@media(max-width:1299px){.milestone-index .ms-action{min-height:240px;padding:24px}}
+@media(max-width:1099px){.milestone-index .ms-action{min-height:132px;padding:22px 36px 22px 24px}}
+@media(max-width:599px){.milestone-index .ms-action{min-height:104px;padding:16px 32px 16px 18px}}
+/* Back to milestones: a stroked button with an arrow, not an underlined link. */
+.ms-editorial .ms-back{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px 0 14px;border:2px solid #1d2c3d;border-radius:2px;text-decoration:none;color:#1d2c3d;transition:background .18s,color .18s}
+.ms-editorial .ms-back .link-label{text-decoration:none}
+.ms-editorial .ms-back:hover{background:#1d2c3d;color:#f6f1e6}
+.ms-editorial .ms-back:focus-visible{outline:3px solid #1d2c3d;outline-offset:3px}
