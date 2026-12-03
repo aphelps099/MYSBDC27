@@ -628,3 +628,12 @@ Checked on 13 pages at 1440, 1180 and 1101, at the top and scrolled: no wrapped 
 - Documented on the hidden `styles/` page with original and treated examples (the Dick Taylor cutout and the Marin
   Auto Works shop photograph), markup, variables and guidance. Use for editorial portraits and business photography;
   not for logos or images with essential text.
+
+## Footer plate trial — December 3
+
+The hidden `styles/` page carries a trial footer ("B4" on the concepts canvas): the upper footer as a ruled plate on
+pool, with the navy logo beside the ask and button, over four cells (call, MySBDC login, newsletter, follow). Styles
+are in `assets/site-footer-plate.css`, loaded by that page only; every other page keeps the shared navy footer. The
+markup uses `.fp-main` in place of `.ft-main`, so the footer entrance does not run there. "Find your local SBDC" is
+not in this footer. Also on that page: the centre rules in style 2 now meet, and the two menu links that pointed back
+to the styles page go to Funding.
