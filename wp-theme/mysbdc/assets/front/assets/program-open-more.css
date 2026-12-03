@@ -45,6 +45,20 @@
 .pf-page main .pf-story .pm-result{margin-top:18px;font-size:18px;line-height:1.5;max-width:36ch;color:#dfe6ea}
 .pf-page main .pf-story .pf-who-line+.pm-result+.pf-link{margin-top:30px}
 
+/* A long program name (Roadmap for Small Manufacturers) takes a smaller headline. */
+.pf-page main .pm-long h1{font-size:clamp(34px,3.6vw,54px);line-height:1.1}
+/* Credit strip (R4I): who delivers the program, on deep pool. */
+.pf-page main>section.pm-credit{background:#e6dfd0;color:#1d2c3d}
+.pf-page main .pm-credit .pf-ser{font-size:clamp(22px,2.2vw,30px);line-height:1.2;max-width:28ch}
+.pf-page main .pm-credit a{color:inherit;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:5px}
+/* A note under the figures plate (AWS terms in brief). */
+.pf-page main .pf-figs .pm-note{margin-top:20px;font-size:16px;line-height:1.5;max-width:70ch;color:#3d4c5c}
+/* Partner list (AWS): a caps line above each name. */
+.pf-page main .pf-grid .pm-kicker{margin:0 0 10px;font-size:12px;color:#2e5673}
+.pf-page main>section.pm-many{padding-bottom:72px}
+/* Each cutout sits where its subject reads best on the graph-paper circle. */
+.pf-page main .pm-collage .finance-collage-person>img{aspect-ratio:auto;height:auto}
+
 @media(max-width:900px){
   .pf-page main .pf-story>div{padding-block:0}
   .pf-page main .pf-story img{height:auto;min-height:0}
