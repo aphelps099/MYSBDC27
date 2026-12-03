@@ -31,3 +31,5 @@ Public marketing pages follow the FAV NorCal SBDC design system plus these page-
 18. **Red rule under headlines** — 5px berry #C23C3C, 10px under the headline, headline at line-height 1, and exactly as wide as the headline's longest line (never the full column). On cream or navy only; on pool use a short navy dash instead.
 
 19. **No orphans** — a line of copy never ends on one stranded word. `site-nav.css` (text-wrap pretty/balance) and `site-nav.js` (no-break space between the last two words) handle it on every page; deliberate `<br>` breaks in headlines must not leave one word alone either.
+
+20. **Collage block** (`cb-*` in `handoff/front/assets/finance-collage.css`) — a colour block, a cream grid plate and one greyscale picture, overlapped on a flat ground. `cb-band` is a full-width closing band on navy; `cb-hero` is the picture side of a program-page header. The picture is a background on `.cb-pic`, so a new use only sets the image and its crop. First used on the Finance Center (Franklin engraving in the header, client cutout in the close).
