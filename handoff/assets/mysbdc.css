@@ -1768,3 +1768,37 @@ body:has(#site-menu)::before{display:none}
 .link.page-back .link-label,.page-back .link-label{text-decoration:none;border:0;background:none}
 .page-back:hover{background:#1d2c3d;color:#f6f1e6}
 .page-back:focus-visible{outline:3px solid #1d2c3d;outline-offset:3px}
+
+/* 13h. Settings: caps headline, soft white group boxes on cream, a narrower column,
+   caps labels, thin field outlines, square caps buttons, no dividing rules. */
+body:has(.settings) .page-intro h1{font:700 clamp(1.875rem,3.4vw,3.125rem)/1.1 var(--font-sans);letter-spacing:.09em;text-transform:uppercase}
+body:has(.settings) .page-intro .lead{font-size:clamp(1.125rem,1.5vw,1.375rem);font-weight:300;color:var(--ink)}
+.settings{--d:"Quadrant Notepad",var(--font-serif)}
+@media(min-width:900px){.settings{grid-template-columns:240px minmax(0,1fr)}
+.settings-nav{gap:2px}
+.settings-nav a{min-height:52px;padding:0 14px;border-radius:0;font:700 .6875rem/1.3 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:#1d2c3d}
+.settings-nav a[aria-current]{background:#C5E3EE}
+}
+@media(max-width:899px){.settings-nav a{border-radius:2px;background:#ece5d6;border:0;font:700 .6875rem/1.3 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:#1d2c3d}.settings-nav a[aria-current]{background:#1d2c3d;color:#f6f1e6}}
+.settings-nav a .icon{width:18px;height:18px}
+.settings .stack{gap:20px!important;max-width:780px}
+.settings .card.settings-section{background:#fffdf8;border-radius:3px;border:0;padding:40px 44px 44px}
+.settings-section>h2{font:400 clamp(1.75rem,2.6vw,2.25rem)/1.05 var(--d);letter-spacing:-.03em}
+.settings-section>.muted{font-size:1.0625rem;color:var(--ink)}
+.settings .field label{font:700 .75rem/1.4 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+.settings .optional{letter-spacing:.08em}
+.settings input[type=text],.settings input[type=email],.settings input[type=tel],.settings input[type=number],.settings input[type=url],.settings select{border:1px solid rgb(29 44 61 / .5);border-radius:2px;background-color:#fff}
+.settings .btn-primary,.settings .btn-secondary,.settings .btn-quiet{min-height:48px;border-radius:2px;font:700 .75rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+.settings .btn-primary{background:#1d2c3d;color:#f6f1e6}
+.settings .btn-secondary,.settings .btn-quiet{border:2px solid #1d2c3d;background:none;color:#1d2c3d}
+.settings .switch-row{padding:16px 0;border:0}
+.settings .switch-row strong{font-weight:600;font-size:1.0625rem}
+.settings .switch input:checked{background:#1d2c3d}
+.settings .connected{border-radius:0;background:#ece5d6;border:0;padding:8px 24px}
+.settings .note,.settings .callout{border-radius:0;background:#C5E3EE}
+.settings .link{color:#1d2c3d;font:700 .6875rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:7px}
+.settings-end{padding-top:0;border:0}
+
+@media(max-width:599px){.settings .card.settings-section{padding:28px 22px 30px}}
+.settings .connected{background:#f6f1e6}
+.settings-end{padding-top:12px}
