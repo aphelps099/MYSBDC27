@@ -80,3 +80,7 @@
 .about-v5 main .about-impact .impact-intro h2+p{max-width:22em;font-family:"Quadrant Notepad",Georgia,serif!important;font-size:clamp(24px,2.4vw,34px)!important;letter-spacing:-.02em!important;line-height:1.2!important}
 .about-v5 main dd:not(.result-note),.about-v5 main .region-count strong{font-family:"Quadrant Notepad",Georgia,serif!important;font-weight:400!important;letter-spacing:-.03em!important}
 @media(max-width:760px){.about-v5 main .a5-intro>div:first-child{padding-right:0}}
+
+/* One readable caption per result, with the reporting period as an italic note. */
+.about-v5 main .about-results dt{font-size:20px!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;line-height:1.45!important;max-width:28ch}
+.about-v5 main .impact-source p{font-family:"Quadrant Text",Georgia,serif;font-style:italic;font-weight:400;font-synthesis:none;color:var(--cream)}

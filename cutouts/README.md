@@ -26,3 +26,9 @@ Machine-readable image list: [manifest.json](manifest.json).
 These are the AI-assisted cutout versions reviewed in the artwork conversation, copied without additional image changes. All 12 files retain their alpha channel. Compare fine facial and lettering details with source photographs before final publication.
 
 Source photography was selected from demo.norcalsbdc.org, norcalsbdc.org and californiasbdc.org. Specialty Auto Spa source credit: Harry Chriest of Kings Photography.
+
+## Finance Center greenhouse client
+
+[Transparent PNG](finance-greenhouse-client.png), 1535 × 1024. Added December 2, 2026 from `handoff/front/assets/program/finance-greenhouse.jpg` using built-in imagegen background extraction. Original colors retained; grayscale and soft engraving are applied in CSS. The separate greenhouse background in `assets/program/finance-greenhouse-background.png` is AI-reconstructed where the man stood, for collage use only. Original source photograph retained.
+
+Prompts: isolate only the man, preserving identity, glasses, beard, checked shirt, folded arms, pose and original colors on transparent canvas; separately remove only the man and reconstruct the greenhouse behind him, preserving the original scene and framing.
