@@ -637,3 +637,13 @@ are in `assets/site-footer-plate.css`, loaded by that page only; every other pag
 markup uses `.fp-main` in place of `.ft-main`, so the footer entrance does not run there. "Find your local SBDC" is
 not in this footer. Also on that page: the centre rules in style 2 now meet, and the two menu links that pointed back
 to the styles page go to Funding.
+
+## Advising collage study (December 2, 2026)
+
+Local study replaces the hero advisor tile group with the existing `cutouts/Collage/client-community-editorial-collage.png` artwork, mirrored unchanged into `assets/collages/`. The closing invitation uses the existing `cutouts/business-advising-pair-grayscale.png` over a CSS graph-paper circle, replacing the tall concept photo. Both original library assets remain untouched. Styling is isolated in `assets/advising-collage.css`. The bakery collage was considered but not used: the working-session image better suits the advising invitation. These are illustrative assets, not named advisor portraits; no claim that the depicted people are advisors.
+
+Follow-up: the user selected the working-session CTA collage for the hero too. Both now use the existing grayscale pair and CSS graph circle; hero is large and bleeds right, closing CTA remains about one-third section width. Community artwork is no longer displayed.
+
+Latest revision: hero working-session portrait reduced about12%; previous community collage now occupies the smaller closing CTA area, with its original baked-in shapes and grid.
+
+CTA scale follow-up: community artwork enlarged to columns6–12 with a120% image crop, clipping its right grid flush to the browser edge. Hero remains at the reduced working-session scale.
