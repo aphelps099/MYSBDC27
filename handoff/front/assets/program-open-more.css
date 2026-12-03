@@ -1,0 +1,50 @@
+/* Additions to the open program template (program-open.css) for ProBiz and Tech Futures Group (December 3, 2026).
+   The template itself is unchanged; these are the few pieces those two pages need beyond the Finance Center's. */
+
+/* A dark opening (TFG, navy ground): the button turns cream so it reads on navy. */
+.pf-page main .pm-dark .pf-btn{background:#f6f1e6;color:#1d2c3d!important}
+.pf-page main .pm-dark .pf-btn:hover{background:#fff}
+.pf-page main .pm-dark .pf-cap a{color:#8fc5d9}
+
+/* ProBiz opening: the cutout on the graph-paper circle, without the greenhouse plate behind it. */
+.pf-open .pm-collage{background:var(--pf-ground,#e6dfd0)}
+.pf-open .pm-collage::after{background-color:#f6f1e6;top:10%;left:6%;width:118%}
+.pf-open .pm-collage .finance-collage-person{left:4%;width:104%}
+.pf-open .pm-collage .finance-collage-person>img{aspect-ratio:1356/1159}
+@media(max-width:800px){.pf-open .pm-collage .finance-collage-person{left:8%;width:92%}}
+
+/* Meet the buyers (ProBiz): the navy story band with words on both sides instead of a photo. */
+.pf-page main>section.pm-buyers{padding:96px max(48px,calc((100% - 1400px) / 2));align-items:end}
+.pf-page main .pm-buyers .pf-q{margin-top:24px;max-width:22ch}
+.pf-page main .pm-buyers-copy,.pf-page main .pm-event{padding-right:0}
+.pf-page main .pm-event .pf-cap{color:#8fc5d9}
+.pf-page main .pm-event h3{margin-top:16px;font-size:clamp(26px,2.4vw,34px);line-height:1.1;max-width:16ch}
+.pf-page main .pm-event .pf-link{margin-top:28px}
+
+/* Partner marks (ProBiz): white artwork, so it sits on deep pool. */
+.pf-page main>section.pm-partners{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:6%;align-items:center;background:#2e5673;color:#f6f1e6;padding-block:56px}
+.pm-partners img{display:block;width:min(680px,100%);height:auto}
+
+/* People (both): portraits beside a name or a line, and one link. */
+.pf-page main>section.pm-team{padding-top:96px;padding-bottom:72px;align-items:start}
+.pm-people{display:flex;align-items:center;gap:40px;flex-wrap:wrap}
+.pm-people figure{display:flex;gap:16px;flex:none}
+.pm-people img{display:block;width:168px;height:210px;object-fit:cover;border-radius:2px}
+.pf-page main .pm-people h3{font-size:32px;line-height:1.1}
+.pf-page main .pm-people h3+p{margin-top:8px;font-size:19px;line-height:1.5}
+.pf-page main .pm-people .pm-lead{font-size:clamp(24px,2.2vw,30px);line-height:1.2;max-width:20ch}
+.pm-people .pf-link{margin-top:22px}
+
+/* Story result line (TFG). */
+.pf-page main .pf-story .pm-result{margin-top:18px;font-size:18px;line-height:1.5;max-width:36ch;color:#dfe6ea}
+.pf-page main .pf-story .pf-who-line+.pm-result+.pf-link{margin-top:30px}
+
+@media(max-width:900px){
+  /* A long program name must fit a phone without being cut off. */
+  .pf-page main .pm-dark h1{font-size:clamp(26px,8.2vw,40px);letter-spacing:.07em}
+  .pf-page main>section.pm-buyers{padding:56px 20px;gap:36px}
+  .pf-page main>section.pm-partners{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:40px}
+  .pf-page main>section.pm-team{padding-top:56px;padding-bottom:48px}
+  .pm-people{gap:24px}
+  .pm-people img{width:132px;height:165px}
+}
