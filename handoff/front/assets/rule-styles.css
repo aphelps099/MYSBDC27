@@ -170,16 +170,17 @@
 .st-eg-hero>div{align-self:center;padding:0 48px}
 .st-page main .st-eg-hero p.k{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8fc5d9}
 .st-page main .st-eg-hero p.h{margin-top:14px;font-size:clamp(24px,2.6vw,38px);font-weight:600;letter-spacing:.09em;line-height:1.16;text-transform:uppercase}
-.st-eg-hero figure{margin:0;overflow:hidden;--sle-collage-inset:0 42% 0 0}
-.st-eg-hero figure::before{content:"";position:absolute;top:14%;right:-8%;height:150%;aspect-ratio:1;border-radius:50%;background:#c7dde1}
-.st-page main .st-eg-hero figure img{position:absolute;bottom:0;right:3%;height:98%;width:auto;max-width:none;filter:grayscale(1) contrast(1.03) brightness(.96)}
+.st-eg-hero figure{position:relative;margin:0}
+.st-eg-hero figure>span{position:absolute;z-index:0}
+.st-eg-hero figure>.sle-panel{inset:26% 42% 0 -16%}
+.st-eg-hero figure>.sle-grid{inset:12% 0 0 calc(52% - var(--sle-grid-cell))}
+.st-page main .st-eg-hero figure img{position:absolute;z-index:1;bottom:0;right:5%;height:90%;width:auto;max-width:none;filter:grayscale(1) contrast(1.03) brightness(.96)}
 @media(max-width:760px){
   .st-eg-row{grid-template-columns:minmax(0,1fr);gap:16px}
   .st-eg-row .sle-panel{aspect-ratio:16/9;padding:24px}
   .st-eg-hero{grid-template-columns:minmax(0,1fr);height:auto}
   .st-eg-hero>div{padding:36px 20px 24px}
-  .st-eg-hero figure{aspect-ratio:1.2;--sle-collage-inset:0 44% 0 6%}
-  .st-eg-hero figure::before{top:16%;right:auto;left:9%;height:auto;width:112%}
+  .st-eg-hero figure{aspect-ratio:1.2}
 }
 .st-page main .st-eg .st-vars{margin-top:20px;padding-top:8px}
 .st-page main .st-eg .st-vars p{margin-top:12px;font-size:18px;line-height:1.5;max-width:70ch}

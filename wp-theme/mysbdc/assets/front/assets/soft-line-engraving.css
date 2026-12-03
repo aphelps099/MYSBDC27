@@ -60,7 +60,8 @@
    in the figure; place it with --sle-collage-inset (top right bottom left).
 
    Rules: the engraving never fills a whole band. In a hero it stays inside the picture half (50% at most)
-   and a shape or cutout always overlaps it. Shapes and cutouts on top of it stay plain.
+   and a cutout always overlaps it. Blocks sit low and wide, never up to the top of the band, so heads
+   rise into plain navy. Pair one engraved block with one sheet of grid paper (sle-grid), stepped.
      --sle-panel-fill, --sle-panel-ink, --sle-panel-pitch: 4px (3px at 760px and under) */
 .sle-panel,.sle-collage::after{
   --sle-panel-fill:#243B50;--sle-panel-ink:rgb(143 197 217 / .2);--sle-panel-pitch:4px;
@@ -68,6 +69,13 @@
 }
 .sle-panel--pool,.sle-collage--pool::after{--sle-panel-fill:#C5E3EE;--sle-panel-ink:rgb(29 44 61 / .16)}
 .sle-panel--sand,.sle-collage--sand::after{--sle-panel-fill:#e6dfd0;--sle-panel-ink:rgb(29 44 61 / .13)}
+/* Grid paper: a sheer pale-pool sheet with a fine square grid, the plain partner to an engraved panel.
+     --sle-grid-cell: 28px   --sle-grid-fill: 16% pale pool   --sle-grid-ink: 45% pale pool */
+.sle-grid{
+  --sle-grid-cell:28px;--sle-grid-fill:rgb(197 227 238 / .16);--sle-grid-ink:rgb(197 227 238 / .45);
+  background:linear-gradient(var(--sle-grid-ink) 1px,transparent 1px),linear-gradient(90deg,var(--sle-grid-ink) 1px,transparent 1px),var(--sle-grid-fill);
+  background-size:var(--sle-grid-cell) var(--sle-grid-cell),var(--sle-grid-cell) var(--sle-grid-cell),auto;
+}
 .sle-collage{position:relative;isolation:isolate}
 .sle-collage::after{content:"";position:absolute;z-index:-1;inset:var(--sle-collage-inset,0 44% 0 6%);pointer-events:none}
 @media (max-width:760px){.sle-panel,.sle-collage::after{--sle-panel-pitch:3px}}

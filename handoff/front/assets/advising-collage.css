@@ -29,6 +29,11 @@
  .advising-concept main.ad .ad-community-cta{grid-column:1;justify-self:end;width:100%;margin:28px 0 24px;aspect-ratio:auto}
 }
 
-/* Engraved panel behind the hero cutout (soft-line-engraving.css, sle-collage). */
-.advising-concept main.ad .ad-hero-conversation.sle-collage{--sle-collage-inset:0 42% 0 0}
-@media(max-width:900px){.advising-concept main.ad .ad-hero-conversation.sle-collage{--sle-collage-inset:0 44% 0 6%}}
+/* Hero collage: a low engraved block behind him and a sheet of grid paper behind her, stepped
+   (soft-line-engraving.css: sle-panel, sle-grid). No circle. */
+.advising-concept main.ad .ad-hero-conversation.ad-hero-blocks{overflow:visible!important}
+.advising-concept main.ad .ad-hero-conversation.ad-hero-blocks::before{display:none!important}
+.advising-concept main.ad .ad-hero-blocks>span{position:absolute;z-index:0}
+.advising-concept main.ad .ad-hero-blocks>.sle-panel{inset:26% 42% 0 -16%}
+.advising-concept main.ad .ad-hero-blocks>.sle-grid{inset:12% 0 0 calc(52% - var(--sle-grid-cell))}
+.advising-concept main.ad .ad-hero-conversation.ad-hero-blocks img{height:90%!important;right:5%!important}
