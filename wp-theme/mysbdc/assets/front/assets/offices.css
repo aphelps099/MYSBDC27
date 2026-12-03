@@ -35,3 +35,43 @@
   .fo-page .fo-pick{min-height:52px}
   .fo-page .c-block.fo-office{align-items:flex-start;padding:24px 24px 18px}
 }
+
+/* The live map (December 3, 2026): a real street map (Leaflet with OpenStreetMap tiles) that fills the right-hand column
+   from edge to edge, with a pin for each office. The drawn outline above is only shown if the map cannot load. */
+.fo-page .fo-col:has(.fo-live:not([hidden])){display:block;padding:0;background:#dfe7ea}
+.fo-page .fo-live{position:absolute;inset:0;z-index:0;background:#dfe7ea;font-family:inherit}
+.fo-page .fo-live:not([hidden])~.fo-map{display:none}
+/* OpenStreetMap's standard tiles, taken to a quiet light grey so the pins and the page colours lead. */
+.fo-page .fo-live .leaflet-tile-pane{filter:grayscale(1) contrast(.86) brightness(1.08)}
+.fo-page .fo-col:has(.fo-live:not([hidden])) .fo-pick{position:absolute;z-index:2;left:20px;top:20px;align-items:flex-start;min-height:0;margin:0;padding:14px 18px 15px;border-radius:2px;background:#f6f1e6;text-align:left;pointer-events:none}
+.fo-page .fo-pin{background:none;border:0;cursor:pointer}
+.fo-page .fo-pin svg{display:block;width:30px;height:40px;overflow:visible;transform-origin:50% 95%;transition:transform .2s cubic-bezier(.2,.7,.2,1)}
+.fo-page .fo-pin path{fill:#1d2c3d;stroke:#f6f1e6;stroke-width:2}
+.fo-page .fo-pin circle{fill:#f6f1e6}
+.fo-page .fo-pin.is-on svg,.fo-page .fo-pin:hover svg{transform:scale(1.22)}
+.fo-page .fo-pin.is-on path{fill:#C23C3C}
+.fo-page .fo-pin:focus-visible{outline:3px solid #1d2c3d;outline-offset:2px}
+.fo-page .fo-live .leaflet-control-zoom{margin:0 20px 28px 0;border:0;border-radius:2px;box-shadow:none;overflow:hidden}
+.fo-page .fo-live .leaflet-control-zoom a{width:40px;height:40px;line-height:38px;border:0;border-radius:0;background:#1d2c3d;color:#f6f1e6;font-size:22px;font-weight:400}
+.fo-page .fo-live .leaflet-control-zoom a+a{margin-top:2px}
+.fo-page .fo-live .leaflet-control-zoom a:hover{background:#12395e;color:#fff}
+.fo-page .fo-live .leaflet-control-attribution{padding:2px 8px;background:#f6f1e6cc;font-family:inherit;font-size:11px;color:#3d4c5c}
+.fo-page .fo-live .leaflet-control-attribution a{color:#1d2c3d}
+@media(max-width:900px){
+  .fo-page .fo-col:has(.fo-live:not([hidden])){height:78vw;min-height:340px;max-height:520px;padding:0}
+  .fo-page .fo-col:has(.fo-live:not([hidden])) .fo-pick{left:12px;top:12px;padding:10px 14px 11px}
+}
+
+/* Counties and regions drawn over the map (shapes from mysbdc-tools). */
+.fo-page .fo-live .leaflet-overlay-pane svg{mix-blend-mode:multiply}
+/* ZIP search in the hero. */
+.fo-page .fo-zip{max-width:26em;margin-top:clamp(28px,3vw,40px)}
+.fo-page .fo-zip label{display:block;margin-bottom:8px;font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
+.fo-page .fo-zip-row{display:flex;gap:8px}
+.fo-page .fo-zip input{flex:0 1 150px;min-width:0;height:56px;padding:0 16px;border:2px solid var(--n);border-radius:2px;background:#fffdf8;color:var(--n);font:400 19px/1 "proxima-nova",Arial,sans-serif;letter-spacing:.04em}
+.fo-page .fo-zip input:focus-visible{outline:3px solid #12395e;outline-offset:2px}
+.fo-page .fo-zip button{flex:none;height:56px;padding:0 22px;border:0;border-radius:2px;background:var(--n);color:var(--c);font:700 13px/1 "proxima-nova",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background-color .25s ease}
+.fo-page .fo-zip button:hover{background:#12395e}
+.fo-page .fo-zip button:focus-visible{outline:3px solid #12395e;outline-offset:3px}
+.fo-page .fo-zip-note{min-height:1.5em;margin-top:10px;font-size:16px;line-height:1.5}
+@media(max-width:480px){.fo-page .fo-zip-row{flex-direction:column}.fo-page .fo-zip input{flex:none;width:100%}}
