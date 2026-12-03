@@ -607,3 +607,11 @@ Checked on 13 pages at 1440, 1180 and 1101, at the top and scrolled: no wrapped 
 - Opening revised the same day ("B" on the canvas): the opening photo is greyscale with navy shadows and white
   highlights (CSS filter and a navy screen layer, no new image file), and the left panel is cut to the label, name,
   claim and button.
+
+## Section styles reference page (December 3, 2026)
+
+- Hidden page `styles/index.html` with `assets/rule-styles.css`: the seven section patterns built on 3px navy rules
+  from the concepts canvas (two by two, two big over four small, ledger rows, quote and credit, steps, question and
+  checklist, event row), each labelled with its number and name. Sample copy only.
+- It is not linked from any menu or page and carries `noindex,nofollow` (in the page, and from `inc/front.php` in the
+  theme for the `styles/` address). It is a reference to build from, not an approval to use rules on every page.

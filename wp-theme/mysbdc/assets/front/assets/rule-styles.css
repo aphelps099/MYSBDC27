@@ -1,0 +1,102 @@
+/* Section styles built on 3px navy rules (December 2026). Reference page: styles/ (hidden, not in any menu).
+   Seven patterns, .rs1 to .rs7, on cream. Vertical rules turn horizontal as cells stack on small screens. */
+.st-page main{background:#f6f1e6;color:#1d2c3d;overflow-x:clip;font-family:"proxima-nova",Arial,sans-serif;--r:3px solid #1d2c3d}
+.st-page main h1,.st-page main h2,.st-page main h3,.st-page main p,.st-page main ol,.st-page main blockquote{margin:0;padding:0}
+.st-page main>section{padding:80px max(48px,calc((100% - 1400px) / 2))}
+.st-page main>section.st-head{padding-bottom:24px}
+.st-page main .st-head h1{font-family:"proxima-nova",Arial,sans-serif;font-weight:600;font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:.09em;text-transform:uppercase;color:#1d2c3d}
+.st-page main .st-head p{margin-top:20px;font-size:21px;line-height:1.5;max-width:44ch}
+.st-page main .st-name{margin-bottom:40px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:24px;letter-spacing:-.01em;color:#2e5673}
+.st-cap,.st-page main h2.st-cap{font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.st-page main h2.st-cap{margin-bottom:28px}
+.st-page main .rs h3{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:32px;line-height:1.08;letter-spacing:-.02em;text-transform:none}
+.st-page main .rs p{font-size:18px;line-height:1.5}
+.st-page main .rs .st-cap{font-size:14px;line-height:1.4}
+.st-page main .rs .big{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;line-height:1;letter-spacing:-.03em}
+.st-page main .st-ser{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.02em}
+.st-link{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:inherit!important;text-decoration:none!important;border-bottom:2px solid #C23C3C;padding-bottom:6px}
+/* 1 two by two */
+.rs1 .g{display:grid;grid-template-columns:1fr 1fr;border-top:var(--r);border-bottom:var(--r)}
+.rs1 .g>div{padding:44px 48px 52px}
+.rs1 .g>div:nth-child(odd){padding-left:0;border-right:var(--r)}
+.rs1 .g>div:nth-child(-n+2){border-bottom:var(--r)}
+.st-page main .rs1 h3{margin-top:18px;font-size:38px}
+.st-page main .rs1 h3+p{margin-top:12px;max-width:34ch}
+/* 2 two big over four small */
+.rs2 .top{display:grid;grid-template-columns:1fr 1fr;border-top:var(--r);border-bottom:var(--r)}
+.rs2 .top>div{padding:48px 48px 44px}
+.rs2 .top>div:first-child{padding-left:0;border-right:var(--r)}
+.st-page main .rs2 .top .big{font-size:clamp(88px,11vw,168px)}
+.rs2 .bot{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:var(--r)}
+.rs2 .bot>div{padding:32px 32px 36px}
+.rs2 .bot>div:first-child{padding-left:0}
+.rs2 .bot>div+div{border-left:var(--r)}
+.st-page main .rs2 .bot .big{font-size:56px}
+.st-page main .rs2 .big+p{margin-top:12px}
+/* 3 ledger rows */
+.rs3 .row{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;border-top:var(--r);padding:30px 0 34px;align-items:baseline}
+.rs3 .row:last-child{border-bottom:var(--r)}
+.rs3 .row .st-cap{grid-column:1/span 3}
+.st-page main .rs3 .row h3{grid-column:4/span 9;font-size:30px;line-height:1.25}
+/* 4 quote and credit */
+.rs4 .g{display:grid;grid-template-columns:7fr 5fr;border-top:var(--r);border-bottom:var(--r)}
+.st-page main .rs4 blockquote{padding:56px 56px 64px 0;border-right:var(--r);font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(32px,3.3vw,50px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.rs4 .side{padding:56px 0 64px 48px;display:flex;flex-direction:column;align-items:flex-start}
+.st-page main .rs4 .side h3{margin-top:16px}
+.st-page main .rs4 .side h3+p{margin-top:14px}
+.rs4 .side .st-link{margin-top:36px}
+/* 5 steps */
+.rs5 ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:var(--r)}
+.rs5 li{padding:36px 40px 8px}
+.rs5 li:first-child{padding-left:0}
+.rs5 li+li{border-left:var(--r)}
+.rs5 li b{display:block;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:96px;line-height:.9}
+.st-page main .rs5 li h3{margin-top:28px;font-family:"proxima-nova",Arial,sans-serif;font-weight:700;font-size:22px;letter-spacing:0}
+.st-page main .rs5 li p{margin-top:8px;max-width:26ch}
+/* 6 question and checklist */
+.rs6 .g{display:grid;grid-template-columns:4fr 8fr;border-top:var(--r);border-bottom:var(--r)}
+.rs6 .l{padding:44px 40px 44px 0;border-right:var(--r)}
+.st-page main .rs6 .l .st-ser{font-size:clamp(30px,3vw,44px);line-height:1.1;max-width:10ch}
+.rs6 .r>div{display:grid;grid-template-columns:5fr 7fr;gap:24px;padding:30px 0 32px 48px;align-items:baseline}
+.rs6 .r>div+div{border-top:var(--r)}
+.st-page main .rs6 .r h3{font-size:28px}
+/* 7 event row */
+.rs7 .g{display:grid;grid-template-columns:3fr 6fr 3fr;border-top:var(--r);border-bottom:var(--r)}
+.rs7 .g>div{padding:44px 48px 48px}
+.rs7 .g>div:first-child{padding-left:0}
+.rs7 .g>div+div{border-left:var(--r)}
+.st-page main .rs7 .big{font-size:120px}
+.rs7 .d .st-cap{display:block;margin-top:10px}
+.st-page main .rs7 h3{margin-top:16px;font-size:40px}
+.rs7 .g>div:last-child{display:flex;align-items:flex-end;padding-right:0}
+@media(max-width:900px){
+  .st-page main>section{padding:48px 20px}
+  .rs1 .g,.rs2 .top,.rs4 .g,.rs5 ol,.rs6 .g,.rs7 .g{grid-template-columns:minmax(0,1fr)}
+  .rs1 .g>div{padding:28px 0 32px;border-right:0!important;border-bottom:0!important}
+  .rs1 .g>div+div{border-top:var(--r)}
+  .st-page main .rs1 h3{font-size:30px}
+  .rs2 .top>div{padding:28px 0;border-right:0!important}
+  .rs2 .top>div+div{border-top:var(--r)}
+  .st-page main .rs2 .top .big{font-size:84px}
+  .rs2 .bot{grid-template-columns:1fr 1fr}
+  .rs2 .bot>div{padding:24px 20px 26px}
+  .rs2 .bot>div:nth-child(odd){padding-left:0;border-left:0}
+  .rs2 .bot>div:nth-child(n+3){border-top:var(--r)}
+  .st-page main .rs2 .bot .big{font-size:44px}
+  .rs3 .row{display:block;padding:22px 0 26px}
+  .st-page main .rs3 .row h3{margin-top:10px;font-size:24px}
+  .st-page main .rs4 blockquote{padding:32px 0;border-right:0;border-bottom:var(--r);font-size:30px}
+  .rs4 .side{padding:28px 0 32px}
+  .rs4 .side .st-link{margin-top:24px}
+  .rs5 li{padding:24px 0 28px;border-left:0!important}
+  .rs5 li+li{border-top:var(--r)}
+  .rs5 li b{font-size:64px}
+  .st-page main .rs5 li h3{margin-top:14px}
+  .rs6 .l{padding:28px 0;border-right:0;border-bottom:var(--r)}
+  .rs6 .r>div{display:block;padding:22px 0 24px}
+  .st-page main .rs6 .r p{margin-top:8px}
+  .rs7 .g>div{padding:26px 0 28px;border-left:0!important}
+  .rs7 .g>div+div{border-top:var(--r)}
+  .st-page main .rs7 .big{font-size:84px}
+  .st-page main .rs7 h3{font-size:30px}
+}

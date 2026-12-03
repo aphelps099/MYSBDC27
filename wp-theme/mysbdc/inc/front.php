@@ -184,6 +184,10 @@ function mysbdc_front_head() {
 	if ( '' !== $page['description'] ) {
 		echo '<meta name="description" content="' . esc_attr( $page['description'] ) . '">' . "\n";
 	}
+	// Reference pages that stay out of menus and search results.
+	if ( in_array( $route, array( 'styles/' ), true ) ) {
+		echo '<meta name="robots" content="noindex,nofollow">' . "\n";
+	}
 	echo mysbdc_front_fill( $page['head'] ) . "\n"; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Theme-authored markup.
 }
 add_action( 'wp_head', 'mysbdc_front_head', 1 );
