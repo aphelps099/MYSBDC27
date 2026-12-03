@@ -50,19 +50,24 @@
   }
 }
 
-/* Engraved ground (approved on the Advising hero, December 2026). The same fine horizontal lines as a
-   background for a navy band: add class sle-ground to the section. The lines cover the right two thirds
-   only and start at a hard edge; collage shapes and cutouts inside the band stay plain.
-   Content inside must sit above it (position:relative; z-index:1).
-     --sle-ground-ink: #8fc5d9   line colour      --sle-ground-pitch: 4px (3px at 900px and under)
-     --sle-ground-strength: .11  line opacity     --sle-ground-start: 33.333%  where the lines begin
-   At 900px and under the band stacks, so the lines cover the lower part instead (--sle-ground-start-small). */
-.sle-ground{--sle-ground-ink:#8fc5d9;--sle-ground-pitch:4px;--sle-ground-strength:.11;--sle-ground-start:33.333%;--sle-ground-start-small:58%;position:relative;isolation:isolate}
-.sle-ground::after{
-  content:"";position:absolute;inset:0 0 0 var(--sle-ground-start);z-index:0;pointer-events:none;opacity:var(--sle-ground-strength);
-  background:repeating-linear-gradient(to bottom,var(--sle-ground-ink) 0 1px,transparent 1px var(--sle-ground-pitch));
+/* Engraved panel (approved December 2026). The same fine horizontal lines as a flat background: a solid
+   colour ruled with 1px lines. Use it as a collage piece or as the background of a container.
+
+   Container or block:   <div class="sle-panel">...</div>
+     sle-panel            slate navy, pool lines (for navy bands)
+     sle-panel--pool      pale pool, navy lines        sle-panel--sand   sand, navy lines (for cream bands)
+   Collage piece behind a cutout: add class sle-collage to the figure. The panel is drawn behind everything
+   in the figure; place it with --sle-collage-inset (top right bottom left).
+
+   Rules: the engraving never fills a whole band. In a hero it stays inside the picture half (50% at most)
+   and a shape or cutout always overlaps it. Shapes and cutouts on top of it stay plain.
+     --sle-panel-fill, --sle-panel-ink, --sle-panel-pitch: 4px (3px at 760px and under) */
+.sle-panel,.sle-collage::after{
+  --sle-panel-fill:#243B50;--sle-panel-ink:rgb(143 197 217 / .2);--sle-panel-pitch:4px;
+  background:repeating-linear-gradient(to bottom,var(--sle-panel-ink) 0 1px,transparent 1px var(--sle-panel-pitch)),var(--sle-panel-fill);
 }
-@media (max-width:900px){
-  .sle-ground{--sle-ground-pitch:3px}
-  .sle-ground::after{inset:var(--sle-ground-start-small) 0 0 0}
-}
+.sle-panel--pool,.sle-collage--pool::after{--sle-panel-fill:#C5E3EE;--sle-panel-ink:rgb(29 44 61 / .16)}
+.sle-panel--sand,.sle-collage--sand::after{--sle-panel-fill:#e6dfd0;--sle-panel-ink:rgb(29 44 61 / .13)}
+.sle-collage{position:relative;isolation:isolate}
+.sle-collage::after{content:"";position:absolute;z-index:-1;inset:var(--sle-collage-inset,0 44% 0 6%);pointer-events:none}
+@media (max-width:760px){.sle-panel,.sle-collage::after{--sle-panel-pitch:3px}}
