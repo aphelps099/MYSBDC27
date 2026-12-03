@@ -637,3 +637,16 @@ are in `assets/site-footer-plate.css`, loaded by that page only; every other pag
 markup uses `.fp-main` in place of `.ft-main`, so the footer entrance does not run there. "Find your local SBDC" is
 not in this footer. Also on that page: the centre rules in style 2 now meet, and the two menu links that pointed back
 to the styles page go to Funding.
+
+## Footer plate site-wide, program marks — December 3
+
+- The footer plate trialled on `styles/` is now the footer on every page (`assets/site-footer-plate.css`, loaded
+  after `site-footer-tone.css`; the theme also loads it for pages that are not handoff pages). "Find your local
+  SBDC" is no longer in the footer; it remains in the About menu and the mobile menu. The footer entrance animation
+  and the ghosted star are not part of this footer.
+- The navy footer it replaces is kept on `styles/` under "Archived footer" (`#archived-footer`), using the old
+  `.ft-main` markup and the rules still in `site-footer-tone.css`.
+- Program marks (`assets/program-mark.css`, class `pm`): a two-letter square per specialty program, ruled or solid
+  (`pm--navy`, `pm--deep`, `pm--pool`, `pm--pale`, `pm--sand`), with `pm--mini` for the letters alone. Documented on
+  `styles/` (`#program-mark-ruled`, `#program-mark-solid`). Not yet used on any public page. The letters (Fc, Tf, Pb,
+  Ea, Aw, R4) and the one-line descriptions are drafts awaiting approval.

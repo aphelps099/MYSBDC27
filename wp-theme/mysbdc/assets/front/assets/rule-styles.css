@@ -131,3 +131,28 @@
   .st-page main .st-sle h3{margin-top:48px}
   .st-page main .st-ref pre{padding:20px;font-size:13px}
 }
+
+/* Program marks and the archived footer on the styles page. */
+.st-page main .st-pm h2,.st-page main .st-arch h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:-.02em;text-transform:none;color:#1d2c3d}
+.st-page main :is(.st-pm,.st-arch) h2+p{margin-top:20px;font-size:21px;line-height:1.5;max-width:52ch}
+.st-page main .st-pm h3{margin-top:64px;font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.st-pm-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px;margin-top:28px}
+.st-pm-row p{margin:0}
+.st-pm-row .t{margin-top:16px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.st-pm-row .d{margin-top:6px;font-size:15px;line-height:1.4;max-width:22ch}
+.st-pm-use{display:grid;grid-template-columns:5fr 7fr;gap:48px}
+.st-pm-sizes{display:flex;align-items:flex-end;gap:28px;margin-top:28px}
+.st-pm-list{margin-top:16px}
+.st-pm-list>div{display:flex;align-items:center;gap:22px;padding:12px 0}
+.st-page main .st-pm-list b{display:block;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:28px;letter-spacing:-.02em;line-height:1.1}
+.st-pm-list p{margin:4px 0 0;font-size:16px}
+.st-page main .st-pm pre{margin:28px 0 0;padding:28px 30px;max-width:1000px;background:#1d2c3d;color:#f6f1e6;border-radius:2px;font-family:"Quadrant Text Mono",ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+.st-page main>section.st-arch{padding-bottom:40px}
+.st-arch-footer{display:block}
+@media(max-width:900px){
+  .st-pm-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
+  .st-pm-use{grid-template-columns:minmax(0,1fr);gap:0}
+  .st-page main .st-pm h3{margin-top:48px}
+  .st-page main .st-pm-list b{font-size:23px}
+  .st-page main .st-pm pre{padding:20px;font-size:13px}
+}

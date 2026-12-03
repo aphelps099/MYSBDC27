@@ -1,0 +1,19 @@
+/* Program mark (December 2026): a two-letter square for each specialty program, after a periodic-table
+   element. Two approved styles: ruled (3px navy outline, the default) and solid (add one colour class).
+   Everything inside scales with the mark's width; set it with --pm-size or by sizing the parent.
+   .pm--mini shows the two letters only, for list rows and other small uses. Site palette only. */
+.pm{display:block;flex:none;width:var(--pm-size,100%);container-type:inline-size;color:#1d2c3d;font-family:"proxima-nova",Arial,sans-serif;text-decoration:none}
+.pm-sq{display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:1;padding:9%;border:3px solid #1d2c3d}
+.pm-cat{font-size:5.6cqw;font-weight:700;letter-spacing:.14em;line-height:1.2;text-transform:uppercase}
+.pm-sq b{margin-left:-.04em;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:52cqw;line-height:.8;letter-spacing:-.04em}
+.pm-name{font-size:6.4cqw;font-weight:600;line-height:1.2}
+.pm--mini .pm-sq{align-items:center;justify-content:center;padding:0}
+.pm--mini :is(.pm-cat,.pm-name){display:none}
+.pm--mini .pm-sq b{margin:0;font-size:56cqw}
+/* Solid: no outline, one colour from the site palette. */
+.pm:is(.pm--navy,.pm--deep,.pm--pool,.pm--pale,.pm--sand) .pm-sq{border:0;border-radius:2px}
+.pm--navy .pm-sq{background:#1d2c3d;color:#f6f1e6}
+.pm--deep .pm-sq{background:#2e5673;color:#f6f1e6}
+.pm--pool .pm-sq{background:#8fc5d9}
+.pm--pale .pm-sq{background:#C5E3EE}
+.pm--sand .pm-sq{background:#e6dfd0}
