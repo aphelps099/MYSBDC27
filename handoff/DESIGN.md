@@ -124,3 +124,5 @@ Approved December 2026: Home takes the public website's type and flat colour fie
 no offset plate, caps labels, the website serif for names and dates). See the note in
 [README.md](README.md). Where this differs from the guidance above, version 4 governs Home only;
 the other app pages keep the earlier standard until they are redesigned.
+
+**Engraving lines (Home and the open menu).** The business card (slate navy), the advisor card (sand) and the menu help panel carry fine 1px engraving lines with a vignette: flat colour behind the text at the top left, lines gathering toward the lower right (section 13d of `assets/mysbdc.css`). Keep them off blocks of reading text such as the next step.

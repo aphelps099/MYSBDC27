@@ -1637,3 +1637,17 @@ body:has(main.home){background:#f6f1e6}
   .menu-logo{width:84px;height:auto;margin-top:auto;padding-top:44px;box-sizing:content-box}
   .menu-fine{margin-top:14px;font-size:.8125rem;line-height:1.5}
 }
+
+/* 13d — Engraving lines with a vignette. Fine 1px lines on the business card, the advisor card
+   and the menu help panel; the fill is clear behind the text at the top left and the lines
+   gather toward the lower right. Not for blocks of reading text such as the next step. */
+.home .home-biz,.home .home-adv .mysbdc-client-counselor-overview,.menu-help{
+  --eng-pitch:4px;
+  background:radial-gradient(140% 110% at 0% 0%,var(--eng-fill) 38%,transparent 100%),
+    repeating-linear-gradient(to bottom,var(--eng-ink) 0 1px,transparent 1px var(--eng-pitch)),var(--eng-fill)}
+.home .home-biz{--eng-fill:#243B50;--eng-ink:rgb(143 197 217 / .26)}
+.home .home-adv .mysbdc-client-counselor-overview{--eng-fill:#e6dfd0;--eng-ink:rgb(29 44 61 / .16)}
+body.site-menu-active .menu-help{--eng-fill:#14253A;--eng-ink:rgb(143 197 217 / .18);
+  background:radial-gradient(140% 110% at 0% 0%,var(--eng-fill) 38%,transparent 100%),
+    repeating-linear-gradient(to bottom,var(--eng-ink) 0 1px,transparent 1px var(--eng-pitch)),var(--eng-fill)}
+@media(max-width:759px){.home .home-biz,.home .home-adv .mysbdc-client-counselor-overview{--eng-pitch:3px}}
