@@ -1,4 +1,5 @@
 // Find your SBDC: a real map (Leaflet with OpenStreetMap tiles, toned light grey in offices.css) with a pin for each office, tied to the office plates.
+// The 36 counties NorCal SBDC serves are tinted over it, with county borders and region lines (offices-counties.js).
 // Pointing at or focusing a plate lights its pin and names the office; choosing a pin lights its plate and scrolls
 // to it. If the map library or its tiles cannot load, the drawn outline map in the page stays in place and the
 // same highlighting works on its dots.
@@ -57,6 +58,14 @@
       }).addTo(map);
       let failed = 0;
       tiles.on('tileerror', () => { failed += 1; if (failed > 6 && !page.classList.contains('has-map')) fallback(); });
+      // Northern California, highlighted: the 36 counties NorCal SBDC serves, tinted, with their borders, and a
+      // heavier line between the eight regions. The neighbouring states stay plain grey map.
+      const shapes = window.NORCAL_SBDC_MAP;
+      let territory = null;
+      if (shapes && shapes.counties) {
+        territory = L.geoJSON(shapes.counties, { interactive: false, style: { className: 'fo-county', color: '#2e5673', weight: 1, opacity: 0.55, fillColor: '#8fc5d9', fillOpacity: 0.34 } }).addTo(map);
+        if (shapes.borders) L.geoJSON(shapes.borders, { interactive: false, style: { className: 'fo-region', color: '#1d2c3d', weight: 2.2, opacity: 0.75, fill: false } }).addTo(map);
+      }
       const icon = L.divIcon({ className: 'fo-pin', iconSize: [30, 40], iconAnchor: [15, 38], html: '<svg viewBox="0 0 30 40" aria-hidden="true"><path d="M15 1.5C7.5 1.5 1.5 7.4 1.5 14.7c0 9.6 11 21.300 13.500 23.800 2.500-2.500 13.500-14.200 13.500-23.800C28.500 7.400 22.500 1.500 15 1.500Z"/><circle cx="15" cy="14.500" r="5"/></svg>' });
       const bounds = [];
       plates.forEach((plate, key) => {
@@ -69,7 +78,7 @@
         pin.on('keypress', (event) => { if (event.originalEvent.key === 'Enter') go(key); });
         pins.set(key, pin);
       });
-      const fit = () => map.fitBounds(bounds, { padding: [36, 36] });
+      const fit = () => map.fitBounds(territory ? territory.getBounds() : bounds, { paddingTopLeft: [44, 104], paddingBottomRight: [44, 60] });
       fit();
       tiles.once('load', () => { page.classList.add('has-map'); });
       if ('ResizeObserver' in window) new ResizeObserver(() => { map.invalidateSize(); }).observe(holder);
@@ -84,6 +93,40 @@
     pins.clear();
     if (holder) holder.hidden = true;
     page.classList.remove('has-map');
+  }
+  // ZIP search: look the ZIP code up, then light and scroll to the nearest office.
+  const form = page.querySelector('.fo-zip');
+  if (form) {
+    const input = form.querySelector('input');
+    const note = form.querySelector('.fo-zip-note');
+    const miles = (a, b) => {
+      const rad = (d) => (d * Math.PI) / 180;
+      const h = Math.sin(rad(b[0] - a[0]) / 2) ** 2 + Math.cos(rad(a[0])) * Math.cos(rad(b[0])) * Math.sin(rad(b[1] - a[1]) / 2) ** 2;
+      return 3959 * 2 * Math.asin(Math.sqrt(h));
+    };
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const zip = input.value.trim();
+      if (!/^\d{5}$/.test(zip)) { note.textContent = 'Enter a five-digit ZIP code.'; input.focus(); return; }
+      note.textContent = 'Looking…';
+      try {
+        const response = await fetch('https://api.zippopotam.us/us/' + zip);
+        if (!response.ok) throw new Error('not found');
+        const place = (await response.json()).places[0];
+        const from = [parseFloat(place.latitude), parseFloat(place.longitude)];
+        let best = null;
+        plates.forEach((plate, key) => {
+          const d = miles(from, [parseFloat(plate.dataset.lat), parseFloat(plate.dataset.lng)]);
+          if (!best || d < best.d) best = { key, d };
+        });
+        const plate = plates.get(best.key);
+        note.textContent = 'Nearest to ' + place['place name'] + ': ' + plate.querySelector('h2').textContent + ', ' + plate.querySelector('.c-short').textContent + ', about ' + Math.max(1, Math.round(best.d)) + ' miles away.';
+        if (map) map.flyTo(pins.get(best.key).getLatLng(), Math.max(map.getZoom(), 9), { duration: 0.8 });
+        go(best.key);
+      } catch (error) {
+        note.textContent = 'We could not find that ZIP code. Try another, or pick an office from the list.';
+      }
+    });
   }
   show(plates.keys().next().value);
 })();

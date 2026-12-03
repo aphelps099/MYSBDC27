@@ -61,3 +61,17 @@
   .fo-page .fo-col:has(.fo-live:not([hidden])){height:78vw;min-height:340px;max-height:520px;padding:0}
   .fo-page .fo-col:has(.fo-live:not([hidden])) .fo-pick{left:12px;top:12px;padding:10px 14px 11px}
 }
+
+/* Counties and regions drawn over the map (shapes from mysbdc-tools). */
+.fo-page .fo-live .leaflet-overlay-pane svg{mix-blend-mode:multiply}
+/* ZIP search in the hero. */
+.fo-page .fo-zip{max-width:26em;margin-top:clamp(28px,3vw,40px)}
+.fo-page .fo-zip label{display:block;margin-bottom:8px;font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
+.fo-page .fo-zip-row{display:flex;gap:8px}
+.fo-page .fo-zip input{flex:0 1 150px;min-width:0;height:56px;padding:0 16px;border:2px solid var(--n);border-radius:2px;background:#fffdf8;color:var(--n);font:400 19px/1 "proxima-nova",Arial,sans-serif;letter-spacing:.04em}
+.fo-page .fo-zip input:focus-visible{outline:3px solid #12395e;outline-offset:2px}
+.fo-page .fo-zip button{flex:none;height:56px;padding:0 22px;border:0;border-radius:2px;background:var(--n);color:var(--c);font:700 13px/1 "proxima-nova",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background-color .25s ease}
+.fo-page .fo-zip button:hover{background:#12395e}
+.fo-page .fo-zip button:focus-visible{outline:3px solid #12395e;outline-offset:3px}
+.fo-page .fo-zip-note{min-height:1.5em;margin-top:10px;font-size:16px;line-height:1.5}
+@media(max-width:480px){.fo-page .fo-zip-row{flex-direction:column}.fo-page .fo-zip input{flex:none;width:100%}}
