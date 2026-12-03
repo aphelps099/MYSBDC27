@@ -1,7 +1,8 @@
-/* Footer plate (December 2026, trial on the hidden styles page only). The upper footer as a ruled plate
-   on pool: logo beside the ask and button, over four cells (call, MySBDC, newsletter, follow). 3px navy
-   rules, caps labels, square button, after the program pages. The sub-footer (.nf-credit) is unchanged.
-   Uses .fp-main in place of .ft-main, so the footer entrance in site-footer-motion.js does not run. */
+/* Footer plate (December 2026): the shared upper footer on every page. A ruled plate on pool: the navy
+   logo beside the ask and button, over four cells (call, MySBDC, newsletter, follow). 3px navy rules, caps
+   labels, square button, after the program pages. The sub-footer (.nf-credit) is unchanged. Loaded after
+   site-footer-tone.css. The earlier navy footer (.ft-main) is archived on the hidden styles page; with no
+   .ft-main in the footer, the entrance in site-footer-motion.js does not run. */
 .site-footer.nf .fp-main{--fp-rule:3px solid #1d2c3d;padding:72px max(48px,calc((100% - 1400px)/2)) 56px;background:#8fc5d9;color:#1d2c3d;font-family:"proxima-nova",Arial,sans-serif}
 .site-footer.nf .fp-main a,.site-footer.nf .fp-main button{color:inherit;text-decoration:none}
 .site-footer.nf .fp-main p{margin:0}
