@@ -1,50 +1,50 @@
 /* Section styles built on 3px navy rules (December 2026). Reference page: styles/ (hidden, not in any menu).
    Seven patterns, .rs1 to .rs7, on cream. Vertical rules turn horizontal as cells stack on small screens. */
-.st-page main{background:#f6f1e6;color:#1d2c3d;overflow-x:clip;font-family:"proxima-nova",Arial,sans-serif;--r:3px solid #1d2c3d}
-.st-page main h1,.st-page main h2,.st-page main h3,.st-page main p,.st-page main ol,.st-page main blockquote{margin:0;padding:0}
-.st-page main>section{padding:80px max(48px,calc((100% - 1400px) / 2))}
-.st-page main>section.st-head{padding-bottom:24px}
-.st-page main .st-head h1{font-family:"proxima-nova",Arial,sans-serif;font-weight:600;font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:.09em;text-transform:uppercase;color:#1d2c3d}
-.st-page main .st-head p{margin-top:20px;font-size:21px;line-height:1.5;max-width:44ch}
-.st-page main .st-name{margin-bottom:40px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:24px;letter-spacing:-.01em;color:#2e5673}
-.st-cap,.st-page main h2.st-cap{font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
-.st-page main h2.st-cap{margin-bottom:28px}
-.st-page main .rs h3{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:32px;line-height:1.08;letter-spacing:-.02em;text-transform:none}
-.st-page main .rs p{font-size:18px;line-height:1.5}
-.st-page main .rs .st-cap{font-size:14px;line-height:1.4}
-.st-page main .rs .big{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;line-height:1;letter-spacing:-.03em}
-.st-page main .st-ser{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.02em}
+.st-page :is(main,.st-tail){background:#f6f1e6;color:#1d2c3d;overflow-x:clip;font-family:"proxima-nova",Arial,sans-serif;--r:3px solid #1d2c3d}
+.st-page :is(main,.st-tail) h1,.st-page :is(main,.st-tail) h2,.st-page :is(main,.st-tail) h3,.st-page :is(main,.st-tail) p,.st-page :is(main,.st-tail) ol,.st-page :is(main,.st-tail) blockquote{margin:0;padding:0}
+.st-page :is(main,.st-tail)>section{padding:80px max(48px,calc((100% - 1400px) / 2))}
+.st-page :is(main,.st-tail)>section.st-head{padding-bottom:24px}
+.st-page :is(main,.st-tail) .st-head h1{font-family:"proxima-nova",Arial,sans-serif;font-weight:600;font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:.09em;text-transform:uppercase;color:#1d2c3d}
+.st-page :is(main,.st-tail) .st-head p{margin-top:20px;font-size:21px;line-height:1.5;max-width:44ch}
+.st-page :is(main,.st-tail) .st-name{margin-bottom:40px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:24px;letter-spacing:-.01em;color:#2e5673}
+.st-cap,.st-page :is(main,.st-tail) h2.st-cap{font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.st-page :is(main,.st-tail) h2.st-cap{margin-bottom:28px}
+.st-page :is(main,.st-tail) .rs h3{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:32px;line-height:1.08;letter-spacing:-.02em;text-transform:none}
+.st-page :is(main,.st-tail) .rs p{font-size:18px;line-height:1.5}
+.st-page :is(main,.st-tail) .rs .st-cap{font-size:14px;line-height:1.4}
+.st-page :is(main,.st-tail) .rs .big{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;line-height:1;letter-spacing:-.03em}
+.st-page :is(main,.st-tail) .st-ser{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;letter-spacing:-.02em}
 .st-link{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:inherit!important;text-decoration:none!important;border-bottom:2px solid #C23C3C;padding-bottom:6px}
 /* 1 two by two */
 .rs1 .g{display:grid;grid-template-columns:1fr 1fr;border-top:var(--r);border-bottom:var(--r)}
 .rs1 .g>div{padding:44px 48px 52px}
 .rs1 .g>div:nth-child(odd){padding-left:0;border-right:var(--r)}
 .rs1 .g>div:nth-child(-n+2){border-bottom:var(--r)}
-.st-page main .rs1 h3{margin-top:18px;font-size:38px}
-.st-page main .rs1 h3+p{margin-top:12px;max-width:34ch}
+.st-page :is(main,.st-tail) .rs1 h3{margin-top:18px;font-size:38px}
+.st-page :is(main,.st-tail) .rs1 h3+p{margin-top:12px;max-width:34ch}
 /* 2 two big over four small */
 .rs2 .top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:var(--r);border-bottom:var(--r)}
 .rs2 .top>div{padding:48px 40px 44px}
 .rs2 .top>div:first-child{padding-left:0}
 .rs2 .top>div+div{border-left:var(--r)}
-.st-page main .rs2 .top .big{font-size:clamp(88px,11vw,168px)}
+.st-page :is(main,.st-tail) .rs2 .top .big{font-size:clamp(88px,11vw,168px)}
 .rs2 .bot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:var(--r)}
 .rs2 .bot>div{padding:32px 40px 36px}
 .rs2 .bot>div:first-child{padding-left:0}
 .rs2 .bot>div+div{border-left:var(--r)}
-.st-page main .rs2 .bot .big{font-size:56px}
-.st-page main .rs2 .big+p{margin-top:12px}
+.st-page :is(main,.st-tail) .rs2 .bot .big{font-size:56px}
+.st-page :is(main,.st-tail) .rs2 .big+p{margin-top:12px}
 /* 3 ledger rows */
 .rs3 .row{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;border-top:var(--r);padding:30px 0 34px;align-items:baseline}
 .rs3 .row:last-child{border-bottom:var(--r)}
 .rs3 .row .st-cap{grid-column:1/span 3}
-.st-page main .rs3 .row h3{grid-column:4/span 9;font-size:30px;line-height:1.25}
+.st-page :is(main,.st-tail) .rs3 .row h3{grid-column:4/span 9;font-size:30px;line-height:1.25}
 /* 4 quote and credit */
 .rs4 .g{display:grid;grid-template-columns:7fr 5fr;border-top:var(--r);border-bottom:var(--r)}
-.st-page main .rs4 blockquote{padding:56px 56px 64px 0;border-right:var(--r);font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(32px,3.3vw,50px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.st-page :is(main,.st-tail) .rs4 blockquote{padding:56px 56px 64px 0;border-right:var(--r);font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(32px,3.3vw,50px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
 .rs4 .side{padding:56px 0 64px 48px;display:flex;flex-direction:column;align-items:flex-start}
-.st-page main .rs4 .side h3{margin-top:16px}
-.st-page main .rs4 .side h3+p{margin-top:14px}
+.st-page :is(main,.st-tail) .rs4 .side h3{margin-top:16px}
+.st-page :is(main,.st-tail) .rs4 .side h3+p{margin-top:14px}
 .rs4 .side .st-link{margin-top:36px}
 /* 5 steps */
 .rs5 ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:var(--r)}
@@ -52,90 +52,90 @@
 .rs5 li:first-child{padding-left:0}
 .rs5 li+li{border-left:var(--r)}
 .rs5 li b{display:block;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:96px;line-height:.9}
-.st-page main .rs5 li h3{margin-top:28px;font-family:"proxima-nova",Arial,sans-serif;font-weight:700;font-size:22px;letter-spacing:0}
-.st-page main .rs5 li p{margin-top:8px;max-width:26ch}
+.st-page :is(main,.st-tail) .rs5 li h3{margin-top:28px;font-family:"proxima-nova",Arial,sans-serif;font-weight:700;font-size:22px;letter-spacing:0}
+.st-page :is(main,.st-tail) .rs5 li p{margin-top:8px;max-width:26ch}
 /* 6 question and checklist */
 .rs6 .g{display:grid;grid-template-columns:4fr 8fr;border-top:var(--r);border-bottom:var(--r)}
 .rs6 .l{padding:44px 40px 44px 0;border-right:var(--r)}
-.st-page main .rs6 .l .st-ser{font-size:clamp(30px,3vw,44px);line-height:1.1;max-width:10ch}
+.st-page :is(main,.st-tail) .rs6 .l .st-ser{font-size:clamp(30px,3vw,44px);line-height:1.1;max-width:10ch}
 .rs6 .r>div{display:grid;grid-template-columns:5fr 7fr;gap:24px;padding:30px 0 32px 48px;align-items:baseline}
 .rs6 .r>div+div{border-top:var(--r)}
-.st-page main .rs6 .r h3{font-size:28px}
+.st-page :is(main,.st-tail) .rs6 .r h3{font-size:28px}
 /* 7 event row */
 .rs7 .g{display:grid;grid-template-columns:3fr 6fr 3fr;border-top:var(--r);border-bottom:var(--r)}
 .rs7 .g>div{padding:44px 48px 48px}
 .rs7 .g>div:first-child{padding-left:0}
 .rs7 .g>div+div{border-left:var(--r)}
-.st-page main .rs7 .big{font-size:120px}
+.st-page :is(main,.st-tail) .rs7 .big{font-size:120px}
 .rs7 .d .st-cap{display:block;margin-top:10px}
-.st-page main .rs7 h3{margin-top:16px;font-size:40px}
+.st-page :is(main,.st-tail) .rs7 h3{margin-top:16px;font-size:40px}
 .rs7 .g>div:last-child{display:flex;align-items:flex-end;padding-right:0}
 @media(max-width:900px){
-  .st-page main>section{padding:48px 20px}
+  .st-page :is(main,.st-tail)>section{padding:48px 20px}
   .rs1 .g,.rs2 .top,.rs4 .g,.rs5 ol,.rs6 .g,.rs7 .g{grid-template-columns:minmax(0,1fr)}
   .rs1 .g>div{padding:28px 0 32px;border-right:0!important;border-bottom:0!important}
   .rs1 .g>div+div{border-top:var(--r)}
-  .st-page main .rs1 h3{font-size:30px}
+  .st-page :is(main,.st-tail) .rs1 h3{font-size:30px}
   .rs2 .top>div{padding:28px 0;border-left:0!important}
   .rs2 .top>div+div{border-top:var(--r)}
-  .st-page main .rs2 .top .big{font-size:84px}
+  .st-page :is(main,.st-tail) .rs2 .top .big{font-size:84px}
   .rs2 .bot{grid-template-columns:repeat(2,minmax(0,1fr))}
   .rs2 .bot>div{padding:24px 20px 26px}
   .rs2 .bot>div:nth-child(odd){padding-left:0;border-left:0}
   .rs2 .bot>div:nth-child(n+3){border-top:var(--r)}
-  .st-page main .rs2 .bot .big{font-size:44px}
+  .st-page :is(main,.st-tail) .rs2 .bot .big{font-size:44px}
   .rs3 .row{display:block;padding:22px 0 26px}
-  .st-page main .rs3 .row h3{margin-top:10px;font-size:24px}
-  .st-page main .rs4 blockquote{padding:32px 0;border-right:0;border-bottom:var(--r);font-size:30px}
+  .st-page :is(main,.st-tail) .rs3 .row h3{margin-top:10px;font-size:24px}
+  .st-page :is(main,.st-tail) .rs4 blockquote{padding:32px 0;border-right:0;border-bottom:var(--r);font-size:30px}
   .rs4 .side{padding:28px 0 32px}
   .rs4 .side .st-link{margin-top:24px}
   .rs5 li{padding:24px 0 28px;border-left:0!important}
   .rs5 li+li{border-top:var(--r)}
   .rs5 li b{font-size:64px}
-  .st-page main .rs5 li h3{margin-top:14px}
+  .st-page :is(main,.st-tail) .rs5 li h3{margin-top:14px}
   .rs6 .l{padding:28px 0;border-right:0;border-bottom:var(--r)}
   .rs6 .r>div{display:block;padding:22px 0 24px}
-  .st-page main .rs6 .r p{margin-top:8px}
+  .st-page :is(main,.st-tail) .rs6 .r p{margin-top:8px}
   .rs7 .g>div{padding:26px 0 28px;border-left:0!important}
   .rs7 .g>div+div{border-top:var(--r)}
-  .st-page main .rs7 .big{font-size:84px}
-  .st-page main .rs7 h3{font-size:30px}
+  .st-page :is(main,.st-tail) .rs7 .big{font-size:84px}
+  .st-page :is(main,.st-tail) .rs7 h3{font-size:30px}
 }
 
 /* Image treatment on the reference page: Soft Line Engraving (assets/soft-line-engraving.css) */
-.st-page main>section.st-sle{padding-top:104px}
-.st-page main .st-sle h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:-.02em;text-transform:none;color:#1d2c3d}
-.st-page main .st-sle h2+p{margin-top:20px;font-size:21px;line-height:1.5;max-width:52ch}
-.st-page main .st-sle h3{margin-top:72px;font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.st-page :is(main,.st-tail)>section.st-sle{padding-top:104px}
+.st-page :is(main,.st-tail) .st-sle h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:-.02em;text-transform:none;color:#1d2c3d}
+.st-page :is(main,.st-tail) .st-sle h2+p{margin-top:20px;font-size:21px;line-height:1.5;max-width:52ch}
+.st-page :is(main,.st-tail) .st-sle h3{margin-top:72px;font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
 .st-pair{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:28px}
 .st-pair>div{min-width:0}
 .st-stage{position:relative;overflow:hidden;background:#f6f1e6;border:var(--r);aspect-ratio:1400/933}
 .st-stage:before{content:"";position:absolute;left:30%;top:12%;width:40%;aspect-ratio:1;border-radius:50%;background:#8fc5d9}
 .st-stage>img,.st-stage>.soft-line-engraving{position:absolute;inset:0;width:100%;height:100%}
-.st-page main .st-pair p{margin-top:12px;font-size:16px;line-height:1.4}
+.st-page :is(main,.st-tail) .st-pair p{margin-top:12px;font-size:16px;line-height:1.4}
 .st-ref{display:grid;grid-template-columns:7fr 5fr;gap:48px;margin-top:28px;align-items:start}
 .st-ref>*{min-width:0}
-.st-page main .st-ref pre{margin:0;padding:28px 30px;background:#1d2c3d;color:#f6f1e6;border-radius:2px;font-family:"Quadrant Text Mono",ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
-.st-page main .st-ref pre+pre{margin-top:16px}
+.st-page :is(main,.st-tail) .st-ref pre{margin:0;padding:28px 30px;background:#1d2c3d;color:#f6f1e6;border-radius:2px;font-family:"Quadrant Text Mono",ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+.st-page :is(main,.st-tail) .st-ref pre+pre{margin-top:16px}
 .st-vars{list-style:none;margin:0;padding:0;border-top:var(--r)}
 .st-vars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;padding:14px 0 16px;border-bottom:1px solid #1d2c3d33;font-size:16px;line-height:1.4}
-.st-vars code,.st-page main .st-sle p code{font-family:"Quadrant Text Mono",ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
+.st-vars code,.st-page :is(main,.st-tail) .st-sle p code{font-family:"Quadrant Text Mono",ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
 .st-vars li span{grid-column:1/-1;color:#4a5866}
 .st-guide{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:16px 48px;max-width:1000px}
 .st-guide li{font-size:19px;line-height:1.5}
 .st-guide b{display:block;font-size:14px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px}
 @media(max-width:900px){
-  .st-page main>section.st-sle{padding-top:64px}
+  .st-page :is(main,.st-tail)>section.st-sle{padding-top:64px}
   .st-pair,.st-ref,.st-guide{grid-template-columns:minmax(0,1fr)}
   .st-pair{gap:24px}
-  .st-page main .st-sle h3{margin-top:48px}
-  .st-page main .st-ref pre{padding:20px;font-size:13px}
+  .st-page :is(main,.st-tail) .st-sle h3{margin-top:48px}
+  .st-page :is(main,.st-tail) .st-ref pre{padding:20px;font-size:13px}
 }
 
 /* Program marks and the archived footer on the styles page. */
-.st-page main .st-pm h2,.st-page main .st-arch h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:-.02em;text-transform:none;color:#1d2c3d}
-.st-page main :is(.st-pm,.st-arch) h2+p{margin-top:20px;font-size:21px;line-height:1.5;max-width:52ch}
-.st-page main .st-pm h3{margin-top:64px;font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.st-page :is(main,.st-tail) .st-pm h2,.st-page :is(main,.st-tail) .st-arch h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:-.02em;text-transform:none;color:#1d2c3d}
+.st-page :is(main,.st-tail) :is(.st-pm,.st-arch) h2+p{margin-top:20px;font-size:21px;line-height:1.5;max-width:52ch}
+.st-page :is(main,.st-tail) .st-pm h3{margin-top:64px;font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
 .st-pm-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px;margin-top:28px}
 .st-pm-row p{margin:0}
 .st-pm-row .t{margin-top:16px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
@@ -144,15 +144,85 @@
 .st-pm-sizes{display:flex;align-items:flex-end;gap:28px;margin-top:28px}
 .st-pm-list{margin-top:16px}
 .st-pm-list>div{display:flex;align-items:center;gap:22px;padding:12px 0}
-.st-page main .st-pm-list b{display:block;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:28px;letter-spacing:-.02em;line-height:1.1}
+.st-page :is(main,.st-tail) .st-pm-list b{display:block;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:28px;letter-spacing:-.02em;line-height:1.1}
 .st-pm-list p{margin:4px 0 0;font-size:16px}
-.st-page main .st-pm pre{margin:28px 0 0;padding:28px 30px;max-width:1000px;background:#1d2c3d;color:#f6f1e6;border-radius:2px;font-family:"Quadrant Text Mono",ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
-.st-page main>section.st-arch{padding-bottom:40px}
+.st-page :is(main,.st-tail) .st-pm pre{margin:28px 0 0;padding:28px 30px;max-width:1000px;background:#1d2c3d;color:#f6f1e6;border-radius:2px;font-family:"Quadrant Text Mono",ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+.st-page :is(main,.st-tail)>section.st-arch{padding-bottom:40px}
 .st-arch-footer{display:block}
 @media(max-width:900px){
   .st-pm-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
   .st-pm-use{grid-template-columns:minmax(0,1fr);gap:0}
-  .st-page main .st-pm h3{margin-top:48px}
-  .st-page main .st-pm-list b{font-size:23px}
-  .st-page main .st-pm pre{padding:20px;font-size:13px}
+  .st-page :is(main,.st-tail) .st-pm h3{margin-top:48px}
+  .st-page :is(main,.st-tail) .st-pm-list b{font-size:23px}
+  .st-page :is(main,.st-tail) .st-pm pre{padding:20px;font-size:13px}
+}
+
+/* Styles page: engraved panel samples. */
+.st-page :is(main,.st-tail) .st-eg h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:-.02em;text-transform:none;color:#1d2c3d}
+.st-page :is(main,.st-tail) .st-eg h2+p{margin-top:20px;font-size:21px;line-height:1.5;max-width:52ch}
+.st-page :is(main,.st-tail) .st-eg h3{margin-top:64px;font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.st-eg-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.st-eg-row .sle-panel{display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:4/3;padding:32px;border-radius:8px;color:#1d2c3d}
+.st-eg-row .sle-panel:not(.sle-panel--pool):not(.sle-panel--sand){color:#f6f1e6}
+.st-page :is(main,.st-tail) .st-eg-row .sle-panel b{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:34px;line-height:1.05;letter-spacing:-.02em}
+.st-page :is(main,.st-tail) .st-eg-row .sle-panel span{margin-top:8px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.st-eg-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:28px;height:360px;overflow:hidden;background:#1d2c3d;color:#f6f1e6}
+.st-eg-hero>div{align-self:center;padding:0 48px}
+.st-page :is(main,.st-tail) .st-eg-hero p.k{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8fc5d9}
+.st-page :is(main,.st-tail) .st-eg-hero p.h{margin-top:14px;font-size:clamp(24px,2.6vw,38px);font-weight:600;letter-spacing:.09em;line-height:1.16;text-transform:uppercase}
+.st-eg-hero figure{position:relative;margin:0}
+.st-eg-hero figure>span{position:absolute;z-index:0}
+.st-eg-hero figure>.sle-panel{inset:26% 42% 0 -16%}
+.st-eg-hero figure>.sle-grid{inset:12% 0 0 calc(52% - var(--sle-grid-cell))}
+.st-page :is(main,.st-tail) .st-eg-hero figure img{position:absolute;z-index:1;bottom:0;right:5%;height:90%;width:auto;max-width:none;filter:grayscale(1) contrast(1.03) brightness(.96)}
+@media(max-width:760px){
+  .st-eg-row{grid-template-columns:minmax(0,1fr);gap:16px}
+  .st-eg-row .sle-panel{aspect-ratio:16/9;padding:24px}
+  .st-eg-hero{grid-template-columns:minmax(0,1fr);height:auto}
+  .st-eg-hero>div{padding:36px 20px 24px}
+  .st-eg-hero figure{aspect-ratio:1.2}
+}
+.st-page :is(main,.st-tail) .st-eg .st-vars{margin-top:20px;padding-top:8px}
+.st-page :is(main,.st-tail) .st-eg .st-vars p{margin-top:12px;font-size:18px;line-height:1.5;max-width:70ch}
+
+/* Styles page: live samples of the Stories page sections sit in their own main.ad.st so the page's own rules apply. */
+.st-page main.st-live>section{padding:0}
+.st-page main.st-live>section.st-live-label{padding:104px max(48px,calc((100% - 1400px) / 2)) 40px;background:#f6f1e6;color:#1d2c3d}
+.st-page main.st-live .st-live-label .st-name{margin:0 0 40px!important;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:24px!important;font-weight:400!important;letter-spacing:-.01em!important;text-transform:none!important;color:#2e5673!important}
+.st-page main.st-live .st-live-label h2,.st-page :is(main,.st-tail) .st-ty h2{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-weight:400!important;font-size:clamp(40px,4.4vw,64px)!important;line-height:1.04!important;letter-spacing:-.02em!important;text-transform:none!important;color:#1d2c3d}
+.st-page main.st-live .st-live-label h2+p,.st-page :is(main,.st-tail) .st-ty h2+p{margin:20px 0 0!important;font-size:21px!important;font-weight:400!important;line-height:1.5!important;letter-spacing:0!important;max-width:52ch!important}
+/* Styles page: typography. */
+.st-page :is(main,.st-tail) .st-ty h3{margin-top:64px;font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.st-ty-spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 64px;margin-top:36px}
+.st-ty-spec .st-cap{margin-bottom:16px!important;color:#2e5673}
+.st-page :is(main,.st-tail) .st-ty .ty-caps{font-size:clamp(30px,3.3vw,48px);font-weight:600;letter-spacing:.09em;line-height:1.16;text-transform:uppercase}
+.st-page :is(main,.st-tail) .st-ty .ty-serif{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(30px,3vw,44px);line-height:1.1;letter-spacing:-.02em;max-width:18ch}
+.st-page :is(main,.st-tail) .st-ty .ty-ital{font-family:var(--font-text,"Quadrant Text"),Georgia,serif;font-style:italic;font-synthesis:none;font-size:clamp(32px,3.2vw,44px);line-height:1.08;letter-spacing:-.02em;color:#2e5673}
+.st-page :is(main,.st-tail) .st-ty .ty-lead{font-size:clamp(20px,1.7vw,24px);font-weight:300;line-height:1.35;letter-spacing:-.01em;max-width:26em}
+.st-page :is(main,.st-tail) .st-ty .ty-text{font-size:18px;line-height:1.5;max-width:34em}
+.st-page :is(main,.st-tail) .st-ty .ty-label{font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.st-page :is(main,.st-tail) .st-ty .ty-num{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(120px,15vw,220px);line-height:.9;letter-spacing:-.04em}
+.st-page :is(main,.st-tail) .st-ty .ty-quote{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(32px,3.3vw,50px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.st-ty-lay{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:36px}
+.st-ty-lay>div{display:flex;flex-direction:column;align-items:flex-start;min-height:440px;padding:56px}
+.st-page :is(main,.st-tail) .st-ty-lay .ty-note{margin-top:auto;padding-top:48px;font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.5;text-transform:uppercase;opacity:.7}
+.st-ty-lay .ty-a{background:#1d2c3d;color:#f6f1e6}
+.st-ty-lay .ty-a .ty-label{color:#8fc5d9}
+.st-page :is(main,.st-tail) .st-ty-lay .ty-a .ty-caps{margin-top:16px;line-height:1}
+.st-ty-lay .ty-a .ty-caps span{display:inline-block;line-height:1.1}
+.st-ty-lay .ty-a .ty-caps span::after{content:"";display:block;height:5px;margin-top:10px;background:#C23C3C}
+.st-page :is(main,.st-tail) .st-ty-lay .ty-a .ty-lead{margin-top:26px;max-width:20em}
+.st-ty-lay .ty-b{background:#e6dfd0}
+.st-page :is(main,.st-tail) .st-ty-lay .ty-b .ty-serif{margin-top:18px;max-width:14ch}
+.st-ty-lay .ty-b .st-link{margin-top:44px}
+.st-ty-lay .ty-c{background:#C5E3EE}
+.st-page :is(main,.st-tail) .st-ty-lay .ty-c .ty-num{margin-top:20px}
+.st-page :is(main,.st-tail) .st-ty-lay .ty-c .ty-lead{margin-top:12px}
+.st-ty-lay .ty-d{background:#243B50;color:#f6f1e6}
+.st-page :is(main,.st-tail) .st-ty-lay .ty-d .ty-text{margin-top:28px}
+@media(max-width:760px){
+  .st-page main.st-live>section.st-live-label{padding:64px 20px 28px}
+  .st-ty-spec,.st-ty-lay{grid-template-columns:minmax(0,1fr)}
+  .st-ty-spec{gap:40px}
+  .st-ty-lay>div{min-height:0;padding:40px 24px}
 }
