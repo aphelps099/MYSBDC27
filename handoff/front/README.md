@@ -654,3 +654,13 @@ to the styles page go to Funding.
 ## Advising collages — December 2, 2026
 
 The hero uses the existing grayscale working-session cutout over a CSS graph-paper circle, scaled to bleed off the right edge. The closing CTA uses the existing client-community editorial collage, enlarged and cropped so its right grid meets the browser edge. Sources remain in cutouts/; unchanged copies are in assets/cutouts/ and assets/collages/. Styling is isolated in assets/advising-collage.css. These are illustrative compositions, not named advisor portraits.
+
+## Footer, navy again — December 3 (later)
+
+The pool footer plate was replaced the same day. The shared footer is now `assets/site-footer-close.css` (`.fc-main`):
+on desktop the white logo and the tagline "Local knowledge. Shared expertise." at left, two equal lists (Explore:
+Advising, Training, Funding, Stories; Connect: Find your local SBDC, MySBDC login, Newsletter, Careers), the ghosted
+star, and a pool strip with the phone number and social icons; on phones a centred column (logo, tagline, phone number,
+three caps links, icons). No rules and no call to action. `site-footer-plate.css` is removed. The entrance animation is
+back: `site-footer-motion.js` now runs on every `.site-footer.nf` on a page and handles both `.fc-main` and the archived
+`.ft-main` on `styles/`.
