@@ -23,12 +23,13 @@
 .st-page main .rs1 h3{margin-top:18px;font-size:38px}
 .st-page main .rs1 h3+p{margin-top:12px;max-width:34ch}
 /* 2 two big over four small */
-.rs2 .top{display:grid;grid-template-columns:1fr 1fr;border-top:var(--r);border-bottom:var(--r)}
-.rs2 .top>div{padding:48px 48px 44px}
-.rs2 .top>div:first-child{padding-left:0;border-right:var(--r)}
+.rs2 .top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:var(--r);border-bottom:var(--r)}
+.rs2 .top>div{padding:48px 40px 44px}
+.rs2 .top>div:first-child{padding-left:0}
+.rs2 .top>div+div{border-left:var(--r)}
 .st-page main .rs2 .top .big{font-size:clamp(88px,11vw,168px)}
-.rs2 .bot{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:var(--r)}
-.rs2 .bot>div{padding:32px 32px 36px}
+.rs2 .bot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:var(--r)}
+.rs2 .bot>div{padding:32px 40px 36px}
 .rs2 .bot>div:first-child{padding-left:0}
 .rs2 .bot>div+div{border-left:var(--r)}
 .st-page main .rs2 .bot .big{font-size:56px}
@@ -75,10 +76,10 @@
   .rs1 .g>div{padding:28px 0 32px;border-right:0!important;border-bottom:0!important}
   .rs1 .g>div+div{border-top:var(--r)}
   .st-page main .rs1 h3{font-size:30px}
-  .rs2 .top>div{padding:28px 0;border-right:0!important}
+  .rs2 .top>div{padding:28px 0;border-left:0!important}
   .rs2 .top>div+div{border-top:var(--r)}
   .st-page main .rs2 .top .big{font-size:84px}
-  .rs2 .bot{grid-template-columns:1fr 1fr}
+  .rs2 .bot{grid-template-columns:repeat(2,minmax(0,1fr))}
   .rs2 .bot>div{padding:24px 20px 26px}
   .rs2 .bot>div:nth-child(odd){padding-left:0;border-left:0}
   .rs2 .bot>div:nth-child(n+3){border-top:var(--r)}
