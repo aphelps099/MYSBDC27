@@ -111,11 +111,14 @@ The markup reuses the theme's existing hooks so styles can be moved across witho
 ## What changed from staging, and why
 
 1. **The shell stays close to the staging theme.** Matte navy header across the top with the hamburger
-   (`#site-menu-toggle`), logo and centre name, then the public website link, language and the account menu. Below it,
+   (`#site-menu-toggle`), logo and "NorCal SBDC", then the public website link, language and the account menu. Below it,
    the matching `#site-menu` rail with an inset slate-blue active item and a short pool marker; the hamburger widens it to a
    labelled sidebar (`body.site-menu-active`). Two differences: each icon keeps a word under it,
    because icon-only navigation loses less confident users, and below 1200px the widened sidebar
-   overlays the page instead of squeezing it.
+   overlays the page instead of squeezing it. Open, the panel is 328px wide ("menu open, version 2",
+   section 13c of the stylesheet): caps navigation rows, then `.menu-help` with the help line
+   (833) ASK-SBDC, three links (Get help, Privacy settings, Sign out) and the NorCal SBDC logo with a
+   short privacy note. The header reads "NorCal SBDC"; the dashboard no longer names a center.
 2. **On phones the rail becomes a four-item bottom tab bar.** The selected tab keeps its inset fill.
    Settings is in the account menu.
 3. **The page is warm paper, not white.** Soft gradients plus a fine grain (`--grain`, `--grain-mid`,
