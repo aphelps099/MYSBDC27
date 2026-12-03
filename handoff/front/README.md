@@ -638,12 +638,19 @@ markup uses `.fp-main` in place of `.ft-main`, so the footer entrance does not r
 not in this footer. Also on that page: the centre rules in style 2 now meet, and the two menu links that pointed back
 to the styles page go to Funding.
 
-## Advising collage study (December 2, 2026)
+## Footer plate site-wide, program marks — December 3
 
-Local study replaces the hero advisor tile group with the existing `cutouts/Collage/client-community-editorial-collage.png` artwork, mirrored unchanged into `assets/collages/`. The closing invitation uses the existing `cutouts/business-advising-pair-grayscale.png` over a CSS graph-paper circle, replacing the tall concept photo. Both original library assets remain untouched. Styling is isolated in `assets/advising-collage.css`. The bakery collage was considered but not used: the working-session image better suits the advising invitation. These are illustrative assets, not named advisor portraits; no claim that the depicted people are advisors.
+- The footer plate trialled on `styles/` is now the footer on every page (`assets/site-footer-plate.css`, loaded
+  after `site-footer-tone.css`; the theme also loads it for pages that are not handoff pages). "Find your local
+  SBDC" is no longer in the footer; it remains in the About menu and the mobile menu. The footer entrance animation
+  and the ghosted star are not part of this footer.
+- The navy footer it replaces is kept on `styles/` under "Archived footer" (`#archived-footer`), using the old
+  `.ft-main` markup and the rules still in `site-footer-tone.css`.
+- Program marks (`assets/program-mark.css`, class `pm`): a two-letter square per specialty program, ruled or solid
+  (`pm--navy`, `pm--deep`, `pm--pool`, `pm--pale`, `pm--sand`), with `pm--mini` for the letters alone. Documented on
+  `styles/` (`#program-mark-ruled`, `#program-mark-solid`). Not yet used on any public page. The letters (Fc, Tf, Pb,
+  Ea, Aw, R4) and the one-line descriptions are drafts awaiting approval.
 
-Follow-up: the user selected the working-session CTA collage for the hero too. Both now use the existing grayscale pair and CSS graph circle; hero is large and bleeds right, closing CTA remains about one-third section width. Community artwork is no longer displayed.
+## Advising collages — December 2, 2026
 
-Latest revision: hero working-session portrait reduced about12%; previous community collage now occupies the smaller closing CTA area, with its original baked-in shapes and grid.
-
-CTA scale follow-up: community artwork enlarged to columns6–12 with a120% image crop, clipping its right grid flush to the browser edge. Hero remains at the reduced working-session scale.
+The hero uses the existing grayscale working-session cutout over a CSS graph-paper circle, scaled to bleed off the right edge. The closing CTA uses the existing client-community editorial collage, enlarged and cropped so its right grid meets the browser edge. Sources remain in cutouts/; unchanged copies are in assets/cutouts/ and assets/collages/. Styling is isolated in assets/advising-collage.css. These are illustrative compositions, not named advisor portraits.

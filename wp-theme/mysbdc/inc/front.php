@@ -157,7 +157,7 @@ function mysbdc_front_enqueue_page( $route ) {
 
 /** Styles and scripts the shared header and footer need on every other page. */
 function mysbdc_front_enqueue_shell() {
-	foreach ( array( 'assets/site-nav.css', 'assets/site-footer.css', 'assets/site-footer-tone.css', 'assets/site-star.css', 'assets/site-newsletter.css' ) as $index => $file ) {
+	foreach ( array( 'assets/site-nav.css', 'assets/site-footer.css', 'assets/site-footer-tone.css', 'assets/site-footer-plate.css', 'assets/site-star.css', 'assets/site-newsletter.css' ) as $index => $file ) {
 		mysbdc_front_enqueue_item( 'style', array( 'asset', $file ), $index );
 	}
 	foreach ( array( 'assets/site-nav.js', 'assets/site-newsletter.js', 'assets/site-star.js', 'assets/site-footer-motion.js' ) as $index => $file ) {
