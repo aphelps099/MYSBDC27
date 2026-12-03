@@ -52,6 +52,24 @@
 .pf-page main .pf-figs-top p+p{margin-top:12px;font-size:18px;line-height:1.5}
 .pf-figs-bot .pf-ser{font-size:30px;line-height:1.2;max-width:30ch}
 
+/* The big figures size themselves to their cell, so a long one ("$74M+", "$1.4B+") never runs past the box at any
+   window width: the plate is a size container and the type is a share of half its width, less the cell padding. */
+.pf-page main>section.pf-figs>div{container-type:inline-size}
+.pf-figs-top{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pf-figs-top>div{min-width:0;padding-inline:clamp(22px,4.7cqw,56px)}
+.pf-figs-top .pf-big{font-size:clamp(44px,calc((50cqw - clamp(44px,9.4cqw,112px)) / 3.75),168px);white-space:nowrap}
+.pf-figs-bot{grid-template-columns:minmax(0,auto) minmax(0,1fr)}
+.pf-figs-bot>div{min-width:0;padding-inline:clamp(22px,4.7cqw,56px)}
+.pf-figs-bot .pf-big{font-size:clamp(44px,7.4cqw,88px);white-space:nowrap}
+.pf-figs-bot .pf-ser{font-size:clamp(20px,2.5cqw,30px)}
+@media(max-width:900px){
+  /* Cells stack on small screens, so each figure has the plate's full width. */
+  .pf-figs-top .pf-big{font-size:clamp(48px,calc((100cqw - 44px) / 3.75),96px)}
+  .pf-figs-bot{grid-template-columns:minmax(0,1fr)}
+  .pf-figs-bot .pf-big{font-size:clamp(44px,17cqw,64px)}
+  .pf-figs-bot .pf-ser{font-size:clamp(20px,5.6cqw,24px)}
+}
+
 /* Client story on navy, photo off the left edge */
 .pf-page main>section.pf-story{background:#1d2c3d;color:#f6f1e6;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6%;align-items:center;padding-top:0;padding-bottom:0;padding-left:0}
 .pf-story img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
