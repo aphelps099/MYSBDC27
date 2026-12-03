@@ -51,23 +51,18 @@
 }
 
 /* Engraved ground (approved on the Advising hero, December 2026). The same fine horizontal lines as a
-   background for a navy band: add class sle-ground to the section. Lines fade in below the header so the
-   band has no seam. Content inside must sit above it (position:relative; z-index:1).
-     --sle-ground-ink: #8fc5d9   line colour      --sle-ground-pitch: 4px (3px at 760px and under)
-     --sle-ground-strength: .11  line opacity (.08 at 760px and under)
-   Engraved shape: add class sle-shape to any solid pale-pool block to rule it with heavier navy lines. */
-.sle-ground{--sle-ground-ink:#8fc5d9;--sle-ground-pitch:4px;--sle-ground-strength:.11;position:relative;isolation:isolate}
+   background for a navy band: add class sle-ground to the section. The lines cover the right two thirds
+   only and start at a hard edge; collage shapes and cutouts inside the band stay plain.
+   Content inside must sit above it (position:relative; z-index:1).
+     --sle-ground-ink: #8fc5d9   line colour      --sle-ground-pitch: 4px (3px at 900px and under)
+     --sle-ground-strength: .11  line opacity     --sle-ground-start: 33.333%  where the lines begin
+   At 900px and under the band stacks, so the lines cover the lower part instead (--sle-ground-start-small). */
+.sle-ground{--sle-ground-ink:#8fc5d9;--sle-ground-pitch:4px;--sle-ground-strength:.11;--sle-ground-start:33.333%;--sle-ground-start-small:58%;position:relative;isolation:isolate}
 .sle-ground::after{
-  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:var(--sle-ground-strength);
+  content:"";position:absolute;inset:0 0 0 var(--sle-ground-start);z-index:0;pointer-events:none;opacity:var(--sle-ground-strength);
   background:repeating-linear-gradient(to bottom,var(--sle-ground-ink) 0 1px,transparent 1px var(--sle-ground-pitch));
-  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 96px);
-  mask-image:linear-gradient(to bottom,transparent 0,#000 96px);
 }
-.sle-shape,.sle-ground .sle-shape-before::before{
-  background-color:#c7dde1!important;background-size:auto!important;
-  background-image:repeating-linear-gradient(to bottom,#1d2c3d 0 1.4px,transparent 1.4px 6px)!important;
-}
-@media (max-width:760px){
-  .sle-ground{--sle-ground-pitch:3px;--sle-ground-strength:.08}
-  .sle-shape,.sle-ground .sle-shape-before::before{background-image:repeating-linear-gradient(to bottom,#1d2c3d 0 1.2px,transparent 1.2px 5px)!important}
+@media (max-width:900px){
+  .sle-ground{--sle-ground-pitch:3px}
+  .sle-ground::after{inset:var(--sle-ground-start-small) 0 0 0}
 }
