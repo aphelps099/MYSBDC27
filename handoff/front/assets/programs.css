@@ -127,3 +127,26 @@
   .sp-index .d-quote{grid-template-columns:1fr;gap:0;min-height:0;padding:0 var(--g) 64px}
   .sp-index .d-cut{min-height:0;height:78vw;max-height:480px;margin-bottom:40px}
 }
+
+/* More programs as a narrow ledger (December 3, 2026): one centred column about 800px wide, each program between
+   the 3px navy rules from the styles page. The name and its link share a line; the description sits beneath. */
+.sp-index .d-more{padding:72px var(--g) 80px}
+.sp-index .d-more>*{width:min(800px,100%);margin-left:auto!important;margin-right:auto!important}
+.sp-index .d-more h2+p{max-width:none}
+.sp-index .d-rows{margin-top:40px!important}
+.sp-index .d-row{grid-template-columns:minmax(0,1fr) auto;gap:10px 32px;align-items:baseline;padding:24px 0 28px;border-top:3px solid #1d2c3d}
+.sp-index .d-row:last-child{border-bottom:3px solid #1d2c3d}
+.sp-index .d-row h3{font-size:clamp(24px,2.1vw,30px)}
+.sp-index .d-row p{grid-column:1/-1;grid-row:2;max-width:36em;font-size:18px;line-height:1.5}
+.sp-index .d-row .sp-link{grid-column:2;grid-row:1}
+@media(max-width:700px){
+  .sp-index .d-more{padding:56px var(--g) 60px}
+  .sp-index .d-row{grid-template-columns:minmax(0,1fr);padding:20px 0 22px}
+  .sp-index .d-row p{grid-row:auto}
+  .sp-index .d-row .sp-link{grid-column:1;grid-row:auto;justify-self:start}
+}
+
+/* Specialty programs, closing ask tightened (December 3, 2026). */
+.sp-index .sp-close{padding-top:64px;padding-bottom:72px}
+.sp-index .sp-close .sp-pill{margin-top:32px}
+@media(max-width:700px){.sp-index .sp-close{padding-top:52px;padding-bottom:56px}}
