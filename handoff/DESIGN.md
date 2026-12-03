@@ -126,3 +126,5 @@ no offset plate, caps labels, the website serif for names and dates). See the no
 the other app pages keep the earlier standard until they are redesigned.
 
 **Engraving lines (Home and the open menu).** The business card (slate navy), the advisor card (sand) and the menu help panel carry fine 1px engraving lines with a vignette: flat colour behind the text at the top left, lines gathering toward the lower right (section 13d of `assets/mysbdc.css`). Keep them off blocks of reading text such as the next step.
+
+**Training, Milestones and the milestone forms.** These pages now follow the Home version 4 type on a flat cream ground (sections 13e and 13f of `assets/mysbdc.css`). Training sets each month under a 3px navy rule with 2px rules between sessions. The milestone form sits between two 3px navy rules with its colour panel joined at the left; choices are ruled rows, fields have 2px navy outlines, and the selected choice fills pale pool.
