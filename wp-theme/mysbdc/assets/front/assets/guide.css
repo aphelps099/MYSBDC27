@@ -18,3 +18,6 @@
   .pf-page main.gd .gd-topic .pf-grid{margin-top:28px;gap:24px}
   .pf-page main.gd>section.pg-intro{padding-bottom:56px}
 }
+.pf-page main.gd>section.gd-next{display:flex;flex-wrap:wrap;align-items:baseline;gap:14px 40px;padding-top:0;padding-bottom:72px}
+.gd-next .pf-ser{font-size:clamp(24px,2.3vw,32px);line-height:1.15}
+.pf-page main.gd>section.pf-close{margin-top:0}
