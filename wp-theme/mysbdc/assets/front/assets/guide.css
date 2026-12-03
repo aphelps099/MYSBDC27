@@ -1,0 +1,20 @@
+/* Resource guides (resources/…): the program-page template with a run of topic sections.
+   Each topic is a caps label and a serif claim opposite its list, under one 3px navy rule. */
+.pf-page main.gd>section.gd-topic{padding-top:0;padding-bottom:88px;scroll-margin-top:140px}
+.pf-page main.gd>section.gd-topic::before{content:"";grid-column:1/-1;height:3px;margin-bottom:44px;background:#1d2c3d}
+.pf-page main.gd>section.gd-topic{row-gap:0}
+.gd-meta .pf-ser{margin-top:18px;max-width:14ch;font-size:clamp(26px,2.5vw,36px);line-height:1.14;text-wrap:balance}
+.pf-page main.gd .gd-topic .pf-grid{gap:40px 8%}
+.pf-page main.gd .gd-topic .pf-grid h3{font-size:25px;line-height:1.15}
+.pf-page main.gd .gd-topic .pf-grid p{margin-top:8px;font-size:18px;line-height:1.5;max-width:36ch}
+.gd-jump{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:44px}
+.gd-jump a{font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#1d2c3d;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:7px}
+.gd-jump a:hover{text-decoration-color:#1d2c3d}
+.pf-page main.gd>section.pg-intro{padding-bottom:88px}
+@media(max-width:900px){
+  .pf-page main.gd>section.gd-topic{padding-bottom:56px}
+  .pf-page main.gd>section.gd-topic::before{margin-bottom:28px}
+  .gd-meta .pf-ser{max-width:none;margin-top:12px}
+  .pf-page main.gd .gd-topic .pf-grid{margin-top:28px;gap:24px}
+  .pf-page main.gd>section.pg-intro{padding-bottom:56px}
+}
