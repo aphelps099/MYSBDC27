@@ -48,7 +48,7 @@ def app(body, m):
 
 <header id="header">
   <button id="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span class="burger-icon"><span class="bar"></span><span class="bar"></span></span><span class="visually-hidden">Menu</span></button>
-  <a id="site-branding" href="{home}" aria-label="MySBDC home, North Coast SBDC"><span id="site-logo"><b>My</b>SBDC</span><span id="site-title">North Coast SBDC</span></a>
+  <a id="site-branding" href="{home}" aria-label="MySBDC home, NorCal SBDC"><span id="site-logo"><b>My</b>SBDC</span><span id="site-title">NorCal SBDC</span></a>
   <div id="site-utility-navigation">
     <a class="util-btn website-header-link" href="https://www.norcalsbdc.org/" target="_blank" rel="noopener noreferrer">SBDC website<span class="visually-hidden"> (opens in a new tab)</span></a>
     <button class="util-btn" type="button" aria-label="Language: English. Change language">{icon('globe')}<span class="label">English</span></button>
@@ -77,6 +77,19 @@ def app(body, m):
         {item('settings', 'settings.html', 'settings', 'Settings', ' desktop-only')}
     </ul>
   </nav>
+  <!-- Open panel: shown only while the menu is open on a desktop or tablet. -->
+  <div class="menu-help">
+    <p class="menu-kicker">Need a hand?</p>
+    <p class="menu-phone"><a href="tel:+18332757232" aria-label="Call (833) 275-7232">(833) ASK-SBDC</a></p>
+    <p class="menu-note">Questions about your account, a session or a document? The NorCal SBDC team can help.</p>
+    <ul class="menu-links">
+      <li><a href="#help">Get help</a></li>
+      <li><a href="settings.html#privacy">Privacy settings</a></li>
+      <li><a href="login.html">Sign out</a></li>
+    </ul>
+    <img class="menu-logo" src="front/assets/norcal-sbdc-logo-white-400.png" alt="America’s SBDC California, Northern California Network" width="400" height="275" loading="lazy">
+    <p class="menu-fine">MySBDC is your private workspace with NorCal SBDC. Only you and your SBDC team see your information.</p>
+  </div>
 </div>
 
 <div id="page">

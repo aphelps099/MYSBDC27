@@ -1615,3 +1615,25 @@ body:has(main.home){background:#f6f1e6}
   .home .home-adv{margin-top:clamp(44px,7vw,64px)}
 }
 @media(max-width:599px){.home .ms-action{min-height:112px;padding:18px 32px 18px 18px}}
+
+/* 13c — Menu open, version 2. A wider panel: caps navigation rows, then a help line,
+   three links and the NorCal SBDC logo with a short privacy note. Desktop and tablet only. */
+:root{--rail-open:328px}
+.menu-help{display:none}
+@media(min-width:760px){
+  body.site-menu-active #site-menu{overflow-y:auto}
+  body.site-menu-active .primary-navigation{flex:none;padding:16px 0 20px;overflow:visible}
+  body.site-menu-active .primary-navigation .menu.bottom{margin-top:4px}
+  body.site-menu-active .menu-item>a{gap:20px;min-height:52px;margin-inline:16px;padding:0 0 0 18px;border-radius:2px;font:700 .8125rem/1 var(--font-sans);letter-spacing:.16em;text-transform:uppercase}
+  body.site-menu-active .menu-help{display:flex;flex-direction:column;flex:1;width:var(--rail-open);padding:32px 32px 28px;background:#14253A;color:var(--mysbdc-on-navy-muted)}
+  .menu-kicker{font:700 .6875rem/1 var(--font-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mysbdc-on-navy-accent)}
+  .menu-phone{margin-top:14px;font:400 1.75rem/1.1 "Quadrant Notepad",var(--font-serif);letter-spacing:-.02em}
+  .menu-phone a{color:var(--mysbdc-on-navy);text-decoration:none}
+  .menu-note{margin-top:14px;font-size:.875rem;line-height:1.55}
+  .menu-links{display:grid;justify-items:start;gap:6px;margin-top:22px}
+  .menu-links a{display:inline-flex;align-items:center;min-height:32px;color:var(--mysbdc-on-navy);font:700 .6875rem/1 var(--font-sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:underline;text-decoration-color:var(--mysbdc-on-navy-accent);text-decoration-thickness:2px;text-underline-offset:7px}
+  .menu-links a:hover{color:#fff;text-decoration-color:#fff}
+  .menu-help a:focus-visible{outline:3px solid var(--mysbdc-on-navy-accent);outline-offset:4px}
+  .menu-logo{width:84px;height:auto;margin-top:auto;padding-top:44px;box-sizing:content-box}
+  .menu-fine{margin-top:14px;font-size:.8125rem;line-height:1.5}
+}
