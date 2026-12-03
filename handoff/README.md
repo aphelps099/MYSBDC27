@@ -115,10 +115,10 @@ The markup reuses the theme's existing hooks so styles can be moved across witho
    the matching `#site-menu` rail with an inset slate-blue active item and a short pool marker; the hamburger widens it to a
    labelled sidebar (`body.site-menu-active`). Two differences: each icon keeps a word under it,
    because icon-only navigation loses less confident users, and below 1200px the widened sidebar
-   overlays the page instead of squeezing it. Open, the panel is 328px wide ("menu open, version 2",
-   section 13c of the stylesheet): caps navigation rows, then `.menu-help` with the help line
-   (833) ASK-SBDC, three links (Get help, Privacy settings, Sign out) and the NorCal SBDC logo with a
-   short privacy note. The header reads "NorCal SBDC"; the dashboard no longer names a center.
+   overlays the page instead of squeezing it. Open, the panel is 328px wide ("menu open, version 3",
+   section 13c of the stylesheet): caps navigation rows, then `.menu-help` with the NorCal SBDC logo,
+   "Your business. Your next step.", one sentence on what the portal does, and three links (Support,
+   Privacy policy, Sign out). The header reads "NorCal SBDC"; the dashboard no longer names a center.
 2. **On phones the rail becomes a four-item bottom tab bar.** The selected tab keeps its inset fill.
    Settings is in the account menu.
 3. **The page is warm paper, not white.** Soft gradients plus a fine grain (`--grain`, `--grain-mid`,
