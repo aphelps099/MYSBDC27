@@ -88,7 +88,7 @@
 .advising-concept main.ad.fd .fd-path{position:static;min-height:clamp(380px,36vw,520px)}
 .advising-concept main.ad.fd .fd-path-grid{position:absolute;left:0;top:0;bottom:0;width:46%;background-image:linear-gradient(#1d2c3d12 1.5px,transparent 1.5px),linear-gradient(90deg,#1d2c3d12 1.5px,transparent 1.5px);background-size:44px 44px;-webkit-mask:linear-gradient(90deg,#000 55%,transparent);mask:linear-gradient(90deg,#000 55%,transparent)}
 .advising-concept main.ad.fd .fd-path-circle{position:absolute;left:4%;top:24%;width:27%;aspect-ratio:1;border-radius:50%;background:#8fc5d999}
-.advising-concept main.ad.fd .fd-path img{position:absolute;left:-9%;bottom:0;width:auto;max-width:none;height:min(70%,37vw);-webkit-mask-image:linear-gradient(90deg,#000 65%,transparent 100%);mask-image:linear-gradient(90deg,#000 65%,transparent 100%)}
+.advising-concept main.ad.fd .fd-path img{position:absolute;left:-9%;bottom:0;width:auto;max-width:none;height:min(70%,37vw);-webkit-mask-image:none;mask-image:none}
 .advising-concept main.ad.fd .fd-path figcaption{position:absolute;left:var(--x);top:clamp(40px,5vw,72px);max-width:32%;z-index:2;color:var(--navy);font-size:13px;font-weight:700;letter-spacing:.16em;line-height:1.6;text-transform:uppercase}
 .advising-concept main.ad.fd .fd-path figcaption b{display:block;margin-top:6px;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,2.1vw,30px);font-weight:400;letter-spacing:-.02em;line-height:1.1;text-transform:none}
 
@@ -113,4 +113,60 @@
   .advising-concept main.ad.fd .fd-close>:is(div){width:100%}
   .advising-concept main.ad.fd .fd-close-figure{position:relative;width:auto;height:74vw;align-self:stretch;margin:40px -5.6% 0}
   .advising-concept main.ad.fd .fd-close-figure img{right:-10%;height:100%}
+}
+
+/* Soft engraving study: retain the photograph beneath lightly screened horizontal lines; keep its alpha cutout.
+   The screen keeps the full portrait visible without an edge fade. */
+@supports (mask-composite: intersect) {
+  .advising-concept main.ad.fd .fd-path img {
+    filter: contrast(1.1) saturate(.75);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0 1.4px, rgb(0 0 0 / .82) 1.4px 3.4px);
+    mask-image: linear-gradient(to bottom, #000 0 1.4px, rgb(0 0 0 / .82) 1.4px 3.4px);
+    -webkit-mask-size: 3.4px 3.4px;
+    mask-size: 3.4px 3.4px;
+    -webkit-mask-repeat: repeat;
+    mask-repeat: repeat;
+    mask-composite: intersect;
+  }
+  @media (max-width:760px) {
+    .advising-concept main.ad.fd .fd-path img {
+      -webkit-mask-image: linear-gradient(to bottom, #000 0 1.2px, rgb(0 0 0 / .82) 1.2px 2.8px);
+      mask-image: linear-gradient(to bottom, #000 0 1.2px, rgb(0 0 0 / .82) 1.2px 2.8px);
+      -webkit-mask-size: 2.8px 2.8px;
+      mask-size: 2.8px 2.8px;
+      -webkit-mask-repeat: repeat;
+      mask-repeat: repeat;
+    }
+  }
+}
+
+/* Opaque paper under the screened silhouettes keeps the blue disc behind the people. */
+@supports (mask-composite: intersect) {
+  .advising-concept main.ad.fd .fd-path::before {
+    content:"";
+    position:absolute;
+    z-index:1;
+    left:-9%;
+    bottom:0;
+    height:min(70%,37vw);
+    aspect-ratio:1400/933;
+    background:var(--cream);
+    pointer-events:none;
+    -webkit-mask-image:url("cutouts/dick-taylor-chocolate-duo.webp");
+    mask-image:url("cutouts/dick-taylor-chocolate-duo.webp");
+    -webkit-mask-size:100% 100%;
+    mask-size:100% 100%;
+    -webkit-mask-repeat:no-repeat;
+    mask-repeat:no-repeat;
+    mask-composite:intersect;
+  }
+  .advising-concept main.ad.fd .fd-path img {z-index:1}
+  @media(max-width:760px) {
+    .advising-concept main.ad.fd .fd-path::before {
+      left:-6%;
+      height:74%;
+      -webkit-mask-image:url("cutouts/dick-taylor-chocolate-duo.webp");
+      mask-image:url("cutouts/dick-taylor-chocolate-duo.webp");
+    }
+  }
 }
