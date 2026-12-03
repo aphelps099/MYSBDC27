@@ -154,3 +154,23 @@
   });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mark, { once: true }); else mark();
 })();
+
+// Announcement bar: closing it is remembered until the message changes; the header follows its height.
+(() => {
+  const bar = document.querySelector('.site-announce');
+  if (!bar) return;
+  const root = document.documentElement;
+  const measure = () => { if (bar.isConnected && !bar.classList.contains('is-closing')) root.style.setProperty('--announce-h', bar.offsetHeight + 'px'); };
+  measure();
+  window.addEventListener('resize', measure);
+  // The bar can change height after the fonts arrive or when its line wraps.
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(bar);
+  bar.querySelector('.site-announce-close')?.addEventListener('click', () => {
+    try { localStorage.setItem('mysbdc:announce', bar.dataset.announce); } catch {}
+    bar.classList.add('is-closing');
+    bar.style.marginTop = -bar.offsetHeight + 'px';
+    root.style.setProperty('--announce-h', '0px');
+    setTimeout(() => bar.remove(), 360);
+    document.querySelector('.site-nav-brand')?.focus({ preventScroll: true });
+  });
+})();

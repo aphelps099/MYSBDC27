@@ -184,3 +184,13 @@
   .advising-concept main.ad.fd .fd-close-figure img{right:-4%;top:6%;height:178%}
   .advising-concept main.ad.fd .fd-close-grid{right:auto;left:5%;top:8%;width:50%;height:60%}
 }
+
+/* The closing figure in Soft Line Engraving (December 3, later): the cutout sits in an engraving wrapper that takes
+   the place and size the bare image had; the wrapper's backing follows his silhouette, so the pool and graph-paper
+   rectangles do not show through him. */
+.advising-concept main.ad.fd .fd-close-cut{position:absolute;right:-6%;top:7%;height:min(178%,84vw);aspect-ratio:933/1400;--sle-backing:#f6f1e6}
+.advising-concept main.ad.fd .fd-close-figure .fd-close-cut>img{position:relative;right:auto;top:auto;bottom:auto;width:100%;height:100%;opacity:1;filter:contrast(1.08)}
+@media(max-width:860px){
+  .advising-concept main.ad.fd .fd-close-cut{right:-4%;top:6%;height:178%}
+  .advising-concept main.ad.fd .fd-close-figure .fd-close-cut>img{right:auto;top:auto;height:100%}
+}

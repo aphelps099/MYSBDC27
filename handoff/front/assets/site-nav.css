@@ -313,3 +313,20 @@ main :is(.ad-link,.concept-link,.ps-more,.tr-link,.od-link,.tc-reg,.sp-link,.pg-
 html.wf-wait body{opacity:0}
 html:not(.wf-wait) body{transition:opacity .28s ease}
 @media(prefers-reduced-motion:reduce){html:not(.wf-wait) body{transition:none}}
+
+/* Announcement bar: a slim, closable cream bar above the header on every page. The message and link are set in
+   WordPress (Customize > MySBDC site > Announcement bar); --announce-h is its measured height, 0 once closed. */
+.site-announce{position:sticky;top:0;z-index:31;display:flex;align-items:center;justify-content:center;min-height:44px;padding:9px 64px;background:#f6f1e6;color:#1d2c3d;font-size:14px;line-height:1.4;transition:margin-top .32s cubic-bezier(.2,.7,.2,1),opacity .2s ease}
+.site-announce p{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:2px 14px;margin:0;text-align:center}
+.site-announce a{color:inherit;font-weight:700;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.site-announce a:hover{text-decoration-color:#C23C3C}
+.site-announce-close{position:absolute;right:max(16px,calc(var(--nav-gutter,48px) - 12px));top:50%;display:grid;place-items:center;width:44px;height:44px;margin-top:-22px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
+.site-announce-close svg{box-sizing:border-box;width:22px;height:22px;padding:4px;border:1.5px solid currentColor;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:square;transition:background-color .2s ease,color .2s ease}
+.site-announce-close:hover svg{background:#1d2c3d;color:#f6f1e6}
+.site-announce-close:focus-visible{outline:2px solid #164C8C;outline-offset:-6px}
+.site-announce.is-closing{opacity:0;pointer-events:none}
+.site-nav,.concept-page .site-nav{top:var(--announce-h,0px)}
+.site-nav{transition:top .32s cubic-bezier(.2,.7,.2,1)}
+@media(max-width:700px){.site-announce{justify-content:flex-start;padding:9px 56px 9px 20px;font-size:13.5px}.site-announce p{justify-content:flex-start;text-align:left}.site-announce-close{right:6px}}
+@media(prefers-reduced-motion:reduce){.site-announce,.site-nav{transition:none}}
+@media print{.site-announce{display:none}}

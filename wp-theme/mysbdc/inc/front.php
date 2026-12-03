@@ -107,6 +107,28 @@ function mysbdc_front_fill( $markup ) {
 	return str_replace( '%%DASHBOARD%%', esc_url( mysbdc_dashboard_url() ), $markup );
 }
 
+/**
+ * The closable announcement bar above the header (Appearance > Customize > MySBDC site > Announcement bar).
+ * A visitor who closes it sees it again when the message or its link changes.
+ */
+function mysbdc_front_announcement() {
+	$text = trim( (string) mysbdc_setting( 'announcement_text' ) );
+	if ( ! mysbdc_setting( 'announcement_show' ) || '' === $text ) {
+		return '';
+	}
+	$label = trim( (string) mysbdc_setting( 'announcement_link_label' ) );
+	$url   = trim( (string) mysbdc_setting( 'announcement_link_url' ) );
+	$key   = substr( md5( $text . '|' . $label . '|' . $url ), 0, 8 );
+	$link  = ( '' !== $label && '' !== $url ) ? '<a href="' . esc_url( $url ) . '">' . esc_html( $label ) . '</a>' : '';
+
+	return '<aside class="site-announce" aria-label="' . esc_attr__( 'Announcement', 'mysbdc' ) . '" data-announce="' . esc_attr( $key ) . '">'
+		. '<p><span>' . esc_html( $text ) . '</span>' . $link . '</p>'
+		. '<button class="site-announce-close" type="button" aria-label="' . esc_attr__( 'Close announcement', 'mysbdc' ) . '"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="m2.5 2.5 7 7m0-7-7 7"/></svg></button>'
+		. '</aside>'
+		// Runs before the header paints, so a closed bar never flashes and the header starts in the right place.
+		. '<script>(function(){var a=document.currentScript.previousElementSibling,off=false;try{off=localStorage.getItem("mysbdc:announce")===a.dataset.announce}catch(e){}if(off){a.remove()}else{document.documentElement.style.setProperty("--announce-h",a.offsetHeight+"px")}})();</script>';
+}
+
 /** Markup of a file in front/, with its links filled in. */
 function mysbdc_front_markup( $file ) {
 	$path = get_theme_file_path( 'front/' . $file );
@@ -195,7 +217,7 @@ add_action( 'wp_head', 'mysbdc_front_head', 1 );
 /** Keep the sticky bar clear of the admin toolbar for signed-in editors. */
 function mysbdc_front_admin_bar_offset() {
 	if ( is_admin_bar_showing() ) {
-		echo '<style>.admin-bar .site-nav{top:32px}@media(max-width:782px){.admin-bar .site-nav{top:46px}}.admin-bar.concept-page .site-nav{top:32px}</style>' . "\n";
+		echo '<style>.admin-bar .site-announce{top:32px}.admin-bar .site-nav,.admin-bar.concept-page .site-nav{top:calc(32px + var(--announce-h,0px))}@media(max-width:782px){.admin-bar .site-announce{top:46px}.admin-bar .site-nav,.admin-bar.concept-page .site-nav{top:calc(46px + var(--announce-h,0px))}}</style>' . "\n";
 	}
 }
 add_action( 'wp_head', 'mysbdc_front_admin_bar_offset', 99 );
@@ -232,7 +254,15 @@ function mysbdc_front_serve() {
 </head>
 <body class="<?php echo esc_attr( $classes ); ?>" id="top">
 <?php wp_body_open(); ?>
-<?php echo mysbdc_front_markup( 'pages/' . $page['name'] . '.html' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Theme-authored markup. ?>
+<?php
+	// The announcement sits just above the header, after the skip link.
+	$markup = mysbdc_front_markup( 'pages/' . $page['name'] . '.html' );
+	$at     = strpos( $markup, '<header class="site-nav"' );
+	if ( false !== $at ) {
+		$markup = substr( $markup, 0, $at ) . mysbdc_front_announcement() . substr( $markup, $at );
+	}
+	echo $markup; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Theme-authored markup.
+	?>
 <?php wp_footer(); ?>
 </body>
 </html>
