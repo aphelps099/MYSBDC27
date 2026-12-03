@@ -41,8 +41,10 @@
 .fo-page .fo-col:has(.fo-live:not([hidden])){display:block;padding:0;background:#dfe7ea}
 .fo-page .fo-live{position:absolute;inset:0;z-index:0;background:#dfe7ea;font-family:inherit}
 .fo-page .fo-live:not([hidden])~.fo-map{display:none}
-/* OpenStreetMap's standard tiles, taken to a quiet light grey so the pins and the page colours lead. */
-.fo-page .fo-live .leaflet-tile-pane{filter:grayscale(1) contrast(.86) brightness(1.08)}
+/* OpenStreetMap's standard tiles: land taken to a quiet light grey, water flooded with the page's pool blue (the
+   #fo-sea filter is added by offices.js), so the sea meets the pool ground with no seam. */
+.fo-page .fo-live .leaflet-tile-pane{filter:url(#fo-sea)}
+.fo-page .fo-col:has(.fo-live:not([hidden])),.fo-page .fo-live{background:#8fc5d9}
 .fo-page .fo-col:has(.fo-live:not([hidden])) .fo-pick{position:absolute;z-index:2;left:20px;top:20px;align-items:flex-start;min-height:0;margin:0;padding:14px 18px 15px;border-radius:2px;background:#f6f1e6;text-align:left;pointer-events:none}
 .fo-page .fo-pin{background:none;border:0;cursor:pointer}
 .fo-page .fo-pin svg{display:block;width:30px;height:40px;overflow:visible;transform-origin:50% 95%;transition:transform .2s cubic-bezier(.2,.7,.2,1)}

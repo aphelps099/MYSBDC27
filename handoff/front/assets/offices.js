@@ -50,6 +50,21 @@
     const L = window.L;
     try {
       holder.hidden = false;
+      // Sea and lakes in the page's pool blue, land in light grey: an SVG filter picks out the map's blue water
+      // (blue minus red) and floods it with pool, so the map's left edge runs into the page ground without a seam.
+      if (!document.getElementById('fo-sea')) {
+        const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        svg.setAttribute('width', '0'); svg.setAttribute('height', '0'); svg.setAttribute('aria-hidden', 'true');
+        svg.style.position = 'absolute';
+        svg.innerHTML = '<filter id="fo-sea" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">'
+          + '<feColorMatrix in="SourceGraphic" type="saturate" values="0" result="grey"/>'
+          + '<feComponentTransfer in="grey" result="land"><feFuncR type="linear" slope=".86" intercept=".15"/><feFuncG type="linear" slope=".86" intercept=".15"/><feFuncB type="linear" slope=".86" intercept=".15"/></feComponentTransfer>'
+          + '<feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -7 0 7 0 -.25" result="mask"/>'
+          + '<feFlood flood-color="#8fc5d9" result="pool"/>'
+          + '<feComposite in="pool" in2="mask" operator="in" result="water"/>'
+          + '<feMerge><feMergeNode in="land"/><feMergeNode in="water"/></feMerge></filter>';
+        document.body.appendChild(svg);
+      }
       map = L.map(holder, { scrollWheelZoom: false, zoomSnap: 0.25, zoomControl: false, attributionControl: true });
       L.control.zoom({ position: 'bottomright' }).addTo(map);
       const tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
