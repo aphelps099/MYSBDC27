@@ -1759,3 +1759,12 @@ body:has(.training),body:has(main.ms-page){background:#f6f1e6}
 .ms-editorial .ms-back .link-label{text-decoration:none}
 .ms-editorial .ms-back:hover{background:#1d2c3d;color:#f6f1e6}
 .ms-editorial .ms-back:focus-visible{outline:3px solid #1d2c3d;outline-offset:3px}
+
+/* 13g — Every signed-in page sits on flat cream: no blue corner gradient, no grain. */
+body:has(#site-menu){background:#f6f1e6}
+body:has(#site-menu)::before{display:none}
+/* Back links at the top of a page (Settings, Documents and others) are stroked buttons with an arrow. */
+.page-back{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-bottom:28px;padding:0 18px 0 14px;border:2px solid #1d2c3d;border-radius:2px;color:#1d2c3d;font:700 .6875rem/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:background .18s,color .18s}
+.link.page-back .link-label,.page-back .link-label{text-decoration:none;border:0;background:none}
+.page-back:hover{background:#1d2c3d;color:#f6f1e6}
+.page-back:focus-visible{outline:3px solid #1d2c3d;outline-offset:3px}
