@@ -83,4 +83,4 @@
 
 /* One readable caption per result, with the reporting period as an italic note. */
 .about-v5 main .about-results dt{font-size:20px!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;line-height:1.45!important;max-width:28ch}
-.about-v5 main .impact-source p{font-family:"Quadrant Text",Georgia,serif;font-style:italic;font-weight:400;font-synthesis:none;color:var(--cream)}
+.about-v5 main .impact-source p{font-family:"Quadrant Text",Georgia,serif;font-style:italic;font-weight:400;font-synthesis:none;color:var(--navy);opacity:.5}
