@@ -95,3 +95,47 @@
 #corporate .pa-entry .concept-link{margin-top:18px}
 @media(max-width:1000px){#corporate .pa-three{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}#corporate .pa-logo{height:36px}#corporate .pa-logo.lg-aws{height:46px}}
 @media(max-width:700px){#corporate{gap:36px}#corporate .pa-meta{display:block}#corporate .pa-meta p{margin-top:14px}#corporate .pa-three{grid-template-columns:minmax(0,1fr);gap:44px}#corporate .pa-logo{height:40px;margin-bottom:20px}#corporate .pa-logo.lg-aws{height:52px}}
+
+
+/* ---------- Partners in the site type (December 3, 2026) ----------
+   Spaced-capitals page title over the red rule; section names as caps labels; the serif for the thank-you, the
+   lead sentences and partner names; sections between the 3px navy rules from the styles page; 2px corners;
+   a shorter pool close with the square button. Placeholder lines that have no copy yet are not shown. */
+.partners-page .page-title-band{padding:clamp(56px,6vw,88px) var(--pa-gutter) clamp(48px,5vw,72px)}
+.partners-page .page-title-band h1{display:table;padding-bottom:10px;border-bottom:5px solid #C23C3C;font-family:"proxima-nova",Arial,sans-serif;font-size:clamp(30px,3.6vw,52px);font-weight:600;letter-spacing:.09em;line-height:1.16;text-transform:uppercase}
+.partners-page main>section:not(.pa-close){padding-block:64px 68px}
+.partners-page main>section:not(.pa-close)+section:not(.pa-close){border-top:3px solid var(--pa-navy)}
+.partners-page .pa-intro{align-items:start}
+.partners-page .pa-intro h2{font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(32px,3.6vw,52px);font-weight:400;letter-spacing:-.02em;line-height:1.06}
+.partners-page .pa-intro h2 br{display:none}
+.partners-page .pa-intro p{max-width:34em;font-size:19px;line-height:1.55}
+.partners-page .pa-intro p:first-child{max-width:22em;font-size:clamp(20px,1.9vw,26px);font-weight:300;letter-spacing:-.02em;line-height:1.28}
+.partners-page :is(.pa-meta h2,.pa-split h2,.pa-close h2){font-family:"proxima-nova",Arial,sans-serif;font-size:clamp(15px,1.4vw,20px);font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
+.partners-page .pa-close h2 br{display:none}
+.partners-page .pa-meta p{max-width:17em;margin-top:20px;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(20px,1.8vw,25px);letter-spacing:-.02em;line-height:1.26}
+.partners-page :is(.pa-entry h3,.pa-split h3){font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,1.95vw,28px);font-weight:400;letter-spacing:-.02em;line-height:1.15}
+.partners-page .pa-split h3{margin-top:24px}
+.partners-page .pa-entry h3{margin-top:22px}
+.partners-page .pa-entry p{font-size:17px;line-height:1.55}
+.partners-page .pa-split-copy p{font-size:18px}
+.partners-page .pa-entry .concept-link,.partners-page .pa-split-copy .concept-link{margin-top:14px}
+.partners-page .pa-split-photo img{border-radius:2px}
+.partners-page .pa-logo.lg-bbb{border-radius:2px}
+.partners-page p:has(>.pa-todo){display:none}
+.partners-page #corporate{gap:44px}
+.partners-page #corporate .pa-meta p{max-width:none}
+.partners-page .pa-hosts{gap:44px 48px}
+/* Close */
+.partners-page .pa-close{padding:72px var(--pa-gutter) 76px}
+.partners-page .pa-close-grid{align-items:start}
+.partners-page .pa-close p{max-width:20em;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.02em;line-height:1.2}
+.partners-page .pa-button{margin-top:32px;background:var(--pa-navy)}
+.partners-page .pa-mail{margin-top:22px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration-color:var(--pa-navy);text-underline-offset:8px}
+@media(max-width:1000px){
+  .partners-page .pa-meta p{max-width:24em}
+}
+@media(max-width:700px){
+  .partners-page .page-title-band{padding:44px var(--pa-gutter) 40px}
+  .partners-page main>section:not(.pa-close){padding-block:44px 48px}
+  .partners-page .pa-close{padding:52px var(--pa-gutter) 56px}
+}
