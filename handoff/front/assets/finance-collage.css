@@ -1,0 +1,14 @@
+/* Finance Center collage: a crisp grayscale portrait over a softly engraved greenhouse plate. */
+.pf-open .finance-collage{overflow:hidden;min-height:600px;background:var(--pf-ground,#8fc5d9);isolation:isolate}
+/* Oversized graph-paper circle bleeds beyond the frame, behind the portrait. */
+.pf-open .finance-collage::after{content:"";position:absolute;inset:auto;top:17%;left:9%;width:126%;height:auto;aspect-ratio:1;border-radius:50%;background-color:#c7dde1;background-image:linear-gradient(#1d2c3d20 1px,transparent 1px),linear-gradient(90deg,#1d2c3d20 1px,transparent 1px);background-size:36px 36px;mix-blend-mode:normal;z-index:1;pointer-events:none}
+.pf-open .finance-collage-backdrop{position:absolute;inset:0;opacity:.4;mix-blend-mode:multiply;--sle-backing:#fff}
+.pf-open .finance-collage .finance-collage-bg{position:absolute;inset:0;width:100%;height:100%;min-height:0;object-fit:cover;object-position:45% center;filter:grayscale(1) contrast(1.22) brightness(1.02)}
+.pf-open .finance-collage-person{position:absolute;bottom:0;left:-67%;width:210%;z-index:2;isolation:isolate}
+/* Neutral grayscale, with no tint or screening, separates the person from the blue backdrop. */
+.pf-open .finance-collage-person>img{width:100%;height:auto;min-height:0;aspect-ratio:3/2;filter:grayscale(1) contrast(1.03) brightness(.94);mix-blend-mode:normal;object-fit:contain;-webkit-mask-image:none;mask-image:none}
+@media(max-width:800px){
+ .pf-open .finance-collage{min-height:0;aspect-ratio:4/3}
+ .pf-open .finance-collage-person{width:160%;left:-46%}
+}
+
