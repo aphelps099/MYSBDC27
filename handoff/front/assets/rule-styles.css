@@ -227,17 +227,66 @@
   .st-ty-lay>div{min-height:0;padding:40px 24px}
 }
 
-/* Styles page: form fields. The fields themselves are styled by join.css (.sj-*); these rules
-   only lay out the samples and restore the margins the page-wide reset above removes. */
+/* Styles page: form fields. Samples of the MySBDC dashboard milestone forms
+   (handoff/milestone-hired.html, section 13f of handoff/assets/mysbdc.css). The dashboard stylesheet
+   is not loaded on the public site, so the values are restated here under .st-df. */
 .st-page :is(main,.st-tail) .st-fm h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:-.02em;text-transform:none;color:#1d2c3d}
 .st-page :is(main,.st-tail) .st-fm h2+p{margin-top:20px;font-size:21px;line-height:1.5;max-width:60ch}
-.st-fm code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em}
 .st-page :is(main,.st-tail) .st-fm h3{margin-top:64px;padding-top:20px;border-top:var(--r);font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
-.st-fm :is(.sj-grid,.sj-options,.sj-actions,.st-fm-checks){max-width:880px;margin-top:28px}
-.st-page :is(main,.st-tail) .st-fm .sj-error{margin-top:8px}
-.st-fm-checks{display:grid;gap:18px}
+.st-df{color:#0f1c2d;font-size:18px;line-height:1.5}
+.st-df .df-sample{max-width:672px;margin-top:28px}
+.st-df fieldset{margin:0;padding:0;border:0;min-width:0}
+.st-page :is(main,.st-tail) .st-df .df-top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.st-page :is(main,.st-tail) .st-df .df-label{font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.3;text-transform:uppercase;color:#4f5767}
+.st-df .df-steps{display:flex;align-items:center;gap:12px}
+.st-page :is(main,.st-tail) .st-df .df-steps ol{display:flex;gap:5px;margin:0;padding:0;list-style:none}
+.st-df .df-steps li{width:28px;height:3px;background:#bcc5cc}
+.st-df .df-steps li.is-on{background:#243b50}
+.st-page :is(main,.st-tail) .st-df .df-steps p{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4f5767}
+.st-page :is(main,.st-tail) .st-df .df-q{margin-top:34px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(32px,3.4vw,44px);line-height:1.05;letter-spacing:-.03em}
+.st-page :is(main,.st-tail) .st-df .df-lead{margin-top:16px;font-size:18px;font-weight:300;line-height:1.5}
+.st-df .count-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.st-df .field{display:grid;gap:8px;min-width:0;align-content:start}
+.st-df .df-narrow{max-width:320px}
+.st-df :is(.field label,legend){display:block;font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.4;text-transform:uppercase;color:#0f1c2d}
+.st-df legend{margin-bottom:14px;padding:0}
+.st-df .optional{font-weight:400;letter-spacing:.08em;color:#5a6272}
+.st-page :is(main,.st-tail) .st-df .hint{font-size:15px;line-height:1.5;color:#5a6272}
+.st-df :is(.field input,select,textarea){box-sizing:border-box;width:100%;border:2px solid #1d2c3d;border-radius:2px;background-color:#fffdf8;color:#0f1c2d;font:400 17px/1.5 "proxima-nova",Arial,sans-serif}
+.st-df select{appearance:none;min-height:56px;padding:0 44px 0 16px;background:#fffdf8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F1C2D' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/20px}
+.st-df textarea{display:block;min-height:120px;padding:14px 16px;resize:vertical}
+.st-df .stepper{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;width:248px;max-width:100%;border:2px solid #1d2c3d;border-radius:2px;background:#fffdf8}
+.st-df .stepper button{width:48px;height:56px;padding:0;border:0;border-radius:0;background:transparent;color:#0f1c2d;font:400 24px/1 "proxima-nova",Arial,sans-serif;cursor:pointer}
+.st-df .stepper button:hover{background:#c5e3ee}
+.st-df .stepper input{min-height:56px;height:63px;padding:0;border:0;background:none;text-align:center;font:400 42px/1 "Quadrant Notepad","proxima-sera",Georgia,serif;appearance:textfield;-moz-appearance:textfield}
+.st-df .stepper input::-webkit-inner-spin-button,.st-df .stepper input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.st-page :is(main,.st-tail) .st-df .df-tip{margin-top:26px;font-size:16px;line-height:1.5;color:#4f5767}
+.st-df .df-tip strong{color:#0f1c2d}
+.st-df .pills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:0 2px 2px 0}
+.st-df .option{display:flex;align-items:center;gap:14px;min-height:56px;box-sizing:border-box;padding:12px 16px;border:2px solid #1d2c3d;background:none;cursor:pointer}
+.st-df .pills .option{margin:0 -2px -2px 0}
+.st-df .option:hover,.st-df .option:has(input:checked){background:#c5e3ee}
+.st-df .option strong{font-size:18px;font-weight:700;line-height:1.35}
+.st-df .option input{appearance:none;flex:none;display:grid;place-items:center;width:22px;height:22px;margin:0;border:2px solid #1d2c3d;border-radius:50%;background:transparent;cursor:pointer}
+.st-df .option input[type="checkbox"]{border-radius:3px}
+.st-df .option input:checked{background:#1d2c3d}
+.st-df .option input[type="radio"]:checked::after{content:"";width:8px;height:8px;border-radius:50%;background:#f6f1e6}
+.st-df .option input[type="checkbox"]:checked::after{content:"";width:10px;height:5px;margin-top:-3px;border-left:2px solid #f6f1e6;border-bottom:2px solid #f6f1e6;transform:rotate(-45deg)}
+.st-df .df-review{padding:24px;background:#c5e3ee}
+.st-page :is(main,.st-tail) .st-df .df-sentence{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:26px;line-height:1.3;letter-spacing:-.02em}
+.st-df .df-sentence b{font-weight:400}
+.st-df .df-review .link{margin-top:12px}
+.st-page :is(main,.st-tail) .st-df .df-attest{max-width:608px;font-size:16px;line-height:1.55}
+.st-df .df-agree{min-height:60px;margin-top:16px;padding:14px 18px}
+.st-df .df-sign{margin-top:28px}
+.st-df .df-sign input{min-height:68px;padding:0 16px;font:400 28px/1 "proxima-sera",Georgia,serif}
+.st-df .df-nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.st-df .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:2px solid transparent;border-radius:2px;background:#1d2c3d;color:#f6f1e6;font:700 13px/1 "proxima-nova",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.st-df .btn:hover{background:#192c3f}
+.st-df .link{display:inline-flex;align-items:center;min-height:48px;padding:0;border:0;background:none;color:#0f1c2d;font:700 11px/1 "proxima-nova",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;text-decoration-color:#c23c3c;text-decoration-thickness:2px;text-underline-offset:7px;cursor:pointer}
+.st-df .link:hover{color:#1b5faf}
+.st-df :is(input,select,textarea,button):focus-visible{outline:2px solid #1b5faf;outline-offset:2px;box-shadow:none}
+.st-df :is(.field input,select,textarea):focus-visible{border-color:#1b5faf}
 @media(max-width:760px){
-.st-fm .sj-grid{grid-template-columns:minmax(0,1fr)}
-.st-fm .sj-grid>.sj-field{grid-column:1/-1}
-.st-fm .sj-options{grid-template-columns:minmax(0,1fr)}
+.st-df .count-grid{grid-template-columns:minmax(0,1fr)}
 }
