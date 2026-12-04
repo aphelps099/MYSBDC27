@@ -145,3 +145,10 @@ html body.about-v5 #main .a5-wall-tile img{position:absolute;display:block;max-w
   html body.about-v5 #main .a5-open-copy{padding:0 5%}
   html body.about-v5 #main .a5-open-foot{margin-top:32px}
 }
+
+/* Closing: the 36-county line and Find an office over the strip of regional and client photos. */
+html body.about-v5 #main .a5-end{background:#f6f1e6;color:#1d2c3d}
+html body.about-v5 #main .a5-end-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 32px;padding:56px var(--a5-x) 40px}
+html body.about-v5 #main .a5-end .a5-open-cta{color:#1d2c3d}
+html body.about-v5 #main .a5-end .a5-open-cta:hover{background:#1d2c3d;color:#f6f1e6}
+@media(max-width:900px){html body.about-v5 #main .a5-end-row{padding:40px 5% 28px}}
