@@ -148,4 +148,4 @@
 /* Story cards on hover: a thin dotted line under the headline only, never the caps line. */
 html body.cs-page #main a.cs-card:hover,html body.cs-page #main a.cs-card:hover p{text-decoration:none!important;background-image:none!important;border-bottom:0!important;box-shadow:none!important}
 html body.cs-page #main a.cs-card h3{background-image:none!important}
-html body.cs-page #main a.cs-card:hover h3{text-decoration:underline dotted 1.5px #1d2c3d!important;text-underline-offset:7px!important;box-shadow:none!important;border-bottom:0!important}
+html body.cs-page #main a.cs-card:hover h3{text-decoration:underline dotted 1.5px #1d2c3d!important;text-underline-offset:2px!important;box-shadow:none!important;border-bottom:0!important}
