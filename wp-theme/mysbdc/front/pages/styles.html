@@ -81,30 +81,25 @@
 <div class="ty-c"><p class="ty-label">One network since 2006</p><p class="ty-num">36</p><p class="ty-lead">counties across Northern California.</p><p class="ty-note">Stat moment · caps claim, large serif number, one sentence</p></div>
 <div class="ty-d"><p class="ty-quote">“I can’t believe all this was free!”</p><p class="ty-text"><strong>Mieko Scott</strong><br> Hella Nuts · Oakland</p><p class="ty-note">Pull quote · serif quote, name, business and place</p></div>
 </div></section>
-<section class="st-fm" id="forms"><p class="st-name">Forms</p><h2>Form fields</h2><p>The fields, choices and buttons of the sign-up form, shown with its own stylesheet (<code>join.css</code>). Cream ground, navy text, a 1.5px slate outline that turns navy on hover, and a 4px pool ring on focus. Labels sit above the field; errors sit below it in red with the outline to match. Click into any field to see the focus ring. Nothing here is sent anywhere.</p>
-<h3>Text fields</h3>
-<div class="sj-grid">
-<div class="sj-field sj-span-3"><label for="st-fm-first">First name</label><input type="text" id="st-fm-first" autocomplete="off"></div>
-<div class="sj-field sj-span-3"><label for="st-fm-last">Last name</label><input type="text" id="st-fm-last" autocomplete="off"></div>
-<div class="sj-field sj-span-3"><label for="st-fm-email">Email</label><input type="email" id="st-fm-email" autocomplete="off" aria-describedby="st-fm-email-hint"><p class="sj-hint" id="st-fm-email-hint">A hint sits under the field in plain text.</p></div>
-<div class="sj-field sj-span-3"><label for="st-fm-site">Website <span class="sj-optional">(optional)</span></label><input type="url" id="st-fm-site" autocomplete="off"></div>
-</div>
-<h3>Error</h3>
-<div class="sj-grid">
-<div class="sj-field sj-span-3"><label for="st-fm-phone">Phone</label><input type="tel" id="st-fm-phone" autocomplete="off" aria-invalid="true" aria-describedby="st-fm-phone-error"><p class="sj-error" id="st-fm-phone-error">Enter your phone number.</p></div>
-</div>
-<h3>Select, date and long answer</h3>
-<div class="sj-grid">
-<div class="sj-field sj-span-3"><label for="st-fm-state">State</label><select id="st-fm-state"><option value="">Choose a state</option><option selected>California</option><option>Nevada</option><option>Oregon</option></select></div>
-<div class="sj-field sj-span-3"><label for="st-fm-date">Date the business started</label><input type="date" id="st-fm-date"></div>
-<div class="sj-field sj-span-6"><label for="st-fm-about">What does the business sell?</label><textarea id="st-fm-about" rows="5"></textarea></div>
-</div>
-<h3>Two big choices</h3>
-<fieldset class="sj-options"><legend>Are you in business today?</legend><label class="sj-option"><input type="radio" name="st-fm-choice" checked><span class="sj-option-dot" aria-hidden="true"></span><span><strong>Yes</strong><small>The chosen card turns navy with a pool dot.</small></span></label><label class="sj-option"><input type="radio" name="st-fm-choice"><span class="sj-option-dot" aria-hidden="true"></span><span><strong>Not yet</strong><small>The other card stays cream with a slate outline.</small></span></label></fieldset>
-<h3>Checkbox rows</h3>
-<div class="st-fm-checks"><label class="sj-check"><input type="checkbox" checked><span>Send me the newsletter<small>A smaller second line explains the choice.</small></span></label><label class="sj-check"><input type="checkbox"><span>An unchecked row</span></label></div>
+<section class="st-fm" id="forms"><p class="st-name">Forms</p><h2>Form fields</h2><p>The milestone forms in the MySBDC dashboard: one question at a time on the cream ground. Square 2px navy outlines, caps labels, serif numbers and answers, pool blue for whatever is chosen, and one navy button per step. Click into a field to see the blue focus outline. Nothing here is sent anywhere, and the plus and minus buttons are for show.</p>
+<div class="st-df">
+<h3>Progress, question and lead</h3>
+<div class="df-sample"><div class="df-top"><p class="df-label">Your update</p><div class="df-steps" aria-hidden="true"><ol><li class="is-on"></li><li></li><li></li></ol><p>Step 1 of 3</p></div></div><p class="df-q">How many people did you hire?</p><p class="df-lead">Since your last update in February. Your best guess is fine.</p></div>
+<h3>Number steppers</h3>
+<div class="df-sample"><div class="count-grid"><div class="field"><label for="st-df-ft">Full-time</label><div class="stepper"><button type="button" aria-label="One fewer, full-time">−</button><input id="st-df-ft" type="number" min="0" inputmode="numeric" value="1"><button type="button" aria-label="One more, full-time">+</button></div><p class="hint">35 hours a week or more</p></div><div class="field"><label for="st-df-pt">Part-time</label><div class="stepper"><button type="button" aria-label="One fewer, part-time">−</button><input id="st-df-pt" type="number" min="0" inputmode="numeric" value="0"><button type="button" aria-label="One more, part-time">+</button></div></div></div><p class="df-tip"><strong>Who counts?</strong> Anyone on your payroll, including you. Contractors don’t.</p></div>
+<h3>Select</h3>
+<div class="df-sample"><div class="field df-narrow"><label for="st-df-when">Month</label><select id="st-df-when"><option>November 2026</option><option>October 2026</option><option>September 2026</option><option>Earlier</option></select></div></div>
+<h3>Joined choices</h3>
+<div class="df-sample"><fieldset><legend>Did the SBDC help with this?</legend><div class="pills"><label class="option"><input type="radio" name="st-df-support" checked><span><strong>Yes</strong></span></label><label class="option"><input type="radio" name="st-df-support"><span><strong>In part</strong></span></label><label class="option"><input type="radio" name="st-df-support"><span><strong>Not sure</strong></span></label><label class="option"><input type="radio" name="st-df-support"><span><strong>No</strong></span></label></div></fieldset></div>
+<h3>Long answer</h3>
+<div class="df-sample"><div class="field"><label for="st-df-quote">A few words about working with the SBDC <span class="optional">(optional)</span></label><textarea id="st-df-quote" rows="3"></textarea><p class="hint">For your SBDC team. We will ask before sharing your words.</p></div></div>
+<h3>Review panel</h3>
+<div class="df-sample"><div class="df-review"><p class="df-sentence">You hired <b>1 full-time</b> and <b>0 part-time</b> in <b>November 2026</b>.</p><button class="link" type="button">Change</button></div></div>
+<h3>Agreement and signature</h3>
+<div class="df-sample"><p class="df-attest">Please Note: Responding to this survey means that you have benefited from working with the SBDC, and we have contributed towards your successes listed above.</p><label class="option df-agree"><input type="checkbox"><span><strong>I agree to the statement above.</strong></span></label><div class="field df-sign"><label for="st-df-sign">Your signature</label><p class="hint">Please provide your full name (First, Middle, Last) indicating your acceptance to the terms shown above.</p><input id="st-df-sign" type="text" autocomplete="off"></div></div>
 <h3>Buttons</h3>
-<div class="sj-actions"><button class="sj-pill" type="button">Continue</button><button class="sj-pill" type="button" disabled>Sending</button><button class="sj-back" type="button">Back</button></div>
+<div class="df-sample"><div class="df-nav"><button class="link" type="button">Back</button><button class="btn" type="button">Continue</button></div></div>
+</div>
 </section>
 </div>
 <main id="main" class="ad st st-live">
