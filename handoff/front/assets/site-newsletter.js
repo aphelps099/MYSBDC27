@@ -9,8 +9,12 @@
   dialog.setAttribute('aria-labelledby', 'sn-title');
   dialog.innerHTML = `<div class="sn-inner">
     <button type="button" class="sn-close">Close</button>
-    <h2 id="sn-title">Stay a step<br> ahead.</h2>
-    <p>Workshops, funding opportunities and practical ideas, by email.</p>
+    <div class="sn-intro">
+      <p class="sn-cap">Newsletter</p>
+      <h2 id="sn-title">Stay a step<br> ahead.</h2>
+      <p class="sn-lead">Upcoming workshops, funding deadlines and practical ideas from our advisors.</p>
+      <p class="sn-fine">By email. Unsubscribe any time.</p>
+    </div>
     <form>
       <div class="sn-field"><label for="sn-first">First name</label><input id="sn-first" name="first_name" autocomplete="given-name" required autofocus></div>
       <div class="sn-field"><label for="sn-last">Last name</label><input id="sn-last" name="last_name" autocomplete="family-name" required></div>
