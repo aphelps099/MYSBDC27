@@ -94,3 +94,26 @@
 .advising-concept main.ad.tn.rw .rb-learn-link:is(:hover,:focus-visible){background:#fff;border-color:#fff;color:#12395e!important}
 @media(max-width:900px){.advising-concept main.ad.tn.rw .rb-learn{grid-template-columns:minmax(0,1fr);padding:72px var(--x) 80px}.rb-learn-label{padding-top:0}}
 @media(max-width:700px){.advising-concept main.ad.tn.rw .rb-learn{padding:64px 5% 72px}}
+
+/* LearnWorlds section, second pass: inset to the middle 60% of the page, with a white wireframe laptop
+   on a small collage (a see-through grid sheet behind its top left, a pool block behind its lower right). */
+html body #main.rw .rb-learn{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,10fr) minmax(0,11fr);align-items:center;gap:40px 72px;padding:112px 20%}
+html body #main.rw .rb-learn-label{padding:0;margin:0 0 20px}
+html body #main.rw .rb-learn h2{font-size:clamp(30px,2.9vw,44px);line-height:1.04}
+html body #main.rw .rb-learn-main{max-width:none}
+html body #main.rw .rb-learn-main p{margin-top:18px;font-size:18px}
+html body #main.rw .rb-learn-link{margin-top:36px}
+html body #main.rw .rb-learn .lp{position:relative;display:block;width:auto;max-width:none;margin:0;padding:16% 6% 14% 12%}
+.lp-grid{position:absolute;z-index:0;left:0;top:0;width:72%;height:70%;background-color:#C5E3EE14;background-image:linear-gradient(#C5E3EE3d 1.5px,transparent 1.5px),linear-gradient(90deg,#C5E3EE3d 1.5px,transparent 1.5px);background-size:28px 28px;box-shadow:inset -1.5px -1.5px 0 #C5E3EE3d}
+.lp-block{position:absolute;z-index:0;right:0;bottom:0;width:46%;height:52%;background:#8fc5d9}
+.lp-mac{position:relative;z-index:1}
+.lp-screen{position:relative;aspect-ratio:16/10;border:3px solid #fff;border-radius:10px 10px 0 0;background-color:#12395e;background-image:linear-gradient(#C5E3EE14 1.5px,transparent 1.5px),linear-gradient(90deg,#C5E3EE14 1.5px,transparent 1.5px);background-size:22px 22px;background-position:center}
+.lp-play{position:absolute;left:50%;top:50%;width:19%;aspect-ratio:1;transform:translate(-50%,-50%);border:3px solid #fff;border-radius:50%;background:#12395e}
+.lp-play::after{content:"";position:absolute;left:54%;top:50%;width:32%;height:38%;transform:translate(-50%,-50%);background:#fff;clip-path:polygon(0 0,100% 50%,0 100%)}
+.lp-base{position:relative;box-sizing:border-box;width:114%;height:18px;margin:-3px 0 0 -7%;border:3px solid #fff;border-radius:0 0 12px 12px;background:#12395e}
+.lp-base::before{content:"";position:absolute;left:50%;top:-3px;width:14%;height:8px;transform:translateX(-50%);box-sizing:border-box;border:3px solid #fff;border-top:0;border-radius:0 0 7px 7px}
+@media(max-width:1180px){html body #main.rw .rb-learn{padding-left:10%;padding-right:10%}}
+@media(max-width:900px){
+  html body #main.rw .rb-learn{grid-template-columns:minmax(0,1fr);padding:64px 5% 72px}
+  html body #main.rw .rb-learn .lp{width:min(340px,100%);padding:48px 20px 40px 40px}
+}
