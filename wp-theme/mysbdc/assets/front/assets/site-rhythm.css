@@ -1,0 +1,29 @@
+/* Site rhythm (December 2026): one spacing scale for every public page, loaded last.
+   --ry is the standard top and bottom padding of a section (80px on a desktop, never more).
+   --rx is the side gutter of text-led sections: a 1200px measure inside the 1400px shell, so
+   lists and grids do not run edge to edge. Photo, collage and colour-block bands keep the shell.
+   Phones keep each page's own spacing. New sections should use these two values. */
+@media(min-width:761px){
+  :root{--ry:clamp(64px,5.6vw,80px);--rx:max(48px,calc((100vw - 1200px)/2))}
+
+  /* Side gutter. Advising, Funding, Stories and Training pages take theirs from --x. */
+  html body #main.ad{--x:var(--rx)}
+  html body.pf-page #main>section:not(.pf-story):not(.pf-figs){padding-left:var(--rx)}
+  html body.pf-page #main>section:not(.pf-open):not(.pf-story):not(.pf-figs):not(.cb-band){padding-right:var(--rx)}
+  html body #main .cs-hero{padding-left:var(--rx)}
+  html body #main :is(.cs-story,.cs-quote,.cs-results,.cs-more){padding-left:var(--rx);padding-right:var(--rx)}
+
+  /* Top and bottom padding. */
+  html body #main :is(.a5-intro,.nb-ch,.legacy-statement,.nb-years,.nb-story,.next-section,.ps,.bl-close,.tc,.od,.tn-close,.rw-lib,.fd-close,.pm-buyers){padding-top:var(--ry);padding-bottom:var(--ry)}
+  html body #main.rw .rb-learn{padding-top:var(--ry);padding-bottom:var(--ry)}
+  html body #main :is(.ad-guides,.nb-open,.impact-panel){padding-top:var(--ry)}
+  html body.pf-page #main>section:is(.pf-who,.pf-get:not(.gd-topic),.pf-tools){padding-top:var(--ry)}
+  html body.pf-page #main>section.pf-figs{padding-bottom:var(--ry)}
+  html body.pf-page #main>section.pg-intro{padding-bottom:72px}
+  html body.pf-page #main>section.gd-topic{padding-bottom:64px}
+  html body #main :is(.b-wrap,.st-more,.cs-more,.sq,.sp-left,.dc-body){padding-bottom:var(--ry)}
+  html body #main .dc-head{padding-top:96px}
+  html body #main .dc-body{padding-top:64px}
+  html body #main .sj-body{padding-top:72px;padding-bottom:var(--ry)}
+  html body #main .story-title-band{padding-bottom:72px}
+}
