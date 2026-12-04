@@ -162,3 +162,10 @@
 
 /* Phones: the Stories header is words only; the stories start right under it. */
 @media(max-width:760px){html body.advising-concept #main.st .ad-hero .ad-hero-photo{display:none!important}}
+
+/* Load more: six stories at a time. */
+.advising-concept main.ad.st .st-cards>[hidden],.advising-concept main.ad.st .st-load-row[hidden]{display:none}
+.advising-concept main.ad.st .st-load-row{margin:56px 0 0;text-align:center}
+.advising-concept main.ad.st .st-load{appearance:none;padding:17px 34px;border:2px solid var(--navy,#1d2c3d);border-radius:0;background:transparent;color:var(--navy,#1d2c3d);font-family:"proxima-nova",Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.18em;line-height:1;text-transform:uppercase;cursor:pointer;transition:background-color .2s ease,color .2s ease}
+.advising-concept main.ad.st .st-load:hover{background:var(--navy,#1d2c3d);color:#f6f1e6}
+.advising-concept main.ad.st .st-load:focus-visible{outline:3px solid var(--deep-pool,#2e5673);outline-offset:4px}
