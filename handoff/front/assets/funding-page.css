@@ -254,3 +254,20 @@
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-problem{margin-top:18px;max-width:22em;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(26px,2.4vw,34px);line-height:1.14;letter-spacing:-.015em;color:var(--evergreen);text-wrap:balance}
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-problem-answer{margin-top:16px;max-width:54ch;font-size:17px;font-weight:500;line-height:1.5;color:var(--navy)}
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-problem-answer+.fd-options{margin-top:44px}
+
+/* December 5: the options block opens up. No rules above the six options, wider gaps, more room under the introduction. */
+.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options{gap:40px 48px}
+.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options>div{padding-top:0;border-top:0}
+.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options p{margin-top:8px;max-width:24ch;font-weight:400;color:#3d4c5c}
+.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-problem-answer+.fd-options{margin-top:56px}
+@media(max-width:1100px){.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options{gap:30px 24px}}
+@media(max-width:760px){.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options{gap:24px}}
+
+/* Finance Center call-out: the results band now leads with who the Finance Center is for and one button. */
+.advising-concept main.ad.fd .fd-fc .fd-results-copy{grid-column:1/6}
+html body #main .fd-fc h2.fd-results-say{margin:18px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(30px,3vw,44px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.08!important;text-transform:none!important;color:var(--evergreen);text-wrap:balance}
+.advising-concept main.ad.fd .fd-fc .fd-fc-lead{margin:20px 0 0;max-width:32em;font-size:18px;line-height:1.55;color:var(--navy)}
+.advising-concept main.ad.fd .fd-fc .ad-btn{margin-top:44px}
+.advising-concept main.ad.fd .fd-fc .ad-note{margin-top:28px}
+.advising-concept main.ad.fd .fd-fc .fd-figs{grid-column:7/13}
+.advising-concept main.ad.fd .fd-fc .fd-big{font-size:clamp(64px,7.4vw,112px)}
