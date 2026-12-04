@@ -23,8 +23,8 @@
 }
 
 /* Enlarge the community composition and crop its grid flush with the browser edge. */
-.advising-concept main.ad .ad-community-cta{grid-column:6/13;align-self:end;position:relative;min-height:0;overflow:hidden;margin:64px 0 24px}
-.advising-concept main.ad .ad-community-cta img{position:relative;inset:auto;width:120%;max-width:none;height:auto;object-fit:contain;filter:none}
+.advising-concept main.ad .ad-community-cta{grid-column:7/13;align-self:end;position:relative;min-height:0;overflow:hidden;margin:48px 0 24px}
+.advising-concept main.ad .ad-community-cta img{position:relative;inset:auto;width:114%;max-width:none;height:auto;object-fit:contain;filter:none}
 @media(max-width:760px){
  .advising-concept main.ad .ad-community-cta{grid-column:1;justify-self:end;width:100%;margin:28px 0 24px;aspect-ratio:auto}
 }

@@ -136,23 +136,23 @@
 
 /* Guides: two cells in the outline style from the styles page (3px navy rules, one divider between). */
 .advising-concept main.ad .ad-guides{padding:96px var(--x) 32px;background:#f6f1e6;color:#1d2c3d}
-html body #main .ad-guides>h2{margin:0 0 28px;font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase;color:inherit}
+html body #main .ad-guides>h2{margin:0 0 20px;font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase;color:inherit}
 .ad-guides-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:3px solid #1d2c3d;border-bottom:3px solid #1d2c3d}
-.ad-guides-g>div{padding:44px 48px 52px}
+.ad-guides-g>div{padding:28px 40px 34px}
 .ad-guides-g>div:first-child{padding-left:0}
 .ad-guides-g>div+div{border-left:3px solid #1d2c3d}
 html body #main .ad-guides-cap{margin:0;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase;color:#2e5673}
-html body #main .ad-guides h3{margin:18px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(32px,3.4vw,50px);font-weight:400;letter-spacing:-.025em;line-height:1.05;text-transform:none;color:inherit}
-html body #main .ad-guides h3+p{margin:14px 0 0;max-width:30ch;font-size:19px;line-height:1.5}
-html body #main .ad-guides-link{display:inline-block;margin-top:44px;padding-bottom:6px;border-bottom:2px solid #C23C3C;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:inherit;text-decoration:none}
+html body #main .ad-guides h3{margin:12px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(26px,2.4vw,34px);font-weight:400;letter-spacing:-.025em;line-height:1.05;text-transform:none;color:inherit}
+html body #main .ad-guides h3+p{margin:10px 0 0;max-width:34ch;font-size:17px;line-height:1.5}
+html body #main .ad-guides-link{display:inline-block;margin-top:24px;padding-bottom:6px;border-bottom:2px solid #C23C3C;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:inherit;text-decoration:none}
 html body #main .ad-guides-link:hover{border-bottom-color:#1d2c3d}
 html body #main .ad-guides-link:focus-visible{outline:3px solid #164C8C;outline-offset:4px}
 @media(max-width:760px){
   .advising-concept main.ad .ad-guides{padding:56px 5%}
   .ad-guides-g{grid-template-columns:minmax(0,1fr)}
-  .ad-guides-g>div{padding:32px 0 36px}
+  .ad-guides-g>div{padding:24px 0 28px}
   .ad-guides-g>div+div{border-left:0;border-top:3px solid #1d2c3d}
-  html body #main .ad-guides-link{margin-top:32px}
+  html body #main .ad-guides-link{margin-top:20px}
 }
 
 /* How it works, ruled (advising page only): caps label and one link over three
