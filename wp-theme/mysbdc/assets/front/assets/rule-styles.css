@@ -262,9 +262,12 @@
 .st-df .stepper input::-webkit-inner-spin-button,.st-df .stepper input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 .st-page :is(main,.st-tail) .st-df .df-tip{margin-top:26px;font-size:16px;line-height:1.5;color:#4f5767}
 .st-df .df-tip strong{color:#0f1c2d}
-.st-df .pills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:0 2px 2px 0}
+/* Joined choices: the box draws every line itself (a 2px border outside, 2px navy gaps inside),
+   so the outer and inner lines are always the same weight. */
+.st-df .pills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;border:2px solid #1d2c3d;background:#1d2c3d}
 .st-df .option{display:flex;align-items:center;gap:14px;min-height:56px;box-sizing:border-box;padding:12px 16px;border:2px solid #1d2c3d;background:none;cursor:pointer}
-.st-df .pills .option{margin:0 -2px -2px 0}
+.st-df .pills .option{margin:0;border:0;background:#f6f1e6}
+.st-df .pills .option:hover,.st-df .pills .option:has(input:checked){background:#c5e3ee}
 .st-df .option:hover,.st-df .option:has(input:checked){background:#c5e3ee}
 .st-df .option strong{font-size:18px;font-weight:700;line-height:1.35}
 .st-df .option input{appearance:none;flex:none;display:grid;place-items:center;width:22px;height:22px;margin:0;border:2px solid #1d2c3d;border-radius:50%;background:transparent;cursor:pointer}
