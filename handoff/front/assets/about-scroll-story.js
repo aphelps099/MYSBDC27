@@ -1,5 +1,5 @@
-// About intro: the section holds for one scroll. Past the halfway point the
-// text is replaced and three photos land on top of the collage.
+// About intro: the section keeps its normal height. Once it has risen to just
+// under the header the text is replaced and three photos land on the collage.
 (() => {
   const section = document.querySelector('.a5-scroll');
   if (!section) return;
@@ -7,8 +7,7 @@
   function update() {
     queued = false;
     const r = section.getBoundingClientRect();
-    const run = r.height - window.innerHeight;
-    section.classList.toggle('is-swapped', run > 0 && -r.top / run > 0.45);
+    section.classList.toggle('is-swapped', r.top < Math.max(96, window.innerHeight * 0.16));
   }
   function queue() { if (!queued) { queued = true; requestAnimationFrame(update); } }
   section.classList.add('is-live');
