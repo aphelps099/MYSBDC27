@@ -64,3 +64,31 @@ html body #main.tn .od .od-card:is(:hover,:focus-visible) .od-card-top img{filte
 html body #main.tn .od .od-more .od-link{display:inline-block!important;min-height:0!important;margin-top:28px!important;padding:11px 18px 10px!important;border:2px solid #f6f1e6!important;border-radius:0!important;background:none!important;color:#f6f1e6!important;font-size:12px!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1!important;text-transform:uppercase;text-decoration:none!important;box-shadow:none!important;transition:background-color .2s ease,color .2s ease}
 html body #main.tn .od .od-more .od-link:is(:hover,:focus-visible){background:#fff!important;border-color:#fff!important;color:#1d2c3d!important}
 @media(prefers-reduced-motion:reduce){html body #main.tn :is(.tc-row,.tc-date,.od-card,.od-link){transition:none!important}}
+
+/* Hero: the next session, as a deep blue card with the date stamp beside the title and pale blue type. */
+html body #main.tn .tn-next{box-sizing:border-box;display:grid!important;grid-template-columns:132px minmax(0,1fr);align-items:start;gap:0 26px;max-width:470px;margin-left:auto;padding:32px 32px 34px!important;border-radius:8px!important;background:#12395e!important;color:#C5E3EE!important}
+html body #main.tn .tn-next .tn-next-date{grid-column:1;grid-row:1/span 4;display:flex!important;flex-direction:column;justify-content:space-between;box-sizing:border-box;width:132px;height:132px;margin:0!important;padding:12px 13px 11px!important;border:3px solid currentColor;font-family:"proxima-nova",Arial,sans-serif!important;font-size:12px!important;line-height:1.2!important;letter-spacing:0!important;-webkit-text-stroke:0!important;color:inherit!important}
+html body #main.tn .tn-next .tn-next-date span{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+html body #main.tn .tn-next .tn-next-date b{margin-left:-.04em;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:72px;font-weight:400;letter-spacing:-.04em;line-height:.8}
+html body #main.tn .tn-next .tn-next-date i{font-style:normal;font-size:12px;font-weight:600}
+html body #main.tn .tn-next .ad-label{grid-column:2;margin:0!important;font-size:12px!important;font-weight:700!important;letter-spacing:.16em!important;color:#8fc5d9!important}
+html body #main.tn .tn-next h2{grid-column:2;margin:10px 0 0!important;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(23px,2vw,29px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.1!important;color:inherit!important}
+html body #main.tn .tn-next h2 a{color:inherit!important;text-decoration:none!important}
+html body #main.tn .tn-next h2 a:hover{text-decoration:underline dotted 1.5px!important;text-underline-offset:2px!important}
+html body #main.tn .tn-next .tn-next-time{grid-column:2;margin:10px 0 0!important;font-size:17px!important;color:inherit!important}
+html body #main.tn .tn-next .ad-btn{grid-column:2;justify-self:start;display:inline-block!important;width:auto!important;min-height:0!important;margin:24px 0 0!important;padding:11px 18px 10px!important;border:2px solid currentColor!important;border-radius:0!important;background:none!important;color:inherit!important;font-size:12px!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1!important;text-transform:uppercase;white-space:nowrap;box-shadow:none!important;transition:background-color .2s ease,color .2s ease}
+html body #main.tn .tn-next .ad-btn::before,html body #main.tn .tn-next .ad-btn::after{display:none!important}
+html body #main.tn .tn-next .ad-btn:is(:hover,:focus-visible){background:#fff!important;border-color:#fff!important;color:#12395e!important}
+@media(max-width:900px){html body #main.tn .tn-next{max-width:none;margin-left:0}}
+@media(max-width:1180px){
+  html body #main.tn .tn-next{grid-template-columns:96px minmax(0,1fr);gap:0 18px;padding:24px 22px 26px!important}
+  html body #main.tn .tn-next .tn-next-date{width:96px;height:96px;padding:8px 9px 7px!important}
+  html body #main.tn .tn-next .tn-next-date b{font-size:50px}
+  html body #main.tn .tn-next .tn-next-date :is(span,i){font-size:10px}
+  html body #main.tn .tn-next .ad-btn{grid-column:1/-1;margin-top:22px!important}
+}
+@media(min-width:701px) and (max-width:1000px){
+  html body #main.tn .tn-next{grid-template-columns:minmax(0,1fr)}
+  html body #main.tn .tn-next :is(.tn-next-date,.ad-label,h2,.tn-next-time,.ad-btn){grid-column:1;grid-row:auto}
+  html body #main.tn .tn-next .tn-next-date{order:-1;margin-bottom:20px!important}
+}
