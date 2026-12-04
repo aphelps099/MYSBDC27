@@ -137,3 +137,10 @@
   .cs-more{padding-top:56px;padding-bottom:64px}
   .cs-advisor{margin-bottom:48px}
 }
+
+/* The line under the big figure: Proxima 400 in soft cream, so only the number is pool. */
+.cs-hero .cs-fig-line{font-family:"proxima-nova",system-ui,sans-serif;font-weight:400;letter-spacing:0;line-height:1.35;color:rgba(246,241,230,.8)}
+
+/* A result told in one sentence, for stories without headline numbers. */
+.cs-results .cs-result-line{margin-top:36px!important;max-width:24em;font-family:"Quadrant Notepad",Georgia,serif;font-weight:400;font-size:clamp(26px,2.8vw,42px);line-height:1.2;letter-spacing:-.02em;color:#2546a8}
+.cs-results dd{white-space:nowrap}
