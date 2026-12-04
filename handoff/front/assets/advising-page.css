@@ -178,3 +178,30 @@ html body #main .ad-guides-link:focus-visible{outline:3px solid #164C8C;outline-
   .advising-concept main.ad .ad-steps.ad-steps--ruled li:last-child{padding-bottom:0}
   .advising-concept main.ad .ad-steps.ad-steps--ruled li+li{border-left:0;border-top:2px solid var(--navy)}
 }
+
+/* What's on your mind, four across (advising page only): caps label and the serif claim over
+   four topic columns, each under a 2px navy rule like the homepage service columns; lists in
+   Proxima medium, full navy. Approved Dec 2026. */
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across{display:block;padding:80px var(--x)}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topics-head{display:flex;justify-content:space-between;align-items:flex-end;gap:48px}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across h2{margin:0;font-size:13px!important;letter-spacing:.22em!important;line-height:1.3!important}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topics-claim{margin-top:16px;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(28px,2.8vw,40px);line-height:1.08;letter-spacing:-.015em}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topics-head img{flex:none;width:150px;height:auto}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topic-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:44px}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topic-grid>div{padding-top:18px;border-top:2px solid var(--navy)}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across h3{font-size:24px!important;line-height:1.15!important;letter-spacing:-.01em!important}
+.advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topic-grid ul{margin-top:12px;font-size:17px;font-weight:500;line-height:1.7;color:var(--navy)}
+@media(max-width:1000px){
+  .advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 32px}
+}
+@media(max-width:760px){
+  .advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across{padding:56px 5%}
+  .advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topics-head{gap:20px}
+  .advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topics-head img{width:96px}
+  .advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topic-grid{gap:32px 20px;margin-top:36px}
+}
+@media(max-width:520px){
+  .advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topic-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+  .advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topics-claim{font-size:23px}
+  .advising-concept main.ad:not(.fd):not(.st):not(.tn) .ad-topics.ad-topics--across .ad-topics-head img{width:84px}
+}
