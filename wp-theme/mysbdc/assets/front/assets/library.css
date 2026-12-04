@@ -1,0 +1,78 @@
+/* Training library: recorded sessions as one sheet ruled in 3px navy (after the styles page).
+   Cells share their rules; the lead session and the live-training cell take two columns and a colour fill.
+   Each cell fills with its own colour on hover, and its Watch tag turns solid white. */
+.advising-concept main.ad.tn.rw .rw-hero{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:72px}
+
+
+.advising-concept main.ad.tn.rw .rw-lib{padding:96px var(--x) 112px;background:#f6f1e6;color:#1d2c3d}
+.rw-lib-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px 48px}
+.advising-concept main.ad.tn.rw .rw-lib-head h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(40px,4.4vw,64px);font-weight:400;letter-spacing:-.03em;line-height:1;color:#1d2c3d}
+.rw-chips{display:flex;flex-wrap:wrap;gap:10px 28px}
+.rw-chip{padding:0 0 8px;border:0;border-bottom:2px solid transparent;background:none;color:#1d2c3d;font:700 13px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.rw-chip:hover{border-bottom-color:#1d2c3d55}
+.rw-chip[aria-pressed="true"]{border-bottom-color:#C23C3C}
+.rw-chip:focus-visible{outline:2px solid #1d2c3d;outline-offset:4px}
+.rw-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:56px}
+
+
+@media(max-width:1100px){.rw-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){
+  .advising-concept main.ad.tn.rw .rw-hero{grid-template-columns:minmax(0,1fr);gap:40px;height:auto}
+}
+@media(max-width:700px){
+  .advising-concept main.ad.tn.rw .rw-lib{padding:64px 5% 72px}
+  .rw-grid{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:36px}
+}
+
+.rb-count{display:flex;align-items:flex-end;gap:28px;justify-self:end;padding:26px 34px 30px;border:3px solid #8fc5d9;color:#8fc5d9}
+.rb-count-n{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(120px,13vw,200px);line-height:.8;letter-spacing:-.04em}
+.rb-count-l{padding-bottom:6px;font-size:13px;font-weight:700;letter-spacing:.16em;line-height:1.9;text-transform:uppercase;color:#f6f1e6}
+
+.rb-sheet.rw-grid{gap:0;border-top:3px solid #1d2c3d;border-left:3px solid #1d2c3d}
+.rb-cell{display:flex;flex-direction:column;min-height:320px;padding:28px 30px 28px;border-right:3px solid #1d2c3d;border-bottom:3px solid #1d2c3d;background:#f6f1e6;color:#1d2c3d;text-decoration:none!important;transition:background-color .2s ease,color .2s ease}
+.rb-cell[hidden]{display:none}
+.rb-cell span{display:block}
+.rb-top{display:flex!important;justify-content:space-between;align-items:baseline;gap:16px}
+.rb-topic{font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.rb-n{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:22px;line-height:1;color:#2e5673}
+.rb-title{margin-top:26px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(28px,2.5vw,38px);font-weight:400;letter-spacing:-.02em;line-height:1.06;text-wrap:balance}
+.rb-line{margin-top:14px;max-width:30em;font-size:17px;line-height:1.45}
+.rb-foot{display:flex!important;justify-content:space-between;align-items:flex-end;gap:20px;margin-top:auto;padding-top:32px}
+.rb-who{font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.5;text-transform:uppercase}
+.rb-watch{flex:none;padding:9px 16px 8px;border:2px solid currentColor;font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1;text-transform:uppercase}
+.rb-cell.h-navy:hover{background:#2e4258;color:#f6f1e6}
+.rb-cell.h-navy:hover .rb-n{color:#8fc5d9}
+.rb-cell.h-pool:hover{background:#8fc5d9}
+.rb-cell.h-sand:hover{background:#e6dfd0}
+.rb-cell.h-sage:hover{background:#cfdcd2}
+.rb-cell:hover .rb-n{color:inherit}
+.rb-cell:hover .rb-watch,.rb-cell:focus-visible .rb-watch{border-color:#fff;background:#fff;color:#1d2c3d}
+.rb-cell:focus-visible{outline:3px solid #C23C3C;outline-offset:-6px}
+
+.rb-cell.is-lead{grid-column:span 2;min-height:380px;background:#8fc5d9}
+.rb-cell.is-lead .rb-title{max-width:10em;font-size:clamp(44px,5.2vw,80px);line-height:.98;letter-spacing:-.03em}
+.rb-cell.is-lead .rb-line{font-size:clamp(18px,1.5vw,22px)}
+.rb-cell.is-lead .rb-n{color:#1d2c3d}
+.rb-cell.is-lead:hover{background:#2e4258;color:#f6f1e6}
+.rb-cell.is-lead:hover .rb-n{color:#8fc5d9}
+.rb-cell.is-live{grid-column:span 2;background:#1d2c3d;color:#f6f1e6}
+.rb-cell.is-live .rb-topic{color:#8fc5d9}
+.rb-cell.is-live .rb-title{font-size:clamp(36px,4vw,60px)}
+.rb-cell.is-live .rb-foot{justify-content:flex-start}
+.rb-cell.is-live:hover{background:#8fc5d9;color:#1d2c3d}
+.rb-cell.is-live:hover .rb-topic{color:#1d2c3d}
+/* While a topic filter is on, every cell is one column wide so the sheet stays whole. */
+.rb-sheet.is-filtered .rb-cell{grid-column:auto}
+.rb-sheet.is-filtered .rb-cell.is-lead .rb-title{max-width:none;font-size:clamp(28px,2.5vw,38px);line-height:1.06}
+
+@media(max-width:1100px){.rb-cell.is-lead,.rb-cell.is-live{grid-column:span 2}}
+@media(max-width:900px){.rb-count{justify-self:start}.rb-count-n{font-size:96px}}
+@media(max-width:700px){
+  .rb-cell,.rb-cell.is-lead{min-height:0;padding:24px 20px}
+  .rb-cell.is-lead,.rb-cell.is-live{grid-column:auto}
+  .rb-cell.is-lead .rb-title{font-size:44px}
+  .rb-title{margin-top:20px}
+  .rb-foot{padding-top:24px}
+  .rb-count{display:none}
+}
+@media(prefers-reduced-motion:reduce){.rb-cell{transition:none}}
