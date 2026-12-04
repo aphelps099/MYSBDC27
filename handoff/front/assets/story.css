@@ -149,3 +149,6 @@
 html body.cs-page #main a.cs-card:hover,html body.cs-page #main a.cs-card:hover p{text-decoration:none!important;background-image:none!important;border-bottom:0!important;box-shadow:none!important}
 html body.cs-page #main a.cs-card h3{background-image:none!important}
 html body.cs-page #main a.cs-card:hover h3{text-decoration:underline dotted 1.5px #1d2c3d!important;text-underline-offset:2px!important;box-shadow:none!important;border-bottom:0!important}
+
+/* A cutout photo in the story header: the figure stands on a pool ground, anchored to the bottom edge. */
+.cs-page .cs-photo.cs-photo--cutout img{aspect-ratio:1/1;background:#8fc5d9;object-fit:contain;object-position:50% 100%;padding:10% 0 0 4%;box-sizing:border-box}
