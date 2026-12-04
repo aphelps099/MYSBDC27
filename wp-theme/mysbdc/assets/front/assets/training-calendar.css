@@ -1,0 +1,66 @@
+/* Training calendar and recorded previews (December 2026).
+   Calendar: three-across cards in sand, sage, pool and pale pool. The date is a stamp after the program mark
+   (month above, day in large serif, weekday below, 3px navy outline) and looks the same on every card.
+   Hover is the same for every card: the card and its stamp fill navy; outline, number and text turn white.
+   Recorded previews on the navy band hover the same way, with a white outline to hold the edge. */
+html body #main.tn .tc .tc-head h2{color:#1d2c3d!important}
+html body #main.tn .tc .tc-chips{display:flex;flex-wrap:wrap;gap:10px 28px!important}
+html body #main.tn .tc .tc-chip{min-height:0!important;height:auto!important;padding:0 0 8px!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;background:none!important;color:#1d2c3d!important;font-size:13px!important;font-weight:700!important;letter-spacing:.14em!important;line-height:1.4!important;text-transform:uppercase}
+html body #main.tn .tc .tc-chip[aria-pressed="true"]{border-bottom-color:#C23C3C!important}
+html body #main.tn .tc .tc-chip:focus-visible{outline:3px solid #2e5673;outline-offset:4px}
+
+html body #main.tn .tc .tc-row{border-radius:8px!important;transition:background-color .2s ease,color .2s ease}
+html body #main.tn .tc .tc-row:nth-child(4n+1){background:#e6dfd0!important}
+html body #main.tn .tc .tc-row:nth-child(4n+2){background:#cfdcd2!important}
+html body #main.tn .tc .tc-row:nth-child(4n+3){background:#8fc5d9!important}
+html body #main.tn .tc .tc-row:nth-child(4n){background:#C5E3EE!important}
+html body #main.tn .tc .tc-row :is(.tc-meta,h4,h4 a,.tc-sum,.tc-reg){color:#1d2c3d!important;transition:color .2s ease}
+html body #main.tn .tc .tc-row:first-child .tc-meta::before{content:"Next up · "}
+
+html body #main.tn .tc .tc-date{display:flex!important;flex-direction:column;justify-content:space-between;box-sizing:border-box;width:124px!important;height:124px!important;margin:0 0 28px!important;padding:11px 12px 10px!important;border:3px solid #1d2c3d!important;border-radius:0!important;background:none!important;color:#1d2c3d!important;font-family:"proxima-nova",Arial,sans-serif!important;font-size:12px!important;line-height:1.2!important;letter-spacing:0!important;-webkit-text-stroke:0!important;text-align:left!important;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+html body #main.tn .tc .tc-date span{display:block!important;font-family:"proxima-nova",Arial,sans-serif!important;font-size:11px!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.2!important;text-transform:uppercase!important;color:inherit!important}
+html body #main.tn .tc .tc-date b{display:block!important;margin-left:-.04em;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:66px!important;font-weight:400!important;letter-spacing:-.04em!important;line-height:.8!important;color:inherit!important}
+html body #main.tn .tc .tc-date b::before{content:none!important}
+html body #main.tn .tc .tc-date i{display:block;font-style:normal;font-size:12px;font-weight:600;line-height:1.2}
+
+html body #main.tn .tc .tc-row:is(:hover,:focus-within){background:#1d2c3d!important}
+html body #main.tn .tc .tc-row:is(:hover,:focus-within) :is(.tc-meta,h4,h4 a,.tc-sum,.tc-reg){color:#fff!important}
+html body #main.tn .tc .tc-row:is(:hover,:focus-within) h4 a{text-decoration:none!important}
+html body #main.tn .tc .tc-row:is(:hover,:focus-within) .tc-date{background:#1d2c3d!important;border-color:#fff!important;color:#fff!important}
+html body #main.tn .tc .tc-row :is(h4 a,.tc-reg):focus-visible{outline:3px solid #8fc5d9;outline-offset:4px}
+
+html body #main.tn .tc>.tc-more{min-height:0!important;margin-top:36px!important;padding:11px 18px 10px!important;border:2px solid #1d2c3d!important;border-radius:0!important;background:none!important;color:#1d2c3d!important;font-size:12px!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1!important;text-transform:uppercase}
+html body #main.tn .tc>.tc-more:hover{background:#1d2c3d!important;color:#fff!important}
+html body #main.tn .tc>.tc-more[hidden]{display:none!important}
+
+@media(min-width:701px){
+  html body #main.tn .tc .tc-row{gap:0!important}
+  html body #main.tn .tc .tc-main{margin-top:0!important;padding-top:0!important}
+}
+@media(max-width:700px){
+  html body #main.tn .tc .tc-row{display:grid!important;grid-template-columns:92px minmax(0,1fr);gap:0 18px;align-items:start!important}
+  html body #main.tn .tc .tc-row[hidden]{display:none!important}
+  html body #main.tn .tc .tc-date{width:92px!important;height:92px!important;margin:0!important;padding:8px 9px 7px!important}
+  html body #main.tn .tc .tc-date b{font-size:46px!important}
+  html body #main.tn .tc .tc-date :is(span,i){font-size:10px!important}
+  html body #main.tn .tc .tc-main{margin-top:0!important}
+  html body #main.tn .tc .tc-reg{grid-column:2;justify-self:start}
+}
+
+/* Recorded previews. */
+html body #main.tn .od .od-card{border-radius:8px!important;transition:background-color .2s ease,color .2s ease,box-shadow .2s ease!important;transform:none!important}
+html body #main.tn .od .od-card.is-pool{background:#8fc5d9!important;color:#1d2c3d!important}
+html body #main.tn .od .od-card.is-sand{background:#e6dfd0!important;color:#1d2c3d!important}
+html body #main.tn .od .od-card :is(.od-card-title,.od-card-meta){color:inherit!important;text-decoration:none!important;border:0!important;background:none!important;box-shadow:none!important}
+html body #main.tn .od .od-card .od-mono{color:#1d2c3d14!important;transition:color .2s ease}
+html body #main.tn .od .od-card .od-play{background:#1d2c3d!important}
+html body #main.tn .od .od-card .od-play::after{border-left-color:#f6f1e6}
+html body #main.tn .od .od-card .od-card-top img{transition:filter .2s ease}
+html body #main.tn .od .od-card:is(:hover,:focus-visible){background:#1d2c3d!important;color:#fff!important;box-shadow:inset 0 0 0 3px #fff!important;text-decoration:none!important}
+html body #main.tn .od .od-card:is(:hover,:focus-visible) .od-mono{color:#ffffff12!important}
+html body #main.tn .od .od-card:is(:hover,:focus-visible) .od-play{background:#fff!important}
+html body #main.tn .od .od-card:is(:hover,:focus-visible) .od-play::after{border-left-color:#1d2c3d}
+html body #main.tn .od .od-card:is(:hover,:focus-visible) .od-card-top img{filter:brightness(0) invert(1)}
+html body #main.tn .od .od-more .od-link{display:inline-block!important;min-height:0!important;margin-top:28px!important;padding:11px 18px 10px!important;border:2px solid #f6f1e6!important;border-radius:0!important;background:none!important;color:#f6f1e6!important;font-size:12px!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1!important;text-transform:uppercase;text-decoration:none!important;box-shadow:none!important;transition:background-color .2s ease,color .2s ease}
+html body #main.tn .od .od-more .od-link:is(:hover,:focus-visible){background:#fff!important;border-color:#fff!important;color:#1d2c3d!important}
+@media(prefers-reduced-motion:reduce){html body #main.tn :is(.tc-row,.tc-date,.od-card,.od-link){transition:none!important}}
