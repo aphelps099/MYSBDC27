@@ -122,8 +122,8 @@ html body.about-v5 #main .a5-who h2.a5-lede{max-width:13em!important;margin:0!im
   .about-v5 main .ah-mosaic img{aspect-ratio:1;width:100%;height:auto}
 }
 
-/* Hero collage: one engraved sand arch behind the greyscale Early Rise cutout, on the navy ground. */
+/* Hero collage: one arch drawn as a pool stroke behind the greyscale Early Rise cutout, on the navy ground. */
 .about-v5 main .a5-hero figure.a5-hero-collage{overflow:hidden;isolation:isolate}
-.about-v5 main .a5-hc-arch{position:absolute;z-index:-1;left:15%;top:9%;bottom:0;width:60%;border-radius:999px 999px 0 0;background:repeating-linear-gradient(to bottom,rgb(29 44 61 / .13) 0 1px,transparent 1px 4px),#e6dfd0}
+.about-v5 main .a5-hc-arch{position:absolute;z-index:-1;left:15%;top:9%;bottom:0;width:60%;border:2px solid #8fc5d9;border-bottom:0;border-radius:999px 999px 0 0}
 .about-v5 main .a5-hero figure.a5-hero-collage img{inset:auto;left:0;top:5%;width:100%;height:113%;object-fit:cover;object-position:50% 12%;filter:grayscale(1) contrast(1.08)}
 .about-v5 main .a5-hero figure.a5-hero-collage figcaption{text-shadow:0 1px 10px rgba(0,0,0,.75)}
