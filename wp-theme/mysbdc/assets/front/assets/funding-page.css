@@ -248,3 +248,9 @@
 @media(max-width:520px){
   .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options{grid-template-columns:minmax(0,1fr);gap:26px}
 }
+
+/* Problem statement over the options: the pain in the evergreen serif of the Finance Center
+   section, then one sentence on who helps. */
+.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-problem{margin-top:18px;max-width:22em;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(26px,2.4vw,34px);line-height:1.14;letter-spacing:-.015em;color:var(--evergreen);text-wrap:balance}
+.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-problem-answer{margin-top:16px;max-width:54ch;font-size:17px;font-weight:500;line-height:1.5;color:var(--navy)}
+.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-problem-answer+.fd-options{margin-top:44px}
