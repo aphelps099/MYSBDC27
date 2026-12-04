@@ -226,3 +226,18 @@
   .st-ty-spec{gap:40px}
   .st-ty-lay>div{min-height:0;padding:40px 24px}
 }
+
+/* Styles page: form fields. The fields themselves are styled by join.css (.sj-*); these rules
+   only lay out the samples and restore the margins the page-wide reset above removes. */
+.st-page :is(main,.st-tail) .st-fm h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(40px,4.4vw,64px);line-height:1.04;letter-spacing:-.02em;text-transform:none;color:#1d2c3d}
+.st-page :is(main,.st-tail) .st-fm h2+p{margin-top:20px;font-size:21px;line-height:1.5;max-width:60ch}
+.st-fm code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em}
+.st-page :is(main,.st-tail) .st-fm h3{margin-top:64px;padding-top:20px;border-top:var(--r);font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.st-fm :is(.sj-grid,.sj-options,.sj-actions,.st-fm-checks){max-width:880px;margin-top:28px}
+.st-page :is(main,.st-tail) .st-fm .sj-error{margin-top:8px}
+.st-fm-checks{display:grid;gap:18px}
+@media(max-width:760px){
+.st-fm .sj-grid{grid-template-columns:minmax(0,1fr)}
+.st-fm .sj-grid>.sj-field{grid-column:1/-1}
+.st-fm .sj-options{grid-template-columns:minmax(0,1fr)}
+}
