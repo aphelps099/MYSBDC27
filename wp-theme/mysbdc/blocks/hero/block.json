@@ -29,7 +29,7 @@
     },
     "videoUrl": {
       "type": "string",
-      "default": "https://www.californiasbdc.org/wp-content/uploads/sites/34/2022/11/CAsbdc.mp4"
+      "default": "https://www.norcalsbdc.org/wp-content/uploads/2022/09/video-bg-sbdc9-1.mp4"
     },
     "posterUrl": {
       "type": "string",
