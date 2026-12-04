@@ -194,3 +194,18 @@
   .advising-concept main.ad.fd .fd-close-cut{right:-4%;top:6%;height:178%}
   .advising-concept main.ad.fd .fd-close-figure .fd-close-cut>img{right:auto;top:auto;height:100%}
 }
+
+/* ---------- Funding results, split ----------
+   A short note at left says what the numbers are; the two figures stack in one box, set in from the right edge. */
+.advising-concept main.ad.fd .fd-results--split{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center}
+.advising-concept main.ad.fd .fd-results--split .fd-results-copy{grid-column:1/5}
+.advising-concept main.ad.fd .fd-results--split .fd-results-say{margin-top:22px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(24px,2.2vw,32px);font-weight:400;letter-spacing:-.02em;line-height:1.2;color:var(--evergreen)}
+.advising-concept main.ad.fd .fd-results--split .fd-figs{grid-column:6/12;grid-template-columns:minmax(0,1fr);margin-top:0}
+.advising-concept main.ad.fd .fd-results--split .fd-figs>div{padding:36px clamp(24px,3.4vw,52px) 34px}
+.advising-concept main.ad.fd .fd-results--split .fd-figs>div+div{border-left:0;border-top:3px solid var(--evergreen)}
+.advising-concept main.ad.fd .fd-results--split .fd-big{font-size:clamp(72px,9vw,136px)}
+@media(max-width:860px){
+  .advising-concept main.ad.fd .fd-results--split{display:block}
+  .advising-concept main.ad.fd .fd-results--split .fd-figs{margin-top:32px}
+  .advising-concept main.ad.fd .fd-results--split .fd-big{font-size:clamp(64px,19vw,96px)}
+}
