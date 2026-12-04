@@ -106,8 +106,8 @@ html body.about-v5 #main .a5-who h2.a5-lede{max-width:13em!important;margin:0!im
 /* A strip of regional and client photos above the footer. */
 .about-v5 main .ah-mosaic{display:flex;gap:6px;height:clamp(200px,19vw,320px);padding-bottom:6px;background:#f6f1e6}
 .about-v5 main .ah-mosaic img{flex:1 1 0;min-width:0;height:100%;object-fit:cover}
-@media(min-width:901px){@media(max-width:900px){
-    .about-v5 main .ah-mosaic{display:grid;grid-template-columns:repeat(3,1fr);height:auto}
+@media(max-width:900px){
+  .about-v5 main .ah-mosaic{display:grid;grid-template-columns:repeat(3,1fr);height:auto}
   .about-v5 main .ah-mosaic img{aspect-ratio:1;width:100%;height:auto}
 }
 
