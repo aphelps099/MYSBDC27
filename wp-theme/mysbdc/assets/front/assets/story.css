@@ -144,3 +144,8 @@
 /* A result told in one sentence, for stories without headline numbers. */
 .cs-results .cs-result-line{margin-top:36px!important;max-width:24em;font-family:"Quadrant Notepad",Georgia,serif;font-weight:400;font-size:clamp(26px,2.8vw,42px);line-height:1.2;letter-spacing:-.02em;color:#2546a8}
 .cs-results dd{white-space:nowrap}
+
+/* Story cards on hover: a thin dotted line under the headline only, never the caps line. */
+html body.cs-page #main a.cs-card:hover,html body.cs-page #main a.cs-card:hover p{text-decoration:none!important;background-image:none!important;border-bottom:0!important;box-shadow:none!important}
+html body.cs-page #main a.cs-card h3{background-image:none!important}
+html body.cs-page #main a.cs-card:hover h3{text-decoration:underline dotted .5px #1d2c3d!important;text-underline-offset:7px!important;box-shadow:none!important;border-bottom:0!important}
