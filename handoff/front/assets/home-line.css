@@ -1,0 +1,16 @@
+/* Homepage line: "Your business, better." with the last word changing (funded, connected).
+   One quiet line between the three services and the client stories. No button. */
+.hl{background:#f6f1e6;color:#1d2c3d;overflow:hidden;padding:8px 0 76px max(72px,calc((100vw - 1400px)/2 + 24px))}
+.hl-say{margin:0;white-space:nowrap;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-weight:400;font-size:clamp(56px,7.2vw,112px);line-height:1;letter-spacing:-.03em}
+.hl-word{display:inline-block;vertical-align:top;transition:opacity .25s}
+.hl-word::after{content:"";display:block;height:5px;margin-top:10px;background:#c23c3c}
+.hl-ghost{opacity:.16;transition:opacity .25s}
+.hl-word.is-out,.hl-ghost.is-out{opacity:0}
+.hl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:820px){
+  .hl{padding:0 24px 56px}
+  .hl-say{white-space:normal;font-size:clamp(40px,12.4vw,56px);line-height:1.04}
+  .hl-word{display:table}
+  .hl-ghost{display:block;margin-top:12px}
+}
+@media(prefers-reduced-motion:reduce){.hl-word,.hl-ghost{transition:none}}
