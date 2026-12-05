@@ -85,3 +85,10 @@
   .site-footer.nf .fc-main .fc-tag{margin-top:22px;font-size:16px}
   .site-footer.nf .fc-main .fc-col :is(a,button){min-height:44px;font-size:12px}
 }
+
+/* December 5: more room around the two link lists: a taller block and an inset from the right edge. */
+@media(min-width:821px){
+  .fc-up{padding-top:70px;padding-bottom:66px}
+  .fc-up .fc-col:last-child{margin-right:clamp(16px,3vw,44px)}
+  .fc-cap{margin-bottom:16px!important}
+}
