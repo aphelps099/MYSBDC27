@@ -68,3 +68,24 @@ html body #main .ff-box p+p{margin:14px 0 0;font-size:17px;line-height:1.4}
   .ff-box{margin:28px 5% 52px}
 }
 @media(max-width:480px){.fo-grid{grid-template-columns:minmax(0,1fr);gap:24px}}
+
+/* Questions (December 5): a serif heading at left; each question is a solid tile. The open tile turns
+   pale pool with navy text, and a plain plus turns into a minus. One tile open at a time (details name). */
+html body #main .fd-faq--tiles{grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(32px,5vw,72px);padding:72px var(--x) 76px}
+html body #main .fd-faq--tiles h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(32px,3.2vw,46px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.06!important;text-transform:none!important;color:#f6f1e6}
+html body #main .fd-faq--tiles h2::after{content:none}
+html body #main .fd-faq--tiles>div{display:grid;gap:8px}
+html body #main .fd-faq--tiles details,html body #main .fd-faq--tiles details:first-child{padding:0;border-radius:8px;background:#ffffff14;color:#f6f1e6;transition:background-color .2s ease}
+html body #main .fd-faq--tiles details[open]{background:#C5E3EE;color:#1d2c3d}
+@media(hover:hover){html body #main .fd-faq--tiles details:not([open]):hover{background:#ffffff24}}
+html body #main .fd-faq--tiles summary{align-items:center;min-height:0;padding:20px 24px 20px 28px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(20px,1.7vw,24px);font-weight:400;letter-spacing:-.015em;line-height:1.2;color:inherit}
+html body #main .fd-faq--tiles summary::after,html body #main .fd-faq--tiles details[open] summary::after,html body #main .fd-faq--tiles summary:hover::after,html body #main .fd-faq--tiles details[open] summary:hover::after{content:"";flex:none;width:18px;height:18px;border:0;border-radius:0;background:linear-gradient(currentColor,currentColor) center/18px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 18px no-repeat;transition:none}
+html body #main .fd-faq--tiles details[open] summary::after,html body #main .fd-faq--tiles details[open] summary:hover::after{background:linear-gradient(currentColor,currentColor) center/18px 2px no-repeat}
+html body #main .fd-faq--tiles summary:focus-visible{outline:3px solid #f6f1e6;outline-offset:2px;border-radius:8px}
+html body #main .fd-faq--tiles details>div{margin:0;max-width:56ch;padding:0 28px 26px}
+html body #main .fd-faq--tiles details p{margin:0;font-size:17px;line-height:1.55}
+@media(max-width:760px){
+  html body #main .fd-faq--tiles{grid-template-columns:minmax(0,1fr);row-gap:28px;padding:52px 5% 56px}
+  html body #main .fd-faq--tiles summary{padding:18px 18px 18px 20px}
+  html body #main .fd-faq--tiles details>div{padding:0 20px 22px}
+}
