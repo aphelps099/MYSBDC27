@@ -118,7 +118,7 @@
 }
 
 /* Tighter footer and a taller hero (December 1) */
-.home-tone .concept-hero{height:90vh;height:90svh}
+.home-tone .concept-hero{height:85vh;height:85svh}
 .home-tone .nf-main{align-items:end;padding:56px max(48px,calc((100% - 1400px) / 2)) 52px}
 .home-tone .nf-left{gap:36px}
 .home-tone .nf-pill{margin-top:18px}
