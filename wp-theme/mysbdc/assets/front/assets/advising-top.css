@@ -81,8 +81,9 @@ html body #main.ad .ag-list a{padding-bottom:2px;border-bottom:4px solid #C23C3C
 html body #main.ad .ag-list a:focus-visible{outline:3px solid #8fc5d9;outline-offset:4px}
 html body #main.ad .ag-list p{margin:16px 0 0;font-size:16px;line-height:1.5;color:#c9d3dc}
 html body #main.ad .ac{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:6%;align-items:center;padding:72px var(--x);background:#f6f1e6;color:#1d2c3d}
-html body #main.ad .ac h2{font-size:clamp(46px,6.4vw,92px)!important;line-height:.98!important;letter-spacing:-.04em!important}
-html body #main.ad .ac h2 span{display:table;margin:.09em 0 0 -.2em;padding:0 .2em .1em;background:#8fc5d9}
+html body #main.ad .ac h2{display:table;width:auto!important;font-size:clamp(38px,4.7vw,68px)!important;line-height:1!important;letter-spacing:-.025em!important}
+html body #main.ad .ac h2 br{display:inline!important}
+html body #main.ad .ac h2::after{content:"";display:block;height:5px;margin-top:10px;background:#C23C3C}
 html body #main.ad .ac .ad-btn{margin-top:44px}
 html body #main.ad .ac-photo{margin:0}
 html body #main.ad .ac-photo img{display:block;width:100%;height:auto;aspect-ratio:5/5.2;object-fit:cover;object-position:50% 30%}
