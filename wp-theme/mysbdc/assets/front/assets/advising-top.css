@@ -44,3 +44,62 @@ html body #main.ad .ap-face--chacha img{height:187%;top:21.7%;transform:translat
   html body #main.ad .ao .ao-lead{font-size:18px}
   html body #main.ad .ap-copy{padding:44px 5%}
 }
+
+/* Rest of the page (December 5), after the same idea as the opening: plain sentences at display
+   size, one pool highlight per section, very little blue. Steps on sand with large numerals and
+   no dividers; specialists as a list of words on cream beside one pool block; guides on navy;
+   the close on cream with a client photograph. */
+html body #main.ad .ap+.ad-steps.ad-steps--ruled{background:#e6dfd0}
+html body #main.ad .ap+.ad-steps.ad-steps--ruled ol{margin-top:14px;column-gap:clamp(28px,4vw,56px)}
+html body #main.ad .ap+.ad-steps.ad-steps--ruled li{padding:0;border:0}
+html body #main.ad .ap+.ad-steps.ad-steps--ruled .ad-num{margin:0 0 6px;font-size:clamp(84px,9.4vw,136px);line-height:1;letter-spacing:-.05em}
+html body #main.ad .ap+.ad-steps.ad-steps--ruled h3{font-size:clamp(22px,1.95vw,28px)!important;line-height:1.12!important;letter-spacing:-.02em!important}
+html body #main.ad .ap+.ad-steps.ad-steps--ruled li p{margin-top:10px;font-size:17px;line-height:1.5}
+html body #main.ad :is(.as,.ag,.ac) h2{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-weight:400!important;text-transform:none!important;color:inherit}
+html body #main.ad :is(.as-cap,.ag-cap){margin:0;font-size:13px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase}
+html body #main.ad .as{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:6%;padding:72px 0 0 var(--x);background:#f6f1e6;color:#1d2c3d;overflow:hidden}
+html body #main.ad .as-copy{padding-bottom:72px}
+html body #main.ad .as-cap{color:#2e5673}
+html body #main.ad .as h2{margin-top:16px;font-size:clamp(56px,7.2vw,104px)!important;line-height:.95!important;letter-spacing:-.04em!important}
+html body #main.ad .as-list{list-style:none;margin:30px 0 0;padding:0}
+html body #main.ad .as-list a{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;color:inherit;text-decoration:none}
+html body #main.ad .as-word{margin-left:-.3em;padding:0 .3em .11em;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(28px,3.75vw,54px);line-height:1.05;letter-spacing:-.03em;color:#1d2c3d66;transition:color .15s,background-color .15s}
+html body #main.ad .as-prog{font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;color:#1d2c3d99}
+html body #main.ad .as-list:not(:hover):not(:focus-within) li:first-child .as-word,html body #main.ad .as-list a:is(:hover,:focus-visible) .as-word{background:#8fc5d9;color:#1d2c3d}
+html body #main.ad .as-list a:focus-visible{outline:3px solid #1d2c3d;outline-offset:3px}
+html body #main.ad .as-link{display:inline-flex;align-items:center;min-height:44px;margin-top:32px;color:inherit;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+html body #main.ad .as-link span{padding-bottom:5px;border-bottom:2px solid #C23C3C}
+html body #main.ad .as-art{position:relative;min-height:440px}
+html body #main.ad .as-art::before{content:"";position:absolute;inset:90px 0 0 0;background:#8fc5d9}
+html body #main.ad .as-art img{position:absolute;left:-8%;bottom:0;width:auto;max-width:none;height:min(470px,86%);filter:grayscale(1) contrast(1.06)}
+html body #main.ad .ag{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:6%;align-items:start;padding:68px var(--x) 64px;background:#1d2c3d;color:#f6f1e6}
+html body #main.ad .ag-cap{color:#8fc5d9}
+html body #main.ad .ag h2{margin-top:16px;font-size:clamp(44px,5vw,72px)!important;line-height:.95!important;letter-spacing:-.04em!important}
+html body #main.ad .ag-list{list-style:none;margin:0;padding:0}
+html body #main.ad .ag-list li{padding:14px 0}
+html body #main.ad .ag-list a{padding-bottom:2px;border-bottom:4px solid #C23C3C;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(30px,3.05vw,44px);line-height:1.2;letter-spacing:-.03em;color:inherit;text-decoration:none}
+html body #main.ad .ag-list a:focus-visible{outline:3px solid #8fc5d9;outline-offset:4px}
+html body #main.ad .ag-list p{margin:16px 0 0;font-size:16px;line-height:1.5;color:#c9d3dc}
+html body #main.ad .ac{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:6%;align-items:center;padding:72px var(--x);background:#f6f1e6;color:#1d2c3d}
+html body #main.ad .ac h2{font-size:clamp(46px,6.4vw,92px)!important;line-height:.98!important;letter-spacing:-.04em!important}
+html body #main.ad .ac h2 span{display:table;margin:.09em 0 0 -.2em;padding:0 .2em .1em;background:#8fc5d9}
+html body #main.ad .ac .ad-btn{margin-top:44px}
+html body #main.ad .ac-photo{margin:0}
+html body #main.ad .ac-photo img{display:block;width:100%;height:auto;aspect-ratio:5/5.2;object-fit:cover;object-position:50% 30%}
+html body #main.ad .ac-photo figcaption{margin-top:12px;font-size:11px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
+@media(max-width:900px){
+  html body #main.ad .as{grid-template-columns:minmax(0,1fr);padding:56px 0 0}
+  html body #main.ad .as-copy{padding:0 var(--x) 40px}
+  html body #main.ad .as-art{min-height:300px}
+  html body #main.ad .as-art::before{inset:60px 0 0 0}
+  html body #main.ad .as-art img{left:6%;height:100%}
+  html body #main.ad :is(.ag,.ac){grid-template-columns:minmax(0,1fr);row-gap:28px}
+}
+@media(max-width:760px){
+  html body #main.ad .as-copy{padding:0 5% 36px}
+  html body #main.ad .as-list a{flex-direction:column;align-items:flex-start;gap:0;padding:5px 0}
+  html body #main.ad .as-word{margin-left:-8px;padding:0 8px 3px}
+  html body #main.ad .as-prog{font-size:10.5px}
+  html body #main.ad .ag{padding:48px 5%}
+  html body #main.ad .ac{padding:48px 5% 56px}
+}
