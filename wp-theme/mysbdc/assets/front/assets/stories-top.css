@@ -1,0 +1,12 @@
+/* Stories page opening (December 2026): type only on cream. "Open for business." on one line with
+   the berry rule and one line of copy; the featured story directly below supplies the picture. */
+html body #main.st .so{background:#f6f1e6;color:#1d2c3d;padding:72px var(--x) 68px}
+html body #main.st .so-cap{margin:0;font-size:12px;font-weight:700;letter-spacing:.2em;line-height:1.5;text-transform:uppercase;color:#2e5673}
+html body #main.st .so h1{display:table;margin:22px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-weight:400!important;font-size:clamp(44px,9.2vw,132px)!important;line-height:1!important;letter-spacing:-.03em!important;text-transform:none!important;color:#1d2c3d;white-space:nowrap}
+html body #main.st .so h1::after{content:"";display:block;height:5px;margin-top:10px;background:#c23c3c}
+html body #main.st .so-lead{margin:34px 0 0;max-width:30em;font-size:21px;line-height:1.5;color:#1d2c3d}
+@media(max-width:760px){
+  html body #main.st .so{padding:40px 5% 44px}
+  html body #main.st .so h1{white-space:normal;font-size:clamp(48px,15vw,64px)!important}
+  html body #main.st .so-lead{margin-top:24px;font-size:19px}
+}
