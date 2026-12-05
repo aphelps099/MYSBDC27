@@ -92,3 +92,7 @@
   .fc-up .fc-col:last-child{margin-right:clamp(16px,3vw,44px)}
   .fc-cap{margin-bottom:16px!important}
 }
+/* December 5: 20px more room below the link lists. */
+@media(min-width:821px){
+  .fc-up{padding-bottom:86px}
+}
