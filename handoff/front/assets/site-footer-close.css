@@ -72,3 +72,16 @@
   -webkit-mask-image:radial-gradient(ellipse 65% 100% at 0 0,#000 0%,#0009 35%,transparent 85%),radial-gradient(ellipse 65% 100% at 100% 0,#000 0%,#0009 35%,transparent 85%);
   mask-image:radial-gradient(ellipse 65% 100% at 0 0,#000 0%,#0009 35%,transparent 85%),radial-gradient(ellipse 65% 100% at 100% 0,#000 0%,#0009 35%,transparent 85%);
 }
+
+/* December 5: a shorter footer. The tagline is "Your business, better." in spaced Proxima Nova caps
+   instead of the two-line serif italic; the logo and the link lists step down a size. */
+.fc-up{padding-top:52px;padding-bottom:48px}
+.fc-logo img{height:104px}
+.site-footer.nf .fc-main .fc-tag{margin-top:28px;font-family:"proxima-nova",Arial,sans-serif;font-style:normal;font-weight:700;font-size:17px;line-height:1.4;letter-spacing:.22em;text-transform:uppercase;color:#C5E3EE}
+.site-footer.nf .fc-main .fc-col :is(a,button){min-height:36px;font-size:19px}
+@media(max-width:1100px){.site-footer.nf .fc-main .fc-tag{font-size:16px}}
+@media(max-width:820px){
+  .fc-logo img{height:88px}
+  .site-footer.nf .fc-main .fc-tag{margin-top:22px;font-size:14px}
+  .site-footer.nf .fc-main .fc-col :is(a,button){min-height:44px;font-size:12px}
+}
