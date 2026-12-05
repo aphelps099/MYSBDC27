@@ -254,3 +254,12 @@
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-problem{margin-top:18px;max-width:22em;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(26px,2.4vw,34px);line-height:1.14;letter-spacing:-.015em;color:var(--evergreen);text-wrap:balance}
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-problem-answer{margin-top:16px;max-width:54ch;font-size:17px;font-weight:500;line-height:1.5;color:var(--navy)}
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-problem-answer+.fd-options{margin-top:44px}
+
+/* December 5: the options block opens up. No rules above the six options, wider gaps, more room under the introduction. */
+.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options{gap:40px 48px}
+.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options>div{padding-top:0;border-top:0}
+.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options p{margin-top:8px;max-width:24ch;font-weight:400;color:#3d4c5c}
+.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-problem-answer+.fd-options{margin-top:56px}
+@media(max-width:1100px){.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options{gap:30px 24px}}
+@media(max-width:760px){.advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options{gap:24px}}
+

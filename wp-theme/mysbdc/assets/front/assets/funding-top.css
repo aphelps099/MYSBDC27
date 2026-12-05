@@ -1,0 +1,70 @@
+/* Funding page, December 5 rebuild.
+   fh: opening on cream with no hero band. Copy at left; at right one Franklin engraving cut across a
+       4 x 2 wall, each tile in its own colour mode (ink on light grounds, white on dark grounds).
+   fo: navy options section, a serif question at left and the six options in an open grid.
+   ff: mint Finance Center band, the Dick Taylor collage, the sentence, and the boxed figures. */
+html body #main .fh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,760fr);grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(32px,5vw,82px);align-items:center;padding:64px 0 64px var(--x);background:#f6f1e6;color:#1d2c3d}
+html body #main .fh .fh-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#00675C}
+html body #main .fh h1{margin:20px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(32px,3.2vw,46px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.08!important;text-transform:none!important;color:inherit;text-wrap:balance}
+html body #main .fh h1::after{content:none}
+html body #main .fh .fh-lead{margin:24px 0 0;max-width:27em;font-size:19px;line-height:1.55}
+html body #main .fh .ad-btn{margin-top:44px}
+.fh-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fh-wall span{position:relative;isolation:isolate;aspect-ratio:190/232;overflow:hidden}
+.fh-wall span i{position:absolute;inset:0;background-image:url(program/finance-franklin.jpg);background-size:400% auto;background-repeat:no-repeat;filter:grayscale(1) contrast(1.25)}
+.fh-wall span:nth-child(1){background:#8fc5d9}.fh-wall span:nth-child(1) i{background-position:0.00% 31.1%;mix-blend-mode:multiply}
+.fh-wall span:nth-child(2){background:#1d2c3d}.fh-wall span:nth-child(2) i{background-position:33.33% 31.1%;mix-blend-mode:screen;filter:grayscale(1) contrast(1.3) brightness(1.05)}
+.fh-wall span:nth-child(3){background:#e6dfd0}.fh-wall span:nth-child(3) i{background-position:66.67% 31.1%;mix-blend-mode:multiply}
+.fh-wall span:nth-child(4){background:#00675C}.fh-wall span:nth-child(4) i{background-position:100.00% 31.1%;mix-blend-mode:screen;filter:grayscale(1) contrast(1.3) brightness(1.05)}
+.fh-wall span:nth-child(5){background:#2a4257}.fh-wall span:nth-child(5) i{background-position:0.00% 73.6%;mix-blend-mode:screen;filter:grayscale(1) contrast(1.3) brightness(1.05)}
+.fh-wall span:nth-child(6){background:#C5E3EE}.fh-wall span:nth-child(6) i{background-position:33.33% 73.6%;mix-blend-mode:multiply}
+.fh-wall span:nth-child(7){background:#2e5673}.fh-wall span:nth-child(7) i{background-position:66.67% 73.6%;mix-blend-mode:screen;filter:grayscale(1) contrast(1.3) brightness(1.05)}
+.fh-wall span:nth-child(8){background:#f6f1e6}.fh-wall span:nth-child(8) i{background-position:100.00% 73.6%;mix-blend-mode:multiply}
+
+html body #main .fo{display:grid;grid-template-columns:minmax(0,290fr) minmax(0,942fr);column-gap:clamp(32px,4vw,56px);align-items:start;padding:64px var(--x) 68px;background:#1d2c3d;color:#f6f1e6}
+html body #main .fo .fo-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#8fc5d9}
+html body #main .fo h2{margin:20px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(26px,2.2vw,32px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.1!important;text-transform:none!important;color:inherit;text-wrap:balance}
+html body #main .fo h2::after{content:none}
+.fo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 36px;padding-top:6px}
+html body #main .fo-grid h3{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(20px,1.6vw,23px)!important;font-weight:400!important;letter-spacing:-.015em!important;line-height:1.12!important;text-transform:none!important;color:inherit}
+html body #main .fo-grid p{margin:8px 0 0;font-size:15px;line-height:1.5;color:#c9d3dc}
+
+html body #main .ff{display:grid;grid-template-columns:minmax(0,500fr) minmax(0,300fr) minmax(0,520fr);column-gap:24px;align-items:center;padding:0 var(--x) 0 0;background:#D7E6E5;color:#1d2c3d}
+.ff-art{position:relative;align-self:stretch;min-height:460px;margin:0;overflow:hidden}
+.ff-grid{position:absolute;left:0;top:0;bottom:0;width:70%;background-image:linear-gradient(#00675C1c 1.5px,transparent 1.5px),linear-gradient(90deg,#00675C1c 1.5px,transparent 1.5px);background-size:44px 44px;-webkit-mask:linear-gradient(90deg,#000 55%,transparent);mask:linear-gradient(90deg,#000 55%,transparent)}
+.ff-circle{position:absolute;left:24%;top:24%;width:42%;aspect-ratio:1;border-radius:50%;background:#ffffff99}
+.ff-art .ff-photo{position:absolute;z-index:1;left:0;bottom:0;width:96%;aspect-ratio:1400/933}
+.ff-art .ff-photo img{display:block;width:100%;height:100%}
+.ff-art figcaption{position:absolute;z-index:2;left:var(--x);top:36px;font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.6;text-transform:uppercase}
+.ff-art figcaption b{display:block;margin-top:6px;font-family:"Quadrant Notepad",Georgia,serif;font-size:21px;font-weight:400;letter-spacing:-.02em;line-height:1.1;text-transform:none}
+html body #main .ff .ff-cap{margin:0;font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase;color:#00675C}
+html body #main .ff .ff-say{margin:18px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(22px,1.9vw,26px);letter-spacing:-.02em;line-height:1.18;color:#00675C}
+html body #main .ff .ad-note{margin-top:18px}
+.ff-box{margin:56px 0;border:3px solid #00675C}
+.ff-box>div{padding:30px clamp(24px,3vw,44px)}
+.ff-box>div+div{border-top:3px solid #00675C}
+html body #main .ff-box .ff-big{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(56px,6vw,84px);letter-spacing:-.03em;line-height:1;color:#00675C}
+html body #main .ff-box p+p{margin:14px 0 0;font-size:17px;line-height:1.4}
+
+@media(min-width:1240px){html body #main .fo-grid h3{white-space:nowrap}}
+@media(max-width:1100px){
+  html body #main .fo{grid-template-columns:minmax(0,1fr);row-gap:36px}
+  html body #main .ff{grid-template-columns:minmax(0,5fr) minmax(0,6fr);row-gap:0}
+  html body #main .ff .ff-art{grid-row:1/3}
+  .ff-art .ff-photo{left:2%;width:88%}
+  html body #main .ff .ff-copy{align-self:end;padding-top:56px}
+  .ff-box{margin:32px 0 56px}
+}
+@media(max-width:760px){
+  html body #main .fh{grid-template-columns:minmax(0,1fr);row-gap:40px;padding:48px 0 0}
+  html body #main .fh .fh-copy{padding:0 5%}
+  html body #main .fh .ad-btn{margin-top:36px}
+  html body #main .fo{padding:52px 5% 56px}
+  .fo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 20px}
+  html body #main .ff{grid-template-columns:minmax(0,1fr);padding:0}
+  html body #main .ff .ff-art{grid-row:auto;min-height:0;height:78vw}
+  .ff-art figcaption{left:5%;top:24px}
+  html body #main .ff .ff-copy{padding:40px 5% 0}
+  .ff-box{margin:28px 5% 52px}
+}
+@media(max-width:480px){.fo-grid{grid-template-columns:minmax(0,1fr);gap:24px}}
