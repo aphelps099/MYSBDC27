@@ -1,0 +1,46 @@
+/* Advising opening (December 5): no navy hero. One sentence on cream at display size, its last
+   word on a pool highlight and changing (advising-top.js), the other words ghosted beside it.
+   Then a two-column row: what people bring on navy, four clients as colour tiles beside it. */
+html body #main.ad .ao{padding:52px var(--x) 60px;background:#f6f1e6;color:#1d2c3d}
+html body #main.ad .ao .ao-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#2e5673}
+html body #main.ad .ao-say{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:clamp(28px,4.4vw,64px);align-items:end;margin-top:18px}
+html body #main.ad .ao h1{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(54px,9.2vw,132px)!important;font-weight:400!important;letter-spacing:-.04em!important;line-height:1!important;text-transform:none!important;white-space:nowrap;color:inherit}
+html body #main.ad .ao-word{display:inline-block;margin:.08em 0 0 -.17em;padding:.02em .17em .09em;background:#8fc5d9;transition:opacity .25s}
+html body #main.ad .ao-ghost{margin:0 0 .3em;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(22px,3.05vw,44px);line-height:1.12;letter-spacing:-.025em;color:#1d2c3d;opacity:.32;transition:opacity .25s}
+html body #main.ad .ao-ghost span{display:block;white-space:nowrap}
+html body #main.ad .ao-word.is-out,html body #main.ad .ao-ghost.is-out{opacity:0}
+html body #main.ad .ao-foot{display:flex;justify-content:space-between;align-items:center;gap:32px 48px;margin-top:44px}
+html body #main.ad .ao .ao-lead{margin:0;max-width:30em;font-size:21px;line-height:1.5}
+html body #main.ad .ao .ad-btn{flex:none;margin:0}
+html body #main.ad .ap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#1d2c3d;color:#f6f1e6}
+html body #main.ad .ap-copy{display:flex;flex-direction:column;justify-content:center;padding:56px 64px 56px var(--x)}
+html body #main.ad .ap .ap-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#8fc5d9}
+html body #main.ad .ap h2{margin:18px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(28px,2.65vw,38px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.08!important;text-transform:none!important;color:inherit}
+html body #main.ad .ap-topics{list-style:none;margin:30px 0 0;padding:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(21px,1.9vw,27px);line-height:1.35;letter-spacing:-.015em;color:#c9d3dc}
+html body #main.ad .ap-topics li{scroll-margin-top:140px}
+html body #main.ad .ap-faces{display:grid;grid-template-columns:1fr 1fr}
+html body #main.ad .ap-face{position:relative;aspect-ratio:3/2;overflow:hidden}
+html body #main.ad .ap-face img{position:absolute;left:50%;width:auto;max-width:none;filter:grayscale(1) contrast(1.06)}
+html body #main.ad .ap-face--early{background:#e6dfd0}
+html body #main.ad .ap-face--early img{height:223%;top:3.6%;transform:translateX(-48%)}
+html body #main.ad .ap-face--cultivo{background:#C5E3EE}
+html body #main.ad .ap-face--cultivo img{height:346%;top:15%;transform:translateX(-51%)}
+html body #main.ad .ap-face--hella{background:#2a4257}
+html body #main.ad .ap-face--hella img{height:129%;top:0;transform:translateX(-49%)}
+html body #main.ad .ap-face--chacha{background:#8fc5d9}
+html body #main.ad .ap-face--chacha img{height:187%;top:21.7%;transform:translateX(-50%)}
+@media(max-width:900px){
+  html body #main.ad .ap{grid-template-columns:minmax(0,1fr)}
+  html body #main.ad .ap-copy{padding:48px var(--x)}
+}
+@media(max-width:760px){
+  html body #main.ad .ao{padding:36px 5% 44px}
+  html body #main.ad .ao-say{grid-template-columns:minmax(0,1fr);margin-top:14px}
+  html body #main.ad .ao h1{font-size:clamp(46px,15.5vw,96px)!important}
+  html body #main.ad .ao-ghost{margin:18px 0 0;font-size:22px;line-height:1.25}
+  html body #main.ad .ao-ghost span{display:inline;white-space:normal}
+  html body #main.ad .ao-ghost span+span::before{content:" "}
+  html body #main.ad .ao-foot{flex-direction:column;align-items:flex-start;margin-top:28px}
+  html body #main.ad .ao .ao-lead{font-size:18px}
+  html body #main.ad .ap-copy{padding:44px 5%}
+}
