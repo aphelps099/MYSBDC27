@@ -135,5 +135,89 @@
     "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/finance-greenhouse-client.png",
     "source": "handoff/front/assets/program/finance-greenhouse.jpg",
     "note": "AI-assisted extraction; identity and fine details should be compared with the original before publication."
+  },
+  {
+    "name": "Circosphere — performers",
+    "file": "circosphere.png",
+    "width": 1393,
+    "height": 1129,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/circosphere.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/Circosphere-Image-1.jpg",
+    "source_page": "https://demo.norcalsbdc.org/stories/circosphere/",
+    "note": "AI-assisted cutout. Transparency checked; compare facial features, lettering, equipment and edge detail with the source before final publication."
+  },
+  {
+    "name": "Jump Aero — aircraft concept",
+    "file": "jump-aero.png",
+    "width": 1254,
+    "height": 1254,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/jump-aero.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2026/05/jump-aero-1198x1200.jpeg",
+    "source_page": "https://demo.norcalsbdc.org/stories/jump-aero/",
+    "note": "AI-assisted cutout. Transparency checked; compare facial features, lettering, equipment and edge detail with the source before final publication."
+  },
+  {
+    "name": "Kamet Automation — lab team",
+    "file": "kamet-automation.png",
+    "width": 1672,
+    "height": 941,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/kamet-automation.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/sites/13/2025/07/thumbnail_Nivedita-in-lab-with-Takehiro-1200x675.jpg",
+    "source_page": "https://demo.norcalsbdc.org/stories/kamet-automation/",
+    "note": "AI-assisted cutout. Transparency checked; compare facial features, lettering, equipment and edge detail with the source before final publication."
+  },
+  {
+    "name": "ReJoule — technician and laptops",
+    "file": "rejoule.png",
+    "width": 1433,
+    "height": 1098,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/rejoule.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/rej2.jpg",
+    "source_page": "https://demo.norcalsbdc.org/stories/rejoule/",
+    "note": "AI-assisted cutout. Transparency checked; compare facial features, lettering, equipment and edge detail with the source before final publication."
+  },
+  {
+    "name": "Rep It Out — coaches",
+    "file": "rep-it-out.png",
+    "width": 1519,
+    "height": 1035,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/rep-it-out.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/repit-buds.jpg",
+    "source_page": "https://demo.norcalsbdc.org/stories/rep-it-out/",
+    "note": "AI-assisted cutout. Transparency checked; compare facial features, lettering, equipment and edge detail with the source before final publication."
+  },
+  {
+    "name": "Seal Rock Dental Care",
+    "file": "seal-rock-dental.png",
+    "width": 1086,
+    "height": 1448,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/seal-rock-dental.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/Joshua_Instagram.jpg",
+    "source_page": "https://demo.norcalsbdc.org/stories/seal-rock-dental/",
+    "note": "AI-assisted cutout. Transparency checked; compare facial features, lettering, equipment and edge detail with the source before final publication."
+  },
+  {
+    "name": "Yarrow Goods — founders",
+    "file": "yarrow-goods.png",
+    "width": 594,
+    "height": 444,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/yarrow-goods.png",
+    "source": "https://demo.norcalsbdc.org/wp-content/themes/mysbdc/assets/front/assets/cutouts/yarrow-goods.webp",
+    "source_page": "https://demo.norcalsbdc.org/stories/yarrow-goods/",
+    "note": "Existing transparent WebP converted to PNG without resizing; 594 × 444 source, best for small placements."
   }
 ]

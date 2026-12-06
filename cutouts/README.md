@@ -32,3 +32,23 @@ Source photography was selected from demo.norcalsbdc.org, norcalsbdc.org and cal
 [Transparent PNG](finance-greenhouse-client.png), 1535 × 1024. Added December 2, 2026 from `handoff/front/assets/program/finance-greenhouse.jpg` using built-in imagegen background extraction. Original colors retained; grayscale and soft engraving are applied in CSS. The separate greenhouse background in `assets/program/finance-greenhouse-background.png` is AI-reconstructed where the man stood, for collage use only. Original source photograph retained.
 
 Prompts: isolate only the man, preserving identity, glasses, beard, checked shirt, folded arms, pose and original colors on transparent canvas; separately remove only the man and reconstruct the greenhouse behind him, preserving the original scene and framing.
+
+## Stories additions — December 5, 2026
+
+Reviewed all 11 stories linked from the demo Stories index. Added six AI-assisted color PNG cutouts (Circosphere, Jump Aero, Kamet Automation, ReJoule, Rep It Out, Seal Rock Dental Care). Added the existing Yarrow Goods cutout to this master folder and index by converting its WebP to PNG without resizing.
+
+Each new PNG has a verified alpha channel. The new extractions were visually inspected for overall composition; they are AI-assisted artwork, not pixel-exact masks. Check identity, lettering, equipment detail and edges against the linked originals before publication. Jump Aero is derived from a concept rendering. Yarrow Goods remains 594 × 444 and is best suited to small placements.
+
+Existing cutouts for Marin Auto Works, The Early Rise, Hella Nuts and Cha-Cha Sweets were reused without creating duplicates. These asset additions do not change live story pages.
+
+| Asset | Source story | Download |
+| --- | --- | --- |
+| Circosphere — performers | [Story](https://demo.norcalsbdc.org/stories/circosphere/) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/circosphere.png) |
+| Jump Aero — aircraft concept | [Story](https://demo.norcalsbdc.org/stories/jump-aero/) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/jump-aero.png) |
+| Kamet Automation — lab team | [Story](https://demo.norcalsbdc.org/stories/kamet-automation/) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/kamet-automation.png) |
+| ReJoule — technician and laptops | [Story](https://demo.norcalsbdc.org/stories/rejoule/) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/rejoule.png) |
+| Rep It Out — coaches | [Story](https://demo.norcalsbdc.org/stories/rep-it-out/) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/rep-it-out.png) |
+| Seal Rock Dental Care | [Story](https://demo.norcalsbdc.org/stories/seal-rock-dental/) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/seal-rock-dental.png) |
+| Yarrow Goods — founders | [Story](https://demo.norcalsbdc.org/stories/yarrow-goods/) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/yarrow-goods.png) |
+
+The Google photo index and root CSV now contain 33 assets: 31 cutouts and 2 collages. Apply grayscale to the color cutouts when composing the site's collage style; preserve the accent colors of the existing finished collages.
