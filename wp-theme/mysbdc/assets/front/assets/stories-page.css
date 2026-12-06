@@ -169,3 +169,7 @@
 .advising-concept main.ad.st .st-load{appearance:none;padding:17px 34px;border:2px solid var(--navy,#1d2c3d);border-radius:0;background:transparent;color:var(--navy,#1d2c3d);font-family:"proxima-nova",Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.18em;line-height:1;text-transform:uppercase;cursor:pointer;transition:background-color .2s ease,color .2s ease}
 .advising-concept main.ad.st .st-load:hover{background:var(--navy,#1d2c3d);color:#f6f1e6}
 .advising-concept main.ad.st .st-load:focus-visible{outline:3px solid var(--deep-pool,#2e5673);outline-offset:4px}
+
+/* A card whose source photo was shot on a pale studio backdrop disappears into the cream page.
+   It takes the cutout instead, in natural colour, standing on a gold ground. */
+.advising-concept main.ad.st .st-cards img.st-cut{box-sizing:border-box;padding:9% 7% 0;background:#e3c476;object-fit:contain;object-position:50% 100%}
