@@ -85,3 +85,42 @@
 .news-page main .bl-close-grid{align-items:start}
 /* Article page: the headline joins the Clarendon headlines of the index. */
 .news-page main .a-art h1{font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(34px,4.2vw,60px);font-weight:400;letter-spacing:-.02em;line-height:1.08}
+
+/* ---------- Index after the article layout (December 6, 2026) ----------
+   Same single column and colour covers, set like the article page: a centred serif title on the
+   berry rule with the filters under it, the newest post as a wide lead, and every later post as a
+   row with a small cover at left. Job posts keep their tile so the rows stay even. */
+.news-page main .b-wrap{width:min(960px,100% - 2*var(--g));padding:76px 0 84px}
+.news-page main .b-intro{display:block;text-align:center}
+.news-page main .b-intro h1{display:table;margin:0 auto!important;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-weight:400!important;font-size:clamp(64px,8vw,112px)!important;letter-spacing:-.03em!important;line-height:1!important;text-transform:none!important}
+.news-page main .b-intro h1::after{content:"";display:block;height:5px;margin-top:10px;background:#c23c3c}
+.news-page main .b-intro .bl-filters{justify-content:center;margin:36px 0 0}
+.news-page main .b-posts{margin-top:64px;gap:60px}
+.news-page main .b-post{display:grid;grid-template-columns:260px minmax(0,1fr);column-gap:44px;align-items:start}
+.news-page main .b-post>*{grid-column:2}
+.news-page main .b-post>.cv{display:flex;grid-column:1;grid-row:1/span 4;aspect-ratio:4/3;padding:18px}
+.news-page main .b-post>.cv-photo{padding:0}
+.news-page main .b-post .cv-word{font-size:26px;max-width:8ch}
+.news-page main .b-post .bl-meta{margin-top:2px}
+.news-page main .b-post :is(h2,h3).bl-h,.news-page main .b-post.is-small :is(h2,h3).bl-h{margin-top:10px;font-size:clamp(25px,2.3vw,33px)}
+.news-page main .b-post .bl-ex{margin-top:12px;font-size:18px}
+.news-page main .b-post .bl-more{justify-self:start;margin-top:14px}
+.news-page main .b-post.is-lead{display:block}
+.news-page main .b-post.is-lead>.cv{aspect-ratio:16/7;padding:5%}
+.news-page main .b-post.is-lead .cv-word{font-size:clamp(40px,5vw,72px);max-width:12ch}
+.news-page main .b-post.is-lead .bl-meta{margin-top:26px}
+.news-page main .b-post.is-lead :is(h2,h3).bl-h{font-size:clamp(32px,3.6vw,52px);line-height:1.04}
+.news-page main .b-post.is-lead .bl-ex{font-size:21px;margin-top:16px}
+@media(max-width:700px){
+  .news-page main .b-wrap{padding:44px 0 64px}
+  .news-page main .b-intro{text-align:left}
+  .news-page main .b-intro h1{margin-left:0!important}
+  .news-page main .b-intro .bl-filters{justify-content:flex-start;margin-top:28px}
+  .news-page main .b-posts{margin-top:44px;gap:48px}
+  .news-page main .b-post{display:block}
+  .news-page main .b-post>.cv,.news-page main .b-post.is-lead>.cv{aspect-ratio:16/9;padding:6%}
+  .news-page main .b-post>.cv-photo{padding:0}
+  .news-page main .b-post .cv-word{font-size:32px;max-width:12ch}
+  .news-page main .b-post .bl-meta,.news-page main .b-post.is-lead .bl-meta{margin-top:18px}
+  .news-page main .b-post.is-lead .bl-ex{font-size:18px}
+}
