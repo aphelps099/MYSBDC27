@@ -219,5 +219,113 @@
     "source": "https://demo.norcalsbdc.org/wp-content/themes/mysbdc/assets/front/assets/cutouts/yarrow-goods.webp",
     "source_page": "https://demo.norcalsbdc.org/stories/yarrow-goods/",
     "note": "Existing transparent WebP converted to PNG without resizing; 594 × 444 source, best for small placements."
+  },
+  {
+    "name": "Golden Gate Bridge",
+    "file": "golden-gate-bridge.png",
+    "width": 1025,
+    "height": 1535,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/golden-gate-bridge.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2021/01/sf-bridge-1.jpg",
+    "source_page": "https://www.norcalsbdc.org/2025-2/",
+    "note": "AI-assisted cutout. Alpha checked and previewed on a solid background. Compare facial features, lettering and fine structural details with the original before final publication."
+  },
+  {
+    "name": "ReJoule — speaker portrait",
+    "file": "rejoule-speaker.png",
+    "width": 1241,
+    "height": 1267,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/rejoule-speaker.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/rej-ceo.jpg",
+    "source_page": "https://www.norcalsbdc.org/impact-2025/rejoule/",
+    "note": "AI-assisted cutout. Alpha checked and previewed on a solid background. Compare facial features, lettering and fine structural details with the original before final publication."
+  },
+  {
+    "name": "Circosphere — confections performer",
+    "file": "circosphere-confections-performer.png",
+    "width": 1024,
+    "height": 1536,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/circosphere-confections-performer.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/story-circ-1.jpg",
+    "source_page": "https://www.norcalsbdc.org/impact-2025/circosphere/",
+    "note": "AI-assisted cutout. Alpha checked and previewed on a solid background. Compare facial features, lettering and fine structural details with the original before final publication."
+  },
+  {
+    "name": "Circosphere — seated portrait",
+    "file": "circosphere-seated-portrait.png",
+    "width": 1024,
+    "height": 1536,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/circosphere-seated-portrait.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/Circosphere-Image-2.jpg",
+    "source_page": "https://www.norcalsbdc.org/impact-2025/circosphere/",
+    "note": "AI-assisted cutout. Alpha checked and previewed on a solid background. Compare facial features, lettering and fine structural details with the original before final publication."
+  },
+  {
+    "name": "Circosphere — aerial trio",
+    "file": "circosphere-aerial-trio.png",
+    "width": 1024,
+    "height": 1536,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/circosphere-aerial-trio.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/Circosphere-Image-4.jpg",
+    "source_page": "https://www.norcalsbdc.org/impact-2025/circosphere/",
+    "note": "AI-assisted cutout. Alpha checked and previewed on a solid background. Compare facial features, lettering and fine structural details with the original before final publication."
+  },
+  {
+    "name": "Marin Auto Works — team and sign",
+    "file": "marin-auto-works-team-sign.png",
+    "width": 1448,
+    "height": 1086,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/marin-auto-works-team-sign.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/maw-1-.jpg",
+    "source_page": "https://www.norcalsbdc.org/impact-2025/marin-auto-works/",
+    "note": "AI-assisted cutout. Alpha checked and previewed on a solid background. Compare facial features, lettering and fine structural details with the original before final publication."
+  },
+  {
+    "name": "Marin Auto Works — owner portrait",
+    "file": "marin-auto-works-owner-portrait.png",
+    "width": 1226,
+    "height": 1283,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/marin-auto-works-owner-portrait.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/maw-creo.jpg",
+    "source_page": "https://www.norcalsbdc.org/impact-2025/marin-auto-works/",
+    "note": "AI-assisted cutout. Alpha checked and previewed on a solid background. Compare facial features, lettering and fine structural details with the original before final publication."
+  },
+  {
+    "name": "Rep It Out — owner portrait",
+    "file": "rep-it-out-owner-portrait.png",
+    "width": 1272,
+    "height": 1237,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/rep-it-out-owner-portrait.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/dc-heder-rept.jpg",
+    "source_page": "https://www.norcalsbdc.org/impact-2025/rep-it-out/",
+    "note": "AI-assisted cutout. Alpha checked and previewed on a solid background. Compare facial features, lettering and fine structural details with the original before final publication."
+  },
+  {
+    "name": "Seal Rock Dental — dentist holding child",
+    "file": "seal-rock-dental-standing-portrait.png",
+    "width": 1086,
+    "height": 1448,
+    "format": "PNG",
+    "transparent": true,
+    "url": "https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/seal-rock-dental-standing-portrait.png",
+    "source": "https://www.norcalsbdc.org/wp-content/uploads/2025/12/309700844_605817514575507_6197085416249503931_n.jpg",
+    "source_page": "https://www.norcalsbdc.org/impact-2025/seal-rock-dental/",
+    "note": "AI-assisted cutout. Alpha checked and previewed on a solid background. Compare facial features, lettering and fine structural details with the original before final publication."
   }
 ]

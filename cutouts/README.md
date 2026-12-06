@@ -51,4 +51,22 @@ Existing cutouts for Marin Auto Works, The Early Rise, Hella Nuts and Cha-Cha Sw
 | Seal Rock Dental Care | [Story](https://demo.norcalsbdc.org/stories/seal-rock-dental/) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/seal-rock-dental.png) |
 | Yarrow Goods — founders | [Story](https://demo.norcalsbdc.org/stories/yarrow-goods/) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/yarrow-goods.png) |
 
-The Google photo index and root CSV now contain 33 assets: 31 cutouts and 2 collages. Apply grayscale to the color cutouts when composing the site's collage style; preserve the accent colors of the existing finished collages.
+The Google photo index and root CSV now contain 42 assets: 40 cutouts and 2 collages. Apply grayscale to the color cutouts when composing the site's collage style; preserve the accent colors of the existing finished collages.
+
+## Impact report additions — December 5, 2026
+
+Reviewed impact-report-2025, impact-2025, 2025-2, and the linked story pages. Added nine alternate photographic cutouts, including the Golden Gate Bridge. All nine were checked for transparent alpha and visually composited on a solid background for review. These are AI-assisted assets; compare fine identity, lettering and structural details with originals before publication. The site pages were not changed.
+
+| Asset | Source story or region page | Original photograph | Cutout |
+| --- | --- | --- | --- |
+| Golden Gate Bridge | [Page](https://www.norcalsbdc.org/2025-2/) | [Original](https://www.norcalsbdc.org/wp-content/uploads/2021/01/sf-bridge-1.jpg) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/golden-gate-bridge.png) |
+| ReJoule — speaker portrait | [Page](https://www.norcalsbdc.org/impact-2025/rejoule/) | [Original](https://www.norcalsbdc.org/wp-content/uploads/2025/12/rej-ceo.jpg) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/rejoule-speaker.png) |
+| Circosphere — confections performer | [Page](https://www.norcalsbdc.org/impact-2025/circosphere/) | [Original](https://www.norcalsbdc.org/wp-content/uploads/2025/12/story-circ-1.jpg) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/circosphere-confections-performer.png) |
+| Circosphere — seated portrait | [Page](https://www.norcalsbdc.org/impact-2025/circosphere/) | [Original](https://www.norcalsbdc.org/wp-content/uploads/2025/12/Circosphere-Image-2.jpg) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/circosphere-seated-portrait.png) |
+| Circosphere — aerial trio | [Page](https://www.norcalsbdc.org/impact-2025/circosphere/) | [Original](https://www.norcalsbdc.org/wp-content/uploads/2025/12/Circosphere-Image-4.jpg) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/circosphere-aerial-trio.png) |
+| Marin Auto Works — team and sign | [Page](https://www.norcalsbdc.org/impact-2025/marin-auto-works/) | [Original](https://www.norcalsbdc.org/wp-content/uploads/2025/12/maw-1-.jpg) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/marin-auto-works-team-sign.png) |
+| Marin Auto Works — owner portrait | [Page](https://www.norcalsbdc.org/impact-2025/marin-auto-works/) | [Original](https://www.norcalsbdc.org/wp-content/uploads/2025/12/maw-creo.jpg) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/marin-auto-works-owner-portrait.png) |
+| Rep It Out — owner portrait | [Page](https://www.norcalsbdc.org/impact-2025/rep-it-out/) | [Original](https://www.norcalsbdc.org/wp-content/uploads/2025/12/dc-heder-rept.jpg) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/rep-it-out-owner-portrait.png) |
+| Seal Rock Dental — dentist holding child | [Page](https://www.norcalsbdc.org/impact-2025/seal-rock-dental/) | [Original](https://www.norcalsbdc.org/wp-content/uploads/2025/12/309700844_605817514575507_6197085416249503931_n.jpg) | [PNG](https://raw.githubusercontent.com/aphelps099/MYSBDC27/main/cutouts/seal-rock-dental-standing-portrait.png) |
+
+Already-indexed images were not duplicated. The dark workshop interior and empty batting-cage photographs were left as source photography because their value lies in the full setting.
