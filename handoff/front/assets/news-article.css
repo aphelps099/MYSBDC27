@@ -36,7 +36,30 @@ html body.news-page #main .nx-list a{display:grid;grid-template-columns:170px mi
 html body.news-page #main .nx-list time{font-size:15px;color:#1d2c3d99}
 html body.news-page #main .nx-list span{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:30px;line-height:1.12;letter-spacing:-.02em}
 html body.news-page #main .nx-list a:is(:hover,:focus-visible) span{text-decoration:underline;text-decoration-color:#c23c3c;text-decoration-thickness:2px;text-underline-offset:5px}
-@media(max-width:1040px){html body.news-page #main .nx-stat{margin-left:0;margin-right:0}}
+/* Imported posts (December 2026): section heads, lists, pictures, a facts tile and one action,
+   so announcements, job notices and how-to pieces share the article layout. */
+html body.news-page #main .nx-body>h2{margin:52px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-weight:400!important;font-size:36px!important;line-height:1.08!important;letter-spacing:-.022em!important;text-transform:none!important;color:#1d2c3d;text-wrap:balance}
+html body.news-page #main .nx-body>h2+p{margin-top:16px}
+html body.news-page #main .nx-body>p.nx-sub{margin-top:12px;font-size:12px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#2e5673}
+html body.news-page #main .nx-body>p.nx-sub+p{margin-top:16px}
+html body.news-page #main .nx-ul{list-style:none;margin:24px 0 0;padding:0}
+html body.news-page #main .nx-ul li{position:relative;margin-top:14px;padding-left:30px;font-size:22px;line-height:1.5}
+html body.news-page #main .nx-ul li::before{content:"";position:absolute;left:0;top:.72em;width:14px;height:2px;background:#1d2c3d}
+html body.news-page #main .nx-fig{margin:56px -120px}
+html body.news-page #main .nx-fig img{display:block;width:100%;height:auto}
+html body.news-page #main .nx-fig+p,html body.news-page #main .nx-facts+p{margin-top:0}
+html body.news-page #main .nx-fig--pair{display:grid;grid-template-columns:16fr 9fr;gap:16px}
+html body.news-page #main .nx-fig--pair img{height:100%;object-fit:cover}
+html body.news-page #main .nx-fig--plate{margin:48px 0;padding:14px 8px;background:#fff;border-radius:8px}
+html body.news-page #main .nx-fig--mark{margin:48px 0;max-width:300px}
+html body.news-page #main .nx-facts{margin:44px 0;padding:14px 36px 18px;background:#e6dfd0;border-radius:8px}
+html body.news-page #main .nx-facts>div{display:grid;grid-template-columns:230px minmax(0,1fr);column-gap:28px;align-items:baseline;padding:14px 0}
+html body.news-page #main .nx-facts dt{font-size:12px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#2e5673}
+html body.news-page #main .nx-facts dd{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:24px;line-height:1.2;letter-spacing:-.015em}
+html body.news-page #main .nx-body>p.nx-act{margin-top:44px}
+html body.news-page #main .nx-body>p.nx-act a{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font-size:17px;font-weight:600;text-decoration:none}
+html body.news-page #main .nx-body>p.nx-act a:is(:hover,:focus-visible){background:#0f1c2d}
+@media(max-width:1040px){html body.news-page #main .nx-stat,html body.news-page #main .nx-fig:not(.nx-fig--plate,.nx-fig--mark){margin-left:0;margin-right:0}}
 @media(max-width:760px){
   html body.news-page #main .nx{padding:44px 24px 56px}
   html body.news-page #main .nx-open{text-align:left}
@@ -55,4 +78,12 @@ html body.news-page #main .nx-list a:is(:hover,:focus-visible) span{text-decorat
   html body.news-page #main .nx-list{margin-top:0}
   html body.news-page #main .nx-list a{grid-template-columns:minmax(0,1fr);row-gap:6px}
   html body.news-page #main .nx-list span{font-size:24px}
+  html body.news-page #main .nx-body>h2{font-size:28px!important;margin-top:40px}
+  html body.news-page #main .nx-ul li{font-size:19px}
+  html body.news-page #main .nx-fig{margin:40px 0}
+  html body.news-page #main .nx-fig--pair{grid-template-columns:minmax(0,1fr)}
+  html body.news-page #main .nx-fig--plate{padding:18px}
+  html body.news-page #main .nx-facts{margin:36px 0;padding:10px 24px 14px}
+  html body.news-page #main .nx-facts>div{grid-template-columns:minmax(0,1fr);row-gap:6px}
+  html body.news-page #main .nx-facts dd{font-size:21px}
 }
