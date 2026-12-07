@@ -2,8 +2,8 @@
    One block of content, shown two ways: as its own page (disclosures/) and in a dialog opened from
    the "Disclosures" link in the footer of every page. site-disclosures.js fetches the page and lifts
    the .fd block into the dialog, so the figures live in one file only.
-   Cream ground, caps label, serif headline on the berry rule, one reading column, sand tiles. */
-.fd{--n:#1d2c3d;--c:#f6f1e6;--sand:#e9e0cc;box-sizing:border-box;color:var(--n);font-family:var(--nova,"proxima-nova",Arial,Helvetica,sans-serif);text-align:left}
+   Cream ground, caps label, serif headline on the berry rule, one reading column, a ruled table for the figures. */
+.fd{--n:#1d2c3d;--c:#f6f1e6;box-sizing:border-box;color:var(--n);font-family:var(--nova,"proxima-nova",Arial,Helvetica,sans-serif);text-align:left}
 .fd *{box-sizing:border-box}
 .fd :where(h1,h2,h3,p,ul,li,dl,dt,dd){margin:0;padding:0}
 html body .fd .fd-cap{font-size:13px!important;font-weight:700!important;letter-spacing:.2em!important;line-height:1.4!important;text-transform:uppercase!important;color:#4a5a6b}
@@ -16,11 +16,16 @@ html body .fd .fd-lede{font-family:"Quadrant Notepad","proxima-sera",Georgia,ser
 html body .fd .fd-label{font-family:inherit!important;font-size:13px!important;font-weight:700!important;letter-spacing:.2em!important;line-height:1.4!important;text-transform:uppercase!important;color:var(--n)!important}
 .fd-sec>p{max-width:68ch;margin-top:18px;font-size:19px;line-height:1.6}
 html body .fd .fd-sec>.fd-note{font-size:16px;color:#4a5a6b}
-.fd-logos{display:inline-flex;flex-wrap:wrap;align-items:center;gap:24px 48px;margin-top:32px;padding:22px 32px;border-radius:8px;background:#fff}
-.fd-logos img{display:block;width:auto;height:84px}
+.fd-logos{display:flex;flex-wrap:wrap;align-items:center;gap:24px 48px;margin-top:32px}
+/* Multiply drops each logo's white ground into the cream and leaves the colours as they are. */
+.fd-logos img{display:block;width:auto;height:84px;mix-blend-mode:multiply}
 .fd-logos img.is-wide{height:64px}
-.fd-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px;list-style:none}
-.fd-tile{display:flex;flex-direction:column;padding:28px 28px 26px;border-radius:8px;background:var(--sand)}
+/* The four programs sit in a two by two table drawn with 3px navy rules (styles/ page, pattern 1). */
+.fd-grid{--r:3px solid #1d2c3d;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px;border-top:var(--r);border-bottom:var(--r);list-style:none}
+.fd-tile{display:flex;flex-direction:column;padding:32px 36px 34px}
+.fd-tile:nth-child(odd){padding-left:0;border-right:var(--r)}
+.fd-tile:nth-child(even){padding-right:0}
+.fd-tile:nth-child(-n+2){border-bottom:var(--r)}
 html body .fd .fd-tile h3{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:24px!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.15!important;text-transform:none!important;color:var(--n)!important;text-wrap:balance}
 .fd-tile dl{display:grid;gap:10px;margin-top:auto;padding-top:28px}
 .fd-tile dl>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:16px}
@@ -54,7 +59,8 @@ html body .site-fd-dialog .fd .fd-h{font-size:clamp(32px,3.6vw,46px)!important}
   .fd-text,.fd-sec>p{font-size:18px}
   .fd-sec{margin-top:56px}
   .fd-grid{grid-template-columns:minmax(0,1fr)}
-  .fd-tile{padding:24px 22px}
+  .fd-tile,.fd-tile:nth-child(odd),.fd-tile:nth-child(even){padding:26px 0 28px;border-right:0}
+  .fd-tile:not(:last-child){border-bottom:var(--r)}
   .fd-logos img{height:68px}
   .fd-logos img.is-wide{height:48px}
   .site-fd-dialog{width:calc(100% - 20px);max-height:calc(100dvh - 20px)}
