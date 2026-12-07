@@ -1,0 +1,21 @@
+/* Tech Futures Group, the body of the page (December 7, 2026). Additions to the open program template:
+   a four-point fit check, and the SBIR band on sand with three figures. Facts as published by TFG. */
+.pf-page main>section.tf-fit{padding-bottom:40px}
+.pf-page main .tf-fit .pf-grid h3{font-size:clamp(24px,2.1vw,30px);line-height:1.15;max-width:18ch;text-wrap:balance}
+.pf-page main .tf-fit .pf-grid p:not(.pm-kicker){max-width:32ch}
+.pf-page main .tf-work .pf-grid p{max-width:30ch}
+.pf-page main>section.tf-sbir{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:0 6%;background:#e6dfd0}
+.pf-page main .tf-sbir .tf-say{margin-top:20px;font-size:clamp(26px,2.4vw,34px);line-height:1.14;max-width:13ch;text-wrap:balance}
+.tf-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 6%;align-items:start}
+.pf-page main .tf-nums .tf-n{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(34px,3.3vw,48px);letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.pf-page main .tf-nums .pm-kicker{margin:0 0 14px;font-size:12px;color:#2e5673}
+.pf-page main .tf-nums .tf-n+p{margin-top:14px;font-size:18px;line-height:1.5;max-width:24ch}
+.pf-page main .tf-sbir .pm-note{grid-column:2;margin-top:20px;font-size:15px;line-height:1.5;color:#3d4c5c}
+.pf-page main>section.pf-steps.tf-steps{padding-top:80px}
+@media(max-width:900px){
+  .pf-page main>section.tf-fit{padding-bottom:24px}
+  .pf-page main>section.tf-sbir{grid-template-columns:minmax(0,1fr);gap:32px}
+  .tf-nums{grid-template-columns:minmax(0,1fr);gap:30px}
+  .pf-page main .tf-sbir .pm-note{grid-column:1;margin-top:0}
+  .pf-page main>section.pf-steps.tf-steps{padding-top:48px}
+}
