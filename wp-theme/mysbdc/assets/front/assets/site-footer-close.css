@@ -96,3 +96,21 @@
 @media(min-width:821px){
   .fc-up{padding-bottom:86px}
 }
+
+/* December 7: dialled in. About 10% more room above; the tagline sits level with the last link so
+   both sides square off; the two link lists are equal columns; the pool strip is slimmer. */
+@media(min-width:821px){
+  .fc-up{grid-template-columns:minmax(0,1fr) 190px 190px;gap:56px;align-items:stretch;padding-top:77px;padding-bottom:88px}
+  .fc-id{display:flex;flex-direction:column;justify-content:space-between}
+  .site-footer.nf .fc-main .fc-tag{margin-top:40px;padding-bottom:9px;font-size:20px;line-height:1}
+  .fc-up .fc-col:last-child{margin-right:0}
+  .fc-cap{margin-bottom:18px!important}
+  .site-footer.nf .fc-main .fc-col :is(a,button){min-height:40px}
+  .fc-strip{padding-top:12px;padding-bottom:12px}
+  .fc-phone{font-size:30px}
+  .fc-social svg{width:24px;height:24px}
+}
+@media(min-width:821px) and (max-width:1100px){
+  .fc-up{grid-template-columns:minmax(0,1fr) 160px 160px;gap:40px}
+  .site-footer.nf .fc-main .fc-tag{font-size:17px}
+}
