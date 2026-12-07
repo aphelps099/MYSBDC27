@@ -19,3 +19,27 @@
   .pf-page main .tf-sbir .pm-note{grid-column:1;margin-top:0}
   .pf-page main>section.pf-steps.tf-steps{padding-top:48px}
 }
+
+/* December 7, later: colour to break up the text. The fit check becomes four solid 8px tiles (sand, sage, pool,
+   slate navy, after the MySBDC deck) across the full shell, and the SBIR band turns slate navy. */
+.pf-page main>section.pf-get.tf-fit{display:block;padding-bottom:var(--ry,80px)}
+.pf-page main .tf-fit>h2{margin-bottom:28px}
+.tf-fit .pf-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tf-fit .pf-grid>div{display:flex;flex-direction:column;min-height:300px;padding:26px 26px 28px;border-radius:8px;background:#e6dfd0}
+.tf-fit .pf-grid>div:nth-child(2){background:#cddcd0}
+.tf-fit .pf-grid>div:nth-child(3){background:#8fc5d9}
+.tf-fit .pf-grid>div:nth-child(4){background:#2e5673;color:#f6f1e6}
+.pf-page main .tf-fit .pf-grid .pm-kicker{margin:0;color:inherit}
+.pf-page main .tf-fit .pf-grid h3{margin-top:auto;padding-top:48px;font-size:clamp(26px,2.3vw,34px);line-height:1.1;max-width:none}
+.pf-page main .tf-fit .pf-grid h3+p{margin-top:12px;font-size:17px;line-height:1.45;max-width:none}
+.pf-page main>section.tf-work{padding-top:8px}
+.pf-page main>section.tf-sbir{background:#1d2c3d;color:#f6f1e6}
+.pf-page main .tf-sbir .pm-kicker{color:#8fc5d9}
+.pf-page main .tf-sbir .pm-note{color:#b6c7d6}
+@media(max-width:1100px){.tf-fit .pf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tf-fit .pf-grid>div{min-height:240px}}
+@media(max-width:900px){
+  .pf-page main>section.pf-get.tf-fit{padding-bottom:48px}
+  .tf-fit .pf-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .tf-fit .pf-grid>div{min-height:0;padding:22px 22px 24px}
+  .pf-page main .tf-fit .pf-grid h3{padding-top:28px}
+}
