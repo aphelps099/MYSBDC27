@@ -64,11 +64,3 @@
   .tf-apply{margin-top:32px}
   .pf-page main>section.pf-get.tf-fit{padding-top:48px;padding-bottom:8px}
 }
-
-/* Grid paper ties the navy band to the tiles: one sheet of pale-pool grid behind the band's heading, running off
-   the left and top edges, and the same 28px grid drawn faintly on each tile. */
-.pf-page main>section.tf-opp{position:relative;isolation:isolate}
-.pf-page main>section.tf-opp::before{content:"";position:absolute;z-index:-1;left:0;top:0;width:min(34%,520px);height:68%;background:linear-gradient(#c5e3ee47 1px,transparent 1px),linear-gradient(90deg,#c5e3ee47 1px,transparent 1px),#c5e3ee14;background-size:28px 28px,28px 28px,auto}
-.tf-fit .pf-grid>div{background-image:linear-gradient(#1d2c3d14 1px,transparent 1px),linear-gradient(90deg,#1d2c3d14 1px,transparent 1px);background-size:28px 28px}
-.tf-fit .pf-grid>div:nth-child(4){background-image:linear-gradient(#c5e3ee2e 1px,transparent 1px),linear-gradient(90deg,#c5e3ee2e 1px,transparent 1px)}
-@media(max-width:900px){.pf-page main>section.tf-opp::before{width:62%;height:150px}}
