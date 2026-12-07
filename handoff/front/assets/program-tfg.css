@@ -43,3 +43,24 @@
   .tf-fit .pf-grid>div{min-height:0;padding:22px 22px 24px}
   .pf-page main .tf-fit .pf-grid h3{padding-top:28px}
 }
+
+/* December 7, third pass: three sections before the figures plate. The program (a serif line and one paragraph),
+   the opportunity (navy, four areas), who should apply (a serif line, the four tiles, then the button). */
+.pf-page main>section.tf-about{padding-bottom:var(--ry,80px)}
+.pf-page main .tf-about .tf-body{margin-top:26px;font-size:20px;line-height:1.55;max-width:56ch}
+.pf-page main .tf-opp .pf-grid{gap:40px 8%}
+.pf-page main .tf-opp .pf-grid h3{font-size:28px}
+.pf-page main .tf-opp .pf-grid p{color:#dfe6ea;max-width:32ch}
+.tf-fit-head{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:6%;margin-bottom:44px}
+.pf-page main .tf-fit-head h2{margin:0}
+.pf-page main .tf-fit-head .pf-ser{font-size:clamp(28px,2.8vw,40px);line-height:1.14;max-width:24ch;text-wrap:balance}
+.tf-apply{display:flex;align-items:center;flex-wrap:wrap;gap:16px 32px;margin-top:48px}
+.pf-page main .tf-apply p{font-size:18px;line-height:1.5}
+.pf-page main>section.pf-get.tf-fit{padding-top:var(--ry,80px);padding-bottom:24px}
+@media(max-width:900px){
+  .pf-page main>section.tf-about{padding-bottom:48px}
+  .pf-page main .tf-about .tf-body{font-size:18px}
+  .tf-fit-head{grid-template-columns:minmax(0,1fr);gap:16px;margin-bottom:28px}
+  .tf-apply{margin-top:32px}
+  .pf-page main>section.pf-get.tf-fit{padding-top:48px;padding-bottom:8px}
+}
