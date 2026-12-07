@@ -114,3 +114,16 @@
   .fc-up{grid-template-columns:minmax(0,1fr) 160px 160px;gap:40px}
   .site-footer.nf .fc-main .fc-tag{font-size:17px}
 }
+
+/* December 7: footer links hover like the top navigation. A 2px pool line draws in from the left
+   under the link, and the other links step back. Keyboard focus draws the line too. */
+@media(min-width:821px){
+  .site-footer.nf .fc-main .fc-col :is(a,button){position:relative;transition:color .25s ease}
+  .site-footer.nf .fc-main .fc-col :is(a,button):hover{text-decoration:none}
+  .site-footer.nf .fc-main .fc-col :is(a,button)::after{content:"";position:absolute;left:0;right:0;top:calc(50% + 15px);height:2px;background:#8fc5d9;transform:scaleX(0);transform-origin:0 50%;transition:transform .38s cubic-bezier(.22,.7,.2,1)}
+  .site-footer.nf .fc-main .fc-col :is(a,button):is(:hover,:focus-visible)::after{transform:scaleX(1)}
+  .site-footer.nf .fc-up:has(.fc-col :is(a,button):hover) .fc-col :is(a,button):not(:hover){color:#f6f1e6a6}
+}
+@media(prefers-reduced-motion:reduce){
+  .site-footer.nf .fc-main .fc-col :is(a,button),.site-footer.nf .fc-main .fc-col :is(a,button)::after{transition:none}
+}
