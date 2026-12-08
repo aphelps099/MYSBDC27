@@ -21,6 +21,8 @@ html body.cs-page #main .sc-art--photo img{left:14%;top:0;width:70%;height:92%;o
 /* A cutout whose source photo was cropped at its right side runs off the right edge of the page,
    so the crop never shows as a hard edge inside the collage. */
 html body.cs-page #main .sc-art--bleed img{left:auto;right:calc(-1*var(--rx,48px));width:auto;max-width:none}
+/* A group cropped at the chest: large, running off the right edge on wide screens; on phones the whole group fits the width. */
+html body.cs-page #main .sc-art--group img{height:80%}
 
 /* The story rows: caps label beside the text, no hairlines */
 html body.cs-page #main .cs-story{padding-top:72px;padding-bottom:80px}
@@ -43,6 +45,7 @@ html body.cs-page #main .sc-quote figcaption{margin-top:20px;font-size:15px;font
   html body.cs-page #main .sc-art{height:340px}
   html body.cs-page #main .sc-grid{right:-20px}
   html body.cs-page #main .sc-art--bleed img{right:-20px}
+  html body.cs-page #main .sc-art--group img{left:0;right:auto;width:100%;height:auto;max-width:100%}
   html body.cs-page #main .cs-story{padding-top:48px;padding-bottom:56px}
   html body.cs-page #main .cs-row{grid-template-columns:minmax(0,1fr);gap:10px}
   html body.cs-page #main .cs-row+.cs-row{margin-top:36px}
