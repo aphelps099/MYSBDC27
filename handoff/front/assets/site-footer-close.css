@@ -127,3 +127,23 @@
 @media(prefers-reduced-motion:reduce){
   .site-footer.nf .fc-main .fc-col :is(a,button),.site-footer.nf .fc-main .fc-col :is(a,button)::after{transition:none}
 }
+
+/* Optional light footer (December 7, 2026): add nf--light to the footer for a bright white field with the
+   full-colour logo (swap the image in the markup), navy type and a cream phone strip. The navy footer stays
+   the default. The sub-footer is the same in both. First used on the hidden sample-footer/ page. */
+.site-footer.nf.nf--light .fc-main{background:#fff;color:#1d2c3d}
+.site-footer.nf.nf--light .fc-main::before{display:none}
+.site-footer.nf.nf--light .fc-main .sbdc-star{color:#1d2c3d;opacity:.05}
+.site-footer.nf.nf--light .fc-main .fc-tag{color:#1d2c3d}
+.site-footer.nf.nf--light .fc-cap{color:#2e5673}
+.site-footer.nf.nf--light .fc-strip{background:#f6f1e6;color:#1d2c3d}
+.site-footer.nf.nf--light .fc-up :focus-visible{outline-color:#2e5673}
+@media(min-width:821px){
+  .site-footer.nf.nf--light .fc-main .fc-col :is(a,button)::after{background:#1d2c3d}
+  .site-footer.nf.nf--light .fc-up:has(.fc-col :is(a,button):hover) .fc-col :is(a,button):not(:hover){color:#1d2c3da6}
+}
+@media(max-width:820px){
+  .site-footer.nf.nf--light .fc-strip{background:none}
+  .site-footer.nf.nf--light .fc-phone,.site-footer.nf.nf--light .fc-social{color:#1d2c3d}
+  .site-footer.nf.nf--light .fc-main .fc-col :is(a,button){color:#2e5673}
+}
