@@ -244,7 +244,8 @@
     shell.hidden = true;
     document.body.classList.add('rg-is-done');
     if (count) count.textContent = 'Application complete';
-    done.querySelector('[data-first]').textContent = val('first_name') || 'there';
+    const first = val('first_name');
+    done.querySelector('[data-first]').textContent = first ? first.charAt(0).toUpperCase() + first.slice(1) : 'there';
     if (val('email')) done.querySelector('[data-email]').textContent = val('email');
     done.querySelector('.sj-preview').hidden = sent;
     done.hidden = false;

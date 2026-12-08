@@ -2,10 +2,13 @@
    Follows the "641 form" boards on the MySBDC design canvas: flat slate-navy steps panel, Quadrant questions, caps labels,
    joined field groups with a 2px navy border, square caps buttons, and the "next-step card" thank-you. Behaviour: join-641.js.
    Without JavaScript the form reads as one long page. */
-.rg-page main{background:#f6f1e6;color:#1d2c3d;overflow-x:clip;font-family:var(--font-sans,"proxima-nova",Arial,sans-serif)}
+.rg-page main{background:#f6f1e6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .36 0 0 0 0 .28 0 0 0 0 .16 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");color:#1d2c3d;overflow-x:clip;font-family:var(--font-sans,"proxima-nova",Arial,sans-serif)}
 /* A full-screen application: no site navigation or footer, only the logo and a way back. */
 .rg-page{background:#f6f1e6}
-.rg-bar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px max(48px,calc((100% - 1200px) / 2));background:#f6f1e6;color:#1d2c3d}
+/* The bar floats over the page: it takes no row of its own, so a section can run to the top of the screen under it. */
+.rg-bar{position:relative;z-index:5;box-sizing:border-box;height:104px;margin-bottom:-104px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 max(48px,calc((100% - 1200px) / 2));background:transparent;color:#1d2c3d;pointer-events:none}
+.rg-bar a{pointer-events:auto}
+.rg-bar-back{background:#f6f1e6}
 .rg-bar-logo img{display:block;width:104px;height:auto}
 .rg-bar-back{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:0 20px 0 16px;border:2px solid #1d2c3d;border-radius:999px;color:#1d2c3d;text-decoration:none;font-family:var(--font-sans,"proxima-nova",Arial,sans-serif);font-weight:800;font-size:15px}
 .rg-bar-back:hover,.rg-bar-back:focus-visible{background:#1d2c3d;color:#f6f1e6}
@@ -21,7 +24,7 @@
 .rg-leave-stay:hover{background:#2e5673}
 .rg-leave-go{display:inline-flex;align-items:center;min-height:48px;color:#1d2c3d;font-weight:800;font-size:16px;text-decoration:underline;text-decoration-color:#c23c3c;text-decoration-thickness:2px;text-underline-offset:6px}
 :is(.rg-leave-stay,.rg-leave-go):focus-visible{outline:3px solid #2e5673;outline-offset:3px}
-.rg-foot{padding:28px max(48px,calc((100% - 1200px) / 2)) 36px;background:#f6f1e6;color:#4a5565;font-family:var(--font-sans,"proxima-nova",Arial,sans-serif);font-size:13px;line-height:1.55;border-top:1px solid #c9c2b2;display:flex;flex-direction:column;gap:10px}
+.rg-foot{padding:28px max(48px,calc((100% - 1200px) / 2)) 36px;background:#f6f1e6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .36 0 0 0 0 .28 0 0 0 0 .16 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");color:#4a5565;font-family:var(--font-sans,"proxima-nova",Arial,sans-serif);font-size:13px;line-height:1.55;border-top:1px solid #c9c2b2;display:flex;flex-direction:column;gap:10px}
 .rg-foot p{margin:0;max-width:880px}
 .rg-foot-base{display:flex;flex-wrap:wrap;gap:6px 20px}
 .rg-foot a{color:#1d2c3d;text-decoration:underline;text-underline-offset:3px}
@@ -29,10 +32,10 @@
 .rg-page main p{margin:0}
 .rg-page main [hidden]{display:none!important}
 .rg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.rg-shell{display:flex;flex-wrap:wrap;gap:32px 72px;align-items:flex-start;padding:32px max(48px,calc((100% - 1200px) / 2)) 96px;min-height:calc(100vh - 240px);box-sizing:border-box}
+.rg-shell{display:flex;flex-wrap:wrap;gap:32px 72px;align-items:flex-start;padding:136px max(48px,calc((100% - 1200px) / 2)) 96px;min-height:calc(100vh - 136px);box-sizing:border-box}
 
 /* steps rail: small boxed numerals joined by a line */
-.rg-aside{flex:0 0 230px;box-sizing:border-box;padding-top:8px;display:flex;flex-direction:column;gap:22px;align-self:flex-start;position:sticky;top:24px;color:#1d2c3d}
+.rg-aside{flex:0 0 230px;box-sizing:border-box;padding-top:8px;display:flex;flex-direction:column;gap:22px;align-self:flex-start;position:sticky;top:120px;color:#1d2c3d}
 .rg-aside-label{font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#4a5565}
 .rg-steps{margin:0;padding:0;list-style:none;display:flex;flex-direction:column}
 .rg-steps li{position:relative;display:flex;align-items:flex-start;gap:16px;padding-bottom:22px;font-size:17px;line-height:1.3;color:#4a5565}
@@ -159,10 +162,10 @@
 .rg-page .sj-send-error:empty{display:none}
 
 /* thank-you: collage beside a next-step card */
-.rg-done{display:flex;flex-wrap:wrap;min-height:720px}
-.rg-done-art{flex:1 1 420px;min-height:420px;background:#e6dfd0;display:flex;align-items:center;justify-content:center;padding:32px;box-sizing:border-box}
+.rg-done{display:flex;flex-wrap:wrap;min-height:max(720px,100vh)}
+.rg-done-art{flex:1 1 420px;min-height:420px;background:#e6dfd0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .36 0 0 0 0 .28 0 0 0 0 .16 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");display:flex;align-items:center;justify-content:center;padding:32px;box-sizing:border-box}
 .rg-done-art img{display:block;width:100%;max-width:520px;height:auto}
-.rg-done-body{flex:1.25 1 480px;box-sizing:border-box;padding:56px clamp(24px,4vw,64px) 64px;display:flex;flex-direction:column;gap:30px;justify-content:center}
+.rg-done-body{flex:1.25 1 480px;box-sizing:border-box;padding:120px clamp(24px,4vw,64px) 64px;display:flex;flex-direction:column;gap:30px;justify-content:center}
 .rg-done-logo{display:block;width:124px;height:auto}
 .rg-done-head{display:flex;flex-direction:column;gap:14px}
 .rg-done-label{display:flex;align-items:center;gap:10px;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
@@ -185,14 +188,16 @@
 
 @media(max-width:900px){
   .rg-bar,.rg-foot{padding-left:20px;padding-right:20px}
-  .rg-bar{padding-top:16px;padding-bottom:16px}
+  .rg-bar{height:84px;margin-bottom:-84px}
   .rg-bar-logo img{width:84px}
-  .rg-shell{padding:32px 20px 72px;gap:28px}
+  .rg-shell{padding:104px 20px 72px;gap:28px}
+  .rg-done-art{padding-top:96px}
+  .rg-done-body{padding-top:40px}
   .rg-aside{position:static;flex:1 1 100%;padding-top:0;gap:12px}
   .rg-aside-label,.rg-aside-foot{display:none}
   .rg-steps{flex-direction:row;align-items:center}
-  .rg-steps li{padding:0 14px 0 0;gap:10px;align-items:center}
-  .rg-steps li:not(:last-child)::after{left:auto;right:0;top:50%;bottom:auto;width:14px;height:3px;margin-top:-1.5px}
+  .rg-steps li{padding:0 10px 0 0;gap:8px;align-items:center}
+  .rg-steps li:not(:last-child)::after{left:auto;right:0;top:50%;bottom:auto;width:10px;height:3px;margin-top:-1.5px}
   .rg-mark{width:36px;height:36px;font-size:18px}
   .rg-step-name{display:none;padding:0 4px 0 0;font-size:15px;white-space:nowrap}
   .rg-steps li[aria-current] .rg-step-name{display:inline}
@@ -203,4 +208,34 @@
   .rg-review dl{grid-template-columns:minmax(0,1fr)}
   .rg-terms{padding:22px 20px 24px}
   .rg-done-body{padding:40px 20px 56px}
+}
+
+/* Motion: each step settles in from below, a block at a time; the thank-you arrives collage first. Off for
+   anyone who asks their device for less motion. */
+@keyframes rg-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes rg-art{from{opacity:0;transform:translateY(28px) rotate(-2deg) scale(.96)}to{opacity:1;transform:none}}
+@keyframes rg-pop{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+  .rg-aside{animation:rg-in .6s cubic-bezier(.2,.7,.2,1) both}
+  .rg-bar a{animation:rg-in .6s cubic-bezier(.2,.7,.2,1) both}
+  .rg-form.sj-js .sj-step.is-current>*{animation:rg-in .55s cubic-bezier(.2,.7,.2,1) both}
+  .rg-form.sj-js .sj-step.is-current>:nth-child(2){animation-delay:.06s}
+  .rg-form.sj-js .sj-step.is-current>:nth-child(3){animation-delay:.12s}
+  .rg-form.sj-js .sj-step.is-current>:nth-child(4){animation-delay:.18s}
+  .rg-form.sj-js .sj-step.is-current>:nth-child(5){animation-delay:.24s}
+  .rg-form.sj-js .sj-step.is-current>:nth-child(n+6){animation-delay:.3s}
+  .rg-mark{transition:background-color .3s,color .3s}
+  .rg-bars i{transition:background-color .3s}
+  .rg-next,.rg-done-btn,.rg-edit,.rg-bar-back{transition:background-color .2s,color .2s,transform .2s}
+  .rg-next:active,.rg-done-btn:active{transform:translateY(1px)}
+  .rg-done-btn svg{transition:transform .25s}
+  .rg-done-btn:hover svg{transform:translateX(5px)}
+  .rg-bar-back svg{transition:transform .25s}
+  .rg-bar-back:hover svg{transform:translateX(-4px)}
+  .rg-done:not([hidden]) .rg-done-art img{animation:rg-art .9s cubic-bezier(.2,.7,.2,1) both}
+  .rg-done:not([hidden]) .rg-done-body>*{animation:rg-in .6s cubic-bezier(.2,.7,.2,1) both}
+  .rg-done:not([hidden]) .rg-done-body>:nth-child(2){animation-delay:.12s}
+  .rg-done:not([hidden]) .rg-done-body>.rg-done-card{animation-name:rg-pop;animation-delay:.26s}
+  .rg-done:not([hidden]) .rg-done-body>:nth-child(4){animation-delay:.4s}
+  .rg-done:not([hidden]) .rg-done-body>:nth-child(5){animation-delay:.48s}
 }
