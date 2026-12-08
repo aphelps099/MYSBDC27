@@ -56,3 +56,19 @@ before wiring), and the live form's section and page-break fields.
   business step as optional questions.
 - The app's own sign-up (`handoff/signup.html` and `handoff/register.html`, the MySBDC account flow) is a separate
   design and was left as it is.
+
+## Five-step registration (December 7, 2026)
+
+`join/` is now the five-step registration from the "641 form" boards on the MySBDC design canvas: contact details,
+business details, a few choices, terms and signature, review and submit, then a thank-you with a next-step card.
+Styles `assets/join-641.css`, behaviour `assets/join-641.js` (the earlier three-step `join.css` / `join.js` stay in
+the folder, unused). Every "Get advising" style button on the public pages now opens `join/`.
+
+- Still a preview: the form has no `data-endpoint`, so nothing is sent and the thank-you says so.
+- Controls that existed before keep their form 9 input ids (`data-gf`). These new controls have no form 9 input yet
+  and are not posted: preferred language, how long in business, kind of business, how it is set up, full-time and
+  part-time employees, sales over the last 12 months, what you want help with, and the terms tick box.
+- The option lists for those new dropdowns (except preferred language, which matches my.norcalsbdc.org/register)
+  are stand-ins. Replace them with the lists and codes the portal uses before connecting the form.
+- Not built, because each needs the client record system: the "Your SBDC center" line after the ZIP code, the
+  "Welcome back" branch for an existing client, and the real "Schedule interview" address.

@@ -664,3 +664,11 @@ star, and a pool strip with the phone number and social icons; on phones a centr
 three caps links, icons). No rules and no call to action. `site-footer-plate.css` is removed. The entrance animation is
 back: `site-footer-motion.js` now runs on every `.site-footer.nf` on a page and handles both `.fc-main` and the archived
 `.ft-main` on `styles/`.
+
+## Five-step registration — December 7
+
+- `join/` rebuilt as the five-step registration from the MySBDC design canvas (`assets/join-641.css`,
+  `assets/join-641.js`), with a review step and a thank-you that leads with "Schedule interview".
+- Every "Get advising" and "Get no-fee advising" button, and the program sign-up buttons, now open `join/`
+  (program codes are kept on the address) instead of `../signup.html`.
+- Still a preview: nothing is sent. Details and open items: `notes/join-form-641.md`.
