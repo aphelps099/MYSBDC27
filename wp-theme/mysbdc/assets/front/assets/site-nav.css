@@ -180,7 +180,7 @@ main :is(h1,h2,h3,h4){text-wrap:balance}
    ground, navy type and one thin red rule, so the site is not navy from top to bottom. */
 .site-menu{background:#f6f1e6;color:var(--nav-navy)}
 .site-menu .sbdc-star{color:#e6dfd0;opacity:.9}
-.site-nav .site-menu .site-nav-brand::before{background-image:url(norcal-sbdc-logo-navy-400.png)!important}
+.site-nav .site-menu .site-nav-brand::before{background-image:url(norcal-sbdc-logo-color.png)!important}
 .site-menu .site-menu-close{color:var(--nav-navy)}
 .site-menu-head{color:#2e5673!important}
 .site-menu-head:hover,.site-menu-head[aria-current="page"]{color:var(--nav-navy)!important}
@@ -192,6 +192,17 @@ main :is(h1,h2,h3,h4){text-wrap:balance}
 .site-menu-base a:hover{color:var(--nav-navy)}
 .site-menu a.site-menu-mysbdc{color:var(--nav-navy);text-decoration-color:var(--nav-berry)}
 .site-menu :focus-visible{outline-color:var(--nav-navy)}
+/* December 7: menu links hover like the top navigation and the footer. A 2px navy line draws in from the left
+   under the link and the other links step back. Keyboard focus draws the line too. */
+@media(hover:hover) and (min-width:601px){
+  .site-menu :is(.site-menu-head,.site-menu-section li a,.site-menu-phone,.site-menu-base a:not(.site-menu-mysbdc)){position:relative;transition:color .25s ease}
+  .site-menu :is(.site-menu-head,.site-menu-section li a,.site-menu-phone,.site-menu-base a:not(.site-menu-mysbdc))::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;background:var(--nav-navy);transform:scaleX(0);transform-origin:0 50%;transition:transform .38s var(--ease)}
+  .site-menu :is(.site-menu-head,.site-menu-base a:not(.site-menu-mysbdc))::after{right:.14em;bottom:8px}
+  .site-menu :is(.site-menu-head,.site-menu-section li a,.site-menu-phone,.site-menu-base a:not(.site-menu-mysbdc)):is(:hover,:focus-visible)::after{transform:scaleX(1)}
+  .site-menu-section li a:hover,.site-menu-head:hover,.site-menu-base a:hover{color:var(--nav-navy)!important}
+  .site-menu-body:has(:is(.site-menu-section li a,.site-menu-head,.site-menu-phone):hover) :is(.site-menu-section li a,.site-menu-head,.site-menu-phone):not(:hover){color:#1d2c3da6!important}
+}
+@media(prefers-reduced-motion:reduce){.site-menu :is(.site-menu-head,.site-menu-section li a,.site-menu-phone,.site-menu-base a)::after{transition:none}}
 @media(max-width:600px){
   .site-menu-section.is-open .site-menu-head{color:var(--nav-navy)!important}
   .site-menu-more{color:#2e5673}
