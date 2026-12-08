@@ -2,7 +2,7 @@
    - turns the one long form into five steps (the form works as one page without this file)
    - shows the business or the idea questions from the in-business answer, the business address unless it is the
      same as home, and "Other referral source" for Somewhere else
-   - employee steppers, the information-release accordion, and the review step built from the answers
+   - employee steppers, and the review step built from the answers
    - checks each step before moving on, with the message under the field and focus on the first problem
    - on "Submit application": if the form has data-endpoint, posts the answers there in Gravity Forms form 9's keys
      (window.sbdcJoin.toGravityForms builds them; fields without data-gf have no form 9 input yet and are not sent);
@@ -97,7 +97,7 @@
     if (g && g.getAttribute('aria-invalid') === 'true') setError(null, '', g);
   });
 
-  // ---- steppers, accordion ---------------------------------------------------------------------------------------
+  // ---- steppers --------------------------------------------------------------------------------------------------
   form.addEventListener('click', (e) => {
     const s = e.target.closest('[data-step]');
     if (s) {
@@ -107,16 +107,6 @@
       input.dispatchEvent(new Event('input', { bubbles: true }));
       return;
     }
-    const a = e.target.closest('.rg-acc-btn');
-    if (a) {
-      const open = a.getAttribute('aria-expanded') !== 'true';
-      a.setAttribute('aria-expanded', String(open));
-      document.getElementById(a.getAttribute('aria-controls')).hidden = !open;
-    }
-  });
-  form.querySelectorAll('.rg-acc-btn').forEach((a) => {
-    a.setAttribute('aria-expanded', 'false');
-    document.getElementById(a.getAttribute('aria-controls')).hidden = true;
   });
 
   // ---- review ----------------------------------------------------------------------------------------------------
@@ -152,7 +142,7 @@
         ['Products or services', shown('business_about'), true]] : [
         ['In business today?', shown('in_business'), true], ['Your idea', shown('idea_about'), true]]],
       ['Choices and signature', 2, [
-        ['Newsletter', shown('newsletter')], ['Information release', shown('privacy_release')],
+        ['Newsletter', shown('newsletter')], ['SBA surveys and mail', shown('privacy_release')],
         ['Referred by', [shown('referred_by'), shown('referred_other')].filter(Boolean).join(': ')],
         ['Terms of Service', form.elements.agree.checked ? 'Agreed' : ''], ['Signed', shown('signature'), true]]],
     ];
