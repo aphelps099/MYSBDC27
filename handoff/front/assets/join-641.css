@@ -11,6 +11,16 @@
 .rg-bar-back:hover,.rg-bar-back:focus-visible{background:#1d2c3d;color:#f6f1e6}
 .rg-bar-back:focus-visible,.rg-bar-logo:focus-visible{outline:3px solid #2e5673;outline-offset:3px}
 .rg-is-done .rg-bar-logo{visibility:hidden}
+/* "Are you sure" before leaving with answers typed */
+.rg-leave{width:460px;max-width:calc(100% - 40px);box-sizing:border-box;border:0;border-radius:8px;padding:34px 34px 30px;background:#f6f1e6;color:#1d2c3d;box-shadow:0 24px 60px rgba(13,22,33,.35);font-family:var(--font-sans,"proxima-nova",Arial,sans-serif)}
+.rg-leave::backdrop{background:rgba(29,44,61,.62)}
+.rg-page main .rg-leave h2{font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-weight:400;font-size:32px;line-height:1.08;letter-spacing:-.02em;margin:0 0 14px}
+.rg-leave p{font-size:17px;line-height:1.5}
+.rg-leave-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;padding-top:26px}
+.rg-leave-stay{min-height:52px;padding:0 28px;border:0;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font:inherit;font-weight:800;font-size:17px;cursor:pointer}
+.rg-leave-stay:hover{background:#2e5673}
+.rg-leave-go{display:inline-flex;align-items:center;min-height:48px;color:#1d2c3d;font-weight:800;font-size:16px;text-decoration:underline;text-decoration-color:#c23c3c;text-decoration-thickness:2px;text-underline-offset:6px}
+:is(.rg-leave-stay,.rg-leave-go):focus-visible{outline:3px solid #2e5673;outline-offset:3px}
 .rg-foot{padding:28px max(48px,calc((100% - 1200px) / 2)) 36px;background:#f6f1e6;color:#4a5565;font-family:var(--font-sans,"proxima-nova",Arial,sans-serif);font-size:13px;line-height:1.55;border-top:1px solid #c9c2b2;display:flex;flex-direction:column;gap:10px}
 .rg-foot p{margin:0;max-width:880px}
 .rg-foot-base{display:flex;flex-wrap:wrap;gap:6px 20px}

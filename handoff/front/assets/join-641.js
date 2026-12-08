@@ -177,6 +177,23 @@
     });
   };
 
+  // ---- leaving -------------------------------------------------------------------------------------------------
+  // Ask before "Back to site" throws away typed answers. Nothing typed, or the application sent: just go.
+  const leave = document.getElementById('rg-leave');
+  let dirty = false;
+  form.addEventListener('input', () => { dirty = true; });
+  form.addEventListener('change', () => { dirty = true; });
+  document.addEventListener('click', (e) => {
+    const ask = e.target.closest('[data-leave="ask"]');
+    if (ask && dirty && leave && leave.showModal && !document.body.classList.contains('rg-is-done')) {
+      e.preventDefault();
+      leave.querySelector('.rg-leave-go').href = ask.href;
+      leave.showModal();
+      return;
+    }
+    if (e.target.closest('[data-leave="stay"]')) leave.close();
+  });
+
   // ---- steps ---------------------------------------------------------------------------------------------------
   const show = (i, focus = true) => {
     current = i;
