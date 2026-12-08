@@ -20,16 +20,20 @@
 .site-news-dialog .sn-intro .sn-lead{margin:22px 0 0;font-size:18px;line-height:1.5;color:#e6ebf0}
 .site-news-dialog .sn-intro .sn-fine{margin:auto 0 0;padding-top:40px;font-size:13px;line-height:1.5;color:#8fc5d9}
 
-.site-news-dialog form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:16px 14px;margin:0;padding:64px 44px 48px}
-.site-news-dialog .sn-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.site-news-dialog form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:18px 18px;margin:0;padding:64px 44px 48px}
+/* December 7: fields after the registration form. Each field is a navy-edged box with its caps label inside;
+   the active one gains a second, heavier navy line around it. Autofill keeps the paper colour. */
+.site-news-dialog .sn-field{position:relative;display:flex;flex-direction:column;gap:6px;min-width:0;box-sizing:border-box;padding:12px 14px 10px;border:2px solid #1d2c3d;background:#fffdf8;cursor:text}
 .site-news-dialog .sn-wide{grid-column:1/-1}
-.site-news-dialog label{font-size:13px;font-weight:700}
-.site-news-dialog input{box-sizing:border-box;width:100%;height:50px;padding:0 14px;border:1px solid #1d2c3d47;border-radius:4px;background:#fdfcf9;color:#1d2c3d;font:inherit;font-size:17px;transition:border-color .2s}
-/* The fields are quiet at rest: a white fill and a soft edge. The firm navy outline appears only on hover and focus. */
-@media(hover:hover){.site-news-dialog input:hover{border-color:#1d2c3d}}
-.site-news-dialog :focus-visible{outline:3px solid #164C8C;outline-offset:2px}
+.site-news-dialog label{font-size:11px;font-weight:800;letter-spacing:.16em;line-height:1.4;text-transform:uppercase;color:#1d2c3d}
+.site-news-dialog input{box-sizing:border-box;width:100%;height:30px;padding:0;border:0;border-radius:0;background:transparent;color:#1d2c3d;font:inherit;font-size:19px;line-height:1.3}
+.site-news-dialog input:focus{outline:0}
+.site-news-dialog input:is(:-webkit-autofill,:autofill){-webkit-text-fill-color:#1d2c3d;box-shadow:0 0 0 40px #fffdf8 inset;caret-color:#1d2c3d}
+.site-news-dialog .sn-field:focus-within{z-index:1;box-shadow:0 0 0 3px #fffdf8}
+.site-news-dialog .sn-field:focus-within::after{content:"";position:absolute;inset:-9px;border:4px solid #1d2c3d;border-radius:7px;pointer-events:none}
+.site-news-dialog :is(button,a):focus-visible{outline:3px solid #164C8C;outline-offset:2px}
 /* The button shares the last row with the ZIP field. */
-.site-news-dialog .sn-submit{justify-self:stretch;align-self:end;min-height:50px;padding:0 16px;border:0;border-radius:3px;background:#1d2c3d;color:#f6f1e6;font:inherit;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:background-color .2s}
+.site-news-dialog .sn-submit{justify-self:stretch;align-self:stretch;min-height:50px;padding:0 16px;border:0;border-radius:2px;background:#1d2c3d;color:#f6f1e6;font:inherit;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:background-color .2s}
 .site-news-dialog .sn-submit:hover{background:#243b50}
 .site-news-dialog form .sn-status{grid-column:1/-1;margin:0;font-size:14px}
 .site-news-dialog .sn-status:empty{display:none}
@@ -45,5 +49,5 @@
   .site-news-dialog form{gap:14px 12px;padding:24px 24px 28px}
 }
 @media(prefers-reduced-motion:reduce){
-  .site-news-dialog .sn-submit,.site-news-dialog input{transition:none}
+  .site-news-dialog .sn-submit{transition:none}
 }
