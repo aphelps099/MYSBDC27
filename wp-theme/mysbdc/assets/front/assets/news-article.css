@@ -20,9 +20,12 @@ html body.news-page #main .nx-quote{margin:56px 0}
 html body.news-page #main .nx-quote blockquote{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:48px;line-height:1.1;letter-spacing:-.025em}
 html body.news-page #main .nx-quote blockquote p{margin:0;font:inherit}
 html body.news-page #main .nx-quote figcaption{margin-top:18px;font-size:15px;color:#1d2c3d99}
-html body.news-page #main .nx-share{margin-top:56px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:baseline}
-html body.news-page #main .nx-share h2{margin:0 4px 0 0;font-family:inherit!important;font-size:12px!important;font-weight:700!important;letter-spacing:.2em!important;text-transform:uppercase;color:#2e5673;line-height:1.2!important}
-html body.news-page #main .nx-share :is(a,button){appearance:none;background:none;border:0;border-bottom:2px solid #c23c3c;border-radius:0;padding:0 0 6px;font:inherit;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#1d2c3d;text-decoration:none;cursor:pointer}
+html body.news-page #main .nx-share{margin-top:56px;display:flex;flex-wrap:wrap;gap:10px 10px;align-items:center}
+html body.news-page #main .nx-share h2{margin:0 10px 0 0;font-family:inherit!important;font-size:12px!important;font-weight:700!important;letter-spacing:.2em!important;text-transform:uppercase;color:#2e5673;line-height:1.2!important}
+/* December 7: the share links are outlined pills, like the filters on the news index, instead of underlined caps. */
+html body.news-page #main .nx-share :is(a,button){appearance:none;display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:0 20px;border:1.5px solid #1d2c3d;border-radius:999px;background:transparent;font:inherit;font-size:16px;font-weight:600;letter-spacing:0;text-transform:none;line-height:1.2;color:#1d2c3d;text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s}
+html body.news-page #main .nx-share :is(a,button):hover{background:#1d2c3d;color:#f6f1e6}
+html body.news-page #main .nx-share :is(a,button):focus-visible{outline:3px solid #2e5673;outline-offset:3px}
 html body.news-page #main .nx-about{margin-top:64px}
 html body.news-page #main .nx-about h2{margin:0 0 16px;font-family:inherit!important;font-size:12px!important;font-weight:700!important;letter-spacing:.2em!important;text-transform:uppercase;color:#2e5673;line-height:1.2!important}
 html body.news-page #main .nx-about p{margin:14px 0 0;font-size:16px;line-height:1.55;color:#1d2c3dcc}
