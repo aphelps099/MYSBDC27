@@ -1,0 +1,66 @@
+/* Tech Futures Group, the body of the page (December 7, 2026). Additions to the open program template:
+   a four-point fit check, and the SBIR band on sand with three figures. Facts as published by TFG. */
+.pf-page main>section.tf-fit{padding-bottom:40px}
+.pf-page main .tf-fit .pf-grid h3{font-size:clamp(24px,2.1vw,30px);line-height:1.15;max-width:18ch;text-wrap:balance}
+.pf-page main .tf-fit .pf-grid p:not(.pm-kicker){max-width:32ch}
+.pf-page main .tf-work .pf-grid p{max-width:30ch}
+.pf-page main>section.tf-sbir{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:0 6%;background:#e6dfd0}
+.pf-page main .tf-sbir .tf-say{margin-top:20px;font-size:clamp(26px,2.4vw,34px);line-height:1.14;max-width:13ch;text-wrap:balance}
+.tf-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 6%;align-items:start}
+.pf-page main .tf-nums .tf-n{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(34px,3.3vw,48px);letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.pf-page main .tf-nums .pm-kicker{margin:0 0 14px;font-size:12px;color:#2e5673}
+.pf-page main .tf-nums .tf-n+p{margin-top:14px;font-size:18px;line-height:1.5;max-width:24ch}
+.pf-page main .tf-sbir .pm-note{grid-column:2;margin-top:20px;font-size:15px;line-height:1.5;color:#3d4c5c}
+.pf-page main>section.pf-steps.tf-steps{padding-top:80px}
+@media(max-width:900px){
+  .pf-page main>section.tf-fit{padding-bottom:24px}
+  .pf-page main>section.tf-sbir{grid-template-columns:minmax(0,1fr);gap:32px}
+  .tf-nums{grid-template-columns:minmax(0,1fr);gap:30px}
+  .pf-page main .tf-sbir .pm-note{grid-column:1;margin-top:0}
+  .pf-page main>section.pf-steps.tf-steps{padding-top:48px}
+}
+
+/* December 7, later: colour to break up the text. The fit check becomes four solid 8px tiles (sand, sage, pool,
+   slate navy, after the MySBDC deck) across the full shell, and the SBIR band turns slate navy. */
+.pf-page main>section.pf-get.tf-fit{display:block;padding-bottom:var(--ry,80px)}
+.pf-page main .tf-fit>h2{margin-bottom:28px}
+.tf-fit .pf-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tf-fit .pf-grid>div{display:flex;flex-direction:column;min-height:300px;padding:26px 26px 28px;border-radius:8px;background:#e6dfd0}
+.tf-fit .pf-grid>div:nth-child(2){background-color:#cddcd0}
+.tf-fit .pf-grid>div:nth-child(3){background-color:#8fc5d9}
+.tf-fit .pf-grid>div:nth-child(4){background-color:#2e5673;color:#f6f1e6}
+.pf-page main .tf-fit .pf-grid .pm-kicker{margin:0;color:inherit}
+.pf-page main .tf-fit .pf-grid h3{margin-top:auto;padding-top:48px;font-size:clamp(26px,2.3vw,34px);line-height:1.1;max-width:none}
+.pf-page main .tf-fit .pf-grid h3+p{margin-top:12px;font-size:17px;line-height:1.45;max-width:none}
+.pf-page main>section.tf-work{padding-top:8px}
+.pf-page main>section.tf-sbir{background:#1d2c3d;color:#f6f1e6}
+.pf-page main .tf-sbir .pm-kicker{color:#8fc5d9}
+.pf-page main .tf-sbir .pm-note{color:#b6c7d6}
+@media(max-width:1100px){.tf-fit .pf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tf-fit .pf-grid>div{min-height:240px}}
+@media(max-width:900px){
+  .pf-page main>section.pf-get.tf-fit{padding-bottom:48px}
+  .tf-fit .pf-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .tf-fit .pf-grid>div{min-height:0;padding:22px 22px 24px}
+  .pf-page main .tf-fit .pf-grid h3{padding-top:28px}
+}
+
+/* December 7, third pass: three sections before the figures plate. The program (a serif line and one paragraph),
+   the opportunity (navy, four areas), who should apply (a serif line, the four tiles, then the button). */
+.pf-page main>section.tf-about{padding-bottom:var(--ry,80px)}
+.pf-page main .tf-about .tf-body{margin-top:26px;font-size:20px;line-height:1.55;max-width:56ch}
+.pf-page main .tf-opp .pf-grid{gap:40px 8%}
+.pf-page main .tf-opp .pf-grid h3{font-size:28px}
+.pf-page main .tf-opp .pf-grid p{color:#dfe6ea;max-width:32ch}
+.tf-fit-head{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:6%;margin-bottom:44px}
+.pf-page main .tf-fit-head h2{margin:0}
+.pf-page main .tf-fit-head .pf-ser{font-size:clamp(28px,2.8vw,40px);line-height:1.14;max-width:24ch;text-wrap:balance}
+.tf-apply{display:flex;align-items:center;flex-wrap:wrap;gap:16px 32px;margin-top:48px}
+.pf-page main .tf-apply p{font-size:18px;line-height:1.5}
+.pf-page main>section.pf-get.tf-fit{padding-top:var(--ry,80px);padding-bottom:24px}
+@media(max-width:900px){
+  .pf-page main>section.tf-about{padding-bottom:48px}
+  .pf-page main .tf-about .tf-body{font-size:18px}
+  .tf-fit-head{grid-template-columns:minmax(0,1fr);gap:16px;margin-bottom:28px}
+  .tf-apply{margin-top:32px}
+  .pf-page main>section.pf-get.tf-fit{padding-top:48px;padding-bottom:8px}
+}
