@@ -72,3 +72,9 @@ the folder, unused). Every "Get advising" style button on the public pages now o
   are stand-ins. Replace them with the lists and codes the portal uses before connecting the form.
 - Not built, because each needs the client record system: the "Your SBDC center" line after the ZIP code, the
   "Welcome back" branch for an existing client, and the real "Schedule interview" address.
+
+Later on December 7: `join/` is a full-screen application (logo, "Back to site", a short funding line; no site
+navigation or footer). "Back to site" asks first when answers have been typed. The steps are a slim rail of boxed
+numerals. The information-release question is now "May the SBA contact you?" with the meaning stated above the
+choices instead of in an accordion; it still posts Yes or No to form 9 input 50. The plain-language wording should
+be checked against what SBA Form 641 requires before the form is connected.
