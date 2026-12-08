@@ -31,7 +31,7 @@
 .rg-page main p{margin:0}
 .rg-page main [hidden]{display:none!important}
 .rg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.rg-shell{display:flex;flex-wrap:wrap;gap:32px 72px;align-items:flex-start;padding:136px max(48px,calc((100% - 1200px) / 2)) 96px;min-height:calc(100vh - 136px);box-sizing:border-box}
+.rg-shell{display:flex;flex-wrap:wrap;gap:32px 72px;align-items:flex-start;justify-content:center;padding:136px max(48px,calc((100% - 1200px) / 2)) 96px;min-height:calc(100vh - 136px);box-sizing:border-box}
 
 /* steps rail: small boxed numerals joined by a line */
 .rg-aside{flex:0 0 230px;box-sizing:border-box;padding-top:8px;display:flex;flex-direction:column;gap:22px;align-self:flex-start;position:sticky;top:120px;color:#1d2c3d}
@@ -50,7 +50,7 @@
 .rg-aside-foot a{color:#1d2c3d;text-decoration:underline;text-underline-offset:3px}
 
 /* form column */
-.rg-main{flex:999 1 480px;min-width:0;max-width:680px;padding-top:8px}
+.rg-main{flex:999 1 440px;min-width:0;max-width:590px;padding-top:8px}
 .rg-form .sj-step{display:flex;flex-direction:column;gap:30px;margin-bottom:72px}
 .rg-form.sj-js .sj-step{display:none;margin-bottom:0}
 .rg-form.sj-js .sj-step.is-current{display:flex}
