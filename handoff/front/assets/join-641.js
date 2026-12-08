@@ -189,7 +189,7 @@
     if (i === steps.length - 1) buildReview();
     if (focus) {
       const h = steps[i].querySelector('h2');
-      const top = form.getBoundingClientRect().top + window.scrollY - 140;
+      const top = form.getBoundingClientRect().top + window.scrollY - 32;
       if (window.scrollY > top) window.scrollTo({ top, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
       h.focus({ preventScroll: true });
     }
@@ -235,6 +235,7 @@
   const shell = document.getElementById('rg-shell');
   const finish = (sent) => {
     shell.hidden = true;
+    document.body.classList.add('rg-is-done');
     if (count) count.textContent = 'Application complete';
     done.querySelector('[data-first]').textContent = val('first_name') || 'there';
     if (val('email')) done.querySelector('[data-email]').textContent = val('email');

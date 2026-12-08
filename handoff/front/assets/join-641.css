@@ -3,15 +3,26 @@
    joined field groups with a 2px navy border, square caps buttons, and the "next-step card" thank-you. Behaviour: join-641.js.
    Without JavaScript the form reads as one long page. */
 .rg-page main{background:#f6f1e6;color:#1d2c3d;overflow-x:clip;font-family:var(--font-sans,"proxima-nova",Arial,sans-serif)}
-.rg-page main::before{content:"";display:block;height:112px;background:#1d2c3d}
+/* A full-screen application: no site navigation or footer, only the logo and a way back. */
+.rg-page{background:#f6f1e6}
+.rg-bar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px max(48px,calc((100% - 1200px) / 2));background:#f6f1e6;color:#1d2c3d}
+.rg-bar-logo img{display:block;width:104px;height:auto}
+.rg-bar-back{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:0 20px 0 16px;border:2px solid #1d2c3d;border-radius:999px;color:#1d2c3d;text-decoration:none;font-family:var(--font-sans,"proxima-nova",Arial,sans-serif);font-weight:800;font-size:15px}
+.rg-bar-back:hover,.rg-bar-back:focus-visible{background:#1d2c3d;color:#f6f1e6}
+.rg-bar-back:focus-visible,.rg-bar-logo:focus-visible{outline:3px solid #2e5673;outline-offset:3px}
+.rg-is-done .rg-bar-logo{visibility:hidden}
+.rg-foot{padding:28px max(48px,calc((100% - 1200px) / 2)) 36px;background:#f6f1e6;color:#4a5565;font-family:var(--font-sans,"proxima-nova",Arial,sans-serif);font-size:13px;line-height:1.55;border-top:1px solid #c9c2b2;display:flex;flex-direction:column;gap:10px}
+.rg-foot p{margin:0;max-width:880px}
+.rg-foot-base{display:flex;flex-wrap:wrap;gap:6px 20px}
+.rg-foot a{color:#1d2c3d;text-decoration:underline;text-underline-offset:3px}
 .rg-page main :is(h1,h2,h3,legend){text-transform:none;margin:0}
 .rg-page main p{margin:0}
 .rg-page main [hidden]{display:none!important}
 .rg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.rg-shell{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:stretch;padding:56px max(48px,calc((100% - 1200px) / 2)) 96px}
+.rg-shell{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:stretch;padding:32px max(48px,calc((100% - 1200px) / 2)) 96px;min-height:calc(100vh - 240px);box-sizing:border-box}
 
 /* steps panel */
-.rg-aside{flex:1 1 300px;max-width:380px;box-sizing:border-box;border-radius:8px;padding:36px 32px;background:#243b50;color:#f6f1e6;display:flex;flex-direction:column;gap:28px;align-self:flex-start;position:sticky;top:120px}
+.rg-aside{flex:1 1 300px;max-width:380px;box-sizing:border-box;border-radius:8px;padding:36px 32px;background:#243b50;color:#f6f1e6;display:flex;flex-direction:column;gap:28px;align-self:flex-start;position:sticky;top:24px}
 .rg-aside-head{display:flex;flex-direction:column;gap:12px}
 .rg-aside-label{font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#afd2df}
 .rg-aside-title{font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-size:38px;line-height:1.05;letter-spacing:-.02em}
@@ -166,7 +177,9 @@
 .rg-page .sj-preview{max-width:520px;font-size:14px;line-height:1.5;color:#4a5565;border-top:1px solid #c9c2b2;padding-top:14px;outline:0}
 
 @media(max-width:900px){
-  .rg-page main::before{height:84px}
+  .rg-bar,.rg-foot{padding-left:20px;padding-right:20px}
+  .rg-bar{padding-top:16px;padding-bottom:16px}
+  .rg-bar-logo img{width:84px}
   .rg-shell{padding:32px 20px 72px;gap:28px}
   .rg-aside{position:static;max-width:none;flex-basis:100%;padding:24px 22px;gap:18px}
   .rg-aside-title{font-size:30px}
