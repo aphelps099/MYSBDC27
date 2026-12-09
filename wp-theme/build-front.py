@@ -39,6 +39,9 @@ SKIP_ASSET_DIRS = {'notes', 'review', 'motion'}
 
 STATIC_ROOT = 'https://aphelps099.github.io/MYSBDC27/'
 
+# The app's sign-in page in this repository. On the site it becomes the MySBDC address.
+LOGIN_PAGE = 'handoff/login.html'
+
 DASHBOARD_URLS = (
     'https://mysbdc-calm-dashboard.aaron150395.chatgpt.site/',
     'https://mysbdc-calm-dashboard.aaron150395.chatgpt.site',
@@ -90,6 +93,9 @@ class Page:
             if outside.startswith('..'):
                 self.problems.append('link leaves the repository: ' + value)
                 return None
+            if outside == LOGIN_PAGE:
+                # The MySBDC sign-in: the live app, at the address set in the Customizer.
+                return ('dashboard', '', '')
             return ('absolute', STATIC_ROOT + outside, tail)
         if path.endswith('index.html'):
             path = path[: -len('index.html')].rstrip('/')
@@ -110,6 +116,8 @@ class Page:
         if hit is None:
             return None
         kind, target, tail = hit
+        if kind == 'dashboard':
+            return '%%DASHBOARD%%'
         if kind == 'absolute':
             return html.escape(target + tail, quote=True)
         return ('%%URL:' if kind == 'url' else '%%ASSET:') + target + '%%' + html.escape(tail, quote=True)
