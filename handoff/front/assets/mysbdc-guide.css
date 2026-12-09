@@ -30,3 +30,17 @@ html body #main.mg .mg-list li{padding:13px 0;font-family:var(--mg-serif);font-s
   html body #main.mg .mg-body{padding:40px 5% 56px;gap:40px}
   html body #main.mg .mg-text p{font-size:18px}
 }
+
+/* A look inside: a silent tour of the dashboard design, in a drawn tablet. */
+html body #main.mg .mg-body{padding-bottom:72px}
+html body #main.mg .mg-tour{padding:0 var(--x) 96px}
+html body #main.mg .mg-tour .mg-cap{margin-bottom:22px}
+html body #main.mg .mg-tablet{position:relative;max-width:980px;margin:0 auto;padding:clamp(10px,1.9vw,24px);border-radius:clamp(16px,2.6vw,34px);background:#1d2c3d}
+html body #main.mg .mg-tablet::before{content:"";position:absolute;left:clamp(3px,.75vw,10px);top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:#46627f}
+html body #main.mg .mg-tablet-screen{overflow:hidden;border-radius:clamp(4px,.8vw,10px);background:#f6f1e6;aspect-ratio:10/7}
+html body #main.mg .mg-tour-video{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){
+  html body #main.mg .mg-body{padding-bottom:40px}
+  html body #main.mg .mg-tour{padding:0 5% 56px}
+  html body #main.mg .mg-tablet::before{content:none}
+}
