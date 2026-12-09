@@ -14,8 +14,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 /** Adobe Fonts kit: Proxima Nova and Proxima Sera. */
 const MYSBDC_FONT_KIT_URL = 'https://use.typekit.net/pkl5rjs.css';
 
-/** The dashboard preview the design currently links to. Replace it in the Customizer at launch. */
+/** The earlier dashboard design preview. A site still set to it is sent to MYSBDC_APP_URL instead. */
 const MYSBDC_DASHBOARD_PREVIEW_URL = 'https://mysbdc-calm-dashboard.aaron150395.chatgpt.site';
+
+/** The MySBDC client app: where every "MySBDC" and sign-in link goes unless the Customizer says otherwise. */
+const MYSBDC_APP_URL = 'https://my.norcalsbdc.org/';
 
 /**
  * Default values for every setting.
@@ -29,7 +32,7 @@ function mysbdc_setting_defaults() {
 		'announcement_link_label' => 'Explore training',
 		'announcement_link_url'   => 'https://www.norcalsbdc.org/events/',
 		'announcement_color'      => 'cream',
-		'dashboard_url'           => MYSBDC_DASHBOARD_PREVIEW_URL,
+		'dashboard_url'           => MYSBDC_APP_URL,
 		'signup_url'              => '',
 		'contact_email'           => 'info@norcalsbdc.org',
 		'contact_phone_label'     => '(833) ASK-SBDC',

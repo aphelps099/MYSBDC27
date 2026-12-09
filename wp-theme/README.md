@@ -44,6 +44,10 @@ takes: no page needs to exist in WordPress, and a WordPress page at the same add
   `./build-front.py --check` (also run by GitHub on every pull request) fails if they are stale.
 - Every other page of the site (editor pages, posts, Services, Success Atlas) gets the same
   header and footer from `mysbdc/front/header.html` and `footer.html`, taken from the homepage.
+- Every link to the app's sign-in page (`handoff/login.html`: the header's MySBDC button, the menu
+  and footer "MySBDC login", "Sign in to MySBDC", "Log in to register") goes to
+  `https://my.norcalsbdc.org/` on the site. Appearance > Customize > MySBDC and Get started links
+  can point it elsewhere.
 - To hold a page back, return a shorter list from the `mysbdc_front_routes` filter; links to it
   then go to the static copy on GitHub Pages.
 - The homepage blocks, the About and Impact blocks and their templates are still in the theme but

@@ -101,7 +101,13 @@ function mysbdc_signup_url( $program = '' ) {
 
 /** Address of the signed-in MySBDC dashboard. */
 function mysbdc_dashboard_url() {
-	return (string) mysbdc_setting( 'dashboard_url' );
+	$url = trim( (string) mysbdc_setting( 'dashboard_url' ) );
+
+	if ( '' === $url || MYSBDC_DASHBOARD_PREVIEW_URL === untrailingslashit( $url ) ) {
+		return MYSBDC_APP_URL;
+	}
+
+	return $url;
 }
 
 /** True while the dashboard link still points at the design preview. */
