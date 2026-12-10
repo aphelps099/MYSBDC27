@@ -100,3 +100,8 @@ html body #main.tn .tc .tc-row h4{display:-webkit-box;-webkit-box-orient:vertica
   html body #main.tn .tc .tc-row{aspect-ratio:4/5;box-sizing:border-box;min-height:0}
   html body #main.tn .tc .tc-row[hidden]{display:none!important}
 }
+
+/* Training buttons, December 10, 2026: pill-shaped, after the MySBDC dashboard, with a little more
+   room at the sides so the curve clears the label. Text links keep their underline. */
+html body #main.tn :is(.tn-next .ad-btn,.tc>.tc-more,.od .od-more .od-link,.tn-close .ad-btn){border-radius:999px!important}
+html body #main.tn :is(.tn-next .ad-btn,.tc>.tc-more,.od .od-more .od-link){padding-left:24px!important;padding-right:24px!important}
