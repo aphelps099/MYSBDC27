@@ -160,15 +160,17 @@ function mysbdc_event_date_card( $event ) {
  */
 function mysbdc_event_meta( $event ) {
 	$kind  = mysbdc_event_kind( $event );
-	$parts = array( '<span class="ev-i ev-i--' . esc_attr( $kind ) . '">' . esc_html( mysbdc_event_kind_label( $event ) ) . '</span>' );
+	$where = mysbdc_event_kind_label( $event );
 	if ( 'in-person' === $kind && ! empty( $event['location']['city'] ) ) {
-		$parts[] = esc_html( $event['location']['city'] );
+		$where .= ' · ' . $event['location']['city'];
 	}
+	// Each part is its own span and the icons do the separating, so a wrapped line never starts with a dot.
+	$parts = array( '<span class="ev-i ev-i--' . esc_attr( $kind ) . '">' . esc_html( $where ) . '</span>' );
 	if ( '' !== mysbdc_event_time( $event ) ) {
 		$parts[] = '<span class="ev-i ev-i--time">' . esc_html( mysbdc_event_time( $event ) ) . '</span>';
 	}
 
-	return implode( ' · ', $parts );
+	return implode( ' ', $parts );
 }
 
 /** One tile of the Training page's calendar. */
