@@ -77,6 +77,9 @@ function mysbdc_front_route() {
 		$route = $path;
 	}
 
+	// Addresses that are drawn with one of these pages (an event's details page, for one).
+	$route = apply_filters( 'mysbdc_front_route', $route, $path );
+
 	return $route;
 }
 
@@ -259,6 +262,7 @@ function mysbdc_front_serve() {
 <?php
 	// The announcement sits just above the header, after the skip link.
 	$markup = mysbdc_front_markup( 'pages/' . $page['name'] . '.html' );
+	$markup = (string) apply_filters( 'mysbdc_front_page_markup', $markup, $route );
 	$at     = strpos( $markup, '<header class="site-nav"' );
 	if ( false !== $at ) {
 		$markup = substr( $markup, 0, $at ) . mysbdc_front_announcement() . substr( $markup, $at );

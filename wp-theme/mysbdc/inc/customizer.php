@@ -70,6 +70,13 @@ function mysbdc_customize_register( $wp_customize ) {
 				'signup_url'    => array( __( 'Get started link (optional)', 'mysbdc' ), 'url', __( 'Leave empty to use the page with the “Get started” template. Enter an address to send every “Get started” button there instead.', 'mysbdc' ) ),
 			),
 		),
+		'mysbdc_events'       => array(
+			'title'       => __( 'Training events', 'mysbdc' ),
+			'description' => __( 'The Training page lists the upcoming public events from MySBDC.', 'mysbdc' ),
+			'fields'      => array(
+				'events_show_vboc' => array( __( 'Include Veterans Business Outreach Center (VBOC) events', 'mysbdc' ), 'checkbox' ),
+			),
+		),
 		'mysbdc_contact'      => array(
 			'title'  => __( 'Contact details', 'mysbdc' ),
 			'fields' => array(

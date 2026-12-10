@@ -34,6 +34,7 @@ function mysbdc_setting_defaults() {
 		'announcement_color'      => 'cream',
 		'dashboard_url'           => MYSBDC_APP_URL,
 		'signup_url'              => '',
+		'events_show_vboc'        => false,
 		'contact_email'           => 'info@norcalsbdc.org',
 		'contact_phone_label'     => '(833) ASK-SBDC',
 		'contact_phone_number'    => '18332757232',

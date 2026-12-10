@@ -92,3 +92,11 @@ html body #main.tn .tn-next .ad-btn:is(:hover,:focus-visible){background:#fff!im
   html body #main.tn .tn-next :is(.tn-next-date,.ad-label,h2,.tn-next-time,.ad-btn){grid-column:1;grid-row:auto}
   html body #main.tn .tn-next .tn-next-date{order:-1;margin-bottom:20px!important}
 }
+
+/* Calendar cards, December 10, 2026: title only, every card the same 4:5 shape.
+   A long title stops at four lines; the details page carries the rest. */
+html body #main.tn .tc .tc-row h4{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+@media(min-width:701px){
+  html body #main.tn .tc .tc-row{aspect-ratio:4/5;box-sizing:border-box;min-height:0}
+  html body #main.tn .tc .tc-row[hidden]{display:none!important}
+}
