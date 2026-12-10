@@ -15,7 +15,7 @@ html body #main.tn .tc .tc-row:nth-child(4n+2){background:#cfdcd2!important}
 html body #main.tn .tc .tc-row:nth-child(4n+3){background:#8fc5d9!important}
 html body #main.tn .tc .tc-row:nth-child(4n){background:#C5E3EE!important}
 html body #main.tn .tc .tc-row :is(.tc-meta,h4,h4 a,.tc-sum,.tc-reg){color:#1d2c3d!important;transition:color .2s ease}
-html body #main.tn .tc .tc-row:first-child .tc-meta::before{content:"Next up · "}
+html body #main.tn .tc .tc-row:first-child .tc-meta::before{content:"Next up"}
 
 html body #main.tn .tc .tc-date{display:flex!important;flex-direction:column;justify-content:space-between;box-sizing:border-box;width:124px!important;height:124px!important;margin:0 0 28px!important;padding:11px 12px 10px!important;border:3px solid #1d2c3d!important;border-radius:0!important;background:none!important;color:#1d2c3d!important;font-family:"proxima-nova",Arial,sans-serif!important;font-size:12px!important;line-height:1.2!important;letter-spacing:0!important;-webkit-text-stroke:0!important;text-align:left!important;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
 html body #main.tn .tc .tc-date span{display:block!important;font-family:"proxima-nova",Arial,sans-serif!important;font-size:11px!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.2!important;text-transform:uppercase!important;color:inherit!important}
@@ -114,3 +114,5 @@ html body #main.tn .ev-i::before{content:"";display:inline-block;width:17px;heig
 html body #main.tn .ev-i--online::before{--ev-icon:var(--i-online)}
 html body #main.tn .ev-i--in-person::before{--ev-icon:var(--i-pin)}
 html body #main.tn .ev-i--time::before{--ev-icon:var(--i-time)}
+/* The tile's line of facts: parts sit apart by a gap, not a dot, so a wrapped line never starts with one. */
+html body #main.tn .tc .tc-row .tc-meta{display:flex;flex-wrap:wrap;gap:4px 16px}
