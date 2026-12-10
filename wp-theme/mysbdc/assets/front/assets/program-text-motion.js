@@ -82,7 +82,7 @@
   const lede = main.querySelector('.pt-lede');
   if (lede) {
     words(lede, { scrollTrigger: onEnter(lede), stagger: 0.05 });
-    from(main.querySelectorAll('.pt-lead, .pt-body'), { autoAlpha: 0, y: 26, duration: 0.9, ease, stagger: 0.15, delay: 0.45, scrollTrigger: onEnter(lede) });
+    from(main.querySelectorAll('.pt-lead'), { autoAlpha: 0, y: 26, duration: 0.9, ease, stagger: 0.15, delay: 0.45, scrollTrigger: onEnter(lede) });
   }
 
   // Who it's for: the frame draws, then each column's words.
