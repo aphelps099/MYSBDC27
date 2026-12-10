@@ -430,3 +430,9 @@ html body #main a.hero-stroke:focus-visible{outline:3px solid #8fc5d9;outline-of
 @media(max-width:900px){
   .advising-concept main.ad .ad-hero-conversation{height:62vw!important}
 }
+
+/* Header button: a stroke at rest, on the clear header and on navy alike; it fills on hover. */
+.site-nav .site-nav-cta{border:1.5px solid currentColor;background:transparent;color:var(--nav-cream)!important;transition:background-color .28s ease,color .28s ease,border-color .28s ease,margin-top var(--speed) var(--ease)}
+.site-nav .site-nav-cta:hover{border-color:var(--nav-cream);background:var(--nav-cream);color:var(--nav-navy)!important}
+.site-nav.is-scrolled .site-nav-cta{border:1.5px solid currentColor}
+.site-nav.is-scrolled .site-nav-cta:hover{border-color:var(--nav-cream)}
