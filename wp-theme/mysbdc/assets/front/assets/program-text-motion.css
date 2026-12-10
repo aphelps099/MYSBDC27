@@ -1,0 +1,7 @@
+/* Program page text motion (December 10, 2026): masks for program-text-motion.js.
+   html.tx-wait is set by one inline line in <head> and holds the header text back until the script has
+   placed it; it clears itself after 2.5 seconds if the script never runs. */
+.tx-w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+.tx-w>span{display:inline-block;will-change:transform}
+.tx-wait .pf-open :is(h1,.pf-claim,.pf-cap){visibility:hidden}
+@media (prefers-reduced-motion: reduce){.tx-wait .pf-open :is(h1,.pf-claim,.pf-cap){visibility:visible}}
