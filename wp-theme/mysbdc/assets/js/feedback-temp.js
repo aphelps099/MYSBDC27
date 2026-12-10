@@ -15,7 +15,14 @@
 		'.fbt-panel[hidden]{display:none}' +
 		'.fbt-panel *{box-sizing:border-box}' +
 		'.fbt-k{margin:0;font-weight:700;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4a5565}' +
-		'.fbt-h{margin:8px 0 0;padding:0 34px 0 0;font:400 27px/1.1 "Quadrant Notepad","proxima-sera",Georgia,serif;letter-spacing:-.02em;color:#1d2c3d}' +
+		'.fbt-panel .fbt-h{margin:8px 0 0!important;padding:0 34px 0 0!important;font:400 30px/1.1 "Quadrant Notepad","proxima-sera",Georgia,serif!important;letter-spacing:-.02em!important;text-transform:none!important;color:#1d2c3d!important}' +
+		'.fbt-rate{margin:20px 0 0;padding:0;border:0;min-width:0}' +
+		'.fbt-rate legend{float:none;width:auto;margin:0 0 10px;padding:0;font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#4a5565}' +
+		'.fbt-faces{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}' +
+		'.fbt-face{display:flex;flex-direction:column;align-items:center;gap:7px;margin:0;padding:12px 2px 10px;border:1px solid transparent;border-radius:10px;background:#f3eee2;color:#1d2c3d;font:700 10px/1 "proxima-nova","Proxima Nova",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background-color .15s,transform .15s}' +
+		'.fbt-face svg{display:block;width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}' +
+		'.fbt-face:hover{background:#e6dfd0;transform:translateY(-2px)}' +
+		'.fbt-face[aria-checked="true"]{background:#1d2c3d;color:#C5E3EE}' +
 		'.fbt-f{display:block;margin:16px 0 0}' +
 		'.fbt-f span{display:block;margin:0 0 6px;font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#4a5565}' +
 		'.fbt-f :is(input,textarea){display:block;width:100%;margin:0;padding:11px 13px;border:1px solid #8a8f92;border-radius:10px;background:#faf7f0;color:#1d2c3d;font:400 16px/1.4 "proxima-nova","Proxima Nova",Arial,sans-serif}' +
@@ -30,6 +37,8 @@
 		'.fbt-x:hover{background:#e6dfd0}' +
 		'.fbt-done{margin:14px 0 0;font-size:17px}' +
 		'@media (max-width:560px){.fbt-tab{top:auto;bottom:96px;transform:rotate(180deg);padding:14px 9px;font-size:11px}.fbt-panel{right:12px;bottom:12px}.fbt-two{grid-template-columns:1fr}}' +
+		'@media (min-width:900px){.fbt-panel{right:28px;bottom:28px;width:520px;padding:38px 40px 36px}.fbt-panel .fbt-h{font-size:38px!important}.fbt-f{margin-top:20px}.fbt-f textarea{min-height:132px}.fbt-rate{margin-top:26px}.fbt-faces{gap:10px}.fbt-face{padding:16px 2px 13px;font-size:11px}.fbt-face svg{width:40px;height:40px}.fbt-row{margin-top:26px}.fbt-send{min-height:52px;padding:0 32px}.fbt-x{top:20px;right:20px}}' +
+		'@media (prefers-reduced-motion:reduce){.fbt-face{transition:none}.fbt-face:hover{transform:none}}' +
 		'@media print{.fbt-tab,.fbt-panel{display:none}}';
 
 	function el(tag, cls, text) {
@@ -68,14 +77,65 @@
 		close.setAttribute('aria-label', 'Close feedback');
 		panel.appendChild(close);
 		panel.appendChild(el('p', 'fbt-k', cfg.area === 'dashboard' ? 'MySBDC dashboard' : 'NorCal SBDC website'));
-		var title = el('h2', 'fbt-h', 'Share feedback');
+		var title = el('div', 'fbt-h', 'Share feedback');
 		title.id = 'fbt-title';
+		title.setAttribute('role', 'heading');
+		title.setAttribute('aria-level', '2');
 		panel.appendChild(title);
 
 		var form = el('form');
 		form.noValidate = false;
+		// Optional five-point page rating, drawn as line faces.
+		var NS = 'http://www.w3.org/2000/svg';
+		var MOUTHS = ['M8.2 16.6c1.1-2.4 6.5-2.4 7.6 0', 'M8.6 15.9c1.4-1.2 5.4-1.2 6.8 0', 'M8.8 15.2h6.4', 'M8.6 14.6c1.4 1.3 5.4 1.3 6.8 0', 'M7.8 13.8c1.2 3.4 7.2 3.4 8.4 0'];
+		var WORDS = ['Poor', 'Fair', 'Okay', 'Good', 'Great'];
+		var rating = 0;
+		var rate = el('fieldset', 'fbt-rate');
+		rate.appendChild(el('legend', '', 'How is this page overall?'));
+		var faces = el('div', 'fbt-faces');
+		faces.setAttribute('role', 'radiogroup');
+		faces.setAttribute('aria-label', 'Page rating, optional');
+		var faceBtns = WORDS.map(function (word, i) {
+			var b = el('button', 'fbt-face');
+			b.type = 'button';
+			b.setAttribute('role', 'radio');
+			b.setAttribute('aria-checked', 'false');
+			b.setAttribute('aria-label', (i + 1) + ' of 5, ' + word);
+			var svg = document.createElementNS(NS, 'svg');
+			svg.setAttribute('viewBox', '0 0 24 24');
+			svg.setAttribute('aria-hidden', 'true');
+			[['circle', { cx: 12, cy: 12, r: 10 }], ['path', { d: 'M9 9.6v.9M15 9.6v.9' }], ['path', { d: MOUTHS[i] }]].forEach(function (part) {
+				var n = document.createElementNS(NS, part[0]);
+				for (var k in part[1]) n.setAttribute(k, part[1][k]);
+				svg.appendChild(n);
+			});
+			b.appendChild(svg);
+			b.appendChild(el('span', '', word));
+			b.addEventListener('click', function () { setRating(rating === i + 1 ? 0 : i + 1); });
+			b.addEventListener('keydown', function (e) {
+				var to = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : -1;
+				if (to < 0 || to > 4) return;
+				e.preventDefault();
+				setRating(to + 1);
+				faceBtns[to].focus();
+			});
+			faces.appendChild(b);
+			return b;
+		});
+		rate.appendChild(faces);
 		var notes = field('What did you notice?', 'textarea', 'notes');
 		notes.input.maxLength = 4000;
+		function setRating(n) {
+			rating = n;
+			faceBtns.forEach(function (b, i) {
+				b.setAttribute('aria-checked', i + 1 === n ? 'true' : 'false');
+				b.tabIndex = (n ? i + 1 === n : i === 0) ? 0 : -1;
+			});
+			// A rating alone is enough to send; without one, a note is needed.
+			notes.input.required = !n;
+			notes.wrap.firstChild.textContent = n ? 'Why that rating? (optional)' : 'What did you notice?';
+		}
+		setRating(0);
 		var page = field('Page', 'input', 'url', 'text');
 		var name = field('Your name', 'input', 'name', 'text');
 		name.input.autocomplete = 'name';
@@ -96,6 +156,7 @@
 		msg.setAttribute('role', 'status');
 		row.appendChild(send);
 		row.appendChild(msg);
+		form.appendChild(rate);
 		form.appendChild(notes.wrap);
 		form.appendChild(page.wrap);
 		form.appendChild(two);
@@ -141,6 +202,7 @@
 			done.hidden = true;
 			form.hidden = false;
 			notes.input.value = '';
+			setRating(0);
 			msg.textContent = '';
 			notes.input.focus();
 		});
@@ -153,6 +215,7 @@
 			var data = {
 				area: cfg.area === 'dashboard' ? 'MySBDC dashboard' : 'Website',
 				url: page.input.value.trim(),
+				rating: rating ? rating + ' of 5 (' + WORDS[rating - 1] + ')' : '',
 				notes: notes.input.value.trim(),
 				name: name.input.value.trim(),
 				email: email.input.value.trim(),
