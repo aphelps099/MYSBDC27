@@ -1,51 +1,53 @@
 /* Training session page (December 10, 2026): one event from MySBDC, shown as a preview.
-   Navy title band, then the facts and "Sign in to register" beside the description on cream.
+   It follows the dashboard's event page: back link, caps label, serif title over a red rule, the
+   description at left and a details card at right. Here the card's one action is "Sign in to register".
    The content between the <!--ev:…--> marks in training/event/index.html is filled in by the theme. */
-html body #main.ev{--x:max(48px,calc((100vw - 1200px)/2))}
-html body #main.ev .ev-open{padding:calc(var(--nav-h,96px) + 28px) var(--x) 72px;background:#1d2c3d;color:#f6f1e6}
-html body #main.ev .ev-back{display:inline-block;padding-bottom:4px;border-bottom:2px solid transparent;font:700 12px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C5E3EE;text-decoration:none}
-html body #main.ev .ev-back::before{content:"";display:inline-block;width:7px;height:7px;margin:0 12px 1px 2px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg)}
-html body #main.ev .ev-back:is(:hover,:focus-visible){border-bottom-color:#C5E3EE}
-html body #main.ev .ev-back:focus-visible,html body #main.ev .ev-body a:focus-visible{outline:3px solid #8fc5d9;outline-offset:4px}
-html body #main.ev .ev-cap{margin:44px 0 0;font:700 13px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C5E3EE}
-html body #main.ev h1{max-width:20ch;margin:18px 0 0;font:400 clamp(36px,4.4vw,64px)/1 "Quadrant Notepad","proxima-sera",Georgia,serif;letter-spacing:-.02em;color:#f6f1e6;text-wrap:balance}
+html body #main.ev{--x:max(48px,calc((100vw - 1200px)/2));background:#f6f1e6}
+html body #main.ev .ev-page{padding:calc(var(--nav-h,96px) + 32px) var(--x) var(--ry,80px);background:#f6f1e6;color:#1d2c3d}
+html body #main.ev .ev-back{display:inline-block;padding-bottom:8px;border-bottom:2px solid #C23C3C;font:700 13px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#1d2c3d;text-decoration:none}
+html body #main.ev .ev-back:is(:hover,:focus-visible){border-bottom-color:#1d2c3d}
+html body #main.ev :is(.ev-back,.ev-text a,.ev-card a):focus-visible{outline:3px solid #2e5673;outline-offset:4px}
+html body #main.ev .ev-cap{margin:52px 0 0;font:700 13px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#2e5673}
+html body #main.ev h1{max-width:22ch;margin:14px 0 0;font:400 clamp(36px,4.4vw,64px)/1 "Quadrant Notepad","proxima-sera",Georgia,serif;letter-spacing:-.02em;color:#1d2c3d;text-wrap:balance}
 html body #main.ev h1 .ad-rule{display:inline}
 html body #main.ev h1 .ad-rule::after{content:none}
 html body #main.ev h1::after{content:"";display:block;width:var(--ev-rule,220px);max-width:100%;height:5px;margin-top:10px;background:#C23C3C}
 
-html body #main.ev .ev-body{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px 96px;align-items:start;padding:var(--ry,80px) var(--x);background:#f6f1e6;color:#1d2c3d}
-html body #main.ev .ev-date{display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;width:124px;height:124px;margin:0;padding:11px 12px 10px;border:2px solid #1d2c3d;border-radius:6px;color:#1d2c3d}
-html body #main.ev .ev-date span{font:700 11px/1 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
-html body #main.ev .ev-date b{margin-left:-.04em;font:400 66px/.9 "Quadrant Notepad","proxima-sera",Georgia,serif}
-html body #main.ev .ev-date i{font:600 12px/1.2 "proxima-nova",Arial,sans-serif;font-style:normal}
-html body #main.ev .ev-facts dl{display:grid;gap:22px;margin:40px 0 0}
-html body #main.ev .ev-facts dt{font:700 11px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4a5565}
-html body #main.ev .ev-facts dd{margin:4px 0 0;font:400 20px/1.35 "proxima-nova",Arial,sans-serif;color:#1d2c3d}
-html body #main.ev .ev-action{margin-top:48px}
-html body #main.ev .ev-action .ad-btn{margin-top:0}
-html body #main.ev .ev-note{margin:16px 0 0;font:400 16px/1.4 "proxima-nova",Arial,sans-serif;color:#4a5565}
-html body #main.ev .ev-closed{margin:0;font-size:20px;font-weight:600;color:#1d2c3d}
-html body #main.ev .ev-k{margin:0;font:700 13px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4a5565}
-html body #main.ev .ev-text{margin-top:26px;max-width:62ch;font:400 20px/1.6 "proxima-nova",Arial,sans-serif;color:#1d2c3d;overflow-wrap:anywhere}
-html body #main.ev .ev-text>:first-child{margin-top:0;font:400 clamp(24px,2.2vw,30px)/1.3 "Quadrant Notepad","proxima-sera",Georgia,serif;letter-spacing:-.01em}
+html body #main.ev .ev-body{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:56px 88px;align-items:start;margin-top:64px}
+html body #main.ev .ev-text{max-width:62ch;font:400 20px/1.6 "proxima-nova",Arial,sans-serif;color:#1d2c3d;overflow-wrap:anywhere}
+html body #main.ev .ev-text>:first-child{margin-top:0}
 html body #main.ev .ev-text :is(p,ul,ol){margin:1.1em 0 0;max-width:none}
 html body #main.ev .ev-text :is(ul,ol){padding-left:1.2em}
 html body #main.ev .ev-text li{margin-top:.4em}
 html body #main.ev .ev-text :is(h1,h2,h3,h4,h5,h6){margin:1.6em 0 0;font:600 22px/1.25 "proxima-nova",Arial,sans-serif;letter-spacing:-.01em;color:#1d2c3d}
 html body #main.ev .ev-text a{color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:#C23C3C;text-underline-offset:4px}
 
-@media(max-width:900px){
-  html body #main.ev .ev-body{grid-template-columns:minmax(0,1fr);gap:56px}
+html body #main.ev .ev-card{box-sizing:border-box;padding:40px 40px 44px;border-radius:8px;background:#fffdf8;color:#1d2c3d}
+html body #main.ev .ev-day{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:0 20px;margin:0}
+html body #main.ev .ev-day b{grid-row:1;font:400 88px/.82 "Quadrant Notepad","proxima-sera",Georgia,serif;letter-spacing:-.03em}
+html body #main.ev .ev-day i{grid-row:1;padding-top:10px;font:400 30px/1.1 "Quadrant Notepad","proxima-sera",Georgia,serif;font-style:normal;letter-spacing:-.01em}
+html body #main.ev .ev-day span{grid-column:1/-1;margin-top:22px;font:700 13px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#2e5673}
+html body #main.ev .ev-card dl{display:grid;gap:20px;margin:30px 0 0;padding-top:30px;border-top:2px dotted #1d2c3d59}
+html body #main.ev .ev-card dl:empty{display:none}
+html body #main.ev .ev-card dt{font:700 11px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4a5565}
+html body #main.ev .ev-card dd{margin:3px 0 0;font:600 20px/1.3 "proxima-nova",Arial,sans-serif;color:#1d2c3d}
+html body #main.ev .ev-action{margin-top:44px}
+html body #main.ev .ev-action .ad-btn{display:flex;justify-content:center;box-sizing:border-box;width:100%;margin-top:0;text-align:center}
+html body #main.ev .ev-note{margin:14px 0 0;font:400 16px/1.4 "proxima-nova",Arial,sans-serif;color:#4a5565;text-align:center}
+html body #main.ev .ev-closed{margin:0;padding:18px 20px;border-radius:8px;background:#C5E3EE;font-size:18px;font-weight:600;color:#1d2c3d;text-align:left}
+
+@media(max-width:1000px){
+  html body #main.ev .ev-body{grid-template-columns:minmax(0,1fr);gap:48px}
+  html body #main.ev .ev-card{order:-1;max-width:460px}
 }
 @media(max-width:760px){
   html body #main.ev{--x:5%}
-  html body #main.ev .ev-open{padding:calc(var(--nav-h,76px) + 36px) var(--x) 52px}
-  html body #main.ev .ev-cap{margin-top:40px}
-  html body #main.ev .ev-body{padding:56px var(--x) 64px}
-  html body #main.ev .ev-date{width:96px;height:96px;padding:8px 9px 7px}
-  html body #main.ev .ev-date b{font-size:50px}
-  html body #main.ev .ev-facts dl{grid-template-columns:1fr 1fr;gap:20px 24px;margin-top:32px}
-  html body #main.ev .ev-facts dd{font-size:18px}
+  html body #main.ev .ev-page{padding:calc(var(--nav-h,76px) + 32px) var(--x) 64px}
+  html body #main.ev .ev-cap{margin-top:36px}
+  html body #main.ev .ev-body{margin-top:44px;gap:40px}
+  html body #main.ev .ev-card{max-width:none;padding:28px 24px 30px}
+  html body #main.ev .ev-day b{font-size:68px}
+  html body #main.ev .ev-day i{font-size:24px}
+  html body #main.ev .ev-card dd{font-size:18px}
   html body #main.ev .ev-text{font-size:18px}
-  html body #main.ev .ev-action .ad-btn{display:flex;justify-content:center;width:100%}
 }

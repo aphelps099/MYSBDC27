@@ -147,6 +147,13 @@ function mysbdc_event_date_tile( $event ) {
 	return '<span>' . esc_html( gmdate( 'M', $stamp ) ) . '</span><b>' . esc_html( gmdate( 'd', $stamp ) ) . '</b><i>' . esc_html( gmdate( 'l', $stamp ) ) . '</i>';
 }
 
+/** The details card's date: day, weekday, then month and year. */
+function mysbdc_event_date_card( $event ) {
+	$stamp = mysbdc_event_stamp( $event['start_date'] );
+
+	return '<b>' . esc_html( gmdate( 'j', $stamp ) ) . '</b><i>' . esc_html( gmdate( 'l', $stamp ) ) . '</i><span>' . esc_html( gmdate( 'M Y', $stamp ) ) . '</span>';
+}
+
 /** "Online · 9 am–10 am" or "In person · Arcata · 11 am–2 pm". */
 function mysbdc_event_meta( $event ) {
 	$parts = array( mysbdc_event_kind_label( $event ) );
@@ -169,7 +176,6 @@ function mysbdc_event_row( $event ) {
 		. '<p class="tc-date" aria-hidden="true">' . mysbdc_event_date_tile( $event ) . '</p>'
 		. '<div class="tc-main"><p class="tc-meta">' . esc_html( mysbdc_event_meta( $event ) ) . '</p>'
 		. '<h4><a href="' . esc_url( $url ) . '">' . esc_html( $title ) . '</a></h4>'
-		. ( '' !== (string) $event['summary'] ? '<p class="tc-sum">' . esc_html( $event['summary'] ) . '</p>' : '' )
 		. '</div>'
 		. '<a class="tc-reg" href="' . esc_url( $url ) . '" aria-label="' . esc_attr( 'View details: ' . $title ) . '">View details</a>'
 		. '</li>';
@@ -219,7 +225,7 @@ function mysbdc_event_facts( $event ) {
 		$date = gmdate( 'F j', $start ) . ' to ' . gmdate( 'F j, Y', $end );
 	}
 
-	$facts = array( 'Date' => esc_html( $date ) );
+	$facts = $end > $start ? array( 'Dates' => esc_html( $date ) ) : array();
 	if ( '' !== mysbdc_event_time( $event ) ) {
 		$facts['Time'] = esc_html( mysbdc_event_time( $event ) . ' Pacific' );
 	}
@@ -276,7 +282,7 @@ function mysbdc_events_fill_event( $markup, $event ) {
 	$parts = array(
 		'kind'        => esc_html( mysbdc_event_kind_label( $event ) ),
 		'title'       => esc_html( $event['title'] ),
-		'date-tile'   => mysbdc_event_date_tile( $event ),
+		'date-card'   => mysbdc_event_date_card( $event ),
 		'facts'       => mysbdc_event_facts( $event ),
 		'action'      => mysbdc_event_action( $event ),
 		'description' => wp_kses_post( isset( $event['description'] ) ? (string) $event['description'] : '' ),
