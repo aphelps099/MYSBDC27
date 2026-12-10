@@ -22,7 +22,7 @@
 		'.fbt-face{display:flex;flex-direction:column;align-items:center;gap:7px;margin:0;padding:12px 2px 10px;border:1px solid transparent;border-radius:10px;background:#f3eee2;color:#1d2c3d;font:700 10px/1 "proxima-nova","Proxima Nova",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background-color .15s,transform .15s}' +
 		'.fbt-face svg{display:block;width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}' +
 		'.fbt-face:hover{background:#e6dfd0;transform:translateY(-2px)}' +
-		'.fbt-face[aria-checked="true"]{background:#1d2c3d;color:#C5E3EE}' +
+		'.fbt-face[aria-checked="true"]{background:#C5E3EE;color:#1d2c3d;border-color:#1d2c3d}' +
 		'.fbt-f{display:block;margin:16px 0 0}' +
 		'.fbt-f span{display:block;margin:0 0 6px;font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#4a5565}' +
 		'.fbt-f :is(input,textarea){display:block;width:100%;margin:0;padding:11px 13px;border:1px solid #8a8f92;border-radius:10px;background:#faf7f0;color:#1d2c3d;font:400 16px/1.4 "proxima-nova","Proxima Nova",Arial,sans-serif}' +
