@@ -27,3 +27,9 @@
   html body #main .sj-body{padding-top:72px;padding-bottom:var(--ry)}
   html body #main .story-title-band{padding-bottom:72px}
 }
+
+/* Buttons, December 10, 2026: every button on the public site is pill-shaped, after the MySBDC
+   dashboard. One rule here, loaded last, rather than a radius in each page's stylesheet; the
+   :not(#_) pairs only raise its weight above the older square-corner rules. Text links with a red
+   underline are not buttons and stay as they are. */
+html body :is(.site-nav-cta,.site-menu-cta,.sn-submit,.skip-link,.concept-button,.ps-pill,.ad-btn,.pf-btn,.sp-pill,.nb-pill,.ft-pill,.pa-button,.bl-button,.a5-open-cta,.hero-stroke,.rg-next,.st-load,.rb-learn-link,.tc-more,.od-link,.sp-hero-copy button,.btn):not(#_):not(#_):not(#_){border-radius:999px!important}
