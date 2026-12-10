@@ -154,14 +154,18 @@ function mysbdc_event_date_card( $event ) {
 	return '<b>' . esc_html( gmdate( 'j', $stamp ) ) . '</b><i>' . esc_html( gmdate( 'l', $stamp ) ) . '</i><span>' . esc_html( gmdate( 'M Y', $stamp ) ) . '</span>';
 }
 
-/** "Online · 9 am–10 am" or "In person · Arcata · 11 am–2 pm". */
+/**
+ * "Online · 9 am–10 am" or "In person · Arcata · 11 am–2 pm", as markup: the format and the time
+ * each carry a small line icon (camera or map pin, and a clock), after the MySBDC dashboard.
+ */
 function mysbdc_event_meta( $event ) {
-	$parts = array( mysbdc_event_kind_label( $event ) );
-	if ( 'in-person' === mysbdc_event_kind( $event ) && ! empty( $event['location']['city'] ) ) {
-		$parts[] = $event['location']['city'];
+	$kind  = mysbdc_event_kind( $event );
+	$parts = array( '<span class="ev-i ev-i--' . esc_attr( $kind ) . '">' . esc_html( mysbdc_event_kind_label( $event ) ) . '</span>' );
+	if ( 'in-person' === $kind && ! empty( $event['location']['city'] ) ) {
+		$parts[] = esc_html( $event['location']['city'] );
 	}
 	if ( '' !== mysbdc_event_time( $event ) ) {
-		$parts[] = mysbdc_event_time( $event );
+		$parts[] = '<span class="ev-i ev-i--time">' . esc_html( mysbdc_event_time( $event ) ) . '</span>';
 	}
 
 	return implode( ' · ', $parts );
@@ -174,7 +178,7 @@ function mysbdc_event_row( $event ) {
 
 	return '<li class="tc-row" data-format="' . esc_attr( mysbdc_event_kind( $event ) ) . '">'
 		. '<p class="tc-date" aria-hidden="true">' . mysbdc_event_date_tile( $event ) . '</p>'
-		. '<div class="tc-main"><p class="tc-meta">' . esc_html( mysbdc_event_meta( $event ) ) . '</p>'
+		. '<div class="tc-main"><p class="tc-meta">' . mysbdc_event_meta( $event ) . '</p>'
 		. '<h4><a href="' . esc_url( $url ) . '">' . esc_html( $title ) . '</a></h4>'
 		. '</div>'
 		. '<a class="tc-reg" href="' . esc_url( $url ) . '" aria-label="' . esc_attr( 'View details: ' . $title ) . '">View details</a>'
@@ -191,7 +195,7 @@ function mysbdc_event_next( $event ) {
 		. '<p class="ad-label">Next up · ' . esc_html( mysbdc_event_kind_label( $event ) ) . '</p>'
 		. '<p class="tn-next-date" aria-label="' . esc_attr( gmdate( 'l, F j', $stamp ) ) . '">' . mysbdc_event_date_tile( $event ) . '</p>'
 		. '<h2><a href="' . esc_url( $url ) . '">' . esc_html( $title ) . '</a></h2>'
-		. '<p class="tn-next-time">' . esc_html( mysbdc_event_time( $event ) ) . '</p>'
+		. '<p class="tn-next-time ev-i ev-i--time">' . esc_html( mysbdc_event_time( $event ) ) . '</p>'
 		. '<a class="ad-btn" href="' . esc_url( $url ) . '" aria-label="' . esc_attr( 'View details: ' . $title ) . '">View details</a>'
 		. '</aside>';
 }
@@ -256,7 +260,9 @@ function mysbdc_event_facts( $event ) {
 
 	$html = '';
 	foreach ( $facts as $label => $value ) {
-		$html .= '<div><dt>' . esc_html( $label ) . '</dt><dd>' . $value . '</dd></div>';
+		// Time and format carry the dashboard's small icons: a clock, and a camera or a map pin.
+		$icon = 'Time' === $label ? 'time' : ( 'Format' === $label ? mysbdc_event_kind( $event ) : '' );
+		$html .= '<div><dt>' . esc_html( $label ) . '</dt><dd' . ( $icon ? ' class="ev-i ev-i--' . esc_attr( $icon ) . '"' : '' ) . '>' . $value . '</dd></div>';
 	}
 
 	return $html;
