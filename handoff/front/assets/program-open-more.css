@@ -76,3 +76,24 @@
   .pm-people{gap:24px}
   .pm-people img{width:132px;height:165px}
 }
+
+/* Tech Futures Group, December 2026: "What it is" as one column with a lead paragraph,
+   "Who it's for" as three ruled columns, "What you get" on a full-width pool band. */
+:root{--pr:3px solid #1d2c3d}
+.pf-page main>section.pt-about,.pf-page main>section.pt-getband{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:6%}
+.pf-page main>section.pt-pool-band{background:#c5e3ee;box-shadow:0 0 0 100vmax #c5e3ee;clip-path:inset(0 -100vmax);padding-top:80px;padding-bottom:84px}
+.pt-lede{font-size:clamp(30px,3.1vw,46px);line-height:1.14;max-width:22ch;text-wrap:balance;margin:0}
+.pf-page main .pt-lead{margin:32px 0 0;max-width:34em;font-size:24px;line-height:1.45;text-wrap:pretty}
+.pf-page main .pt-body{margin:22px 0 0;max-width:38em;font-size:19px;line-height:1.55;text-wrap:pretty}
+.pf-page main>section.pt-ruled{display:block;padding-top:80px;padding-bottom:0}
+.pf-page main>section.pt-ruled>h2.pf-cap{margin-bottom:28px}
+.pf-page main .pt-where{margin:22px 0 0;font-size:17px;color:#4a5565}
+.pt-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:var(--pr);border-bottom:var(--pr)}
+.pt-3>div{padding:40px 40px 56px}
+.pt-3>div:first-child{padding-left:0}
+.pt-3>div+div{border-left:var(--pr)}
+.pf-page main .pt-3 h3{margin:0;font-size:40px;line-height:1.1}
+.pf-page main .pt-3 h3+p{margin:12px 0 0;font-size:18px;line-height:1.5}
+.pf-page main>section.pt-getband{margin-top:80px}
+.pf-page main>section.pt-ruled+section.pf-figs,.pf-page main>section.pt-getband+section.pf-figs{padding-top:80px}
+@media(max-width:900px){.pf-page main>section.pt-about,.pf-page main>section.pt-getband{grid-template-columns:minmax(0,1fr);gap:28px}.pf-page main>section.pt-pool-band{padding-top:48px;padding-bottom:52px}.pf-page main .pt-lead{font-size:20px;margin-top:22px}.pf-page main>section.pt-ruled{padding-top:48px}.pt-3{grid-template-columns:minmax(0,1fr)}.pt-3>div{padding:24px 0 30px}.pt-3>div+div{border-left:0;border-top:var(--pr)}.pf-page main .pt-3 h3{margin-top:18px;font-size:28px}.pf-page main>section.pt-getband{margin-top:48px}}
