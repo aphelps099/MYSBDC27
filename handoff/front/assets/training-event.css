@@ -1,6 +1,6 @@
 /* Training session page (December 10, 2026): one event from MySBDC, shown as a preview.
    It follows the dashboard's event page: back link, caps label, serif title over a red rule, the
-   description at left and a details card at right. Here the card's one action is "Sign in to register".
+   description at left and a details card at right, with the dashboard's rounded card and pill button. Here the card's one action is "Sign in to register".
    The content between the <!--ev:…--> marks in training/event/index.html is filled in by the theme. */
 html body #main.ev{--x:max(48px,calc((100vw - 1200px)/2));background:#f6f1e6}
 html body #main.ev .ev-page{padding:calc(var(--nav-h,96px) + 32px) var(--x) var(--ry,80px);background:#f6f1e6;color:#1d2c3d}
@@ -22,7 +22,7 @@ html body #main.ev .ev-text li{margin-top:.4em}
 html body #main.ev .ev-text :is(h1,h2,h3,h4,h5,h6){margin:1.6em 0 0;font:600 22px/1.25 "proxima-nova",Arial,sans-serif;letter-spacing:-.01em;color:#1d2c3d}
 html body #main.ev .ev-text a{color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:#C23C3C;text-underline-offset:4px}
 
-html body #main.ev .ev-card{box-sizing:border-box;padding:40px 40px 44px;border-radius:8px;background:#fffdf8;color:#1d2c3d}
+html body #main.ev .ev-card{box-sizing:border-box;padding:40px 40px 44px;border-radius:16px;background:#fffdf8;color:#1d2c3d}
 html body #main.ev .ev-day{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:0 20px;margin:0}
 html body #main.ev .ev-day b{grid-row:1;font:400 88px/.82 "Quadrant Notepad","proxima-sera",Georgia,serif;letter-spacing:-.03em}
 html body #main.ev .ev-day i{grid-row:1;padding-top:10px;font:400 30px/1.1 "Quadrant Notepad","proxima-sera",Georgia,serif;font-style:normal;letter-spacing:-.01em}
@@ -32,9 +32,9 @@ html body #main.ev .ev-card dl:empty{display:none}
 html body #main.ev .ev-card dt{font:700 11px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4a5565}
 html body #main.ev .ev-card dd{margin:3px 0 0;font:600 20px/1.3 "proxima-nova",Arial,sans-serif;color:#1d2c3d}
 html body #main.ev .ev-action{margin-top:44px}
-html body #main.ev .ev-action .ad-btn{display:flex;justify-content:center;box-sizing:border-box;width:100%;margin-top:0;text-align:center}
+html body #main.ev .ev-action .ad-btn{display:flex;justify-content:center;box-sizing:border-box;width:100%;margin-top:0;text-align:center;min-height:60px;align-items:center;border-radius:999px!important}
 html body #main.ev .ev-note{margin:14px 0 0;font:400 16px/1.4 "proxima-nova",Arial,sans-serif;color:#4a5565;text-align:center}
-html body #main.ev .ev-closed{margin:0;padding:18px 20px;border-radius:8px;background:#C5E3EE;font-size:18px;font-weight:600;color:#1d2c3d;text-align:left}
+html body #main.ev .ev-closed{margin:0;padding:18px 22px;border-radius:14px;background:#C5E3EE;font-size:18px;font-weight:600;color:#1d2c3d;text-align:left}
 
 @media(max-width:1000px){
   html body #main.ev .ev-body{grid-template-columns:minmax(0,1fr);gap:48px}
