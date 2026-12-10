@@ -338,7 +338,7 @@ return array(
 	'stories/cha-cha-sweets/' => array(
 		'name'        => 'stories--cha-cha-sweets',
 		'title'       => 'Cha-Cha Sweets — Norcal SBDC',
-		'description' => 'How Angel Rodriguez started Cha-Cha Sweets at 18 and reached six-figure sales in three years with the Solano-Napa SBDC.',
+		'description' => 'How Angel Rodriguez started Cha-Cha Sweets at 18 and reached six-figure sales in three years with the SBDC.',
 		'body_class'  => 'concept-page home-tone cs-page',
 		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-disclosures.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-footer-close.css' ), array( 'asset', 'assets/site-motion.css' ), array( 'asset', 'assets/story.css' ), array( 'asset', 'assets/story-collage.css' ), array( 'asset', 'assets/site-rhythm.css' ) ),
 		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-disclosures.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
@@ -347,7 +347,7 @@ return array(
 	'stories/circosphere/' => array(
 		'name'        => 'stories--circosphere',
 		'title'       => 'Circosphere — Norcal SBDC',
-		'description' => 'How Circosphere, a woman-owned cirque entertainment company, recovered from COVID-19 with relief funding and an East Bay SBDC advisor.',
+		'description' => 'How Circosphere, a woman-owned cirque entertainment company, recovered from COVID-19 with relief funding and an SBDC advisor.',
 		'body_class'  => 'concept-page home-tone cs-page',
 		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-disclosures.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-footer-close.css' ), array( 'asset', 'assets/site-motion.css' ), array( 'asset', 'assets/story.css' ), array( 'asset', 'assets/story-collage.css' ), array( 'asset', 'assets/site-rhythm.css' ) ),
 		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-disclosures.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
@@ -374,7 +374,7 @@ return array(
 	'stories/kamet-automation/' => array(
 		'name'        => 'stories--kamet-automation',
 		'title'       => 'Kamet Automation — Norcal SBDC',
-		'description' => 'How Kamet Automation brought its first product to market with the San Francisco SBDC and Tech Futures Group, and was named Client of the Year for 2024.',
+		'description' => 'How Kamet Automation brought its first product to market with the SBDC and Tech Futures Group, and was named Client of the Year for 2024.',
 		'body_class'  => 'concept-page home-tone cs-page',
 		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-disclosures.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-footer-close.css' ), array( 'asset', 'assets/site-motion.css' ), array( 'asset', 'assets/story.css' ), array( 'asset', 'assets/story-collage.css' ), array( 'asset', 'assets/site-rhythm.css' ) ),
 		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-disclosures.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
@@ -401,7 +401,7 @@ return array(
 	'stories/rep-it-out/' => array(
 		'name'        => 'stories--rep-it-out',
 		'title'       => 'Rep It Out — Norcal SBDC',
-		'description' => 'How coach David Cruz secured $713,000 to open Rep It Out, an indoor baseball and softball training facility in Vallejo, with the Solano-Napa SBDC.',
+		'description' => 'How coach David Cruz secured $713,000 to open Rep It Out, an indoor baseball and softball training facility in Vallejo, with the SBDC.',
 		'body_class'  => 'concept-page home-tone cs-page',
 		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-disclosures.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-footer-close.css' ), array( 'asset', 'assets/site-motion.css' ), array( 'asset', 'assets/story.css' ), array( 'asset', 'assets/story-collage.css' ), array( 'asset', 'assets/site-rhythm.css' ) ),
 		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-disclosures.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
@@ -410,7 +410,7 @@ return array(
 	'stories/seal-rock-dental/' => array(
 		'name'        => 'stories--seal-rock-dental',
 		'title'       => 'Seal Rock Dental Care — Norcal SBDC',
-		'description' => 'How Dr. Joshua Sanchez reopened a dental office closed since 2014 and built Seal Rock Dental Care to 21 jobs with the Santa Cruz SBDC.',
+		'description' => 'How Dr. Joshua Sanchez reopened a dental office closed since 2014 and built Seal Rock Dental Care to 21 jobs with the SBDC.',
 		'body_class'  => 'concept-page home-tone cs-page',
 		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-disclosures.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-footer-close.css' ), array( 'asset', 'assets/site-motion.css' ), array( 'asset', 'assets/story.css' ), array( 'asset', 'assets/story-collage.css' ), array( 'asset', 'assets/site-rhythm.css' ) ),
 		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-disclosures.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
@@ -428,7 +428,7 @@ return array(
 	'stories/yarrow-goods/' => array(
 		'name'        => 'stories--yarrow-goods',
 		'title'       => 'Yarrow Goods — Norcal SBDC',
-		'description' => 'How Grace and Oliver Estrada secured $138,000 in funding to grow Yarrow Goods with the Marin SBDC.',
+		'description' => 'How Grace and Oliver Estrada secured $138,000 in funding to grow Yarrow Goods with the SBDC.',
 		'body_class'  => 'concept-page home-tone cs-page',
 		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/datalands-concept-v3/concept.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-disclosures.css' ), array( 'asset', 'assets/home-tone.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-footer-close.css' ), array( 'asset', 'assets/site-motion.css' ), array( 'asset', 'assets/story.css' ), array( 'asset', 'assets/story-collage.css' ), array( 'asset', 'assets/site-rhythm.css' ) ),
 		'scripts'     => array( array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-disclosures.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
