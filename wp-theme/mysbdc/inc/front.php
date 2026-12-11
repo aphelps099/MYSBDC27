@@ -233,6 +233,17 @@ function mysbdc_front_serve() {
 	if ( null === $route ) {
 		return;
 	}
+	// The earlier sign-up page gives way to the registration form, and a program code travels with it.
+	if ( 'join/' === $route ) {
+		$register = 'https://my.norcalsbdc.org/register/';
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Reading the address only.
+		$program = isset( $_GET['program'] ) ? preg_replace( '/[^A-Za-z0-9_-]/', '', (string) wp_unslash( $_GET['program'] ) ) : '';
+		if ( '' !== $program ) {
+			$register = add_query_arg( 'program', rawurlencode( $program ), $register );
+		}
+		wp_redirect( $register, 302 ); // phpcs:ignore WordPress.Security.SafeRedirect.wp_redirect_wp_redirect -- A fixed address on the MySBDC site.
+		exit;
+	}
 	// "/advising" belongs at "/advising/".
 	$path = mysbdc_front_request_path();
 	if ( '' !== $path && '/' !== substr( $path, -1 ) ) {
