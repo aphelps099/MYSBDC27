@@ -8,7 +8,7 @@
 
 /* December 4: two halves. A navy introduction (caps label, serif headline on the berry rule, one line about
    the newsletter) beside a cream form with compact fields. On phones the introduction sits above the form. */
-.site-news-dialog{box-sizing:border-box;width:min(880px,calc(100% - 32px));max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:0;border:0;border-radius:6px;overflow:auto;background:#f6f1e6;color:#1d2c3d;font-family:var(--nova,"proxima-nova",Arial,Helvetica,sans-serif)}
+.site-news-dialog{box-sizing:border-box;width:min(880px,calc(100% - 32px));max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:0;border:0;border-radius:14px;overflow:auto;background:#f6f1e6;color:#1d2c3d;font-family:var(--nova,"proxima-nova",Arial,Helvetica,sans-serif)}
 .site-news-dialog::backdrop{background:#0f1c2de0}
 .site-news-dialog .sn-inner{position:relative;display:grid;grid-template-columns:minmax(0,380fr) minmax(0,500fr)}
 .site-news-dialog .sn-close{position:absolute;top:8px;right:14px;min-height:44px;padding:0 8px;border:0;background:none;color:inherit;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
@@ -20,22 +20,33 @@
 .site-news-dialog .sn-intro .sn-lead{margin:22px 0 0;font-size:18px;line-height:1.5;color:#e6ebf0}
 .site-news-dialog .sn-intro .sn-fine{margin:auto 0 0;padding-top:40px;font-size:13px;line-height:1.5;color:#8fc5d9}
 
-.site-news-dialog form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:18px 18px;margin:0;padding:64px 44px 48px}
-/* December 7: fields after the registration form. Each field is a navy-edged box with its caps label inside;
-   the active one gains a second, heavier navy line around it. Autofill keeps the paper colour. */
-.site-news-dialog .sn-field{position:relative;display:flex;flex-direction:column;gap:6px;min-width:0;box-sizing:border-box;padding:12px 14px 10px;border:2px solid #1d2c3d;background:#fffdf8;cursor:text}
+.site-news-dialog form{display:grid;grid-template-columns:minmax(0,1fr);align-content:center;gap:20px;margin:0;padding:64px 44px 48px}
+/* December 11: the MySBDC registration field. The fields share one rounded box with fine lines between
+   them, each with a sentence-case label above what is typed; the active one gains a navy line inside its
+   edge. Autofill keeps the paper colour. */
+.site-news-dialog .sn-group{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid #8a8f92;border-radius:14px;background:#faf7f0;overflow:hidden}
+.site-news-dialog .sn-field{position:relative;display:flex;flex-direction:column;justify-content:center;gap:6px;min-width:0;min-height:75px;box-sizing:border-box;padding:12px 16px 11px;border-top:1px solid #8a8f92;background:#faf7f0;cursor:text;transition:background-color .2s,box-shadow .2s}
+.site-news-dialog .sn-field:nth-child(-n+2){border-top:0}
+.site-news-dialog .sn-field:nth-child(2){border-left:1px solid #8a8f92}
 .site-news-dialog .sn-wide{grid-column:1/-1}
-.site-news-dialog label{font-size:11px;font-weight:800;letter-spacing:.16em;line-height:1.4;text-transform:uppercase;color:#1d2c3d}
-.site-news-dialog input{box-sizing:border-box;width:100%;height:30px;padding:0;border:0;border-radius:0;background:transparent;color:#1d2c3d;font:inherit;font-size:19px;line-height:1.3}
+.site-news-dialog label{margin-top:4px;font-size:13.5px;font-weight:600;letter-spacing:0;line-height:1.35;text-transform:none;color:#4a5565}
+.site-news-dialog input{box-sizing:border-box;width:100%;height:24px;padding:0;border:0;border-radius:0;background:transparent;color:#1d2c3d;font:inherit;font-size:17px;line-height:1.3}
 .site-news-dialog input:focus{outline:0}
-.site-news-dialog input:is(:-webkit-autofill,:autofill){-webkit-text-fill-color:#1d2c3d;box-shadow:0 0 0 40px #fffdf8 inset;caret-color:#1d2c3d}
-.site-news-dialog .sn-field:focus-within{z-index:1;box-shadow:0 0 0 3px #fffdf8}
-.site-news-dialog .sn-field:focus-within::after{content:"";position:absolute;inset:-9px;border:4px solid #1d2c3d;border-radius:7px;pointer-events:none}
+.site-news-dialog input:is(:-webkit-autofill,:autofill){-webkit-text-fill-color:#1d2c3d;box-shadow:0 0 0 40px #faf7f0 inset;caret-color:#1d2c3d}
+.site-news-dialog .sn-field:focus-within{background:#fffdf8;box-shadow:inset 0 0 0 2px #1d2c3d}
+.site-news-dialog .sn-field:focus-within input:is(:-webkit-autofill,:autofill){box-shadow:0 0 0 40px #fffdf8 inset}
+/* Left empty by people; a filled one marks an automated submission. */
+.site-news-dialog .sn-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .site-news-dialog :is(button,a):focus-visible{outline:3px solid #164C8C;outline-offset:2px}
-/* The button shares the last row with the ZIP field. */
-.site-news-dialog .sn-submit{justify-self:stretch;align-self:stretch;min-height:50px;padding:0 16px;border:0;border-radius:2px;background:#1d2c3d;color:#f6f1e6;font:inherit;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:background-color .2s}
+/* The button runs the width of the form, under the fields, as on the MySBDC sign-in page. */
+.site-news-dialog .sn-submit{grid-column:1/-1;min-height:56px;padding:0 28px;border:1px solid #1d2c3d;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font:inherit;font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:background-color .2s}
 .site-news-dialog .sn-submit:hover{background:#243b50}
-.site-news-dialog form .sn-status{grid-column:1/-1;margin:0;font-size:14px}
+.site-news-dialog .sn-submit[disabled]{opacity:.6;cursor:default}
+.site-news-dialog form .sn-status{grid-column:1/-1;margin:0;font-size:15px;line-height:1.5}
+.site-news-dialog .sn-status.is-error{padding-left:14px;border-left:5px solid #C23C3C}
+/* Signed up: the fields give way to one line of thanks. */
+.site-news-dialog form.is-done :is(.sn-group,.sn-submit){display:none}
+.site-news-dialog form.is-done .sn-status{align-self:center;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:28px;line-height:1.2;letter-spacing:-.01em}
 .site-news-dialog .sn-status:empty{display:none}
 
 @media(max-width:700px){
@@ -46,8 +57,8 @@
   .site-news-dialog .sn-intro h2{font-size:38px}
   .site-news-dialog .sn-intro .sn-lead{margin-top:16px;font-size:17px}
   .site-news-dialog .sn-intro .sn-fine{padding-top:16px}
-  .site-news-dialog form{gap:14px 12px;padding:24px 24px 28px}
+  .site-news-dialog form{gap:16px;padding:24px 24px 28px}
 }
 @media(prefers-reduced-motion:reduce){
-  .site-news-dialog .sn-submit{transition:none}
+  .site-news-dialog :is(.sn-submit,.sn-field){transition:none}
 }
