@@ -14,7 +14,7 @@
 
 /* Partner entries: logo, name, description, link */
 .pa-logo{display:block;width:auto;max-width:100%;height:84px;object-fit:contain;object-position:left center}
-.pa-logo.lg-sba{height:96px}.pa-logo.lg-osba{height:104px}.pa-logo.lg-apex{height:96px}.pa-logo.lg-vboc{height:96px}
+.pa-logo.lg-sba{height:96px}.pa-logo.lg-osba{height:104px}.pa-logo.lg-scale{height:104px}.pa-logo.lg-apex{height:96px}.pa-logo.lg-vboc{height:96px}
 /* The BBB mark is white artwork, so it sits on a small navy tile. */
 .pa-logo.lg-bbb{height:80px;padding:16px 22px;border-radius:6px;background:var(--pa-navy);box-sizing:content-box}
 /* Logos supplied on white backgrounds blend into the cream ground instead of sitting in white boxes. */
