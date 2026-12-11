@@ -50,7 +50,7 @@
 .site-footer-credit p{margin:0;font-size:12px;line-height:1.55}
 .site-footer-credit-marks{display:flex;flex-direction:column;gap:16px}
 .site-footer-marks{display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px}
-.site-footer-marks img{display:block;width:auto;filter:grayscale(1);mix-blend-mode:multiply}
+.site-footer-marks img{display:block;width:auto;mix-blend-mode:multiply}
 .site-footer-marks .partner-sba{height:56px}
 .site-footer-marks .partner-gobiz{height:33px}
 .site-footer-marks .partner-asbdc{height:51px}
