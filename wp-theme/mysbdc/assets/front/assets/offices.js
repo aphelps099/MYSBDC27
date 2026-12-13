@@ -139,7 +139,7 @@
         if (map) map.flyTo(pins.get(best.key).getLatLng(), Math.max(map.getZoom(), 9), { duration: 0.8 });
         go(best.key);
       } catch (error) {
-        note.textContent = 'We could not find that ZIP code. Try another, or pick an office from the list.';
+        note.textContent = 'We could not find that ZIP code. Try another, or pick a location from the list.';
       }
     });
   }

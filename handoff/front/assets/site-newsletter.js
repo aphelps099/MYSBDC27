@@ -14,7 +14,7 @@
     <div class="sn-intro">
       <p class="sn-cap">Newsletter</p>
       <h2 id="sn-title">Stay a step<br> ahead.</h2>
-      <p class="sn-lead">Upcoming workshops, funding deadlines and practical ideas from our advisors.</p>
+      <p class="sn-lead">Upcoming workshops, funding opportunities and practical ideas from our advisors.</p>
       <p class="sn-fine">By email. Unsubscribe any time.</p>
     </div>
     <form novalidate>
