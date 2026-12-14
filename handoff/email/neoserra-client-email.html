@@ -7,23 +7,20 @@
 <meta name="supported-color-schemes" content="light only">
 <title>Your next step with the SBDC</title>
 <!-- MySBDC client email for Neoserra (Administration, Emails).
-     Layout and type follow the MySBDC dashboard Home: navy bar, caps greeting,
-     pool "Your next step" note, sand contact card. Every style is inline so the
-     Neoserra editor keeps it; the block below only loads the fonts and adjusts phones.
-     To reuse for another message, change the text marked EDIT and leave the tables alone. -->
+     Follows the MySBDC account invitation email: navy bar with the white logo over a red
+     rule, one soft white sheet on cream, a caps label, a Clarendon headline, plain body
+     text, one navy button and a short signature. The button is a pill, as on the dashboard.
+     Every style is inline so the Neoserra editor keeps it; the block below only loads the
+     fonts and adjusts phones. To reuse for another message, change the text marked EDIT. -->
 <link rel="stylesheet" href="https://use.typekit.net/pkl5rjs.css">
 <style>
   @import url('https://use.typekit.net/pkl5rjs.css');
-  @font-face{font-family:"Quadrant Notepad";src:url("https://www.norcalsbdc.org/wp-content/themes/mysbdc/assets/front/assets/fonts/quadrant-notepad-regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
   body{margin:0;padding:0;background:#f6f1e6}
-  a{color:#1d2c3d}
   @media (max-width:620px){
+    .em-out{padding:0 0 28px!important}
     .em-pad{padding-left:24px!important;padding-right:24px!important}
-    .em-hello{font-size:26px!important;line-height:30px!important}
-    .em-sub{font-size:18px!important;line-height:26px!important}
-    .em-memo{font-size:23px!important;line-height:29px!important}
-    .em-stack{display:block!important;width:100%!important;text-align:left!important;padding-left:0!important}
-    .em-foot{padding-top:18px!important}
+    .em-hello{font-size:32px!important}
+    .em-body{font-size:17px!important;line-height:26px!important}
     .em-btn a{display:block!important;text-align:center!important}
   }
 </style>
@@ -34,90 +31,53 @@
 <div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:#f6f1e6">Schedule your 15 to 20 minute intake call. We will call you at the time you pick.</div>
 
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f6f1e6" style="background:#f6f1e6">
-<tr><td align="center" style="padding:0 12px 40px">
+<tr><td class="em-out" align="center" style="padding:24px 12px 36px">
 
   <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px">
 
-    <!-- Navy bar, as on the dashboard header -->
-    <tr><td class="em-pad" bgcolor="#192C3F" style="background:#192C3F;padding:22px 40px 20px">
+    <!-- Navy bar: white logo, MySBDC, red rule -->
+    <tr><td class="em-pad" bgcolor="#1d2c3d" style="background:#1d2c3d;border-bottom:5px solid #C23C3C;padding:28px 48px 28px">
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-        <td valign="middle" style="font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif">
-          <a href="https://www.norcalsbdc.org/" style="text-decoration:none;color:#F5F1E8">
-            <span style="display:block;font-size:26px;line-height:26px;font-weight:900;letter-spacing:-.03em;color:#F5F1E8"><span style="color:#AFD2DF">My</span>SBDC</span>
-            <span style="display:block;margin-top:6px;font-size:12px;line-height:14px;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:#BECCD5">NorCal SBDC</span>
-          </a>
-        </td>
-        <!-- EDIT: the center this message comes from -->
-        <td valign="middle" align="right" style="font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:11px;line-height:16px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#AFD2DF">Silicon Valley SBDC</td>
+        <td valign="middle"><a href="https://www.norcalsbdc.org/" style="text-decoration:none"><img src="https://www.norcalsbdc.org/wp-content/themes/norcal-sbdc/assets/img/logos/americas-sbdc-norcal-white-180h.png" width="76" height="52" alt="America's SBDC California, Northern CA Network" style="display:block;border:0;width:76px;height:52px;font-family:Arial,sans-serif;font-size:12px;color:#f6f1e6"></a></td>
+        <td valign="middle" align="right" style="font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:12px;line-height:16px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#C5E3EE">MySBDC</td>
       </tr></table>
     </td></tr>
 
-    <!-- Greeting -->
-    <tr><td class="em-pad" style="padding:48px 40px 0">
+    <!-- The sheet -->
+    <tr><td class="em-pad" bgcolor="#fffdf8" style="background:#fffdf8;padding:46px 48px 48px">
+
+      <p style="margin:0 0 18px;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#2E5673">Your next step</p>
+
       <!-- EDIT: greeting. [REQUEST_FIRST] is filled in by Neoserra. -->
-      <h1 class="em-hello" style="margin:0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:32px;line-height:36px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#1d2c3d">Welcome, [REQUEST_FIRST].</h1>
-      <!-- EDIT: one sentence on why the client is hearing from us -->
-      <p class="em-sub" style="margin:18px 0 0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:20px;line-height:29px;font-weight:300;letter-spacing:-.01em;color:#1d2c3d">Thank you for requesting services from the Silicon Valley SBDC for the County of Santa Clara Grant&nbsp;Program.</p>
-    </td></tr>
+      <h1 class="em-hello" style="margin:0;font-family:'clarendon-text-pro','Clarendon Text Pro',Georgia,'Times New Roman',serif;font-size:38px;line-height:1.12;font-weight:400;letter-spacing:-.02em;color:#1d2c3d">Welcome, [REQUEST_FIRST].</h1>
 
-    <!-- Your next step: the pool note from Home -->
-    <tr><td class="em-pad" style="padding:36px 40px 0">
-      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr><td class="em-pad" bgcolor="#C5E3EE" style="background:#C5E3EE;padding:34px 36px 34px">
-          <p style="margin:0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:13px;line-height:18px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#1d2c3d">Your next step</p>
-          <!-- EDIT: the one thing the client should do -->
-          <p class="em-memo" style="margin:16px 0 0;font-family:'Quadrant Notepad','proxima-sera','Proxima Sera',Georgia,'Times New Roman',serif;font-size:27px;line-height:33px;font-weight:400;letter-spacing:-.02em;color:#1d2c3d">Schedule a brief intake call with our staff. It takes 15 to 20 minutes, and we will call you at the time you&nbsp;pick.</p>
-          <!-- EDIT: who the note is from -->
-          <p style="margin:22px 0 0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:12px;line-height:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1d2c3d">Sarah Smith, Centralized Intake&nbsp;Manager</p>
-          <!-- EDIT: the button's link and label -->
-          <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="em-btn" style="margin-top:30px"><tr>
-            <td bgcolor="#1d2c3d" style="background:#1d2c3d">
-              <a href="https://calendly.com/dtostesbdc/county-of-santa-clara-grant-program" style="display:inline-block;padding:16px 28px;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#f6f1e6;text-decoration:none">Schedule your call</a>
-            </td>
-          </tr></table>
-          <!-- EDIT: the second way to do the same thing -->
-          <p style="margin:22px 0 0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;font-weight:400;color:#1d2c3d">Prefer to book by phone? Call&nbsp;<a href="tel:+14082562217" style="color:#1d2c3d;font-weight:700;text-decoration:none;border-bottom:2px solid #C23C3C;white-space:nowrap">(408) 256-2217</a>.</p>
-        </td></tr>
-      </table>
-    </td></tr>
+      <!-- EDIT: the message -->
+      <p class="em-body" style="margin:24px 0 0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:18px;line-height:28px;font-weight:400;color:#1d2c3d">Thank you for requesting services from the Silicon Valley SBDC for the County of Santa Clara Grant Program. The next step to becoming a client is a brief intake call with our staff. It takes 15 to 20 minutes, and we will call you at the time you&nbsp;pick.</p>
 
-    <!-- Contact card: the sand advisor card from Home -->
-    <tr><td class="em-pad" style="padding:24px 40px 0">
-      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr><td class="em-pad" bgcolor="#e6dfd0" style="background:#e6dfd0;padding:30px 36px 32px">
-          <p style="margin:0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:13px;line-height:18px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#1d2c3d">Questions before your call</p>
-          <!-- EDIT: contact name, role, email and phone -->
-          <p style="margin:16px 0 0;font-family:'Quadrant Notepad','proxima-sera','Proxima Sera',Georgia,'Times New Roman',serif;font-size:25px;line-height:28px;font-weight:400;letter-spacing:-.02em;color:#1d2c3d">Sarah Smith</p>
-          <p style="margin:6px 0 0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;color:#1d2c3d">Centralized Intake Manager, Silicon Valley&nbsp;SBDC</p>
-          <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px"><tr>
-            <td class="em-stack" style="padding:0 0 10px;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:12px;line-height:20px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">
-              <a href="mailto:sarah@norcalsbdc.org" style="color:#1d2c3d;text-decoration:none;border-bottom:2px solid #C23C3C;padding-bottom:4px">sarah@norcalsbdc.org</a>
-            </td>
-            <td class="em-stack" style="padding:0 0 10px 28px;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:12px;line-height:20px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">
-              <a href="tel:+14083859800" style="color:#1d2c3d;text-decoration:none;border-bottom:2px solid #C23C3C;padding-bottom:4px;white-space:nowrap">(408) 385-9800</a>
-            </td>
-          </tr></table>
-          <p style="margin:18px 0 0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;color:#1d2c3d">More about the center is at&nbsp;<a href="http://www.svsbdc.org" style="color:#1d2c3d;font-weight:700;text-decoration:none;border-bottom:2px solid #C23C3C">svsbdc.org</a>.</p>
-        </td></tr>
-      </table>
-    </td></tr>
-
-    <!-- Sign-off -->
-    <tr><td class="em-pad" style="padding:36px 40px 44px">
-      <p style="margin:0;font-family:'Quadrant Notepad','proxima-sera','Proxima Sera',Georgia,'Times New Roman',serif;font-size:22px;line-height:28px;font-weight:400;letter-spacing:-.015em;color:#1d2c3d">We look forward to working with&nbsp;you.</p>
-    </td></tr>
-
-    <!-- Footer: navy, white logo, tagline -->
-    <tr><td class="em-pad" bgcolor="#1d2c3d" style="background:#1d2c3d;padding:34px 40px 34px">
-      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-        <td class="em-stack" valign="middle" width="140" style="width:140px">
-          <a href="https://www.norcalsbdc.org/" style="text-decoration:none"><img src="https://www.norcalsbdc.org/wp-content/themes/norcal-sbdc/assets/img/logos/americas-sbdc-norcal-white-180h.png" width="116" height="80" alt="America's SBDC Northern California" style="display:block;border:0;width:116px;height:80px;font-family:Arial,sans-serif;font-size:13px;color:#f6f1e6"></a>
-        </td>
-        <td class="em-stack em-foot" valign="middle" style="padding-left:20px;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif">
-          <p style="margin:0;padding-top:4px;font-size:12px;line-height:18px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8fc5d9">Your business, better.</p>
-          <p style="margin:10px 0 0;font-size:14px;line-height:21px;color:#BECCD5">Private. Only you and your SBDC team see your&nbsp;information.</p>
+      <!-- EDIT: the button's link and label -->
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="em-btn" style="margin-top:32px;border-collapse:separate"><tr>
+        <td bgcolor="#1d2c3d" style="background:#1d2c3d;border-radius:999px">
+          <a href="https://calendly.com/dtostesbdc/county-of-santa-clara-grant-program" style="display:inline-block;padding:19px 32px;border-radius:999px;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:13px;line-height:14px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#fffdf8;text-decoration:none">Schedule my call</a>
         </td>
       </tr></table>
+
+      <!-- EDIT: the note under the button -->
+      <p style="margin:18px 0 0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;font-weight:400;color:#4a5565">Or call <a href="tel:+14082562217" style="color:#2E5673;text-decoration:underline;white-space:nowrap">(408) 256-2217</a> to schedule by&nbsp;phone.</p>
+
+      <!-- EDIT: second paragraph -->
+      <p class="em-body" style="margin:30px 0 0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:18px;line-height:28px;font-weight:400;color:#1d2c3d">In the meantime, you can read more about the center at <a href="http://www.svsbdc.org" style="color:#2E5673;text-decoration:underline">svsbdc.org</a>. We look forward to working with&nbsp;you.</p>
+
+      <!-- EDIT: signature -->
+      <p style="margin:36px 0 0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:17px;line-height:26px;font-weight:700;color:#1d2c3d">Sarah Smith</p>
+      <p style="margin:0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:17px;line-height:26px;font-weight:400;color:#1d2c3d">Centralized Intake Manager, Silicon Valley&nbsp;SBDC<br><a href="mailto:sarah@norcalsbdc.org" style="color:#2E5673;text-decoration:underline">sarah@norcalsbdc.org</a> &nbsp;&middot;&nbsp; <a href="tel:+14083859800" style="color:#2E5673;text-decoration:underline;white-space:nowrap">(408) 385-9800</a></p>
+
+    </td></tr>
+
+    <!-- Footer -->
+    <tr><td class="em-pad" style="padding:26px 48px 0;font-family:'proxima-nova','Proxima Nova',Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#4a5565">
+      <!-- EDIT: why the client is receiving this -->
+      You&rsquo;re receiving this email because you requested services from the Silicon Valley&nbsp;SBDC.<br>
+      &copy; 2026 NorCal SBDC &nbsp;&middot;&nbsp; <a href="https://www.norcalsbdc.org/" style="color:#4a5565;text-decoration:underline">norcalsbdc.org</a>
     </td></tr>
 
   </table>
