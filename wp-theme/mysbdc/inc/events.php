@@ -277,11 +277,14 @@ function mysbdc_event_facts( $event ) {
 	return $html;
 }
 
-/** "Sign in to register", or why registration is not open. */
+/**
+ * The Register button, or why registration is not open. site-account.js takes it from here: signed
+ * out, it leads to sign-in and back to this page; signed in, it registers the person in place.
+ */
 function mysbdc_event_action( $event ) {
 	$status = isset( $event['status'] ) ? (string) $event['status'] : '';
 	if ( 'Open' === $status && ! empty( $event['sign_in_url'] ) ) {
-		return '<a class="ad-btn" href="' . esc_url( $event['sign_in_url'] ) . '">Sign in to register</a><p class="ev-note">You’ll register in MySBDC.</p>';
+		return '<a class="ad-btn" href="' . esc_url( $event['sign_in_url'] ) . '" data-ev-register="' . (int) $event['id'] . '" data-ev-kind="' . esc_attr( isset( $event['kind'] ) ? (string) $event['kind'] : '' ) . '">Register</a><p class="ev-note">You’ll sign in or create a free account first.</p>';
 	}
 	$notes = array(
 		'Full'                        => 'This session is full.',
