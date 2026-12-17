@@ -29,9 +29,14 @@ function mysbdc_front_manifest() {
 	return $manifest;
 }
 
-/** Routes the theme serves. Everything in the manifest unless a filter says otherwise. */
+/**
+ * Routes the theme serves. Everything in the manifest unless a filter says otherwise,
+ * except the not-found page, which has no address of its own (inc/not-found.php).
+ */
 function mysbdc_front_routes() {
-	return (array) apply_filters( 'mysbdc_front_routes', array_keys( mysbdc_front_manifest() ) );
+	$routes = array_values( array_diff( array_keys( mysbdc_front_manifest() ), array( 'not-found/' ) ) );
+
+	return (array) apply_filters( 'mysbdc_front_routes', $routes );
 }
 
 /** The request path below the site's home, such as "" or "advising/programs/". */

@@ -1,0 +1,58 @@
+/* Page not found (December 2026). A gate, after the MySBDC sign-in pages: no site menu and no
+   footer, one navy field, the headline as the picture and the red rule as the only graphic.
+   Served by the theme's 404.php with a real 404 status; /not-found/ is not an address of its own. */
+html.wf-wait body{opacity:0}
+html:not(.wf-wait) body{transition:opacity .28s ease}
+
+.e404-page{margin:0;background:#1d2c3d;color:#f6f1e6;font-family:"proxima-nova","Proxima Nova",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.e404,.e404 *{box-sizing:border-box}
+.e404{min-height:100vh;min-height:100svh;padding:36px max(48px,calc((100vw - 1400px)/2)) 36px;display:flex;flex-direction:column;overflow-x:clip}
+.e404 a{color:inherit}
+.e404 :is(a,button):focus-visible{outline:3px solid #8fc5d9;outline-offset:4px}
+
+.e404-logo{align-self:flex-start;display:block}
+.e404-logo img{display:block;width:96px;height:auto}
+
+.e404-main{margin:auto 0;padding:24px 0;display:flex;flex-direction:column;align-items:flex-start}
+.e404-head{margin:0;font:400 clamp(72px,11.2vw,168px)/.92 "Quadrant Notepad",Georgia,serif;letter-spacing:-.04em}
+.e404-rule{display:block;height:8px;margin-top:14px;background:#c23c3c;transform-origin:left}
+
+.e404-row{margin-top:44px;width:100%;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px 64px}
+.e404-line2{margin:0;font:400 clamp(30px,3.1vw,44px)/1.05 "Quadrant Notepad",Georgia,serif;letter-spacing:-.02em}
+.e404-line2 span{white-space:nowrap}
+
+.e404-find{flex:0 1 460px;display:flex;flex-direction:column;align-items:flex-start}
+.e404-form{width:100%;display:flex;align-items:center;gap:16px;padding-bottom:8px;border-bottom:2px solid #f6f1e6}
+.e404-form:focus-within{border-color:#8fc5d9}
+.e404-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.e404-q{flex:1;min-width:0;height:48px;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:#f6f1e6;font:400 22px/1.2 "proxima-nova","Proxima Nova",system-ui,sans-serif;-webkit-appearance:none;appearance:none}
+.e404-q::placeholder{color:#9fb3c2;opacity:1}
+.e404-q:focus{outline:none}
+.e404-q::-webkit-search-cancel-button{-webkit-appearance:none}
+.e404-btn{flex:none;height:44px;padding:0 26px;border:0;background:#8fc5d9;color:#1d2c3d;font:800 12px/1 "proxima-nova","Proxima Nova",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background .2s}
+.e404-btn:hover{background:#c5e3ee}
+.e404-home{margin-top:14px;display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600;text-decoration:underline;text-decoration-color:#c23c3c;text-decoration-thickness:2px;text-underline-offset:5px}
+.e404-home:hover{color:#8fc5d9}
+
+.e404-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 32px;color:#8fc5d9;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.e404-foot a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.e404-foot a:hover{color:#f6f1e6}
+
+@media(max-width:760px){
+  .e404{padding:20px 20px 12px}
+  .e404-logo img{width:76px}
+  .e404-head{font-size:clamp(40px,13.8vw,72px);line-height:.94}
+  .e404-rule{height:6px;margin-top:12px}
+  .e404-row{margin-top:28px;flex-direction:column;align-items:flex-start;gap:44px}
+  .e404-line2 span{display:block}
+  .e404-find{flex:none;width:100%}
+  .e404-q{height:44px;font-size:18px}
+  .e404-home{margin-top:12px}
+}
+
+@media(prefers-reduced-motion:no-preference){
+  .e404-head{animation:e404-up .7s cubic-bezier(.2,.7,.2,1) backwards}
+  .e404-rule{animation:e404-rule .7s .25s cubic-bezier(.6,0,.2,1) backwards}
+}
+@keyframes e404-up{from{opacity:0;transform:translateY(14px)}}
+@keyframes e404-rule{from{transform:scaleX(0)}}

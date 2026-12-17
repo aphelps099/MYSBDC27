@@ -2,11 +2,19 @@
 /**
  * Page not found.
  *
+ * WordPress has already sent the 404 status by the time this runs.
+ *
  * @package MySBDC
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
+}
+
+// The designed page (handoff/front/not-found/). What follows is only for a theme built without it.
+if ( mysbdc_is_not_found() ) {
+	mysbdc_not_found_render();
+	return;
 }
 
 get_header();

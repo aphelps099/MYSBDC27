@@ -281,6 +281,15 @@ return array(
 		'scripts'     => array( array( 'asset', 'assets/news-story.js' ), array( 'asset', 'assets/news.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-disclosures.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ), array( 'asset', 'assets/site-motion.js' ) ),
 		'head'        => '<script>(function(d){var h=d.documentElement,done=function(){h.classList.remove(\'wf-wait\')};if(!d.fonts||!d.fonts.load)return;h.classList.add(\'wf-wait\');setTimeout(done,1600);d.addEventListener(\'DOMContentLoaded\',function(){Promise.all([\'300\',\'400\',\'600\',\'700\'].map(function(w){return d.fonts.load(w+\' 1em proxima-nova\')}).concat(d.fonts.load(\'400 1em "Quadrant Notepad"\'))).then(done,done)})})(document)</script><script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m-on"),setTimeout(function(){window.siteMotion||document.documentElement.classList.add("m-fallback")},3000))</script>',
 	),
+	'not-found/' => array(
+		'name'        => 'not-found',
+		'title'       => 'Page not found — Norcal SBDC',
+		'description' => 'That page is not on the NorCal SBDC site. Search the site or go to the homepage.',
+		'body_class'  => 'e404-page',
+		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/not-found.css' ), array( 'asset', 'assets/site-rhythm.css' ) ),
+		'scripts'     => array(),
+		'head'        => '<script>(function(d){var h=d.documentElement,done=function(){h.classList.remove(\'wf-wait\')};if(!d.fonts||!d.fonts.load)return;h.classList.add(\'wf-wait\');setTimeout(done,1600);d.addEventListener(\'DOMContentLoaded\',function(){Promise.all([\'400\',\'600\',\'800\'].map(function(w){return d.fonts.load(w+\' 1em proxima-nova\')}).concat(d.fonts.load(\'400 1em "Quadrant Notepad"\'))).then(done,done)})})(document)</script>',
+	),
 	'partners/' => array(
 		'name'        => 'partners',
 		'title'       => 'Partners — Norcal SBDC',
