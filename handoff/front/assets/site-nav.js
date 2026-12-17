@@ -174,3 +174,16 @@
     document.querySelector('.site-nav-brand')?.focus({ preventScroll: true });
   });
 })();
+
+// Signed-in clients: when the MySBDC link points at the live dashboard, site-account.js asks it who
+// is signed in and, for a client, turns the link into their name and a small panel.
+(() => {
+  const link = document.querySelector('[data-site-nav] .site-nav-mysbdc');
+  const here = document.currentScript && document.currentScript.src;
+  if (!link || !here) return;
+  try { if (new URL(link.href).origin === location.origin) return; } catch { return; }
+  const script = document.createElement('script');
+  script.src = new URL('site-account.js', here).href;
+  script.async = true;
+  document.head.append(script);
+})();

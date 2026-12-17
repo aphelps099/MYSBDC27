@@ -1,0 +1,75 @@
+/* Signed-in clients on the public site — December 17, 2026. Loaded by site-account.js.
+   The header's MySBDC link becomes initials and a first name; it opens a narrow panel that slides
+   in from the right (trainings, advisor, the way into the full dashboard). Also the Register
+   button's signed-in states on a training page. */
+
+/* ---------- Header ---------- */
+.sa-dot{flex:none;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:36px;height:36px;border-radius:50%;background:#8fc5d9;color:#1d2c3d;font:800 13px/1 "proxima-nova",Arial,sans-serif;letter-spacing:.02em;text-transform:uppercase;object-fit:cover}
+html body .site-nav a.site-nav-mysbdc.is-account{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0;border-radius:999px;background:none;box-shadow:none;font-size:15px;font-weight:600;letter-spacing:0;text-transform:none;text-decoration:none}
+html body .site-nav a.site-nav-mysbdc.is-account:hover{background:none}
+html body .site-nav a.site-nav-mysbdc.is-account:hover .sa-name{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+html body .site-nav a.site-nav-mysbdc.is-account:focus-visible,.site-account-btn:focus-visible{outline:2px solid #8fc5d9;outline-offset:4px}
+/* Signed in, the header no longer asks the person to sign up. */
+html.is-signed-in body .site-nav .site-nav-cta,html.is-signed-in body .site-menu-cta{display:none}
+.site-account-btn{display:none;align-items:center;justify-content:center;width:48px;height:var(--bar);margin:0 0 0 auto;padding:0;border:0;background:none;cursor:pointer;pointer-events:auto;transition:height var(--speed) var(--ease)}
+@media(max-width:1100px){
+  .site-account-btn{display:inline-flex}
+  html.is-signed-in body .site-nav .site-nav-toggle{margin-left:18px}
+}
+
+/* ---------- Panel ---------- */
+html.sa-open-page{overflow:hidden}
+dialog.sa{position:fixed;inset:0 0 0 auto;box-sizing:border-box;width:min(460px,100%);max-width:100%;height:100%;max-height:none;margin:0;padding:0;border:0;background:#fffdf8;color:#1d2c3d;font-family:"proxima-nova",Arial,sans-serif;box-shadow:-18px 0 48px rgba(13,24,38,.28);overflow:auto;overscroll-behavior:contain;transform:translateX(100%);transition:transform .34s cubic-bezier(.22,.7,.2,1),overlay .34s allow-discrete,display .34s allow-discrete}
+dialog.sa[open]{transform:none}
+@starting-style{dialog.sa[open]{transform:translateX(100%)}}
+dialog.sa::backdrop{background:rgba(13,24,38,0);transition:background-color .34s ease,overlay .34s allow-discrete,display .34s allow-discrete}
+dialog.sa[open]::backdrop{background:rgba(13,24,38,.5)}
+@starting-style{dialog.sa[open]::backdrop{background:rgba(13,24,38,0)}}
+.sa-body{display:flex;flex-direction:column;gap:32px;box-sizing:border-box;min-height:100%;padding:32px}
+.sa-head,.sa-advisor{display:flex;align-items:center;gap:14px}
+.sa-head .sa-dot{width:48px;height:48px;font-size:16px}
+.sa-dot--advisor{width:44px;height:44px;background:#cddcd0;font-size:14px}
+.sa-who{flex:1;min-width:0}
+.sa-who b{display:block;font-size:19px;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+.sa-who span{display:block;font-size:15px;line-height:1.35;color:#4f5f6e;overflow-wrap:anywhere}
+.sa-advisor .sa-who b{font-size:16px}
+.sa-advisor .sa-who span{font-size:14px}
+.sa-close{flex:none;position:relative;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:#f1ebdc;color:#1d2c3d;cursor:pointer}
+.sa-close::before,.sa-close::after{content:"";position:absolute;left:14px;right:14px;top:21px;height:2px;border-radius:1px;background:currentColor;transform:rotate(45deg)}
+.sa-close::after{transform:rotate(-45deg)}
+.sa-close:hover{background:#e8dfc9}
+.sa-sec{display:flex;flex-direction:column;gap:10px}
+.sa-sec h2{margin:0;font:700 12px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#2e5673}
+dialog.sa a{color:#1d2c3d}
+a.sa-tile{display:flex;align-items:center;gap:16px;padding:14px 16px;border-radius:6px;background:#e3f1f6;text-decoration:none;transition:background-color .2s ease}
+a.sa-tile:hover{background:#d3e9f1}
+.sa-date{flex:none;width:52px;text-align:center}
+.sa-date b{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#2e5673}
+.sa-date i{display:block;font:400 30px/1 "Quadrant Notepad","proxima-sera",Georgia,serif;font-style:normal}
+.sa-what{min-width:0}
+.sa-what b{display:block;font-size:16px;font-weight:700;line-height:1.25}
+.sa-what span{display:block;margin-top:4px;font-size:14px;line-height:1.35;color:#3d4f60}
+.sa-none{margin:0;font-size:16px;line-height:1.45;color:#3d4f60}
+a.sa-more,a.sa-all{align-self:flex-start;padding:8px 0;font-size:15px;font-weight:700;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:5px}
+a.sa-all{text-decoration-color:#8fc5d9}
+a.sa-more:hover,a.sa-all:hover{color:#2e5673}
+.sa-foot{display:flex;flex-direction:column;gap:6px;margin-top:auto;padding-top:8px}
+dialog.sa a.sa-open{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:background-color .2s ease}
+dialog.sa a.sa-open:hover{background:#2e5673}
+.sa-foot p{margin:0;padding-top:6px;font-size:14px;line-height:1.4;color:#4f5f6e;text-align:center}
+.sa-links{display:flex;justify-content:center;gap:32px;font-size:15px;font-weight:600}
+dialog.sa .sa-links a{padding:12px 4px;color:#3d4f60;text-decoration:none}
+dialog.sa .sa-links a:hover{color:#1d2c3d;text-decoration:underline;text-underline-offset:5px}
+dialog.sa :focus-visible{outline:2px solid #2e5673;outline-offset:3px}
+@media(max-width:520px){.sa-body{gap:28px;padding:24px 20px}}
+@media(prefers-reduced-motion:reduce){dialog.sa,dialog.sa::backdrop{transition:none}}
+
+/* ---------- Register, on a training page ---------- */
+html body #main.ev .ev-action .ad-btn.is-busy{opacity:.7;cursor:progress}
+html body #main.ev .ev-note.ev-problem{color:#1d2c3d;font-weight:600}
+html body #main.ev .ev-done{padding:22px 24px;border-radius:6px;background:#1d2c3d;color:#f6f1e6}
+html body #main.ev .ev-done b{display:block;font:400 26px/1.1 "Quadrant Notepad","proxima-sera",Georgia,serif;letter-spacing:-.01em}
+html body #main.ev .ev-done span{display:block;margin-top:8px;font:400 15px/1.4 "proxima-nova",Arial,sans-serif;color:#d7e3ea}
+html body #main.ev .ev-after{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px;margin:14px 0 0}
+html body #main.ev .ev-after :is(a,button){padding:8px 0;border:0;background:none;font:700 15px/1.4 "proxima-nova",Arial,sans-serif;color:#1d2c3d;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:5px;cursor:pointer}
+html body #main.ev .ev-after :is(a,button):hover{color:#2e5673}
