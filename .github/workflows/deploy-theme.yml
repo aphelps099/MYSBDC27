@@ -55,6 +55,22 @@ jobs:
         env:
           RAW: ${{ vars.WPE_ENV }}
         run: echo "name=$(printf '%s' "$RAW" | tr -d '[:space:]')" >> "$GITHUB_OUTPUT"
+      # The copy step gives up without a word if WP Engine's SSH gateway is slow to answer.
+      # Ask it first, for up to three minutes, and say so plainly if it never does.
+      - name: Wait for WP Engine's SSH gateway
+        env:
+          HOST: ${{ steps.env.outputs.name }}.ssh.wpengine.net
+        run: |
+          for try in $(seq 1 12); do
+            if ssh-keyscan -T 10 -t rsa "$HOST" 2>/dev/null | grep -q ssh-rsa; then
+              echo "The gateway answered on try $try."
+              exit 0
+            fi
+            echo "No answer from the gateway (try $try of 12)."
+            sleep 15
+          done
+          echo "::error::WP Engine's SSH gateway did not answer for this environment. Nothing was copied. Check status.wpengine.com, then re-run this job."
+          exit 1
       - uses: wpengine/github-action-wpe-site-deploy@v4
         with:
           WPE_SSHG_KEY_PRIVATE: ${{ secrets.WPE_SSHG_KEY_PRIVATE }}
