@@ -111,14 +111,21 @@ function mysbdc_event_url( $event ) {
 	return home_url( '/training/events/' . (int) $event['id'] . '/' );
 }
 
-/** "online" or "in-person", for the calendar's filter. */
+/**
+ * "online" or "in-person", for the calendar's filter. MySBDC says which in "kind" (a hybrid session
+ * counts as in person here); a list without it falls back to the Neoserra format.
+ */
 function mysbdc_event_kind( $event ) {
+	if ( ! empty( $event['kind'] ) ) {
+		return 'online' === $event['kind'] ? 'online' : 'in-person';
+	}
+
 	return 0 === stripos( (string) $event['format'], 'Online' ) ? 'online' : 'in-person';
 }
 
 /** "Online", "In person" or "In person and online". */
 function mysbdc_event_kind_label( $event ) {
-	if ( ! empty( $event['is_hybrid'] ) ) {
+	if ( ! empty( $event['is_hybrid'] ) || ( isset( $event['kind'] ) && 'hybrid' === $event['kind'] ) ) {
 		return 'In person and online';
 	}
 
