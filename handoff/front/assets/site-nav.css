@@ -350,6 +350,9 @@ html:not(.wf-wait) body{transition:opacity .28s ease}
 @media(max-width:700px){.site-announce{justify-content:flex-start;padding:9px 56px 9px 20px;font-size:13.5px}.site-announce p{justify-content:flex-start;text-align:left;font-size:15.5px}.site-announce-close{right:6px}}
 @media(prefers-reduced-motion:reduce){.site-announce,.site-nav{transition:none}}
 @media print{.site-announce{display:none}}
+/* The open menu covers the whole screen, so the announcement steps out of its way: left in place it sat over the
+   menu's logo and close button. */
+html.site-menu-open .site-announce{visibility:hidden}
 
 /* Sleek page headers (Advising, Funding, Stories and the specialty program pages): one 400px band, no button.
    Label, headline with its rule, one sentence, picture. The first call to action is the one in the bar above. */
