@@ -436,3 +436,24 @@ html body #main a.hero-stroke:focus-visible{outline:3px solid #8fc5d9;outline-of
 .site-nav .site-nav-cta:hover{border-color:var(--nav-cream);background:var(--nav-cream);color:var(--nav-navy)!important}
 .site-nav.is-scrolled .site-nav-cta{border:1.5px solid currentColor}
 .site-nav.is-scrolled .site-nav-cta:hover{border-color:var(--nav-cream)}
+
+/* Phone header and menu (December 18, 2026), after the MySBDC dashboard's phone menu.
+   Closed: the logo and a two-bar icon, the same mark as MySBDC; the word Menu stays for screen readers and for
+   tablets. Open: the five destinations are the picture, set large in Quadrant with the red rule under the current
+   page; each section's links are plain sans lines under it. The close button is the cross alone. */
+@media(max-width:1100px){
+  .site-nav-toggle::before{width:28px;height:12px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}
+}
+@media(max-width:600px){
+  .site-nav-toggle,.site-menu .site-menu-close{justify-content:flex-end;gap:0;width:48px;font-size:0;letter-spacing:0}
+  .site-menu-close::after{width:26px;height:26px}
+  .site-menu-sections{padding:20px 0 32px}
+  .site-menu-section+.site-menu-section{margin-top:6px}
+  .site-menu-head{display:block;flex:0 1 auto;min-height:0;padding:7px 0;font:400 clamp(2.375rem,11.5vw,2.875rem)/1 "Quadrant Notepad",Georgia,serif;letter-spacing:-.02em;text-transform:none;color:var(--nav-navy)!important}
+  .site-menu-head[aria-current="page"]::after{content:"";display:block;height:5px;margin-top:10px;background:var(--nav-berry)}
+  .site-menu-more{align-self:flex-start;height:calc(clamp(2.375rem,11.5vw,2.875rem) + 14px);background:linear-gradient(currentColor,currentColor) center/18px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 18px no-repeat}
+  .site-menu-more[aria-expanded="true"]{background:linear-gradient(currentColor,currentColor) center/18px 2px no-repeat}
+  .site-menu-section ul{padding:6px 0 16px}
+  .site-menu-section li a{min-height:44px;font-family:var(--nova,"proxima-nova",Arial,Helvetica,sans-serif);font-size:17px;font-weight:500;letter-spacing:0;color:#2e5673}
+  .site-menu-section li a:active{color:var(--nav-navy)}
+}
