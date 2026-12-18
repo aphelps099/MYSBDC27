@@ -187,3 +187,16 @@
   script.async = true;
   document.head.append(script);
 })();
+
+// Photo colour preview: ?photos=colour shows the collage pictures in full colour, ?photos=grey shows them as written,
+// and ?photos=off puts the switch away. site-photo-preview.js is loaded only in a browser that has asked for it.
+(() => {
+  const here = document.currentScript && document.currentScript.src;
+  if (!here) return;
+  let wanted = /[?&]photos=(colou?r|gr[ae]y|off)\b/.test(location.search);
+  try { wanted = wanted || !!localStorage.getItem('sbdc-photo-preview'); } catch { /* private window */ }
+  if (!wanted) return;
+  const script = document.createElement('script');
+  script.src = new URL('site-photo-preview.js', here).href;
+  document.head.append(script);
+})();
