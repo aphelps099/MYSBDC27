@@ -12,5 +12,9 @@
   .hl-say{white-space:normal;font-size:clamp(40px,12.4vw,56px);line-height:1.04}
   .hl-word{display:table}
   .hl-ghost{display:block;margin-top:12px}
+  /* Each waiting word keeps its own line, so the block is the same height whichever word is on show.
+     Left to wrap, "better. funded." fitted on one line and the other pairs took two, and the page below jumped. */
+  .hl-ghost{font-size:0}
+  .hl-ghost span{display:block;white-space:nowrap;font-size:clamp(40px,12.4vw,56px)}
 }
 @media(prefers-reduced-motion:reduce){.hl-word,.hl-ghost{transition:none}}
