@@ -53,6 +53,12 @@ function mysbdc_enqueue_assets() {
 		return;
 	}
 
+	// So does the page shown when nothing is found (inc/not-found.php).
+	if ( mysbdc_is_not_found() ) {
+		mysbdc_front_enqueue_page( MYSBDC_NOT_FOUND_ROUTE );
+		return;
+	}
+
 	wp_enqueue_style( 'mysbdc-fonts', MYSBDC_FONT_KIT_URL, array(), null ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters.MissingVersion
 	mysbdc_enqueue_style( 'mysbdc-refined', 'refined.css', array( 'mysbdc-fonts' ) );
 	mysbdc_enqueue_style( 'mysbdc-theme', 'theme.css', array( 'mysbdc-refined' ) );

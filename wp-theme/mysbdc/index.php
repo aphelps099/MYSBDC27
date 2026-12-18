@@ -27,6 +27,22 @@ if ( is_search() ) {
     <p class="eyebrow"><?php esc_html_e( 'Northern California SBDC', 'mysbdc' ); ?></p>
     <h1><?php echo wp_kses_post( $mysbdc_heading ); ?></h1>
   </div></header>
+<?php
+// Search also covers the site's own pages, which are theme files and not posts (inc/not-found.php).
+$mysbdc_pages = is_search() ? mysbdc_front_search( get_search_query( false ) ) : array();
+if ( $mysbdc_pages ) :
+	?>
+  <div class="shell entry-list">
+	<?php foreach ( $mysbdc_pages as $mysbdc_page ) : ?>
+    <article class="entry-card">
+      <h2><a href="<?php echo esc_url( $mysbdc_page['url'] ); ?>"><?php echo esc_html( $mysbdc_page['title'] ); ?></a></h2>
+		<?php if ( '' !== $mysbdc_page['description'] ) : ?>
+      <p><?php echo esc_html( $mysbdc_page['description'] ); ?></p>
+		<?php endif; ?>
+    </article>
+	<?php endforeach; ?>
+  </div>
+<?php endif; ?>
 <?php if ( have_posts() ) : ?>
   <div class="shell entry-list">
 	<?php
@@ -45,9 +61,9 @@ if ( is_search() ) {
     <span><?php previous_posts_link( __( 'Newer', 'mysbdc' ) ); ?></span>
     <span><?php next_posts_link( __( 'Older', 'mysbdc' ) ); ?></span>
   </nav>
-<?php else : ?>
+<?php elseif ( ! $mysbdc_pages ) : ?>
   <div class="shell entry-list">
-    <p><?php esc_html_e( 'Nothing here yet.', 'mysbdc' ); ?></p>
+    <p><?php echo esc_html( is_search() ? __( 'Nothing matches that. Try a different word.', 'mysbdc' ) : __( 'Nothing here yet.', 'mysbdc' ) ); ?></p>
     <a class="text-link" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Back to the homepage', 'mysbdc' ); ?></a>
   </div>
 <?php endif; ?>
