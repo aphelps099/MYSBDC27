@@ -5,6 +5,9 @@
 /* Headlines: each word sits in a mask and rises into place, line by line */
 .hm-mask{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
 .hm-in{display:inline-block;will-change:transform}
+/* A split headline is a run of inline blocks, one per word. Safari's "pretty" and "balance" line breaking stacks
+   such blocks one to a line, so split headlines wrap the plain way. The last two words stay glued by site-nav.js. */
+html body .hm-split{text-wrap:wrap!important}
 html.hm-motion :is(.next-section>h2,.hs-intro h2,.impact-intro h2,.advising-lead h2):not(.hm-split){visibility:hidden}
 html.hm-motion [data-hm-fade]{opacity:0}
 
