@@ -7,6 +7,10 @@
 .fo-page .c-block.fo-office.is-on,.fo-page .c-block.fo-office:target{background:#fffdf8}
 .fo-page .c-block.fo-office h2{font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,1.95vw,28px);line-height:1.15}
 .fo-page .fo-addr{max-width:30em;margin-top:10px;font-size:17px;line-height:1.4}
+/* Area plates (December 2026): the counties an area serves sit under its name, then the host and address, phone and email. */
+.fo-page .fo-serves{max-width:30em;margin-top:10px;font-size:17px;line-height:1.4;font-weight:600}
+.fo-page .fo-mail{font-size:17px;line-height:1.4}
+.fo-page .fo-mail a{display:inline-flex;align-items:center;min-height:32px;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:5px;overflow-wrap:anywhere}
 .fo-page .fo-phone{margin-top:4px;font-size:17px;line-height:1.4}
 .fo-page .fo-phone a{display:inline-flex;align-items:center;min-height:32px;font-weight:700;text-decoration:none}
 .fo-page .fo-phone a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}

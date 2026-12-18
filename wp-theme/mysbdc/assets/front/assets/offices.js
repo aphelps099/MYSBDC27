@@ -1,4 +1,5 @@
-// Find your SBDC: a real map (Leaflet with OpenStreetMap tiles, toned light grey in offices.css) with a pin for each office, tied to the office plates.
+// Find your SBDC: a real map (Leaflet with OpenStreetMap tiles, toned light grey in offices.css) with a pin for each area's host location, tied to the area plates.
+// The eight areas come from the MySBDC routing map (the portal's config/areas.json, also at /wp-json/mysbdc/v1/areas). An area with no confirmed address has a plate and no pin.
 // The 36 counties NorCal SBDC serves are tinted over it, with county borders and region lines (offices-counties.js).
 // Pointing at or focusing a plate lights its pin and names the office; choosing a pin lights its plate and scrolls
 // to it. If the map library or its tiles cannot load, the drawn outline map in the page stays in place and the
@@ -24,7 +25,7 @@
     const plate = plates.get(key);
     city.textContent = plate ? plate.querySelector('.c-short').textContent : '';
     name.textContent = plate ? plate.querySelector('h2').textContent : '';
-    if (map && plate && opts.pan && !map.getBounds().pad(-0.12).contains(pins.get(key).getLatLng())) map.panTo(pins.get(key).getLatLng(), { animate: true, duration: 0.5 });
+    if (map && plate && pins.has(key) && opts.pan && !map.getBounds().pad(-0.12).contains(pins.get(key).getLatLng())) map.panTo(pins.get(key).getLatLng(), { animate: true, duration: 0.5 });
   };
   const go = (key) => {
     show(key);
@@ -109,7 +110,26 @@
     if (holder) holder.hidden = true;
     page.classList.remove('has-map');
   }
-  // ZIP search: look the ZIP code up, then light and scroll to the nearest office.
+  // ZIP search: look the ZIP code up, find the county it sits in (offices-counties.js), and light the area that
+  // serves that county. A ZIP code outside the 36 counties gets a plain answer.
+  const inRing = (pt, ring) => {
+    let inside = false;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const a = ring[i], b = ring[j];
+      if ((a[1] > pt[1]) !== (b[1] > pt[1]) && pt[0] < ((b[0] - a[0]) * (pt[1] - a[1])) / (b[1] - a[1]) + a[0]) inside = !inside;
+    }
+    return inside;
+  };
+  const countyAt = (lat, lng) => {
+    const shapes = window.NORCAL_SBDC_MAP;
+    if (!shapes || !shapes.counties) return undefined;
+    const pt = [lng, lat];
+    const hit = shapes.counties.features.find((feature) => {
+      const polys = feature.geometry.type === 'Polygon' ? [feature.geometry.coordinates] : feature.geometry.coordinates;
+      return polys.some((rings) => inRing(pt, rings[0]) && !rings.slice(1).some((hole) => inRing(pt, hole)));
+    });
+    return hit ? hit.properties : null;
+  };
   const form = page.querySelector('.fo-zip');
   if (form) {
     const input = form.querySelector('input');
@@ -129,19 +149,29 @@
         if (!response.ok) throw new Error('not found');
         const place = (await response.json()).places[0];
         const from = [parseFloat(place.latitude), parseFloat(place.longitude)];
-        let best = null;
-        plates.forEach((plate, key) => {
-          const d = miles(from, [parseFloat(plate.dataset.lat), parseFloat(plate.dataset.lng)]);
-          if (!best || d < best.d) best = { key, d };
-        });
-        const plate = plates.get(best.key);
-        note.textContent = 'Nearest to ' + place['place name'] + ': ' + plate.querySelector('h2').textContent + ', ' + plate.querySelector('.c-short').textContent + ', about ' + Math.max(1, Math.round(best.d)) + ' miles away.';
-        if (map) map.flyTo(pins.get(best.key).getLatLng(), Math.max(map.getZoom(), 9), { duration: 0.8 });
-        go(best.key);
+        const county = countyAt(from[0], from[1]);
+        if (county === null) { note.textContent = 'There is no NorCal SBDC office for ' + place['place name'] + '. Advising is by county, and that ZIP code is outside our 36.'; return; }
+        let key = null;
+        if (county) plates.forEach((plate, k) => { if (plate.dataset.region === String(county.region)) key = k; });
+        if (key) {
+          note.textContent = place['place name'] + ' is in ' + county.name + ' County, served by ' + plates.get(key).querySelector('h2').textContent + '.';
+        } else {
+          // No county shapes to go by: fall back to the nearest host location.
+          let best = null;
+          plates.forEach((plate, k) => {
+            const d = miles(from, [parseFloat(plate.dataset.lat), parseFloat(plate.dataset.lng)]);
+            if (!Number.isNaN(d) && (!best || d < best.d)) best = { key: k, d };
+          });
+          key = best.key;
+          note.textContent = 'Nearest to ' + place['place name'] + ': ' + plates.get(key).querySelector('h2').textContent + ', about ' + Math.max(1, Math.round(best.d)) + ' miles away.';
+        }
+        if (map && pins.has(key)) map.flyTo(pins.get(key).getLatLng(), Math.max(map.getZoom(), 9), { duration: 0.8 });
+        go(key);
       } catch (error) {
         note.textContent = 'We could not find that ZIP code. Try another, or pick a location from the list.';
       }
     });
   }
-  show(plates.keys().next().value);
+  // Start on the first area that has a pin, so the map opens with one lit.
+  show([...plates.keys()].find((key) => plates.get(key).dataset.lat) || plates.keys().next().value);
 })();
