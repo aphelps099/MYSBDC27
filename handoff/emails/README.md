@@ -15,8 +15,9 @@ What changes, and why:
   about half of a phone's width, so a date wrapped to two lines and the calendar links to seven.
 - **Date and time share one "When" group**, with the date in bold.
 - **Joining is a button**, full width in the pool panel, in place of a link inside a sentence.
-  For an in-person training the same button reads "Get directions" and opens the map link, and
-  "Where" carries the venue and address.
+  For an in-person training (`training-registered-in-person.html`) the button reads
+  "Get directions" and opens the map link, "Where" carries the venue name in bold with the
+  address on two lines (street, then city, state and ZIP, so the ZIP never wraps alone), and the note about the Zoom room is dropped.
 - **Calendar links are three buttons** (Google, Outlook, Apple / other) under their own label.
 - **The training name is its own bold line** under the headline. The greeting and the sentence
   that repeated "You are registered" are gone, as is the paragraph about adding it to a calendar.
