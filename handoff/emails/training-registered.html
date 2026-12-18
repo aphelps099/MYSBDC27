@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="color-scheme" content="light only">
+	<title>You are registered: {{training_title}}</title>
+	<!--
+		MySBDC training registration email: proposed body, December 2026.
+		The header, red rule, headline and footer are the shell the plugin already sends.
+		Only the block between "BODY START" and "BODY END" is new. See README.md in this folder.
+		Tokens in double braces are filled by the plugin.
+	-->
+	<style type="text/css">
+		@font-face { font-family: 'Quadrant Notepad'; src: url('https://my.norcalsbdc.org/wp-content/themes/mysbdc/assets/fonts/quadrant-notepad-regular.woff2') format('woff2'); font-weight: 400; }
+		@font-face { font-family: 'Proxima Nova'; src: url('https://my.norcalsbdc.org/wp-content/themes/mysbdc/assets/fonts/ProximaNova-Medium.otf') format('opentype'); font-weight: 400; }
+		@font-face { font-family: 'Proxima Nova'; src: url('https://my.norcalsbdc.org/wp-content/themes/mysbdc/assets/fonts/ProximaNova-Extrabold.otf') format('opentype'); font-weight: 700 800; }
+		body { margin: 0; padding: 0; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+		table, td { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+		img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+		p { margin: 0 0 18px; font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif; font-size:17px; line-height:26px; color:#1d2c3d; }
+		@media only screen and (max-width: 620px) {
+			.em-pad { padding-left: 24px !important; padding-right: 24px !important; }
+			.em-h1 { font-size: 33px !important; line-height: 35px !important; }
+			.em-outer { padding: 0 !important; }
+		}
+	</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f6f1e6;">
+	<div style="display:none;max-height:0;overflow:hidden;font-size:1px;line-height:1px;color:#f6f1e6;">{{training_date}}, {{training_time}}. Your join link and calendar buttons are inside.</div>
+	<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#f6f1e6" style="background-color:#f6f1e6;">
+		<tr>
+			<td align="center" class="em-outer" style="padding:24px 12px;">
+				<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="600" style="width:100%;max-width:600px;">
+					<tr>
+						<td bgcolor="#1d2c3d" class="em-pad" style="background-color:#1d2c3d;padding:28px 48px;">
+							<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+								<tr>
+									<td align="left" valign="middle">
+										<a href="https://my.norcalsbdc.org"><img src="https://my.norcalsbdc.org/wp-content/uploads/2026/12/americas-sbdc-norcal-white-180h.png" width="75" height="52" alt="NorCal SBDC" style="width:75px;height:52px;" /></a>
+									</td>
+									<td align="right" valign="middle" style="font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;font-weight:800;letter-spacing:2.4px;text-transform:uppercase;color:#c5e3ee;">MySBDC</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+					<tr>
+						<td bgcolor="#c23c3c" height="5" style="background-color:#c23c3c;height:5px;font-size:0;line-height:0;">&nbsp;</td>
+					</tr>
+					<tr>
+						<td bgcolor="#fffdf8" class="em-pad" style="background-color:#fffdf8;padding:44px 48px 48px;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:17px;line-height:26px;color:#1d2c3d;">
+
+							<table role="presentation" border="0" cellpadding="0" cellspacing="0" style="margin:0 0 20px;">
+								<tr>
+									<td valign="middle" style="padding-right:14px;">
+										<img src="https://my.norcalsbdc.org/wp-content/plugins/mysbdc/assets/img/icons/email/calendar.png" width="40" height="40" alt="" style="display:block;width:40px;height:40px;" />
+									</td>
+									<td valign="middle" style="font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase;color:#2e5673;">MySBDC &bull; Training</td>
+								</tr>
+							</table>
+
+							<h1 class="em-h1" style="margin:0 0 16px;font-family:'Quadrant Notepad',Georgia,'Times New Roman',serif;font-size:40px;line-height:41px;font-weight:400;letter-spacing:-1px;color:#1d2c3d;">You are registered.</h1>
+
+							<!-- BODY START -->
+
+							<p style="margin:0 0 26px;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:19px;line-height:26px;font-weight:700;color:#1d2c3d;">{{training_title}}</p>
+
+							<!-- Details: one column, label above value, so nothing is squeezed on a phone -->
+							<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#e3f1f6" style="background-color:#e3f1f6;">
+								<tr>
+									<td style="padding:24px 22px 0;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:11px;line-height:16px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#2e5673;">When</td>
+								</tr>
+								<tr>
+									<td style="padding:4px 22px 0;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:19px;line-height:26px;font-weight:700;color:#1d2c3d;">{{training_date}}</td>
+								</tr>
+								<tr>
+									<td style="padding:0 22px;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:17px;line-height:25px;color:#1d2c3d;">{{training_time}}</td>
+								</tr>
+								<tr>
+									<td style="padding:18px 22px 0;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:11px;line-height:16px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#2e5673;">Where</td>
+								</tr>
+								<tr>
+									<td style="padding:4px 22px 0;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:17px;line-height:25px;color:#1d2c3d;">{{training_where}}</td>
+								</tr>
+								<tr>
+									<td style="padding:22px 22px 0;">
+										<!-- One main action. In person: "Get directions" to the map link. -->
+										<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+											<tr>
+												<td align="center" bgcolor="#1d2c3d" style="background-color:#1d2c3d;border-radius:999px;">
+													<a href="{{join_url}}" style="display:block;padding:15px 20px;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:16px;line-height:22px;font-weight:700;color:#fffdf8;text-decoration:none;">Join the training</a>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td style="padding:12px 22px 24px;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;color:#2e5673;">The room opens when the host starts, so there is no need to join early.</td>
+								</tr>
+							</table>
+
+							<!-- Calendar: three buttons in place of a sentence of links -->
+							<p style="margin:28px 0 10px;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:11px;line-height:16px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#2e5673;">Add to your calendar</p>
+							<table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="margin:0 0 30px;border-collapse:separate;">
+								<tr>
+									<td align="center" width="32%" style="border:2px solid #1d2c3d;border-radius:999px;">
+										<a href="{{google_calendar_url}}" style="display:block;padding:10px 4px;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;font-weight:700;color:#1d2c3d;text-decoration:none;">Google</a>
+									</td>
+									<td width="2%" style="font-size:0;line-height:0;">&nbsp;</td>
+									<td align="center" width="32%" style="border:2px solid #1d2c3d;border-radius:999px;">
+										<a href="{{outlook_calendar_url}}" style="display:block;padding:10px 4px;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;font-weight:700;color:#1d2c3d;text-decoration:none;">Outlook</a>
+									</td>
+									<td width="2%" style="font-size:0;line-height:0;">&nbsp;</td>
+									<td align="center" width="32%" style="border:2px solid #1d2c3d;border-radius:999px;">
+										<a href="{{ics_url}}" style="display:block;padding:10px 4px;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;font-weight:700;color:#1d2c3d;text-decoration:none;">Apple / other</a>
+									</td>
+								</tr>
+							</table>
+
+							<p style="margin:0 0 6px;">Can't make it, or have a question first?</p>
+							<p style="margin:0 0 18px;"><a href="mailto:training@norcalsbdc.org" style="color:#1d2c3d;font-weight:700;text-decoration:underline;">training@norcalsbdc.org</a></p>
+							<p style="margin:0;"><a href="{{training_url}}" style="color:#1d2c3d;font-weight:700;text-decoration:underline;">See the training details</a></p>
+
+							<!-- BODY END -->
+
+							<p style="margin:34px 0 0;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:16px;line-height:23px;color:#1d2c3d;">
+								<strong>NorCal SBDC</strong><br>
+								<span style="color:#4a5565;">(833) ASK-SBDC</span>
+							</p>
+
+						</td>
+					</tr>
+					<tr>
+						<td class="em-pad" style="padding:26px 48px 34px;font-family:'Proxima Nova',proxima-nova,Helvetica,Arial,sans-serif;font-size:13px;line-height:21px;color:#4a5565;">
+							You are receiving this because you registered for a training through MySBDC.
+							<br><br>
+							&copy; 2026 NorCal SBDC &middot; <a href="https://my.norcalsbdc.org" style="color:#4a5565;text-decoration:underline;">my.norcalsbdc.org</a>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+</body>
+</html>
