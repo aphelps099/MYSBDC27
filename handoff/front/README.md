@@ -431,8 +431,8 @@ at 360px). A check of every page at 1440, 820, 390 and 360 finds no horizontal o
 - Sections: premium navy opening (crumb, program name, claim, one line, pill, then partner logos or figures),
   What you get (four items), then events (ProBiz) or one client story (TFG) on navy, people on cream, and a slim
   pool close. Navy and cream alternate.
-- ProBiz: content condensed from norcalsbdc.org/probiz; sign-up `join/?program=PROBIZ`; contact Scott Rogalski
-  (named in the 2024 launch release). No upcoming ProBiz event was listed, so the events block shows the most
+- ProBiz: content condensed from norcalsbdc.org/probiz; sign-up `join/?program=PROBIZ`; contact is the main phone line
+  (Scott Rogalski, the earlier contact, has left the organization). No upcoming ProBiz event was listed, so the events block shows the most
   recent summit and links to training.
 - TFG: figures from techfuturesgroup.org/impact ($1.4B+ raised, $74M+ in grants, 2,700+ jobs; 57% vs 15% SBIR Phase I),
   newer than the $700M figure on norcalsbdc.org and the Specialty programs page. Story: Scoot Science. Apply link
