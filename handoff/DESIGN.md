@@ -17,6 +17,8 @@ should support the content and the next action.
   their task. Remove redundant prompts, repeated labels, and links that only point to nearby
   content, such as “Explore live workshops” above the workshop list. Let the page's structure
   guide people; keep actions where they are useful.
+- **All sans (December 18, 2026).** MySBDC is set in Proxima Nova only. Every line this document calls
+  serif or Proxima Sera is now Proxima Nova at weight 700.
 - **Typography creates hierarchy.** Proxima Sera brings warmth to editorial headlines, advisor
   notes, and business names. Proxima Nova keeps navigation, facts, labels, and controls clear.
   Give important words room; keep supporting details quieter but comfortably readable.

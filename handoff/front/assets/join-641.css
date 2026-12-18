@@ -16,7 +16,7 @@
 /* "Are you sure" before leaving with answers typed */
 .rg-leave{width:460px;max-width:calc(100% - 40px);box-sizing:border-box;border:0;border-radius:8px;padding:34px 34px 30px;background:#f6f1e6;color:#1d2c3d;box-shadow:0 24px 60px rgba(13,22,33,.35);font-family:var(--font-sans,"proxima-nova",Arial,sans-serif)}
 .rg-leave::backdrop{background:rgba(29,44,61,.62)}
-.rg-page main .rg-leave h2{font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-weight:400;font-size:32px;line-height:1.08;letter-spacing:-.02em;margin:0 0 14px}
+.rg-page main .rg-leave h2{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:32px;line-height:1.08;letter-spacing:-.02em;margin:0 0 14px}
 .rg-leave p{font-size:17px;line-height:1.5}
 .rg-leave-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;padding-top:26px}
 .rg-leave-stay{min-height:52px;padding:0 28px;border:0;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font:inherit;font-weight:800;font-size:17px;cursor:pointer}
@@ -41,7 +41,7 @@
 .rg-steps li:last-child{padding-bottom:0}
 .rg-steps li:not(:last-child)::after{content:"";position:absolute;left:20.5px;top:44px;bottom:0;width:3px;background:#1d2c3d}
 .rg-step-name{padding-top:10px}
-.rg-mark{flex:none;width:44px;height:44px;box-sizing:border-box;border:3px solid #1d2c3d;display:flex;align-items:center;justify-content:center;font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-size:22px;color:#1d2c3d}
+.rg-mark{flex:none;width:44px;height:44px;box-sizing:border-box;border:3px solid #1d2c3d;display:flex;align-items:center;justify-content:center;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:22px;color:#1d2c3d}
 .rg-steps li[aria-current]{font-weight:800;color:#1d2c3d}
 .rg-steps li[aria-current] .rg-mark{background:#1d2c3d;color:#f6f1e6}
 .rg-steps li.is-done{color:#1d2c3d}
@@ -61,7 +61,7 @@
 .rg-bars i{width:28px;height:3px;background:#bcc5cc}
 .rg-bars i.is-on{background:#243b50}
 .rg-head{display:flex;flex-direction:column;gap:12px}
-.rg-head h2{font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-weight:400;font-size:clamp(34px,3.6vw,44px);line-height:1.05;letter-spacing:-.03em;outline:0}
+.rg-head h2{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(34px,3.6vw,44px);line-height:1.05;letter-spacing:-.03em;outline:0}
 .rg-head p{font-size:18px;line-height:1.5}
 .rg-block{display:flex;flex-direction:column;gap:12px;border:0;margin:0;padding:0;min-width:0}
 .rg-page main .rg-label{font-family:inherit;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#2e5673;padding:0}
@@ -95,7 +95,7 @@
 .rg-cell:has([aria-invalid="true"]){background:#fbe9e6}
 .rg-page .sj-error{font-size:14px;line-height:1.4;font-weight:800;color:#a32a2a}
 .rg-page .sj-error:empty{display:none}
-.rg-sign input{font-family:var(--font-text,Georgia,serif);font-size:28px;min-height:40px}
+.rg-sign input{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:28px;min-height:40px}
 
 /* choices */
 .rg-choice{background:#f6f1e6;padding:18px;display:flex;gap:14px;align-items:flex-start;cursor:pointer}
@@ -122,17 +122,17 @@
 .rg-stepper-row{display:flex;align-items:center;justify-content:space-between;gap:6px}
 .rg-stepper-row button{flex:none;width:44px;height:44px;border:0;background:none;color:#1d2c3d;font:inherit;font-size:26px;line-height:1;cursor:pointer}
 .rg-stepper-row button:focus-visible{outline:3px solid #2e5673}
-.rg-stepper-row input{font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-size:36px;line-height:1;text-align:center;min-width:0;-moz-appearance:textfield}
+.rg-stepper-row input{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:36px;line-height:1;text-align:center;min-width:0;-moz-appearance:textfield}
 .rg-stepper-row input::-webkit-outer-spin-button,.rg-stepper-row input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 
 /* a consent question: the plain question first, then what yes means */
 .rg-ask{display:flex;flex-direction:column;gap:6px}
-.rg-ask-q{font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-size:26px;line-height:1.15;letter-spacing:-.02em}
+.rg-ask-q{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:26px;line-height:1.15;letter-spacing:-.02em}
 .rg-ask p:not(.rg-ask-q){font-size:17px;line-height:1.5}
 
 /* terms */
 .rg-terms{background:#fff;border-top:3px solid #1d2c3d;padding:30px 32px 32px;display:flex;flex-direction:column;gap:14px;font-size:16px;line-height:1.6}
-.rg-terms h3{font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-weight:400;font-size:28px;line-height:1.1;letter-spacing:-.02em}
+.rg-terms h3{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:28px;line-height:1.1;letter-spacing:-.02em}
 .rg-terms-sub{font-weight:800;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#2e5673;margin-top:-6px!important}
 .rg-terms ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
 .rg-terms-note{font-size:14px;line-height:1.55;color:#4a5565}
@@ -141,7 +141,7 @@
 .rg-review{display:flex;flex-direction:column;gap:30px}
 .rg-review section{display:flex;flex-direction:column;gap:8px;border-top:3px solid #1d2c3d;padding-top:18px}
 .rg-review header{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.rg-review h3{font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-weight:400;font-size:26px;line-height:1.1;letter-spacing:-.02em}
+.rg-review h3{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:26px;line-height:1.1;letter-spacing:-.02em}
 .rg-edit{min-height:40px;padding:0 18px;border:2px solid #1d2c3d;border-radius:999px;background:none;color:#1d2c3d;font:inherit;font-weight:800;font-size:15px;cursor:pointer}
 .rg-edit:hover,.rg-edit:focus-visible{background:#1d2c3d;color:#f6f1e6}
 .rg-review dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
@@ -168,10 +168,10 @@
 .rg-done-head{display:flex;flex-direction:column;gap:12px}
 .rg-done-label{display:flex;align-items:center;gap:10px;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
 .rg-done-label span{width:22px;height:22px;border-radius:50%;background:#1d2c3d;color:#f6f1e6;display:flex;align-items:center;justify-content:center}
-.rg-done h2{max-width:520px;font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-weight:400;font-size:clamp(34px,3.4vw,44px);line-height:1.08;letter-spacing:-.02em;overflow-wrap:anywhere;text-wrap:balance;outline:0}
+.rg-done h2{max-width:520px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(34px,3.4vw,44px);line-height:1.08;letter-spacing:-.02em;overflow-wrap:anywhere;text-wrap:balance;outline:0}
 .rg-done-card{max-width:520px;box-sizing:border-box;background:#c5e3ee;border-radius:8px;padding:26px 28px 28px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
 .rg-done-card-label{font-weight:800;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
-.rg-done-card-title{font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-size:28px;line-height:1.1;letter-spacing:-.02em}
+.rg-done-card-title{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:28px;line-height:1.1;letter-spacing:-.02em}
 .rg-done-card p:not([class]){font-size:16px;line-height:1.5}
 .rg-done-btn{margin-top:8px;display:inline-flex;align-items:center;gap:16px;min-height:60px;padding:0 30px 0 34px;border-radius:999px;background:#1d2c3d;color:#f6f1e6;text-decoration:none;font-weight:800;font-size:19px}
 .rg-done-btn:hover{background:#2e5673;color:#f6f1e6}
@@ -179,7 +179,7 @@
 .rg-done-btn svg{flex:none}
 .rg-done-also{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;max-width:520px}
 .rg-done-also li{display:flex;gap:14px;align-items:baseline}
-.rg-done-also li>span{flex:none;width:18px;font-family:var(--font-notepad,"Quadrant Notepad",Georgia,serif);font-size:22px}
+.rg-done-also li>span{flex:none;width:18px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:22px}
 .rg-done-also p{font-size:16px;line-height:1.5;color:#4a5565;overflow-wrap:anywhere}
 .rg-done-also strong{color:#1d2c3d}
 .rg-page .sj-preview{max-width:520px;font-size:13px;line-height:1.45;color:#4a5565;border-top:1px solid #c9c2b2;padding-top:10px;outline:0}

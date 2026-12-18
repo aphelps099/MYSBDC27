@@ -27,6 +27,6 @@
 @media(max-width:700px){.home-advisor h2::after{margin:10px 0 4px}}
 
 /* Italic accent in the description, and the Early Rise photograph (December 4). */
-.home-advisor .advising-description em{font-family:var(--font-text,"Quadrant Text"),Georgia,serif;font-style:italic;font-synthesis:none}
+.home-advisor .advising-description em{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-style:italic;font-synthesis:none}
 .ha-photo img{object-position:54% 42%}
 @media(max-width:700px){.ha-photo img{object-position:54% 35%}}

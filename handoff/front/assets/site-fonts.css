@@ -42,12 +42,12 @@
 /* Typography palette. Italic selects the actual italic face, not a slanted roman. */
 :root {
   --font-sans: "proxima-nova", Arial, Helvetica, sans-serif;
-  --font-notepad: "Quadrant Notepad", Georgia, serif;
-  --font-text: "Quadrant Text", Georgia, serif;
+  --font-notepad: "proxima-nova",Arial,Helvetica,sans-serif;
+  --font-text: "proxima-nova",Arial,Helvetica,sans-serif;
   --font-mono: "Quadrant Text Mono", "Courier New", monospace;
 }
-.type-notepad { font-family: var(--font-notepad); font-weight: 400; font-style: normal; }
-.type-text { font-family: var(--font-text); font-weight: 400; font-style: normal; }
-.type-text-italic { font-family: var(--font-text); font-weight: 400; font-style: italic; }
+.type-notepad { font-family: var(--font-notepad); font-weight: 700; font-style: normal; }
+.type-text { font-family: var(--font-text); font-weight: 700; font-style: normal; }
+.type-text-italic { font-family: var(--font-text); font-weight: 700; font-style: italic; }
 .type-mono { font-family: var(--font-mono); font-weight: 400; font-style: normal; }
 .type-mono-italic { font-family: var(--font-mono); font-weight: 400; font-style: italic; }

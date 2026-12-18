@@ -10,14 +10,14 @@
 .fc-up{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:88px;align-items:start;padding:64px max(48px,calc((100% - 1400px)/2)) 60px}
 .fc-logo{display:inline-block}
 .fc-logo img{display:block;width:auto;height:120px}
-.site-footer.nf .fc-main .fc-tag{margin-top:34px;font-family:var(--font-text,"Quadrant Text"),Georgia,serif;font-style:italic;font-synthesis:none;font-weight:400;font-size:44px;line-height:1.08;letter-spacing:-.02em;color:#C5E3EE}
+.site-footer.nf .fc-main .fc-tag{margin-top:34px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-style:italic;font-synthesis:none;font-weight:700;font-size:44px;line-height:1.08;letter-spacing:-.02em;color:#C5E3EE}
 .fc-tag span{display:block;white-space:nowrap}
 .fc-col{display:flex;flex-direction:column;align-items:flex-start}
 .fc-cap{margin-bottom:12px!important;font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase;color:#8fc5d9}
-.site-footer.nf .fc-main .fc-col :is(a,button){display:flex;align-items:center;min-height:40px;padding:0;border:0;background:none;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:22px;font-weight:400;letter-spacing:-.02em;white-space:nowrap;cursor:pointer}
+.site-footer.nf .fc-main .fc-col :is(a,button){display:flex;align-items:center;min-height:40px;padding:0;border:0;background:none;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:22px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;cursor:pointer}
 .site-footer.nf .fc-main .fc-col :is(a,button):hover{text-decoration:underline;text-decoration-color:#8fc5d9;text-decoration-thickness:2px;text-underline-offset:6px}
 .fc-strip{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px max(48px,calc((100% - 1400px)/2));background:#8fc5d9;color:#1d2c3d}
-.fc-phone{display:inline-flex;align-items:center;min-height:48px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:34px;letter-spacing:-.01em;white-space:nowrap}
+.fc-phone{display:inline-flex;align-items:center;min-height:48px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:34px;letter-spacing:-.01em;white-space:nowrap}
 .fc-social{display:flex;gap:10px;margin-right:-10px}
 .fc-social a{display:grid;place-items:center;width:48px;height:48px}
 .fc-social svg{width:28px;height:28px;fill:currentColor}

@@ -1,10 +1,10 @@
 /* MySBDC guide page (/mysbdc/): what MySBDC is, for clients about to be invited. A centred
    cream header, three numbered things to try (text beside a picture or a short clip of the
    dashboard), then the Funding page's FAQ (fd-faq--tiles). The numbers are real steps. */
-html body #main.mg{--mg-serif:"Quadrant Notepad","proxima-sera",Georgia,serif;background:#fffdf8;color:#1d2c3d}
+html body #main.mg{--mg-serif:"proxima-nova",Arial,Helvetica,sans-serif;background:#fffdf8;color:#1d2c3d}
 
 html body #main.mg .mg-hero{padding:clamp(48px,5.2vw,80px) var(--rx,5%) clamp(44px,4.6vw,68px);background:#f6f1e6;text-align:center}
-html body #main.mg .mg-hero h1{margin:0;font-family:var(--mg-serif);font-size:clamp(48px,7.4vw,104px);font-weight:400;line-height:1.08;letter-spacing:-.045em;text-wrap:balance;color:#1d2c3d}
+html body #main.mg .mg-hero h1{margin:0;font-family:var(--mg-serif);font-size:clamp(48px,7.4vw,104px);font-weight:700;line-height:1.08;letter-spacing:-.045em;text-wrap:balance;color:#1d2c3d}
 html body #main.mg .mg-hero h1 span{display:inline-block;white-space:nowrap;padding-bottom:.03em;border-bottom:5px solid #C23C3C}
 html body #main.mg .mg-hero p{margin:26px auto 0;max-width:735px;font-size:clamp(20px,1.85vw,26px);line-height:1.37;text-wrap:pretty}
 
@@ -13,7 +13,7 @@ html body #main.mg .mg-steps>li{display:grid;grid-template-columns:minmax(0,.87f
 html body #main.mg .mg-num{display:grid;place-items:center;width:1.19em;height:1.19em;margin:0 0 25px;border-radius:50%;background:#C5E3EE;font-size:clamp(74px,7.7vw,105px);font-weight:800;line-height:1}
 html body #main.mg .mg-steps>li:nth-child(2) .mg-num{background:#f7cf73}
 html body #main.mg .mg-steps>li:nth-child(3) .mg-num{background:#d0e2d3}
-html body #main.mg .mg-step h2{margin:0 0 20px;font-family:var(--mg-serif)!important;font-size:clamp(36px,3.55vw,52px)!important;font-weight:400!important;line-height:1.055!important;letter-spacing:-.037em!important;text-transform:none!important;text-wrap:balance;color:#1d2c3d}
+html body #main.mg .mg-step h2{margin:0 0 20px;font-family:var(--mg-serif)!important;font-size:clamp(36px,3.55vw,52px)!important;font-weight:700!important;line-height:1.055!important;letter-spacing:-.037em!important;text-transform:none!important;text-wrap:balance;color:#1d2c3d}
 html body #main.mg .mg-step h2::after{content:none}
 html body #main.mg .mg-step p{margin:0;font-size:clamp(18px,1.54vw,21px);line-height:1.46;text-wrap:pretty}
 html body #main.mg .mg-step p+p{margin-top:14px}
