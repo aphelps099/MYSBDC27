@@ -6,7 +6,7 @@
 
 .advising-concept main.ad.tn.rw .rw-lib{padding:96px var(--x) 112px;background:#f6f1e6;color:#1d2c3d}
 .rw-lib-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px 48px}
-.advising-concept main.ad.tn.rw .rw-lib-head h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(40px,4.4vw,64px);font-weight:400;letter-spacing:-.03em;line-height:1;color:#1d2c3d}
+.advising-concept main.ad.tn.rw .rw-lib-head h2{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:clamp(40px,4.4vw,64px);font-weight:700;letter-spacing:-.03em;line-height:1;color:#1d2c3d}
 .rw-chips{display:flex;flex-wrap:wrap;gap:10px 28px}
 .rw-chip{padding:0 0 8px;border:0;border-bottom:2px solid transparent;background:none;color:#1d2c3d;font:700 13px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
 .rw-chip:hover{border-bottom-color:#1d2c3d55}
@@ -25,7 +25,7 @@
 }
 
 .rb-count{display:flex;align-items:flex-end;gap:28px;justify-self:end;padding:26px 34px 30px;border:3px solid #8fc5d9;color:#8fc5d9}
-.rb-count-n{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(120px,13vw,200px);line-height:.8;letter-spacing:-.04em}
+.rb-count-n{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(120px,13vw,200px);line-height:.8;letter-spacing:-.04em}
 .rb-count-l{padding-bottom:6px;font-size:13px;font-weight:700;letter-spacing:.16em;line-height:1.9;text-transform:uppercase;color:#f6f1e6}
 
 .rb-sheet.rw-grid{gap:0;border-top:3px solid #1d2c3d;border-left:3px solid #1d2c3d}
@@ -34,8 +34,8 @@
 .rb-cell span{display:block}
 .rb-top{display:flex!important;justify-content:space-between;align-items:baseline;gap:16px}
 .rb-topic{font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
-.rb-n{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:22px;line-height:1;color:#2e5673}
-.rb-title{margin-top:26px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(28px,2.5vw,38px);font-weight:400;letter-spacing:-.02em;line-height:1.06;text-wrap:balance}
+.rb-n{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:22px;line-height:1;color:#2e5673}
+.rb-title{margin-top:26px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:clamp(28px,2.5vw,38px);font-weight:700;letter-spacing:-.02em;line-height:1.06;text-wrap:balance}
 .rb-line{margin-top:14px;max-width:30em;font-size:17px;line-height:1.45}
 .rb-foot{display:flex!important;justify-content:space-between;align-items:flex-end;gap:20px;margin-top:auto;padding-top:32px}
 .rb-who{font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.5;text-transform:uppercase}
@@ -88,7 +88,7 @@
 .advising-concept main.ad.tn.rw .rb-learn{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px 48px;padding:104px var(--x) 112px;background:#12395e;color:#C5E3EE;scroll-margin-top:96px}
 .rb-learn-label{margin:0;padding-top:12px;font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase;color:#8fc5d9}
 .rb-learn-main{max-width:760px}
-.advising-concept main.ad.tn.rw .rb-learn h2{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(38px,4.4vw,64px);font-weight:400;letter-spacing:-.03em;line-height:1;color:#C5E3EE;text-transform:none;text-wrap:balance;-webkit-text-stroke:0}
+.advising-concept main.ad.tn.rw .rb-learn h2{margin:0;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:clamp(38px,4.4vw,64px);font-weight:700;letter-spacing:-.03em;line-height:1;color:#C5E3EE;text-transform:none;text-wrap:balance;-webkit-text-stroke:0}
 .advising-concept main.ad.tn.rw .rb-learn-main p{margin:24px 0 0;max-width:34em;font-size:clamp(18px,1.5vw,21px);line-height:1.5;color:#C5E3EE}
 .advising-concept main.ad.tn.rw .rb-learn-link{display:inline-block;margin-top:48px;padding:12px 20px 11px;border:2px solid #C5E3EE;color:#C5E3EE!important;font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1;text-transform:uppercase;text-decoration:none!important;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
 .advising-concept main.ad.tn.rw .rb-learn-link:is(:hover,:focus-visible){background:#fff;border-color:#fff;color:#12395e!important}

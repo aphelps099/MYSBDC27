@@ -15,7 +15,7 @@
 		'.fbt-panel[hidden]{display:none}' +
 		'.fbt-panel *{box-sizing:border-box}' +
 		'.fbt-k{margin:0;font-weight:700;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4a5565}' +
-		'.fbt-panel .fbt-h{margin:8px 0 0!important;padding:0 34px 0 0!important;font:400 30px/1.1 "Quadrant Notepad","proxima-sera",Georgia,serif!important;letter-spacing:-.02em!important;text-transform:none!important;color:#1d2c3d!important}' +
+		'.fbt-panel .fbt-h{margin:8px 0 0!important;padding:0 34px 0 0!important;font:700 30px/1.1 "proxima-nova",Arial,Helvetica,sans-serif!important;letter-spacing:-.02em!important;text-transform:none!important;color:#1d2c3d!important}' +
 		'.fbt-rate{margin:20px 0 0;padding:0;border:0;min-width:0}' +
 		'.fbt-rate legend{float:none;width:auto;margin:0 0 10px;padding:0;font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#4a5565}' +
 		'.fbt-faces{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}' +

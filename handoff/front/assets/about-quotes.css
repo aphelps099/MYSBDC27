@@ -8,7 +8,7 @@
 .about-v5 #main .sq-slide img{width:100%;aspect-ratio:1;object-fit:cover}
 .about-v5 #main .sq blockquote{margin:0;padding:0;border:0}
 .about-v5 #main .sq .ad-label{color:var(--deep-blue)}
-.about-v5 #main .sq-text{margin-top:24px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(26px,3.05vw,44px);line-height:1.16;letter-spacing:-.015em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
+.about-v5 #main .sq-text{margin-top:24px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(26px,3.05vw,44px);line-height:1.16;letter-spacing:-.015em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
 .about-v5 #main .sq footer{margin-top:32px;font-size:clamp(19px,1.55vw,22px);line-height:1.4}
 .about-v5 #main .sq footer strong{font-weight:700}
 .about-v5 #main .sq-dots{display:none;gap:4px;margin-top:32px;margin-left:calc((100% - 88px)/3 + 88px - 8px)}

@@ -106,14 +106,14 @@
 .partners-page main>section:not(.pa-close){padding-block:64px 68px}
 .partners-page main>section:not(.pa-close)+section:not(.pa-close){border-top:3px solid var(--pa-navy)}
 .partners-page .pa-intro{align-items:start}
-.partners-page .pa-intro h2{font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(32px,3.6vw,52px);font-weight:400;letter-spacing:-.02em;line-height:1.06}
+.partners-page .pa-intro h2{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:clamp(32px,3.6vw,52px);font-weight:700;letter-spacing:-.02em;line-height:1.06}
 .partners-page .pa-intro h2 br{display:none}
 .partners-page .pa-intro p{max-width:34em;font-size:19px;line-height:1.55}
 .partners-page .pa-intro p:first-child{max-width:22em;font-size:clamp(20px,1.9vw,26px);font-weight:300;letter-spacing:-.02em;line-height:1.28}
 .partners-page :is(.pa-meta h2,.pa-split h2,.pa-close h2){font-family:"proxima-nova",Arial,sans-serif;font-size:clamp(15px,1.4vw,20px);font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
 .partners-page .pa-close h2 br{display:none}
-.partners-page .pa-meta p{max-width:17em;margin-top:20px;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(20px,1.8vw,25px);letter-spacing:-.02em;line-height:1.26}
-.partners-page :is(.pa-entry h3,.pa-split h3){font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,1.95vw,28px);font-weight:400;letter-spacing:-.02em;line-height:1.15}
+.partners-page .pa-meta p{max-width:17em;margin-top:20px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(20px,1.8vw,25px);letter-spacing:-.02em;line-height:1.26}
+.partners-page :is(.pa-entry h3,.pa-split h3){font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:clamp(22px,1.95vw,28px);font-weight:700;letter-spacing:-.02em;line-height:1.15}
 .partners-page .pa-split h3{margin-top:24px}
 .partners-page .pa-entry h3{margin-top:22px}
 .partners-page .pa-entry p{font-size:17px;line-height:1.55}
@@ -128,7 +128,7 @@
 /* Close */
 .partners-page .pa-close{padding:72px var(--pa-gutter) 76px}
 .partners-page .pa-close-grid{align-items:start}
-.partners-page .pa-close p{max-width:20em;font-family:"Quadrant Notepad",Georgia,serif;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.02em;line-height:1.2}
+.partners-page .pa-close p{max-width:20em;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.02em;line-height:1.2}
 .partners-page .pa-button{margin-top:32px;background:var(--pa-navy)}
 .partners-page .pa-mail{margin-top:22px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration-color:var(--pa-navy);text-underline-offset:8px}
 @media(max-width:1000px){

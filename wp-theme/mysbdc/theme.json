@@ -36,7 +36,7 @@
 			"dropCap": false,
 			"fontFamilies": [
 				{ "slug": "nova", "name": "Proxima Nova", "fontFamily": "\"proxima-nova\", Arial, Helvetica, sans-serif" },
-				{ "slug": "sera", "name": "Proxima Sera", "fontFamily": "\"proxima-sera\", Georgia, \"Times New Roman\", serif" }
+				{ "slug": "sera", "name": "Headline", "fontFamily": "\"proxima-nova\", Arial, Helvetica, sans-serif" }
 			],
 			"fontSizes": [
 				{ "slug": "small", "name": "Small", "size": "0.9375rem" },

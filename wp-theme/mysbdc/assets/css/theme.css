@@ -31,7 +31,7 @@
 .entry-hero .eyebrow { margin-bottom: 1.25rem; }
 .entry-hero h1 {
   max-width: 17em;
-  font: 400 clamp(2.75rem, 5.4vw, 5rem)/1.04 var(--sera);
+  font: 700 clamp(2.75rem, 5.4vw, 5rem)/1.04 var(--sera);
   letter-spacing: -.03em;
   text-wrap: balance;
 }
@@ -65,7 +65,7 @@
 
 .entry-content :is(p, li) { line-height: 1.6; }
 .entry-content :is(h2, h3, h4) { text-wrap: balance; }
-.entry-content h2 { font: 400 clamp(2rem, 3vw, 2.75rem)/1.1 var(--sera); letter-spacing: -.025em; }
+.entry-content h2 { font: 700 clamp(2rem, 3vw, 2.75rem)/1.1 var(--sera); letter-spacing: -.025em; }
 .entry-content h3 { font-size: 1.5rem; font-weight: 600; line-height: 1.2; letter-spacing: -.02em; }
 .entry-content h4 { margin: 0; font-size: 1.125rem; font-weight: 700; line-height: 1.3; }
 .entry-content :is(ul, ol) { padding-left: 1.3em; }
@@ -78,7 +78,7 @@
 .entry-content figure { margin-inline: 0; }
 .entry-content figcaption { margin-top: .75rem; font-size: .9375rem; line-height: 1.4; color: var(--muted); }
 .entry-content blockquote { margin-inline: 0; padding: 0; border: 0; }
-.entry-content blockquote p { font: 400 clamp(1.5rem, 2.4vw, 2.125rem)/1.25 var(--sera); letter-spacing: -.02em; }
+.entry-content blockquote p { font: 700 clamp(1.5rem, 2.4vw, 2.125rem)/1.25 var(--sera); letter-spacing: -.02em; }
 .entry-content blockquote cite { display: block; margin-top: 1rem; font-size: .9375rem; font-style: normal; color: var(--slate); }
 .entry-content hr { height: clamp(16px, 3vw, 40px); border: 0; background: none; }
 .entry-content table { width: 100%; border-collapse: collapse; font-size: 1rem; }
@@ -107,7 +107,7 @@
 .entry-list { padding-block: clamp(40px, 5vw, 72px) clamp(64px, 8vw, 120px); display: grid; gap: clamp(36px, 4vw, 56px); }
 .entry-card { max-width: var(--content); }
 .entry-card .eyebrow { margin-bottom: .75rem; }
-.entry-card h2 { font: 400 clamp(1.625rem, 2.4vw, 2.125rem)/1.12 var(--sera); letter-spacing: -.02em; }
+.entry-card h2 { font: 700 clamp(1.625rem, 2.4vw, 2.125rem)/1.12 var(--sera); letter-spacing: -.02em; }
 .entry-card h2 a:hover { text-decoration-thickness: 1px; }
 .entry-card p { margin-top: .75rem; color: var(--slate); }
 .entry-card .text-link { margin-top: 1rem; }
@@ -124,14 +124,14 @@
 .mysbdc-band > .eyebrow { margin-bottom: 1.25rem; }
 .entry-content .mysbdc-band > h2, .mysbdc-band > h2 {
   max-width: 18em;
-  font: 400 clamp(2.25rem, 3.6vw, 3.5rem)/1.08 var(--sera);
+  font: 700 clamp(2.25rem, 3.6vw, 3.5rem)/1.08 var(--sera);
   letter-spacing: -.025em;
 }
 .mysbdc-lead { max-width: 36em; font-size: clamp(1.125rem, 1.5vw, 1.375rem); line-height: 1.45; color: var(--slate); }
 .mysbdc-band > h2 + .mysbdc-lead { margin-top: 1.25rem; }
 .mysbdc-band > .mysbdc-lead:last-child { margin-top: clamp(32px, 4vw, 56px); }
 :is(.dark, .is-slate) .mysbdc-lead { color: var(--mist); }
-.mysbdc-closing { margin-top: clamp(32px, 4vw, 56px); font: 400 clamp(1.625rem, 2.4vw, 2.25rem)/1.15 var(--sera); letter-spacing: -.02em; }
+.mysbdc-closing { margin-top: clamp(32px, 4vw, 56px); font: 700 clamp(1.625rem, 2.4vw, 2.25rem)/1.15 var(--sera); letter-spacing: -.02em; }
 .mysbdc-band > .wp-block-buttons { margin-top: 44px; }
 
 /* Colour tiles: a row of solid blocks that wraps to one column on a phone. */
@@ -155,7 +155,7 @@
 .mysbdc-tile.is-navy { background: var(--navy); color: var(--cream); }
 .mysbdc-tag { font-size: .8125rem; font-weight: 700; line-height: 1.4; letter-spacing: .1em; text-transform: uppercase; color: var(--slate); }
 :is(.is-slate, .is-navy) > .mysbdc-tag { color: var(--pool); }
-.entry-content .mysbdc-tile h3, .mysbdc-tile h3 { font: 400 clamp(1.5rem, 2vw, 1.875rem)/1.12 var(--sera); letter-spacing: -.02em; }
+.entry-content .mysbdc-tile h3, .mysbdc-tile h3 { font: 700 clamp(1.5rem, 2vw, 1.875rem)/1.12 var(--sera); letter-spacing: -.02em; }
 .mysbdc-tile :is(p, li) { line-height: 1.45; }
 .mysbdc-tile p:not(.mysbdc-tag) { color: var(--slate); }
 .mysbdc-tile:is(.is-slate, .is-navy) p:not(.mysbdc-tag) { color: var(--mist); }
@@ -169,7 +169,7 @@
   margin-top: clamp(36px, 5vw, 64px);
 }
 .mysbdc-figure > * { margin: 0; }
-.mysbdc-figure-number { font: 400 clamp(4rem, 8vw, 7.5rem)/1 var(--sera); letter-spacing: -.035em; }
+.mysbdc-figure-number { font: 700 clamp(4rem, 8vw, 7.5rem)/1 var(--sera); letter-spacing: -.035em; }
 .mysbdc-figure-number + p { max-width: 18em; margin-top: 14px; line-height: 1.4; color: var(--slate); }
 :is(.dark, .is-slate) .mysbdc-figure-number + p { color: var(--mist); }
 

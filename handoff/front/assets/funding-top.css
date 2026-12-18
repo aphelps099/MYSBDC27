@@ -5,7 +5,7 @@
    ff: mint Finance Center band, the Dick Taylor collage, the sentence, and the boxed figures. */
 html body #main .fh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,760fr);grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(32px,5vw,82px);align-items:center;padding:64px 0 64px var(--x);background:#f6f1e6;color:#1d2c3d}
 html body #main .fh .fh-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#00675C}
-html body #main .fh h1{margin:20px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(32px,3.2vw,46px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.08!important;text-transform:none!important;color:inherit;text-wrap:balance}
+html body #main .fh h1{margin:20px 0 0;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-size:clamp(32px,3.2vw,46px)!important;font-weight:700!important;letter-spacing:-.02em!important;line-height:1.08!important;text-transform:none!important;color:inherit;text-wrap:balance}
 html body #main .fh h1::after{content:none}
 html body #main .fh .fh-lead{margin:24px 0 0;max-width:27em;font-size:19px;line-height:1.55}
 html body #main .fh .ad-btn{margin-top:44px}
@@ -23,10 +23,10 @@ html body #main .fh .ad-btn{margin-top:44px}
 
 html body #main .fo{display:grid;grid-template-columns:minmax(0,290fr) minmax(0,942fr);column-gap:clamp(32px,4vw,56px);align-items:start;padding:64px var(--x) 68px;background:#1d2c3d;color:#f6f1e6}
 html body #main .fo .fo-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#8fc5d9}
-html body #main .fo h2{margin:20px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(26px,2.2vw,32px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.1!important;text-transform:none!important;color:inherit;text-wrap:balance}
+html body #main .fo h2{margin:20px 0 0;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-size:clamp(26px,2.2vw,32px)!important;font-weight:700!important;letter-spacing:-.02em!important;line-height:1.1!important;text-transform:none!important;color:inherit;text-wrap:balance}
 html body #main .fo h2::after{content:none}
 .fo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 36px;padding-top:6px}
-html body #main .fo-grid h3{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(20px,1.6vw,23px)!important;font-weight:400!important;letter-spacing:-.015em!important;line-height:1.12!important;text-transform:none!important;color:inherit}
+html body #main .fo-grid h3{margin:0;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-size:clamp(20px,1.6vw,23px)!important;font-weight:700!important;letter-spacing:-.015em!important;line-height:1.12!important;text-transform:none!important;color:inherit}
 html body #main .fo-grid p{margin:8px 0 0;font-size:15px;line-height:1.5;color:#c9d3dc}
 
 html body #main .ff{display:grid;grid-template-columns:minmax(0,500fr) minmax(0,300fr) minmax(0,520fr);column-gap:24px;align-items:center;padding:0 var(--x) 0 0;background:#D7E6E5;color:#1d2c3d}
@@ -36,19 +36,19 @@ html body #main .ff{display:grid;grid-template-columns:minmax(0,500fr) minmax(0,
 .ff-art .ff-photo{position:absolute;z-index:1;left:0;bottom:0;width:96%;aspect-ratio:1400/933}
 .ff-art .ff-photo img{display:block;width:100%;height:100%}
 .ff-art figcaption{position:absolute;z-index:2;left:var(--x);top:36px;font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.6;text-transform:uppercase}
-.ff-art figcaption b{display:block;margin-top:6px;font-family:"Quadrant Notepad",Georgia,serif;font-size:21px;font-weight:400;letter-spacing:-.02em;line-height:1.1;text-transform:none}
+.ff-art figcaption b{display:block;margin-top:6px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em;line-height:1.1;text-transform:none}
 /* Wide screens: the band runs to the screen edge, so the picture and its caption sit toward the text, not against the edge where the picture reads as cut off. */
 @media (min-width:1700px){
   .ff-art .ff-photo{left:auto;right:2%;width:88%}
   .ff-art figcaption{left:auto;right:2%;width:88%}
 }
 html body #main .ff .ff-cap{margin:0;font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.4;text-transform:uppercase;color:#00675C}
-html body #main .ff .ff-say{margin:18px 0 0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(22px,1.9vw,26px);letter-spacing:-.02em;line-height:1.18;color:#00675C}
+html body #main .ff .ff-say{margin:18px 0 0;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(22px,1.9vw,26px);letter-spacing:-.02em;line-height:1.18;color:#00675C}
 html body #main .ff .ad-note{margin-top:18px}
 .ff-box{margin:56px 0;border:3px solid #00675C}
 .ff-box>div{padding:30px clamp(24px,3vw,44px)}
 .ff-box>div+div{border-top:3px solid #00675C}
-html body #main .ff-box .ff-big{margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(56px,6vw,84px);letter-spacing:-.03em;line-height:1;color:#00675C}
+html body #main .ff-box .ff-big{margin:0;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(56px,6vw,84px);letter-spacing:-.03em;line-height:1;color:#00675C}
 html body #main .ff-box p+p{margin:14px 0 0;font-size:17px;line-height:1.4}
 
 @media(min-width:1240px){html body #main .fo-grid h3{white-space:nowrap}}
@@ -77,13 +77,13 @@ html body #main .ff-box p+p{margin:14px 0 0;font-size:17px;line-height:1.4}
 /* Questions (December 5): a serif heading at left; each question is a solid tile. The open tile turns
    pale pool with navy text, and a plain plus turns into a minus. One tile open at a time (details name). */
 html body #main .fd-faq--tiles{grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(32px,5vw,72px);padding:72px var(--x) 76px}
-html body #main .fd-faq--tiles h2{font-family:"Quadrant Notepad","proxima-sera",Georgia,serif!important;font-size:clamp(32px,3.2vw,46px)!important;font-weight:400!important;letter-spacing:-.02em!important;line-height:1.06!important;text-transform:none!important;color:#f6f1e6}
+html body #main .fd-faq--tiles h2{font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-size:clamp(32px,3.2vw,46px)!important;font-weight:700!important;letter-spacing:-.02em!important;line-height:1.06!important;text-transform:none!important;color:#f6f1e6}
 html body #main .fd-faq--tiles h2::after{content:none}
 html body #main .fd-faq--tiles>div{display:grid;gap:8px}
 html body #main .fd-faq--tiles details,html body #main .fd-faq--tiles details:first-child{padding:0;border-radius:8px;background:#ffffff14;color:#f6f1e6;transition:background-color .2s ease}
 html body #main .fd-faq--tiles details[open]{background:#C5E3EE;color:#1d2c3d}
 @media(hover:hover){html body #main .fd-faq--tiles details:not([open]):hover{background:#ffffff24}}
-html body #main .fd-faq--tiles summary{align-items:center;min-height:0;padding:20px 24px 20px 28px;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(20px,1.7vw,24px);font-weight:400;letter-spacing:-.015em;line-height:1.2;color:inherit}
+html body #main .fd-faq--tiles summary{align-items:center;min-height:0;padding:20px 24px 20px 28px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:clamp(20px,1.7vw,24px);font-weight:700;letter-spacing:-.015em;line-height:1.2;color:inherit}
 html body #main .fd-faq--tiles summary::after,html body #main .fd-faq--tiles details[open] summary::after,html body #main .fd-faq--tiles summary:hover::after,html body #main .fd-faq--tiles details[open] summary:hover::after{content:"";flex:none;width:18px;height:18px;border:0;border-radius:0;background:linear-gradient(currentColor,currentColor) center/18px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 18px no-repeat;transition:none}
 html body #main .fd-faq--tiles details[open] summary::after,html body #main .fd-faq--tiles details[open] summary:hover::after{background:linear-gradient(currentColor,currentColor) center/18px 2px no-repeat}
 html body #main .fd-faq--tiles summary:focus-visible{outline:3px solid #f6f1e6;outline-offset:2px;border-radius:8px}

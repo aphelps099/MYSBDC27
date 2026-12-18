@@ -187,16 +187,3 @@
   script.async = true;
   document.head.append(script);
 })();
-
-// Type preview: ?type=sans shows the whole site in Proxima Nova, ?type=serif shows it as written, and ?type=off puts
-// the switch away. site-type-preview.js is loaded only in a browser that has asked for it.
-(() => {
-  const here = document.currentScript && document.currentScript.src;
-  if (!here) return;
-  let wanted = /[?&]type=(sans|serif|off)\b/.test(location.search);
-  try { wanted = wanted || !!localStorage.getItem('sbdc-type-preview'); } catch { /* private window */ }
-  if (!wanted) return;
-  const script = document.createElement('script');
-  script.src = new URL('site-type-preview.js', here).href;
-  document.head.append(script);
-})();

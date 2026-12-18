@@ -14,11 +14,11 @@ html:not(.wf-wait) body{transition:opacity .28s ease}
 .e404-logo img{display:block;width:96px;height:auto}
 
 .e404-main{margin:auto 0;padding:24px 0;display:flex;flex-direction:column;align-items:flex-start}
-.e404-head{margin:0;font:400 clamp(72px,11.2vw,168px)/.92 "Quadrant Notepad",Georgia,serif;letter-spacing:-.04em}
+.e404-head{margin:0;font:700 clamp(72px,11.2vw,168px)/.92 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:-.04em}
 .e404-rule{display:block;height:8px;margin-top:14px;background:#c23c3c;transform-origin:left}
 
 .e404-row{margin-top:44px;width:100%;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px 64px}
-.e404-line2{margin:0;font:400 clamp(30px,3.1vw,44px)/1.05 "Quadrant Notepad",Georgia,serif;letter-spacing:-.02em}
+.e404-line2{margin:0;font:700 clamp(30px,3.1vw,44px)/1.05 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:-.02em}
 .e404-line2 span{white-space:nowrap}
 
 .e404-find{flex:0 1 460px;display:flex;flex-direction:column;align-items:flex-start}

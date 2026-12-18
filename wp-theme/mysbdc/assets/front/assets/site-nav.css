@@ -70,7 +70,7 @@
 .site-nav-item:hover>.site-nav-panel,.site-nav-item:focus-within>.site-nav-panel{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:opacity .32s ease .06s,transform .5s var(--ease) .06s,visibility 0s linear .06s,top var(--speed) var(--ease)}
 .site-nav.panel-dismissed .site-nav-panel{visibility:hidden;opacity:0;pointer-events:none}
 .site-nav-panel-lede{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
-.site-nav-panel-lede p{margin:0;font-family:"Quadrant Notepad",Georgia,serif;font-size:34px;font-weight:400;letter-spacing:-.02em;line-height:1.1;color:#C5E3EE}
+.site-nav-panel-lede p{margin:0;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:34px;font-weight:700;letter-spacing:-.02em;line-height:1.1;color:#C5E3EE}
 .site-nav .site-nav-panel-lede a{display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--nav-pool);text-underline-offset:8px;transition:text-decoration-color .25s ease}
 .site-nav .site-nav-panel-lede a:hover{text-decoration-color:currentColor}
 .site-nav-panel-list{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:0;padding:0;list-style:none}
@@ -94,9 +94,9 @@ main :is(h1,h2,h3,h4){text-wrap:balance}
 .site-nav:has(.site-nav-item:hover)::before,.site-nav:has(.site-nav-item:focus-within)::before{background:var(--nav-navy)}
 .site-nav-panel-lede{gap:26px}
 .site-nav-panel-lede p{font-family:inherit;font-size:clamp(20px,1.9vw,27px);font-weight:600;letter-spacing:.09em;line-height:1.22;text-transform:uppercase;color:var(--nav-navy)}
-.site-nav .site-nav-panel-lede a{font-family:"Quadrant Notepad",Georgia,serif;font-size:21px;font-weight:400;letter-spacing:-.02em;text-transform:none;color:var(--nav-navy);text-decoration-color:var(--nav-berry);text-underline-offset:7px}
+.site-nav .site-nav-panel-lede a{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em;text-transform:none;color:var(--nav-navy);text-decoration-color:var(--nav-berry);text-underline-offset:7px}
 .site-nav-panel-list>li:first-child{margin-bottom:10px;font-size:13px;letter-spacing:.16em;color:#2e5673}
-.site-nav .site-nav-panel-list a{min-height:38px;font-family:"Quadrant Notepad",Georgia,serif;font-size:21px;font-weight:400;letter-spacing:-.02em;text-transform:none;color:var(--nav-navy)}
+.site-nav .site-nav-panel-list a{min-height:38px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em;text-transform:none;color:var(--nav-navy)}
 .site-nav .site-nav-panel-list a:hover{color:#2e5673}
 .site-nav .site-nav-panel-list a.site-nav-panel-head{min-height:0;font-family:inherit;font-size:inherit;font-weight:inherit;letter-spacing:inherit;text-transform:uppercase;color:inherit;text-decoration:none}
 .site-nav .site-nav-panel-list a.site-nav-panel-head:hover{color:var(--nav-navy)}
@@ -142,11 +142,11 @@ main :is(h1,h2,h3,h4){text-wrap:balance}
 .site-menu-head:hover,.site-menu-head[aria-current="page"]{color:var(--nav-cream)!important}
 .site-menu-more{display:none}
 .site-menu-section ul{margin:4px 0 0;padding:0;list-style:none}
-.site-menu-section li a{display:inline-flex;align-items:center;min-height:40px;font-family:"Quadrant Notepad",Georgia,serif;font-size:22px;font-weight:400;letter-spacing:-.02em;line-height:1.2;transition:color .25s ease}
+.site-menu-section li a{display:inline-flex;align-items:center;min-height:40px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.2;transition:color .25s ease}
 .site-menu-section li a:hover{color:var(--nav-pool)}
 .site-menu-ask{flex:none;display:flex;align-items:center;gap:40px;padding:8px 0 22px}
-.site-menu-ask p{margin:0;max-width:13em;font-family:"Quadrant Notepad",Georgia,serif;font-size:28px;font-weight:400;letter-spacing:-.02em;line-height:1.1;color:#C5E3EE}
-.site-menu-phone{display:inline-flex;align-items:center;min-height:44px;font-family:"Quadrant Notepad",Georgia,serif;font-size:24px;letter-spacing:-.02em;white-space:nowrap}
+.site-menu-ask p{margin:0;max-width:13em;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.1;color:#C5E3EE}
+.site-menu-phone{display:inline-flex;align-items:center;min-height:44px;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;white-space:nowrap}
 .site-menu-cta{display:inline-flex;align-items:center;justify-content:center;min-height:64px;margin-left:auto;padding:0 34px;border-radius:2px;background:var(--nav-cream);color:var(--nav-navy)!important;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;transition:background-color .28s ease}
 .site-menu-cta:hover{background:#fff}
 .site-menu-base{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;padding:0 0 22px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#b6c6d2}
@@ -332,7 +332,7 @@ html:not(.wf-wait) body{transition:opacity .28s ease}
 .site-announce a{color:inherit;font-weight:700;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
 .site-announce a:hover{text-decoration-color:#C23C3C}
 /* Serif message (Quadrant Notepad), and the colours the Customizer offers. */
-.site-announce p{font-family:"Quadrant Notepad",Georgia,serif;font-size:17px;letter-spacing:-.015em;line-height:1.3}
+.site-announce p{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:17px;letter-spacing:-.015em;line-height:1.3}
 .site-announce.is-pool{background:#8fc5d9}
 .site-announce.is-navy{background:#16222f;color:#f6f1e6}
 .site-announce.is-berry{background:#C23C3C;color:#fffdf8}
@@ -391,7 +391,7 @@ html.site-menu-open .site-announce{visibility:hidden}
 
 /* Page introduction: one short paragraph in large serif between a sleek header and the page's first section. */
 .pg-intro,.pf-page main>section.pg-intro{padding:80px max(48px,calc((100% - 1400px) / 2)) 16px;background:#f6f1e6;color:#1d2c3d}
-.pg-intro p{max-width:29em;margin:0;font-family:"Quadrant Notepad","proxima-sera",Georgia,serif;font-size:clamp(24px,2.5vw,36px);font-weight:400;letter-spacing:-.02em;line-height:1.26;text-wrap:pretty}
+.pg-intro p{max-width:29em;margin:0;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:clamp(24px,2.5vw,36px);font-weight:700;letter-spacing:-.02em;line-height:1.26;text-wrap:pretty}
 .advising-concept main.ad.st .pg-intro{padding-bottom:80px}
 @media(max-width:900px){.pg-intro,.pf-page main>section.pg-intro{padding:48px 5% 8px}.advising-concept main.ad.st .pg-intro{padding-bottom:48px}}
 @media(max-width:900px){.pf-page main>section.pg-intro{padding-inline:20px}}
@@ -452,7 +452,7 @@ html body #main a.hero-stroke:focus-visible{outline:3px solid #8fc5d9;outline-of
   .site-menu-close::after{width:26px;height:26px}
   .site-menu-sections{padding:20px 0 32px}
   .site-menu-section+.site-menu-section{margin-top:6px}
-  .site-menu-head{display:block;flex:0 1 auto;min-height:0;padding:7px 0;font:400 clamp(2.375rem,11.5vw,2.875rem)/1 "Quadrant Notepad",Georgia,serif;letter-spacing:-.02em;text-transform:none;color:var(--nav-navy)!important}
+  .site-menu-head{display:block;flex:0 1 auto;min-height:0;padding:7px 0;font:700 clamp(2.375rem,11.5vw,2.875rem)/1 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:-.02em;text-transform:none;color:var(--nav-navy)!important}
   .site-menu-head[aria-current="page"]::after{content:"";display:block;height:5px;margin-top:10px;background:var(--nav-berry)}
   .site-menu-more{align-self:flex-start;height:calc(clamp(2.375rem,11.5vw,2.875rem) + 14px);background:linear-gradient(currentColor,currentColor) center/18px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 18px no-repeat}
   .site-menu-more[aria-expanded="true"]{background:linear-gradient(currentColor,currentColor) center/18px 2px no-repeat}
