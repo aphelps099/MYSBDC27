@@ -4,7 +4,7 @@
    .pm--mini shows the two letters only, for list rows and other small uses. Site palette only. */
 .pm{display:block;flex:none;width:var(--pm-size,100%);container-type:inline-size;color:#1d2c3d;font-family:"proxima-nova",Arial,sans-serif;text-decoration:none}
 .pm-sq{display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:1;padding:9%;border:3px solid #1d2c3d}
-.pm-cat{font-size:5.6cqw;font-weight:700;letter-spacing:.14em;line-height:1.2;text-transform:uppercase}
+.pm-cat{font-size:5.6cqw;font-weight:700;letter-spacing:.07em;line-height:1.2;text-transform:uppercase}
 .pm-sq b{margin-left:-.04em;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:52cqw;line-height:.8;letter-spacing:-.04em}
 .pm-name{font-size:6.4cqw;font-weight:600;line-height:1.2}
 .pm--mini .pm-sq{align-items:center;justify-content:center;padding:0}

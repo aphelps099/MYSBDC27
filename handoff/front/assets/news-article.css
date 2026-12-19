@@ -3,7 +3,7 @@
    set in the column, and one stacked "About" note in place of two side-by-side boilerplates. */
 html body.news-page #main .nx{background:#f6f1e6;color:#1d2c3d;padding:76px 48px 84px}
 html body.news-page #main .nx-open{text-align:center}
-html body.news-page #main .nx-cap{margin:0;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2e5673}
+html body.news-page #main .nx-cap{margin:0;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#2e5673}
 html body.news-page #main .nx-cap a{color:inherit;text-decoration:none}
 html body.news-page #main .nx-open h1{display:table;margin:24px auto 0;max-width:15.5em;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-weight:700!important;font-size:clamp(38px,4.7vw,68px)!important;line-height:1!important;letter-spacing:-.028em!important;text-transform:none!important;color:#1d2c3d;text-wrap:balance}
 html body.news-page #main .nx-open h1::after{content:"";display:block;height:5px;margin-top:10px;background:#c23c3c}
@@ -21,19 +21,19 @@ html body.news-page #main .nx-quote blockquote{margin:0;font-family:"proxima-nov
 html body.news-page #main .nx-quote blockquote p{margin:0;font:inherit}
 html body.news-page #main .nx-quote figcaption{margin-top:18px;font-size:15px;color:#1d2c3d99}
 html body.news-page #main .nx-share{margin-top:56px;display:flex;flex-wrap:wrap;gap:10px 10px;align-items:center}
-html body.news-page #main .nx-share h2{margin:0 10px 0 0;font-family:inherit!important;font-size:12px!important;font-weight:700!important;letter-spacing:.2em!important;text-transform:uppercase;color:#2e5673;line-height:1.2!important}
+html body.news-page #main .nx-share h2{margin:0 10px 0 0;font-family:inherit!important;font-size:12px!important;font-weight:700!important;letter-spacing:.07em!important;text-transform:uppercase;color:#2e5673;line-height:1.2!important}
 /* December 7: the share links are outlined pills, like the filters on the news index, instead of underlined caps. */
 html body.news-page #main .nx-share :is(a,button){appearance:none;display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:0 20px;border:1.5px solid #1d2c3d;border-radius:999px;background:transparent;font:inherit;font-size:16px;font-weight:600;letter-spacing:0;text-transform:none;line-height:1.2;color:#1d2c3d;text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s}
 html body.news-page #main .nx-share :is(a,button):hover{background:#1d2c3d;color:#f6f1e6}
 html body.news-page #main .nx-share :is(a,button):focus-visible{outline:3px solid #2e5673;outline-offset:3px}
 html body.news-page #main .nx-about{margin-top:64px}
-html body.news-page #main .nx-about h2{margin:0 0 16px;font-family:inherit!important;font-size:12px!important;font-weight:700!important;letter-spacing:.2em!important;text-transform:uppercase;color:#2e5673;line-height:1.2!important}
+html body.news-page #main .nx-about h2{margin:0 0 16px;font-family:inherit!important;font-size:12px!important;font-weight:700!important;letter-spacing:.07em!important;text-transform:uppercase;color:#2e5673;line-height:1.2!important}
 html body.news-page #main .nx-about p{margin:14px 0 0;font-size:16px;line-height:1.55;color:#1d2c3dcc}
 html body.news-page #main .nx-about strong{font-weight:700;color:#1d2c3d}
 html body.news-page #main .nx-about a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 html body.news-page #main .nx-more{background:#e6dfd0;color:#1d2c3d;padding:64px var(--rx,48px) 68px;display:grid;grid-template-columns:260px minmax(0,1fr);column-gap:60px;align-items:start}
-html body.news-page #main .nx-more h2{margin:0;font-family:inherit!important;font-size:12px!important;font-weight:700!important;letter-spacing:.2em!important;text-transform:uppercase;color:#2e5673;line-height:1.2!important}
-html body.news-page #main .nx-all{display:inline-block;margin-top:26px;padding-bottom:6px;border-bottom:2px solid #c23c3c;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#1d2c3d;text-decoration:none}
+html body.news-page #main .nx-more h2{margin:0;font-family:inherit!important;font-size:12px!important;font-weight:700!important;letter-spacing:.07em!important;text-transform:uppercase;color:#2e5673;line-height:1.2!important}
+html body.news-page #main .nx-all{display:inline-block;margin-top:26px;padding-bottom:6px;border-bottom:2px solid #c23c3c;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#1d2c3d;text-decoration:none}
 html body.news-page #main .nx-list{list-style:none;margin:-12px 0 0;padding:0}
 html body.news-page #main .nx-list a{display:grid;grid-template-columns:170px minmax(0,1fr);column-gap:32px;align-items:baseline;padding:12px 0;color:#1d2c3d;text-decoration:none}
 html body.news-page #main .nx-list time{font-size:15px;color:#1d2c3d99}
@@ -43,7 +43,7 @@ html body.news-page #main .nx-list a:is(:hover,:focus-visible) span{text-decorat
    so announcements, job notices and how-to pieces share the article layout. */
 html body.news-page #main .nx-body>h2{margin:52px 0 0;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-weight:700!important;font-size:36px!important;line-height:1.08!important;letter-spacing:-.022em!important;text-transform:none!important;color:#1d2c3d;text-wrap:balance}
 html body.news-page #main .nx-body>h2+p{margin-top:16px}
-html body.news-page #main .nx-body>p.nx-sub{margin-top:12px;font-size:12px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#2e5673}
+html body.news-page #main .nx-body>p.nx-sub{margin-top:12px;font-size:12px;font-weight:700;letter-spacing:.07em;line-height:1.4;text-transform:uppercase;color:#2e5673}
 html body.news-page #main .nx-body>p.nx-sub+p{margin-top:16px}
 html body.news-page #main .nx-ul{list-style:none;margin:24px 0 0;padding:0}
 html body.news-page #main .nx-ul li{position:relative;margin-top:14px;padding-left:30px;font-size:22px;line-height:1.5}
@@ -57,7 +57,7 @@ html body.news-page #main .nx-fig--plate{margin:48px 0;padding:14px 8px;backgrou
 html body.news-page #main .nx-fig--mark{margin:48px 0;max-width:300px}
 html body.news-page #main .nx-facts{margin:44px 0;padding:14px 36px 18px;background:#e6dfd0;border-radius:8px}
 html body.news-page #main .nx-facts>div{display:grid;grid-template-columns:230px minmax(0,1fr);column-gap:28px;align-items:baseline;padding:14px 0}
-html body.news-page #main .nx-facts dt{font-size:12px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#2e5673}
+html body.news-page #main .nx-facts dt{font-size:12px;font-weight:700;letter-spacing:.07em;line-height:1.4;text-transform:uppercase;color:#2e5673}
 html body.news-page #main .nx-facts dd{margin:0;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;line-height:1.2;letter-spacing:-.015em}
 html body.news-page #main .nx-body>p.nx-act{margin-top:44px}
 html body.news-page #main .nx-body>p.nx-act a{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font-size:17px;font-weight:600;text-decoration:none}

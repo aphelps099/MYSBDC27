@@ -29,12 +29,12 @@ html:not(.wf-wait) body{transition:opacity .28s ease}
 .e404-q::placeholder{color:#9fb3c2;opacity:1}
 .e404-q:focus{outline:none}
 .e404-q::-webkit-search-cancel-button{-webkit-appearance:none}
-.e404-btn{flex:none;height:44px;padding:0 26px;border:0;background:#8fc5d9;color:#1d2c3d;font:800 12px/1 "proxima-nova","Proxima Nova",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background .2s}
+.e404-btn{flex:none;height:44px;padding:0 26px;border:0;background:#8fc5d9;color:#1d2c3d;font:800 12px/1 "proxima-nova","Proxima Nova",system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;cursor:pointer;transition:background .2s}
 .e404-btn:hover{background:#c5e3ee}
 .e404-home{margin-top:14px;display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600;text-decoration:underline;text-decoration-color:#c23c3c;text-decoration-thickness:2px;text-underline-offset:5px}
 .e404-home:hover{color:#8fc5d9}
 
-.e404-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 32px;color:#8fc5d9;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.e404-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 32px;color:#8fc5d9;font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
 .e404-foot a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 .e404-foot a:hover{color:#f6f1e6}
 

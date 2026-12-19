@@ -8,7 +8,7 @@
 .pf-page main.gd .gd-topic .pf-grid h3{font-size:25px;line-height:1.15}
 .pf-page main.gd .gd-topic .pf-grid p{margin-top:8px;font-size:18px;line-height:1.5;max-width:36ch}
 .gd-jump{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:44px}
-.gd-jump a{font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#1d2c3d;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:7px}
+.gd-jump a{font-family:"proxima-nova",Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#1d2c3d;text-decoration:underline;text-decoration-color:#C23C3C;text-decoration-thickness:2px;text-underline-offset:7px}
 .gd-jump a:hover{text-decoration-color:#1d2c3d}
 .pf-page main.gd>section.pg-intro{padding-bottom:88px}
 @media(max-width:900px){

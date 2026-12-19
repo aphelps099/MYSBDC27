@@ -39,12 +39,12 @@ dialog.sa[open]::backdrop{background:rgba(13,24,38,.5)}
 .sa-close::after{transform:rotate(-45deg)}
 .sa-close:hover{background:#e8dfc9}
 .sa-sec{display:flex;flex-direction:column;gap:10px}
-.sa-sec h2{margin:0;font:700 12px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#2e5673}
+.sa-sec h2{margin:0;font:700 12px/1.4 "proxima-nova",Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#2e5673}
 dialog.sa a{color:#1d2c3d}
 a.sa-tile{display:flex;align-items:center;gap:16px;padding:14px 16px;border-radius:6px;background:#e3f1f6;text-decoration:none;transition:background-color .2s ease}
 a.sa-tile:hover{background:#d3e9f1}
 .sa-date{flex:none;width:52px;text-align:center}
-.sa-date b{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#2e5673}
+.sa-date b{display:block;font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#2e5673}
 .sa-date i{display:block;font:700 30px/1 "proxima-nova",Arial,Helvetica,sans-serif;font-style:normal}
 .sa-what{min-width:0}
 .sa-what b{display:block;font-size:16px;font-weight:700;line-height:1.25}
@@ -54,7 +54,7 @@ a.sa-more,a.sa-all{align-self:flex-start;padding:8px 0;font-size:15px;font-weigh
 a.sa-all{text-decoration-color:#8fc5d9}
 a.sa-more:hover,a.sa-all:hover{color:#2e5673}
 .sa-foot{display:flex;flex-direction:column;gap:6px;margin-top:auto;padding-top:8px}
-dialog.sa a.sa-open{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:background-color .2s ease}
+dialog.sa a.sa-open{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;transition:background-color .2s ease}
 dialog.sa a.sa-open:hover{background:#2e5673}
 .sa-foot p{margin:0;padding-top:6px;font-size:14px;line-height:1.4;color:#4f5f6e;text-align:center}
 .sa-links{display:flex;justify-content:center;gap:32px;font-size:15px;font-weight:600}

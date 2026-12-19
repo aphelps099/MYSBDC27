@@ -58,12 +58,12 @@ body.legacy-page{--navy:#0b203d;--cream:#f6f1e6;--pool:#8fc5d9;margin:0;backgrou
 /* The archived Legacy opening precedes the photo grid. */
 .legacy-opening{background:transparent}
 .legacy-title-row{display:block;padding:110px 32px 0;text-align:center}
-.legacy-page main h1{font-size:clamp(32px,3.2vw,46px);line-height:1.45;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
+.legacy-page main h1{font-size:clamp(32px,3.2vw,46px);line-height:1.45;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
 .legacy-opening-copy{padding-top:105px;padding-bottom:44px}
 .legacy-page .legacy-opening-copy .legacy-lead{font-family:'Impact Sentinel',Georgia,serif;font-size:27px;line-height:1.45;margin-bottom:26px}
 .legacy-grid-controls{display:flex;justify-content:flex-end;padding:0 4% 14px}
 .legacy-grid{background:var(--navy)}
 .legacy-page .legacy-copy p.legacy-source{font-size:16px;line-height:1.5;margin-top:28px;color:#acbed2}
-@media(max-width:600px){.legacy-title-row{padding:62px 20px 0}.legacy-page main h1{font-size:30px;letter-spacing:.08em;line-height:1.4}.legacy-opening-copy{padding-top:60px;padding-bottom:26px}.legacy-page .legacy-opening-copy .legacy-lead{font-size:25px;line-height:1.4}.legacy-grid-controls{padding-inline:20px;padding-bottom:10px}}
+@media(max-width:600px){.legacy-title-row{padding:62px 20px 0}.legacy-page main h1{font-size:30px;letter-spacing:.07em;line-height:1.4}.legacy-opening-copy{padding-top:60px;padding-bottom:26px}.legacy-page .legacy-opening-copy .legacy-lead{font-size:25px;line-height:1.4}.legacy-grid-controls{padding-inline:20px;padding-bottom:10px}}
 /* Keep focus and anchor navigation immediate; photo motion is independently controlled. */
 html{scroll-behavior:auto}

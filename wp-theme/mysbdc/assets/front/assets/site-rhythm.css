@@ -33,3 +33,37 @@
    :not(#_) pairs only raise its weight above the older square-corner rules. Text links with a red
    underline are not buttons and stay as they are. */
 html body :is(.site-nav-cta,.site-menu-cta,.sn-submit,.skip-link,.concept-button,.ps-pill,.ad-btn,.pf-btn,.sp-pill,.nb-pill,.ft-pill,.pa-button,.bl-button,.a5-open-cta,.hero-stroke,.rg-next,.st-load,.rb-learn-link,.tc-more,.od-link,.sp-hero-copy button,.btn,.sa-open,.e404-btn):not(#_):not(#_):not(#_){border-radius:999px!important}
+
+/* Type for links and buttons, December 19, 2026 (CLAUDE.md rule 25). Anything you click is sentence
+   case, Proxima Nova 600, with no added letter spacing: 17px for a text link, 16px for a button.
+   Capitals are for short labels that are not links, at one spacing (.07em, set in each stylesheet).
+   The site menu is not covered here; it is decided separately. As with the pill rule above, the
+   :not(#_) pairs only raise this rule's weight above the older page rules. */
+html body :is(a,button,summary,input[type=submit],input[type=button]):not(.site-nav *):not(.site-menu *):not(#_):not(#_):not(#_){text-transform:none!important;letter-spacing:0!important}
+html body :is(.ad-link,.concept-link,.ps-more,.tr-link,.tc-reg,.sp-link,.pg-link,.nb-link,.cs-link,.sj-link,.ad-steps-link,.as-link,.bl-mail,.pa-mail,.ev-back,.nd-more,.nx-all,.pf-link,.st-link,.bl-more,.ad-guides-link,.st-back,.gd-jump a,.st-df .link,.rg-back,.ft-links :is(a,button)):not(#_):not(#_):not(#_){font-size:17px!important;font-weight:600!important}
+html body :is(.ad-btn,.concept-button,.ps-pill,.tr-pill,.tc-more,.sj-pill,.pg-pill,.sp-pill,.nb-pill,.cs-pill,.bl-button,.pa-button,.a5-open-cta,.hero-stroke,.ft-pill,.rb-learn-link,.od-link,.pf-btn,.btn,.e404-btn,.nd-pill,.rg-next,.sn-submit,.st-load,.fo-zip button,.rw-chip,.tc-chip):not(#_):not(#_):not(#_){font-size:16px!important;font-weight:600!important}
+@media(max-width:480px){
+  html body :is(.ad-link,.concept-link,.ps-more,.tr-link,.tc-reg,.sp-link,.pg-link,.nb-link,.cs-link,.sj-link,.ad-steps-link,.as-link,.bl-mail,.pa-mail,.ev-back,.nd-more,.nx-all,.pf-link,.st-link,.bl-more,.ad-guides-link,.st-back,.gd-jump a,.rg-back,.ft-links :is(a,button)):not(#_):not(#_):not(#_){font-size:16px!important}
+}
+@media(max-width:820px){
+  html body .site-footer.nf .fc-main :is(.fc-col :is(a,button),.fc-more):not(#_):not(#_):not(#_){font-size:16px!important;font-weight:600!important}
+}
+
+/* The arrow: one drawing, 15 by 12 with a 2px line and square ends, the weight of the letters. A link
+   that goes on to another page carries it after the words; a link back carries it before, turned
+   round. A link that stays on the page, an email address or a phone number has none. The red rule
+   runs under the words and the arrow together. */
+html body{--lk-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 12' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M0 6h13M8 1l5 5-5 5'/%3E%3C/svg%3E")}
+html body :is(.ad-link,.concept-link,.ps-more,.tr-link,.tc-reg,.sp-link,.pg-link,.nb-link,.cs-link,.sj-link,.nd-more,.st-link,.bl-more,.ad-guides-link):not(#_):not(#_):not(#_){--lk-rule:#C23C3C;display:inline-flex!important;align-items:center;min-height:0!important;padding:0 0 6px!important;border:0!important;text-decoration:none!important;background:linear-gradient(var(--lk-rule),var(--lk-rule)) 0 100%/100% 2px no-repeat!important}
+html body :is(.ad-link,.concept-link,.ps-more,.tr-link,.tc-reg,.sp-link,.pg-link,.nb-link,.cs-link,.sj-link,.nd-more,.st-link,.bl-more,.ad-guides-link).on-dark:not(#_):not(#_):not(#_){--lk-rule:#8fc5d9}
+html body :is(.ad-link,.concept-link,.ps-more,.tr-link,.tc-reg,.sp-link,.pg-link,.nb-link,.cs-link,.sj-link,.nd-more,.st-link,.bl-more,.ad-guides-link):hover:not(#_):not(#_):not(#_){--lk-rule:currentColor}
+html body :is(.ad-steps-link,.as-link) span{padding-bottom:6px!important}
+html body :is(.ad-link,.concept-link,.ps-more,.tr-link,.tc-reg,.sp-link,.pg-link,.nb-link,.cs-link,.sj-link,.nd-more,.st-link,.bl-more,.ad-guides-link,.pf-link):not([href^="#"]):not([href^="mailto:"]):not([href^="tel:"])::after,
+html body :is(.ad-steps-link,.as-link):not([href^="#"]) span::after,
+html body :is(.ev-back,.nx-all,.st-back,.rg-back)::before{content:"";flex:none;display:inline-block;width:15px;height:12px;margin-left:10px;background:currentColor;-webkit-mask:var(--lk-arrow) center/contain no-repeat;mask:var(--lk-arrow) center/contain no-repeat;transition:transform .2s ease}
+html body :is(.ev-back,.nx-all,.st-back,.rg-back)::before{margin:0 10px 0 0;transform:scaleX(-1)}
+html body :is(.ev-back,.nx-all,.st-back,.rg-back):not(#_):not(#_):not(#_){display:inline-flex!important;align-items:center;padding-bottom:0!important;border-bottom:0!important;text-decoration:none!important;background-image:none!important}
+html body :is(.ad-link,.concept-link,.ps-more,.tr-link,.tc-reg,.sp-link,.pg-link,.nb-link,.cs-link,.sj-link,.nd-more,.st-link,.bl-more,.ad-guides-link,.pf-link):hover::after,
+html body :is(.ad-steps-link,.as-link):hover span::after{transform:translateX(4px)}
+html body :is(.ev-back,.nx-all,.st-back,.rg-back):hover::before{transform:scaleX(-1) translateX(4px)}
+@media(prefers-reduced-motion:reduce){html body :is(a,button,span)::after,html body :is(a,button)::before{transition:none}}

@@ -32,7 +32,7 @@
 .advising-concept main.ad.tn .tc-date :is(span,b){display:inline;font:inherit;letter-spacing:inherit;text-transform:none;color:inherit}
 .advising-concept main.ad.tn .tc-date b::before{content:" "}
 .advising-concept main.ad.tn .tc-main{display:block;width:100%;margin-top:14px}
-.advising-concept main.ad.tn .tc-meta{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--signal)}
+.advising-concept main.ad.tn .tc-meta{font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--signal)}
 .advising-concept main.ad.tn .tc-row h4{margin:14px 0 0;font-family:"proxima-nova",Arial,sans-serif;font-weight:600;font-size:clamp(22px,1.8vw,26px);line-height:1.15;letter-spacing:-.03em}
 .advising-concept main.ad.tn .tc-row h4 a{color:inherit;text-decoration:none}
 .advising-concept main.ad.tn .tc-row h4 a:hover{text-decoration:underline;text-underline-offset:4px}
@@ -88,9 +88,9 @@
    The hero headline is the one large line of spaced capitals; section headings are small
    spaced-capital lines. Clarendon carries the dates, the webinar titles, the sentence beside
    "Keep learning" and the closing sentence. The closing section is centred, with one button. */
-.advising-concept main.ad.tn .tn-hero-copy h1{font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(30px,3.6vw,52px)!important;font-weight:600!important;letter-spacing:.09em!important;line-height:1.16!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
+.advising-concept main.ad.tn .tn-hero-copy h1{font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(30px,3.6vw,52px)!important;font-weight:600!important;letter-spacing:.07em!important;line-height:1.16!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
 .advising-concept main.ad.tn .tn-hero-copy .ad-lead{max-width:19em!important;font-size:clamp(22px,2.2vw,32px)!important;font-weight:300!important;letter-spacing:-.02em!important;line-height:1.2!important}
-.advising-concept main.ad.tn :is(.tc-head h2,.od-head h2,.tn-close h2,.od-more h3){font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.16em!important;line-height:1.5!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
+.advising-concept main.ad.tn :is(.tc-head h2,.od-head h2,.tn-close h2,.od-more h3){font-family:"proxima-nova",Arial,sans-serif!important;font-size:clamp(15px,1.4vw,20px)!important;font-weight:700!important;letter-spacing:.07em!important;line-height:1.5!important;text-transform:uppercase!important;-webkit-text-stroke:0!important}
 .advising-concept main.ad.tn .od-more h3{font-size:clamp(14px,1.1vw,16px)!important}
 .advising-concept main.ad.tn :is(.od-head h2,.tn-close h2) br{display:none}
 .advising-concept main.ad.tn .od-head p{max-width:20em!important;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-weight:700!important;font-size:clamp(22px,2.2vw,32px)!important;letter-spacing:-.02em!important;line-height:1.22!important}
