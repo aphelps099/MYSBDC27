@@ -526,6 +526,15 @@ h2{margin:0 0 6px;font-size:28px;font-weight:700;letter-spacing:-.02em;line-heig
 }
 </style>',
 	),
+	'success/' => array(
+		'name'        => 'success',
+		'title'       => 'Share your success — Norcal SBDC',
+		'description' => 'Tell NorCal SBDC about a hire, a sales increase, new funding or a business start.',
+		'body_class'  => 'sx-page',
+		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/success.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-footer-close.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-disclosures.css' ), array( 'asset', 'assets/site-rhythm.css' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-disclosures.js' ), array( 'asset', 'assets/success.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
+		'head'        => '<script>(function(d){var h=d.documentElement,done=function(){h.classList.remove(\'wf-wait\')};if(!d.fonts||!d.fonts.load)return;h.classList.add(\'wf-wait\');setTimeout(done,1600);d.addEventListener(\'DOMContentLoaded\',function(){Promise.all([\'400\',\'600\',\'700\'].map(function(w){return d.fonts.load(w+\' 1em proxima-nova\')})).then(done,done)})})(document)</script>',
+	),
 	'training/' => array(
 		'name'        => 'training',
 		'title'       => 'Training — Norcal SBDC',
