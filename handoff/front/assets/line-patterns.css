@@ -1,0 +1,27 @@
+/* Line patterns: the middle layer of a collage (colour block, lines, cutout). Preview, December 2026.
+   Geometry and motion are in line-patterns.js. The element is absolutely placed inside the collage
+   and takes no room in the layout; the collage must be position:relative.
+
+   Set on the <svg class="lp"> or on the collage:
+     --lp-color    line colour (default slate navy)
+     --lp-opacity  0 to 1
+     --lp-blend    mix-blend-mode (multiply on light blocks, normal on navy)
+     --lp-width    width of the pattern as a share of the collage
+     --lp-x, --lp-y  where its top left corner sits
+     --lp-scale, --lp-rotate  fine adjustment about its centre
+     --lp-stroke   line weight in pattern units (the lines are 6 apart)
+     --lp-time     seconds for the play-once drawing */
+.lp{
+  position:absolute;z-index:1;left:var(--lp-x,0%);top:var(--lp-y,0%);
+  width:var(--lp-width,100%);height:auto;aspect-ratio:224/208;overflow:visible;
+  color:var(--lp-color,#2e5673);opacity:var(--lp-opacity,.5);mix-blend-mode:var(--lp-blend,multiply);
+  transform:rotate(var(--lp-rotate,0deg)) scale(var(--lp-scale,1));transform-origin:50% 50%;
+  pointer-events:none;
+}
+.lp path{fill:none;stroke:currentColor;stroke-width:var(--lp-stroke,1.2);stroke-linecap:butt;stroke-dasharray:1;stroke-dashoffset:0}
+/* The cutout stays in front of the lines. */
+.lp ~ img{z-index:2}
+/* Play once (no ScrollTrigger on the page): hidden until seen, then all six draw together. */
+.lp--wait path{stroke-dashoffset:1}
+.lp--wait.lp--draw path{stroke-dashoffset:0;transition:stroke-dashoffset var(--lp-time,1.6s) cubic-bezier(.45,0,.25,1)}
+@media (prefers-reduced-motion:reduce){.lp path{stroke-dashoffset:0!important;transition:none!important}}

@@ -34,8 +34,8 @@ return array(
 		'title'       => 'Advising — Norcal SBDC',
 		'description' => '',
 		'body_class'  => 'advising-concept',
-		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/advising-page.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-footer-close.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-disclosures.css' ), array( 'asset', 'assets/advising-collage.css' ), array( 'asset', 'assets/advising-top.css' ), array( 'asset', 'assets/soft-line-engraving.css' ), array( 'asset', 'assets/site-rhythm.css' ) ),
-		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/ad-reveal.js' ), array( 'asset', 'assets/advising-top.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-disclosures.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
+		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/advising-page.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-footer-close.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-disclosures.css' ), array( 'asset', 'assets/advising-collage.css' ), array( 'asset', 'assets/advising-top.css' ), array( 'asset', 'assets/line-patterns.css' ), array( 'asset', 'assets/soft-line-engraving.css' ), array( 'asset', 'assets/site-rhythm.css' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js' ), array( 'asset', 'assets/ad-reveal.js' ), array( 'asset', 'assets/line-patterns.js' ), array( 'asset', 'assets/advising-top.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-disclosures.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '<script>(function(d){var h=d.documentElement,done=function(){h.classList.remove(\'wf-wait\')};if(!d.fonts||!d.fonts.load)return;h.classList.add(\'wf-wait\');setTimeout(done,1600);d.addEventListener(\'DOMContentLoaded\',function(){Promise.all([\'300\',\'400\',\'600\',\'700\'].map(function(w){return d.fonts.load(w+\' 1em proxima-nova\')})).then(done,done)})})(document)</script>',
 	),
 	'advising/programs/' => array(
@@ -451,6 +451,80 @@ return array(
 		'styles'      => array( array( 'asset', 'assets/site-fonts.css' ), array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/refined.css' ), array( 'asset', 'assets/home-design.css' ), array( 'asset', 'assets/advising-concept-v3/concept.css' ), array( 'asset', 'assets/advising-page.css' ), array( 'asset', 'assets/funding-page.css' ), array( 'asset', 'assets/stories-page.css' ), array( 'asset', 'assets/stories-collage.css' ), array( 'asset', 'assets/site-nav.css' ), array( 'asset', 'assets/site-footer.css' ), array( 'asset', 'assets/site-footer-tone.css' ), array( 'asset', 'assets/site-star.css' ), array( 'asset', 'assets/site-newsletter.css' ), array( 'asset', 'assets/site-disclosures.css' ), array( 'asset', 'assets/site-footer-close.css' ), array( 'asset', 'assets/soft-line-engraving.css' ), array( 'asset', 'assets/program-mark.css' ), array( 'asset', 'assets/rule-styles.css' ), array( 'asset', 'assets/site-rhythm.css' ) ),
 		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'asset', 'assets/stories-concept/quotes.js' ), array( 'asset', 'assets/ad-reveal.js' ), array( 'asset', 'assets/site-nav.js' ), array( 'asset', 'assets/site-newsletter.js' ), array( 'asset', 'assets/site-disclosures.js' ), array( 'asset', 'assets/site-star.js' ), array( 'asset', 'assets/site-footer-motion.js' ) ),
 		'head'        => '<script>(function(d){var h=d.documentElement,done=function(){h.classList.remove(\'wf-wait\')};if(!d.fonts||!d.fonts.load)return;h.classList.add(\'wf-wait\');setTimeout(done,1600);d.addEventListener(\'DOMContentLoaded\',function(){Promise.all([\'300\',\'400\',\'600\',\'700\'].map(function(w){return d.fonts.load(w+\' 1em proxima-nova\')})).then(done,done)})})(document)</script>',
+	),
+	'styles/line-patterns/' => array(
+		'name'        => 'styles--line-patterns',
+		'title'       => 'Line patterns preview | NorCal SBDC',
+		'description' => '',
+		'body_class'  => '',
+		'styles'      => array( array( 'remote', 'https://use.typekit.net/pkl5rjs.css' ), array( 'asset', 'assets/line-patterns.css' ) ),
+		'scripts'     => array( array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' ), array( 'remote', 'https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js' ), array( 'asset', 'assets/line-patterns.js' ) ),
+		'head'        => '<style>
+*{box-sizing:border-box}
+html{overflow-x:clip}
+body{margin:0;background:#f6f1e6;color:#1d2c3d;font:400 17px/1.5 "proxima-nova",Arial,Helvetica,sans-serif;overflow-x:clip}
+.pv-shell{width:min(1400px,100% - 48px);margin:0 auto}
+.pv-head{padding:48px 0 20px}
+.pv-head h1{margin:0;font-size:clamp(34px,5vw,60px);font-weight:700;line-height:1;letter-spacing:-.03em}
+.pv-head p{max-width:62ch;margin:16px 0 0}
+h2{margin:0 0 6px;font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.pv-note{margin:0 0 24px;max-width:70ch;color:#3d4c5c}
+.pv-sec{padding:40px 0}
+
+/* Controls */
+.pv-bar{position:sticky;top:0;z-index:20;background:#1d2c3d;color:#f6f1e6}
+.pv-bar .pv-shell{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 22px;padding:12px 0}
+.pv-bar label{display:grid;gap:3px;font-size:12.5px;font-weight:600;color:#c9d3dc}
+.pv-bar label output{color:#f6f1e6;font-variant-numeric:tabular-nums}
+.pv-bar input[type=range]{width:118px;accent-color:#8fc5d9}
+.pv-bar select,.pv-bar button{min-height:34px;padding:0 12px;border:1px solid #8fc5d9;border-radius:999px;background:transparent;color:#f6f1e6;font:600 14px/1 "proxima-nova",Arial,sans-serif;cursor:pointer}
+.pv-bar select option{color:#1d2c3d}
+.pv-bar button.is-main{background:#8fc5d9;color:#1d2c3d}
+.pv-bar :is(button,select,input):focus-visible{outline:3px solid #f6f1e6;outline-offset:2px}
+
+/* The twelve */
+.pv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 28px}
+.pv-card{margin:0}
+.pv-stage{position:relative;aspect-ratio:1/1;cursor:pointer}
+.pv-stage::before{content:"";position:absolute;inset:14% 0 0 14%;background:var(--pv-block,#8fc5d9)}
+.pv-stage img{position:absolute;right:2%;bottom:0;height:78%;width:auto;max-width:none;filter:grayscale(1) contrast(1.06)}
+.pv-stage .lp{--lp-width:100%;--lp-x:0%;--lp-y:6%}
+.pv-card figcaption{display:flex;justify-content:space-between;gap:10px;margin-top:10px;font-weight:700;font-size:16px}
+.pv-card figcaption span{font-weight:400;color:#3d4c5c}
+.pv-card.is-start figcaption::after{content:"On Advising";align-self:center;padding:2px 9px;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font-size:12px;font-weight:600;white-space:nowrap}
+.pv-stage[data-block=navy]{--pv-block:#2a4257}
+.pv-stage[data-block=sand]{--pv-block:#e6dfd0}
+.pv-stage[data-block=pale]{--pv-block:#C5E3EE}
+.pv-stage[data-block=pool]{--pv-block:#8fc5d9}
+
+/* The Advising collages, as built */
+.pv-ap{display:grid;grid-template-columns:1fr 1fr;background:#1d2c3d;color:#f6f1e6}
+.pv-ap-copy{display:flex;flex-direction:column;justify-content:center;padding:40px 6%}
+.pv-ap-copy b{font-size:clamp(24px,2.6vw,36px);line-height:1.1;letter-spacing:-.02em}
+.pv-faces{display:grid;grid-template-columns:1fr 1fr}
+.pv-face{position:relative;aspect-ratio:3/2;overflow:hidden}
+.pv-face img{position:absolute;left:50%;width:auto;max-width:none;filter:grayscale(1) contrast(1.06)}
+.pv-face .lp{--lp-width:104%;--lp-x:-2%}
+.pv-face--early{background:#e6dfd0}.pv-face--early img{height:223%;top:3.6%;transform:translateX(-48%)}.pv-face--early .lp{--lp-y:-29%}
+.pv-face--cultivo{background:#C5E3EE}.pv-face--cultivo img{height:346%;top:15%;transform:translateX(-51%)}.pv-face--cultivo .lp{--lp-y:-30%}
+.pv-face--hella{background:#2a4257}.pv-face--hella img{height:129%;top:0;transform:translateX(-49%)}.pv-face--hella .lp{--lp-y:-9%;--lp-color:#8fc5d9;--lp-blend:normal;--lp-opacity:.4}
+.pv-face--chacha{background:#8fc5d9}.pv-face--chacha img{height:187%;top:21.7%;transform:translateX(-50%)}.pv-face--chacha .lp{--lp-y:-30%;--lp-color:#1d2c3d;--lp-opacity:.4}
+.pv-as{display:grid;grid-template-columns:7fr 5fr;column-gap:6%;margin-top:40px;overflow:hidden}
+.pv-as-copy b{display:block;font-size:clamp(44px,7vw,100px);line-height:.95;letter-spacing:-.04em}
+.pv-as-copy span{display:block;margin-top:18px;font-weight:700;font-size:clamp(24px,3.4vw,50px);line-height:1.1;letter-spacing:-.03em;color:#1d2c3d66}
+.pv-as-art{position:relative;min-height:440px}
+.pv-as-art::before{content:"";position:absolute;inset:90px 0 0 0;background:#8fc5d9}
+.pv-as-art img{position:absolute;left:-8%;bottom:0;width:auto;max-width:none;height:min(470px,86%);filter:grayscale(1) contrast(1.06)}
+.pv-as-art .lp{--lp-width:107%;--lp-x:-6%;--lp-y:2%;--lp-color:#1d2c3d;--lp-opacity:.4;--lp-stroke:.85}
+.pv-spacer{height:70vh;display:grid;place-items:center;color:#3d4c5c;text-align:center}
+@media(max-width:900px){
+  .pv-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}
+  .pv-ap,.pv-as{grid-template-columns:1fr}
+  .pv-as-art{min-height:300px}.pv-as-art::before{inset:60px 0 0 0}.pv-as-art img{left:6%;height:100%}
+  .pv-bar{position:static}
+  .pv-bar input[type=range]{width:92px}
+}
+</style>',
 	),
 	'training/' => array(
 		'name'        => 'training',
