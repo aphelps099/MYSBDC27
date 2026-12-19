@@ -1,7 +1,7 @@
 /* Find your SBDC (December 2026). Reuses the Specialty programs stage: a pool-blue field with the
    headline and the offices as cream plates on the left, and a map of Northern California that stays
    in view on the right. Pointing at an office lights its dot; choosing a dot goes to its office. */
-.fo-page .cr-label{padding:0 var(--g);margin-bottom:20px;font-size:clamp(15px,1.4vw,20px);font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
+.fo-page .cr-label{padding:0 var(--g);margin-bottom:20px;font-size:clamp(15px,1.4vw,20px);font-weight:700;letter-spacing:.07em;line-height:1.5;text-transform:uppercase}
 .fo-page .fo-more-label{margin-top:clamp(48px,5vw,72px)}
 .fo-page .c-block.fo-office{align-items:flex-end;padding:26px 36px;background:var(--c);color:var(--n);scroll-margin-top:96px;transition:background-color .25s ease}
 .fo-page .c-block.fo-office.is-on,.fo-page .c-block.fo-office:target{background:#fffdf8}
@@ -27,7 +27,7 @@
 .fo-page .fo-dot:hover circle:first-child,.fo-page .fo-dot.is-on circle:first-child,.fo-page .fo-dot:focus-visible circle:first-child{fill-opacity:.16}
 .fo-page .fo-dot:hover circle:last-child,.fo-page .fo-dot.is-on circle:last-child,.fo-page .fo-dot:focus-visible circle:last-child{fill:#C23C3C;r:9px}
 .fo-page .fo-pick{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:60px;margin-top:16px;text-align:center}
-.fo-page .fo-pick-city{font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase;color:#12395e}
+.fo-page .fo-pick-city{font-size:12px;font-weight:700;letter-spacing:.07em;line-height:1.5;text-transform:uppercase;color:#12395e}
 .fo-page .fo-pick-name{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(20px,1.8vw,26px);letter-spacing:-.02em;line-height:1.1}
 @media(max-width:900px){
   .fo-page .cr-label{order:3;margin:28px 0 0}
@@ -72,11 +72,11 @@
 .fo-page .fo-live .leaflet-overlay-pane svg{mix-blend-mode:multiply}
 /* ZIP search in the hero. */
 .fo-page .fo-zip{max-width:26em;margin-top:clamp(28px,3vw,40px)}
-.fo-page .fo-zip label{display:block;margin-bottom:8px;font-size:12px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
+.fo-page .fo-zip label{display:block;margin-bottom:8px;font-size:12px;font-weight:700;letter-spacing:.07em;line-height:1.5;text-transform:uppercase}
 .fo-page .fo-zip-row{display:flex;gap:8px}
 .fo-page .fo-zip input{flex:0 1 150px;min-width:0;height:56px;padding:0 16px;border:2px solid var(--n);border-radius:2px;background:#fffdf8;color:var(--n);font:400 19px/1 "proxima-nova",Arial,sans-serif;letter-spacing:.04em}
 .fo-page .fo-zip input:focus-visible{outline:3px solid #12395e;outline-offset:2px}
-.fo-page .fo-zip button{flex:none;height:56px;padding:0 22px;border:0;border-radius:2px;background:var(--n);color:var(--c);font:700 13px/1 "proxima-nova",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background-color .25s ease}
+.fo-page .fo-zip button{flex:none;height:56px;padding:0 22px;border:0;border-radius:2px;background:var(--n);color:var(--c);font:700 13px/1 "proxima-nova",Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase;cursor:pointer;transition:background-color .25s ease}
 .fo-page .fo-zip button:hover{background:#12395e}
 .fo-page .fo-zip button:focus-visible{outline:3px solid #12395e;outline-offset:3px}
 .fo-page .fo-zip-note{min-height:1.5em;margin-top:10px;font-size:16px;line-height:1.5}

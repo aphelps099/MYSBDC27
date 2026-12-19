@@ -2,7 +2,7 @@
    word on a pool highlight and changing (advising-top.js), the other words ghosted beside it.
    Then a two-column row: what people bring on navy, four clients as colour tiles beside it. */
 html body #main.ad .ao{padding:52px var(--x) 60px;background:#f6f1e6;color:#1d2c3d}
-html body #main.ad .ao .ao-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#2e5673}
+html body #main.ad .ao .ao-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.07em;line-height:1.4;text-transform:uppercase;color:#2e5673}
 html body #main.ad .ao-say{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:clamp(28px,4.4vw,64px);align-items:end;margin-top:18px}
 html body #main.ad .ao h1{margin:0;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-size:clamp(54px,9.2vw,132px)!important;font-weight:700!important;letter-spacing:-.04em!important;line-height:1!important;text-transform:none!important;white-space:nowrap;color:inherit}
 html body #main.ad .ao-word{display:inline-block;margin:.08em 0 0 -.17em;padding:.02em .17em .09em;background:#8fc5d9;transition:opacity .25s}
@@ -14,7 +14,7 @@ html body #main.ad .ao .ao-lead{margin:0;max-width:30em;font-size:21px;line-heig
 html body #main.ad .ao .ad-btn{flex:none;margin:0}
 html body #main.ad .ap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#1d2c3d;color:#f6f1e6}
 html body #main.ad .ap-copy{display:flex;flex-direction:column;justify-content:center;padding:56px 64px 56px var(--x)}
-html body #main.ad .ap .ap-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#8fc5d9}
+html body #main.ad .ap .ap-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.07em;line-height:1.4;text-transform:uppercase;color:#8fc5d9}
 html body #main.ad .ap h2{margin:18px 0 0;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-size:clamp(28px,2.65vw,38px)!important;font-weight:700!important;letter-spacing:-.02em!important;line-height:1.08!important;text-transform:none!important;color:inherit}
 html body #main.ad .ap-topics{list-style:none;margin:30px 0 0;padding:0;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(21px,1.9vw,27px);line-height:1.35;letter-spacing:-.015em;color:#c9d3dc}
 html body #main.ad .ap-topics li{scroll-margin-top:140px}
@@ -56,7 +56,7 @@ html body #main.ad .ap+.ad-steps.ad-steps--ruled .ad-num{margin:0 0 6px;font-siz
 html body #main.ad .ap+.ad-steps.ad-steps--ruled h3{font-size:clamp(22px,1.95vw,28px)!important;line-height:1.12!important;letter-spacing:-.02em!important}
 html body #main.ad .ap+.ad-steps.ad-steps--ruled li p{margin-top:10px;font-size:17px;line-height:1.5}
 html body #main.ad :is(.as,.ag,.ac) h2{margin:0;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-weight:700!important;text-transform:none!important;color:inherit}
-html body #main.ad :is(.as-cap,.ag-cap){margin:0;font-size:13px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase}
+html body #main.ad :is(.as-cap,.ag-cap){margin:0;font-size:13px;font-weight:700;letter-spacing:.07em;line-height:1.4;text-transform:uppercase}
 html body #main.ad .as{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:6%;padding:72px 0 0 var(--x);background:#f6f1e6;color:#1d2c3d;overflow:hidden}
 html body #main.ad .as-copy{padding-bottom:72px}
 html body #main.ad .as-cap{color:#2e5673}
@@ -64,10 +64,10 @@ html body #main.ad .as h2{margin-top:16px;font-size:clamp(56px,7.2vw,104px)!impo
 html body #main.ad .as-list{list-style:none;margin:30px 0 0;padding:0}
 html body #main.ad .as-list a{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;color:inherit;text-decoration:none}
 html body #main.ad .as-word{margin-left:-.3em;padding:0 .3em .11em;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(28px,3.75vw,54px);line-height:1.05;letter-spacing:-.03em;color:#1d2c3d66;transition:color .15s,background-color .15s}
-html body #main.ad .as-prog{font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;color:#1d2c3d99}
+html body #main.ad .as-prog{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;color:#1d2c3d99}
 html body #main.ad .as-list:not(:hover):not(:focus-within) li:first-child .as-word,html body #main.ad .as-list a:is(:hover,:focus-visible) .as-word{background:#8fc5d9;color:#1d2c3d}
 html body #main.ad .as-list a:focus-visible{outline:3px solid #1d2c3d;outline-offset:3px}
-html body #main.ad .as-link{display:inline-flex;align-items:center;min-height:44px;margin-top:32px;color:inherit;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+html body #main.ad .as-link{display:inline-flex;align-items:center;min-height:44px;margin-top:32px;color:inherit;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;text-decoration:none}
 html body #main.ad .as-link span{padding-bottom:5px;border-bottom:2px solid #C23C3C}
 html body #main.ad .as-art{position:relative;min-height:440px}
 html body #main.ad .as-art::before{content:"";position:absolute;inset:90px 0 0 0;background:#8fc5d9}
@@ -87,7 +87,7 @@ html body #main.ad .ac h2::after{content:"";display:block;height:5px;margin-top:
 html body #main.ad .ac .ad-btn{margin-top:44px}
 html body #main.ad .ac-photo{margin:0}
 html body #main.ad .ac-photo img{display:block;width:100%;height:auto;aspect-ratio:5/5.2;object-fit:cover;object-position:50% 30%}
-html body #main.ad .ac-photo figcaption{margin-top:12px;font-size:11px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
+html body #main.ad .ac-photo figcaption{margin-top:12px;font-size:11px;font-weight:700;letter-spacing:.07em;line-height:1.5;text-transform:uppercase}
 @media(max-width:900px){
   html body #main.ad .as{grid-template-columns:minmax(0,1fr);padding:56px 0 0}
   html body #main.ad .as-copy{padding:0 var(--x) 40px}

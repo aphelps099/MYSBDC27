@@ -38,7 +38,7 @@
 @media(max-width:860px){.about-v5 #main .sq-dots{margin-left:-8px}}
 @media(max-width:860px){.about-v5 #main .sq .q-mark{--q-w:64vw;right:-14vw;bottom:-28px}}
 .about-v5 #main :is(.st-feature h2,.sq-text){-webkit-text-stroke:0!important}
-.about-v5 #main .sq footer,.about-v5 #main .sq footer strong{font-size:13px;font-weight:700;letter-spacing:.16em;line-height:1.5;text-transform:uppercase}
+.about-v5 #main .sq footer,.about-v5 #main .sq footer strong{font-size:13px;font-weight:700;letter-spacing:.07em;line-height:1.5;text-transform:uppercase}
 .about-v5 #main .sq{background:var(--cream);color:var(--navy);padding:24px var(--x) 88px}
 .about-v5 #main .sq-slides{display:grid}
 .about-v5 #main .sq-slide{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:7%;align-items:center}

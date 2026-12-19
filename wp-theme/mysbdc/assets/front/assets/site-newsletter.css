@@ -14,7 +14,7 @@
 .site-news-dialog .sn-close{position:absolute;top:8px;right:14px;min-height:44px;padding:0 8px;border:0;background:none;color:inherit;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
 .site-news-dialog .sn-close:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 .site-news-dialog .sn-intro{display:flex;flex-direction:column;padding:52px 44px 48px;background:#1d2c3d;color:#f6f1e6}
-.site-news-dialog .sn-intro .sn-cap{margin:0;font-size:12px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase;color:#8fc5d9}
+.site-news-dialog .sn-intro .sn-cap{margin:0;font-size:12px;font-weight:700;letter-spacing:.07em;line-height:1.4;text-transform:uppercase;color:#8fc5d9}
 .site-news-dialog .sn-intro h2{width:fit-content;margin:18px 0 0;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:46px;font-weight:700;line-height:1;letter-spacing:-.02em;text-transform:none;color:inherit}
 .site-news-dialog .sn-intro h2::after{content:"";display:block;height:5px;margin-top:10px;background:#C23C3C}
 .site-news-dialog .sn-intro .sn-lead{margin:22px 0 0;font-size:18px;line-height:1.5;color:#e6ebf0}
@@ -39,7 +39,7 @@
 .site-news-dialog .sn-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .site-news-dialog :is(button,a):focus-visible{outline:3px solid #164C8C;outline-offset:2px}
 /* The button runs the width of the form, under the fields, as on the MySBDC sign-in page. */
-.site-news-dialog .sn-submit{grid-column:1/-1;min-height:56px;padding:0 28px;border:1px solid #1d2c3d;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font:inherit;font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:background-color .2s}
+.site-news-dialog .sn-submit{grid-column:1/-1;min-height:56px;padding:0 28px;border:1px solid #1d2c3d;border-radius:999px;background:#1d2c3d;color:#f6f1e6;font:inherit;font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;cursor:pointer;transition:background-color .2s}
 .site-news-dialog .sn-submit:hover{background:#243b50}
 .site-news-dialog .sn-submit[disabled]{opacity:.6;cursor:default}
 .site-news-dialog form .sn-status{grid-column:1/-1;margin:0;font-size:15px;line-height:1.5}
