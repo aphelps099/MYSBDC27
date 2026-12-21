@@ -104,11 +104,3 @@ html body #main.ad .ac-photo figcaption{margin-top:12px;font-size:11px;font-weig
   html body #main.ad .ag{padding:48px 5%}
   html body #main.ad .ac{padding:48px 5% 56px}
 }
-/* Line patterns behind the people (preview): where each one sits. See line-patterns.css.
-   Each pattern is a little wider than its block, so the lines run off an edge or end behind the person. */
-html body #main.ad .ap-face .lp{--lp-width:104%;--lp-x:-2%}
-html body #main.ad .lp--early{--lp-y:-29%}
-html body #main.ad .lp--cultivo{--lp-y:-30%}
-html body #main.ad .lp--hella{--lp-y:-9%;--lp-color:#8fc5d9;--lp-blend:normal;--lp-opacity:.4}
-html body #main.ad .lp--chacha{--lp-y:-30%;--lp-color:#1d2c3d;--lp-opacity:.4}
-html body #main.ad .lp--as{--lp-width:107%;--lp-x:-6%;--lp-y:2%;--lp-color:#1d2c3d;--lp-opacity:.4;--lp-stroke:.85}
