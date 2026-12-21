@@ -1,0 +1,117 @@
+<header class="pv-head"><div class="pv-shell">
+<h1>Line patterns</h1>
+<p>Six parallel lines, drawn between the colour block and the cutout. This page is a preview for review. Nothing here is on the public site.</p>
+</div></header>
+
+<div class="pv-bar" role="group" aria-label="Pattern controls"><div class="pv-shell">
+<label>Drawn <output id="o-draw">100%</output><input id="c-draw" type="range" min="0" max="100" value="100"></label>
+<label>Opacity <output id="o-op">50%</output><input id="c-op" type="range" min="10" max="100" value="50"></label>
+<label>Scale <output id="o-sc">100%</output><input id="c-sc" type="range" min="60" max="140" value="100"></label>
+<label>Left / right <output id="o-x">0</output><input id="c-x" type="range" min="-30" max="30" value="0"></label>
+<label>Up / down <output id="o-y">6</output><input id="c-y" type="range" min="-30" max="30" value="6"></label>
+<label>Rotation <output id="o-rot">0°</output><input id="c-rot" type="range" min="-180" max="180" step="45" value="0"></label>
+<label>Line weight <output id="o-st">1.2</output><input id="c-st" type="range" min="6" max="24" value="12"></label>
+<label>Draw time <output id="o-t">1.6s</output><input id="c-t" type="range" min="6" max="40" value="16"></label>
+<label>Line colour<select id="c-col"><option value="#2e5673">Slate navy</option><option value="#1d2c3d">Navy</option><option value="#8fc5d9">Pool</option><option value="#f6f1e6">Cream</option></select></label>
+<label>Blend<select id="c-blend"><option>multiply</option><option>normal</option><option>overlay</option><option>soft-light</option></select></label>
+<label>Block<select id="c-block"><option value="">Mixed</option><option value="pool">Pool</option><option value="pale">Pale pool</option><option value="sand">Sand</option><option value="navy">Navy</option></select></label>
+<button type="button" id="c-play" class="is-main">Play all</button>
+<button type="button" id="c-reset">Reset</button>
+</div></div>
+
+<main>
+<section class="pv-sec"><div class="pv-shell">
+<h2>The twelve</h2>
+<p class="pv-note">The controls above change all twelve at once. Select a picture to draw that one again. The four marked "On Advising" are the ones placed on the page below.</p>
+<div class="pv-grid" id="pv-grid"></div>
+<template id="pv-people"><img src="%%ASSET:assets/cutouts/wall/the-early-rise.webp%%" alt=""><img src="%%ASSET:assets/cutouts/wall/cultivo.webp%%" alt=""><img src="%%ASSET:assets/cutouts/wall/hella-nuts.webp%%" alt=""><img src="%%ASSET:assets/cutouts/wall/cha-cha-sweets.webp%%" alt=""></template>
+</div></section>
+
+<section class="pv-sec"><div class="pv-shell">
+<h2>On the Advising page</h2>
+<p class="pv-note">The two collages as they are built on the branch, with their own colours and placement. These draw as you scroll down to them and stay drawn. The controls above do not change them.</p>
+<div class="pv-spacer"><p>Scroll down to watch the lines draw.</p></div>
+<div class="pv-ap"><div class="pv-ap-copy"><b>A fresh perspective.<br>A practical next step.</b></div>
+<div class="pv-faces" data-lp-host>
+<span class="pv-face pv-face--early"><svg class="lp" data-lp="05"></svg><img src="%%ASSET:assets/cutouts/wall/the-early-rise.webp%%" alt=""></span>
+<span class="pv-face pv-face--cultivo"><svg class="lp" data-lp="03"></svg><img src="%%ASSET:assets/cutouts/wall/cultivo.webp%%" alt=""></span>
+<span class="pv-face pv-face--hella"><svg class="lp" data-lp="12"></svg><img src="%%ASSET:assets/cutouts/wall/hella-nuts.webp%%" alt=""></span>
+<span class="pv-face pv-face--chacha"><svg class="lp" data-lp="04"></svg><img src="%%ASSET:assets/cutouts/wall/cha-cha-sweets.webp%%" alt=""></span>
+</div></div>
+<div class="pv-spacer"><p>Keep scrolling.</p></div>
+<div class="pv-as"><div class="pv-as-copy"><b>Advice for</b><span>restaurants.<br>tech founders.<br>a loan package.</span></div>
+<div class="pv-as-art"><svg class="lp" data-lp="03"></svg><img src="%%ASSET:assets/cutouts/restaurant-owner-gray.webp%%" alt=""></div></div>
+</div></section>
+</main>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var lib = window.sbdcLinePatterns;
+  var grid = document.getElementById('pv-grid');
+  var people = document.getElementById('pv-people').content.querySelectorAll('img');
+  var blocks = ['pool', 'sand', 'pale', 'navy'];
+  var onPage = { '03': 1, '04': 1, '05': 1, '12': 1 };
+  Object.keys(lib.patterns).sort().forEach(function (id, i) {
+    var fig = document.createElement('figure');
+    fig.className = 'pv-card' + (onPage[id] ? ' is-start' : '');
+    fig.innerHTML = '<div class="pv-stage" data-mixed="' + blocks[i % 4] + '" data-block="' + blocks[i % 4] + '" role="button" tabindex="0" aria-label="Draw ' + lib.patterns[id].name + ' again">' +
+      '<svg class="lp pv-lp" data-lp="' + id + '"></svg></div>' +
+      '<figcaption>' + id + ' <span>' + lib.patterns[id].name + '</span></figcaption>';
+    fig.querySelector('.pv-stage').appendChild(people[i % 4].cloneNode());
+    grid.appendChild(fig);
+    lib.fill(fig.querySelector('svg'));
+  });
+  var stages = [].slice.call(grid.querySelectorAll('.pv-stage'));
+  var $ = function (id) { return document.getElementById(id); };
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function lines(scope) { return (scope || grid).querySelectorAll('.pv-lp path'); }
+  function setDrawn(share, scope, seconds) {
+    [].forEach.call(lines(scope), function (p) {
+      p.style.transition = seconds ? 'stroke-dashoffset ' + seconds + 's cubic-bezier(.45,0,.25,1)' : 'none';
+      p.style.strokeDashoffset = 1 - share;
+    });
+  }
+  function play(scope) {
+    if (still) return;
+    setDrawn(0, scope, 0);
+    void grid.offsetWidth;
+    setDrawn(1, scope, $('c-t').value / 10);
+    $('c-draw').value = 100; $('o-draw').textContent = '100%';
+  }
+  function apply() {
+    var navy = $('c-block').value === 'navy';
+    stages.forEach(function (s) {
+      s.dataset.block = $('c-block').value || s.dataset.mixed;
+      var svg = s.querySelector('.lp'), dark = s.dataset.block === 'navy';
+      // Slate lines vanish on a navy block: there the default is pool with no blend.
+      var auto = $('c-col').value === '#2e5673' && $('c-blend').value === 'multiply';
+      svg.style.setProperty('--lp-color', dark && auto ? '#8fc5d9' : $('c-col').value);
+      svg.style.setProperty('--lp-blend', dark && auto ? 'normal' : $('c-blend').value);
+      svg.style.setProperty('--lp-opacity', $('c-op').value / 100);
+      svg.style.setProperty('--lp-scale', $('c-sc').value / 100);
+      svg.style.setProperty('--lp-x', $('c-x').value + '%');
+      svg.style.setProperty('--lp-y', $('c-y').value + '%');
+      svg.style.setProperty('--lp-rotate', $('c-rot').value + 'deg');
+      svg.style.setProperty('--lp-stroke', $('c-st').value / 10);
+    });
+    $('o-op').textContent = $('c-op').value + '%'; $('o-sc').textContent = $('c-sc').value + '%';
+    $('o-x').textContent = $('c-x').value; $('o-y').textContent = $('c-y').value;
+    $('o-rot').textContent = $('c-rot').value + '°'; $('o-st').textContent = ($('c-st').value / 10).toFixed(1);
+    $('o-t').textContent = ($('c-t').value / 10).toFixed(1) + 's';
+  }
+  ['c-op', 'c-sc', 'c-x', 'c-y', 'c-rot', 'c-st', 'c-t', 'c-col', 'c-blend', 'c-block'].forEach(function (id) { $(id).addEventListener('input', apply); });
+  $('c-draw').addEventListener('input', function () { $('o-draw').textContent = this.value + '%'; setDrawn(this.value / 100, null, 0); });
+  $('c-play').addEventListener('click', function () { play(); });
+  var defaults = { 'c-draw': 100, 'c-op': 50, 'c-sc': 100, 'c-x': 0, 'c-y': 6, 'c-rot': 0, 'c-st': 12, 'c-t': 16, 'c-col': '#2e5673', 'c-blend': 'multiply', 'c-block': '' };
+  $('c-reset').addEventListener('click', function () {
+    Object.keys(defaults).forEach(function (id) { $(id).value = defaults[id]; });
+    $('o-draw').textContent = '100%'; setDrawn(1, null, 0); apply();
+  });
+  stages.forEach(function (s) {
+    s.addEventListener('click', function () { play(s); });
+    s.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(s); } });
+  });
+  apply();
+});
+</script>
