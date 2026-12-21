@@ -4,8 +4,10 @@
    rows and pills. Buttons, links and labels follow the public site's type rules (site-rhythm.css).
    Markup is built by success.js. */
 .sx-page{background:#f5f1e8}
-.sx{--ink:#0f1c2d;--ink-3:#596270;--field:#77848C;--tone:#DDECF2;--tone-ink:#17364A;--tint:#E9F2F5;padding:clamp(40px,5vw,72px) 0 var(--ry,80px);color:var(--ink)}
-.sx-shell{width:min(1000px,100% - 96px);margin-inline:auto}
+.sx{--ink:#0f1c2d;--ink-3:#596270;--field:#77848C;--tone:#DDECF2;--tone-ink:#17364A;--tint:#E9F2F5;padding:0 0 var(--ry,80px);overflow-x:clip;color:var(--ink)}
+.sx-shell{width:min(1200px,100% - 96px);margin-inline:auto;padding-top:clamp(40px,5vw,72px)}
+.sx-shell.has-band{padding-top:0}
+.sx-work,.sx-thanks{max-width:1000px}
 .sx-cap{font-size:14px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
 .sx-head{margin-top:14px;max-width:16em;font:700 clamp(2.25rem,4.4vw,3.5rem)/1.04 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:-.03em;text-wrap:balance}
 .sx-head:focus{outline:0}
@@ -34,18 +36,22 @@ button.sx-pick:hover{border-color:var(--field);background:#E9F2F5}
 .sx-pick.is-closed{background:transparent;border-style:dashed;border-color:#B8BEC8}
 .sx-pick.is-closed b{font-weight:600;color:var(--ink-3)}
 
-/* The four milestones */
-.sx-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:40px 0 0;padding:0;list-style:none}
+/* The four milestones: the dashboard's tiles (icon top left, title and one line at the foot). */
+.sx-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0;padding:0;list-style:none}
 .sx-grid li{display:flex;min-width:0}
-.sx-tile{display:flex;flex-direction:column;justify-content:space-between;gap:56px;width:100%;min-height:220px;padding:24px 22px;border:0;border-radius:6px;text-align:left;cursor:pointer;transition:transform .18s}
-.sx-tile:hover{transform:translateY(-3px)}
-.sx-tile b{font:700 1.625rem/1.08 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:-.02em}
-.sx-tile span{font-size:1rem;line-height:1.4}
-[data-type=hired]{--tone:#A9CFDD;--tone-ink:#17364A;--tint:#E9F2F5}
+.sx-tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;width:100%;min-height:220px;padding:104px 26px 24px;border:0;border-radius:15px;text-align:left;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s cubic-bezier(.2,.7,.2,1)}
+button.sx-tile{cursor:pointer}
+button.sx-tile:is(:hover,:focus-visible){transform:translateY(-2px);box-shadow:0 14px 26px -18px rgb(29 44 61/.55)}
+.sx-tile svg{position:absolute;top:24px;left:22px;width:56px;height:56px}
+.sx-tile-copy{display:block}
+.sx-tile b{display:block;font:700 clamp(1.125rem,1.4vw,1.25rem)/1.25 "proxima-nova",Arial,Helvetica,sans-serif}
+.sx-tile-copy span{display:block;margin-top:4px;font-size:1rem;font-weight:400;line-height:1.4}
+[data-type=hired]{--tone:#A9CFDD;--tone-ink:#0F1C2D;--tint:#E9F2F5}
 [data-type=sales]{--tone:#CDDCD0;--tone-ink:#174B40;--tint:#EDF3EE}
 [data-type=funding]{--tone:#E8D5A5;--tone-ink:#493A20;--tint:#F6F0E2}
 [data-type=started]{--tone:#243B50;--tone-ink:#F5F1E8;--tint:#E9EFF3}
 .sx-tile{background:var(--tone);color:var(--tone-ink)}
+.sx-tile[data-type=started]{color:#AFD2DF}
 
 /* The form: colour panel beside the sheet */
 .sx-work{display:grid;grid-template-columns:280px minmax(0,1fr);align-items:stretch;gap:28px;margin-top:28px}
@@ -141,6 +147,31 @@ button.sx-pick:hover{border-color:var(--field);background:#E9F2F5}
 .sx-after{display:grid;gap:10px;max-width:520px;margin:36px auto 0;padding:0;list-style:none;text-align:left;font-size:1rem;line-height:1.5;color:var(--ink-3)}
 .sx-after b{color:var(--ink)}
 
+/* The navy band every screen before the form opens on. It runs on from the site header; the
+   milestone tiles overlap its lower edge. */
+.sx-band{position:relative;margin-inline:calc(50% - 50vw);padding:clamp(40px,5vw,72px) calc(50vw - 50%) clamp(48px,5vw,64px);background:#192C3F;color:#F5F1E8;overflow:hidden}
+.sx-band.is-over{padding-bottom:170px}
+.sx-band>*{position:relative}
+.sx-star{position:absolute!important;right:-120px;top:-40px;width:min(720px,60vw);color:#8FC5D9;opacity:.07;pointer-events:none}
+.sx-star svg{display:block;width:100%;height:auto;fill:currentColor}
+.sx-band .sx-cap{color:#8FC5D9}
+.sx-band .sx-head{width:fit-content;max-width:100%;margin-top:16px;padding-bottom:15px;background:linear-gradient(#C23C3C,#C23C3C) left bottom/100% 5px no-repeat;color:#fff;font-size:clamp(2.5rem,5.4vw,4.5rem);line-height:1;letter-spacing:-.03em;text-wrap:wrap}
+.sx-band .sx-lead{margin-top:22px;color:#BECCD5;font-size:clamp(1.125rem,1.5vw,1.375rem)}
+.sx-steps-line{margin-top:14px;font-size:12px;font-weight:700;line-height:1.5;letter-spacing:.07em;text-transform:uppercase;color:#BECCD5}
+.sx-band .sx-actions{margin-top:44px}
+.sx-band .btn{background:#8FC5D9;color:#0F1C2D}
+.sx-band .btn:hover{background:#fff}
+.sx-band :is(a,button):focus-visible{outline-color:#8FC5D9}
+.sx-note{font-size:1rem;color:#BECCD5}
+.sx-over{position:relative;margin-top:-134px}
+.sx-over .sx-biz{margin:0 0 18px;color:#F5F1E8}
+.sx-over .sx-biz span{color:#BECCD5}
+.sx-over .sx-biz .sx-text{color:#F5F1E8}
+.sx-over .sx-biz .sx-text:hover{color:#8FC5D9}
+.sx-why-ask{display:grid;gap:6px;max-width:620px;margin:44px 0 0;font-size:1rem;line-height:1.55;color:var(--ink-3)}
+.sx-why-ask .sx-cap{color:var(--ink);font-size:12px}
+.sx-band .sx-sample{background:#0f1c2d}
+
 /* The preview switcher: sample data only, never on the real page */
 .sx-sample{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:36px;padding:14px 18px;border-radius:6px;background:#0f1c2d;color:#F5F1E8;font-size:15px}
 .sx-sample b{margin-right:6px}
@@ -149,7 +180,10 @@ button.sx-pick:hover{border-color:var(--field);background:#E9F2F5}
 
 @media (max-width:900px){
   .sx-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .sx-tile{min-height:0;gap:28px}
+  .sx-tile{min-height:148px;padding:24px 24px 24px 104px;justify-content:center}
+  .sx-tile svg{top:50%;left:24px;transform:translateY(-50%)}
+  .sx-band.is-over{padding-bottom:130px}
+  .sx-over{margin-top:-96px}
   .sx-work{grid-template-columns:1fr;gap:16px}
   .sx-context{min-height:0;padding:22px 22px 24px}
   .sx-context-title{margin-top:12px;font-size:2rem}
@@ -159,7 +193,9 @@ button.sx-pick:hover{border-color:var(--field);background:#E9F2F5}
 @media (max-width:600px){
   .sx-shell{width:calc(100% - 40px)}
   .sx-grid{grid-template-columns:1fr;gap:10px}
-  .sx-tile{gap:10px;padding:20px}
+  .sx-tile{min-height:104px;padding:18px 20px 18px 92px}
+  .sx-tile svg{left:20px;width:52px;height:52px}
+  .sx-band .sx-actions .btn{width:100%}
   .sx-fields.is-two,.sx-options.is-pair{grid-template-columns:1fr}
   .sx-source{grid-template-columns:1fr auto}
   .sx-source label{grid-column:1/-1}
