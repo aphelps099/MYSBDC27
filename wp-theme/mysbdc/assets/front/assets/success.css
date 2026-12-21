@@ -1,0 +1,169 @@
+/* Share your success (/success/) — December 19, 2026.
+   A second way to report a milestone, beside the MySBDC dashboard. The controls follow the
+   dashboard's milestone forms: a compact colour panel beside a white sheet, 56px fields, option
+   rows and pills. Buttons, links and labels follow the public site's type rules (site-rhythm.css).
+   Markup is built by success.js. */
+.sx-page{background:#f5f1e8}
+.sx{--ink:#0f1c2d;--ink-3:#596270;--field:#77848C;--tone:#DDECF2;--tone-ink:#17364A;--tint:#E9F2F5;padding:clamp(40px,5vw,72px) 0 var(--ry,80px);color:var(--ink)}
+.sx-shell{width:min(1000px,100% - 96px);margin-inline:auto}
+.sx-cap{font-size:14px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.sx-head{margin-top:14px;max-width:16em;font:700 clamp(2.25rem,4.4vw,3.5rem)/1.04 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:-.03em;text-wrap:balance}
+.sx-head:focus{outline:0}
+.sx-lead{margin-top:18px;max-width:34em;font-size:1.125rem;line-height:1.5;color:var(--ink-3);text-wrap:pretty}
+.sx-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px 32px;margin-top:44px}
+.sx .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;min-width:152px;padding:0 28px;border:0;background:#243B50;color:#F5F1E8;line-height:1;text-decoration:none;cursor:pointer;transition:background .18s}
+.sx .btn:hover{background:#192C3F;text-decoration:none}
+.sx .btn[disabled]{background:#C9CFD3;color:#4b5560;cursor:not-allowed}
+.sx-text{padding:0;border:0;background:none;color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;cursor:pointer}
+.sx-text:hover{color:#1B5FAF}
+.sx .st-back{border:0;background:none;padding:0;color:var(--ink);cursor:pointer}
+.sx :is(a,button,input,select,textarea):focus-visible{outline:2px solid #1B5FAF;outline-offset:2px}
+
+/* Which business. Shown on every step after the first. */
+.sx-biz{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-top:28px;font-size:1rem}
+.sx-biz span{color:var(--ink-3)}
+.sx-biz b{font-weight:700}
+
+/* Choosing a business */
+.sx-list{display:grid;gap:10px;max-width:640px;margin:36px 0 0;padding:0;list-style:none}
+.sx-pick{display:grid;gap:4px;width:100%;min-height:64px;padding:16px 20px;border:1px solid #D8DDDF;border-radius:6px;background:#FDFDFD;text-align:left;font-size:1.0625rem}
+button.sx-pick{cursor:pointer;transition:border-color .15s,background .15s}
+button.sx-pick:hover{border-color:var(--field);background:#E9F2F5}
+.sx-pick b{font-weight:700}
+.sx-pick small{font-size:.9375rem;color:var(--ink-3)}
+.sx-pick.is-closed{background:transparent;border-style:dashed;border-color:#B8BEC8}
+.sx-pick.is-closed b{font-weight:600;color:var(--ink-3)}
+
+/* The four milestones */
+.sx-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:40px 0 0;padding:0;list-style:none}
+.sx-grid li{display:flex;min-width:0}
+.sx-tile{display:flex;flex-direction:column;justify-content:space-between;gap:56px;width:100%;min-height:220px;padding:24px 22px;border:0;border-radius:6px;text-align:left;cursor:pointer;transition:transform .18s}
+.sx-tile:hover{transform:translateY(-3px)}
+.sx-tile b{font:700 1.625rem/1.08 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:-.02em}
+.sx-tile span{font-size:1rem;line-height:1.4}
+[data-type=hired]{--tone:#A9CFDD;--tone-ink:#17364A;--tint:#E9F2F5}
+[data-type=sales]{--tone:#CDDCD0;--tone-ink:#174B40;--tint:#EDF3EE}
+[data-type=funding]{--tone:#E8D5A5;--tone-ink:#493A20;--tint:#F6F0E2}
+[data-type=started]{--tone:#243B50;--tone-ink:#F5F1E8;--tint:#E9EFF3}
+.sx-tile{background:var(--tone);color:var(--tone-ink)}
+
+/* The form: colour panel beside the sheet */
+.sx-work{display:grid;grid-template-columns:280px minmax(0,1fr);align-items:stretch;gap:28px;margin-top:28px}
+.sx-context{align-self:start;display:flex;flex-direction:column;min-height:360px;padding:32px 28px;border-radius:6px;background:var(--tone);color:var(--tone-ink)}
+.sx-context .sx-cap{color:inherit;font-size:13px}
+.sx-context-title{margin-top:24px;font:700 2.5rem/1.02 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:-.035em}
+.sx-context-text{margin-top:18px;font-size:1.0625rem;line-height:1.45;text-wrap:pretty}
+.sx-context-foot{margin-top:auto;padding-top:28px;font-size:.9375rem;line-height:1.45}
+.sx-card{padding:clamp(28px,3.5vw,44px);border-radius:6px;background:#FDFDFD}
+.sx-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px}
+.sx-top .sx-cap{font-size:13px}
+.sx-steps{display:flex;align-items:center;gap:12px}
+.sx-steps ol{display:flex;gap:5px;margin:0;padding:0;list-style:none}
+.sx-steps li{width:24px;height:3px;border-radius:2px;background:#BEC7CA;font-size:0}
+.sx-steps li.is-on{background:#243B50}
+.sx-steps p{font-size:.9375rem;color:var(--ink-3);white-space:nowrap}
+.sx-card h2{max-width:15em;margin-top:34px;font:700 clamp(2rem,3.3vw,2.75rem)/1.08 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:-.03em;text-wrap:pretty}
+.sx-card h2:focus{outline:0}
+.sx-card .sx-lead{margin:16px 0 32px;max-width:none;font-size:1.0625rem}
+.sx-card .sx-lead+.sx-lead{margin-top:-18px}
+.sx-fields{display:grid;gap:28px}
+.sx-fields.is-two{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.sx-field{display:grid;gap:8px;align-content:start;min-width:0;margin:0;padding:0;border:0}
+.sx-field>label,.sx-field>legend{padding:0;font-size:1rem;font-weight:700}
+.sx-field>legend{margin-bottom:10px}
+.sx-hint{font-size:.9375rem;line-height:1.45;color:var(--ink-3)}
+.sx-more{font-size:.9375rem;line-height:1.5;color:var(--ink-3)}
+.sx-more summary{display:inline-block;color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;list-style:none}
+.sx-more summary::-webkit-details-marker{display:none}
+.sx-more p{margin-top:8px}
+.sx-more ul{margin:6px 0 0;padding-left:1.2em}
+.sx input[type=text],.sx select,.sx textarea{width:100%;min-width:0;min-height:56px;padding:0 16px;border:1px solid var(--field);border-radius:6px;background:#FDFDFD;color:var(--ink);font-size:17px;transition:border-color .15s}
+.sx textarea{min-height:140px;padding:14px 16px;resize:vertical}
+.sx input:hover,.sx select:hover,.sx textarea:hover{border-color:var(--ink)}
+.sx-money{position:relative}
+.sx-money::before{content:"$";position:absolute;left:18px;top:50%;translate:0 -50%;font-weight:700;color:#384252}
+.sx .sx-money input{padding-left:36px;font-weight:700;font-size:1.25rem}
+.sx-field.has-error :is(input,select,textarea){border-color:#C23C3C;border-width:2px}
+.sx-error{font-size:.9375rem;font-weight:600;color:#9C2A2A}
+
+/* Option rows and pills */
+.sx-options{display:grid;gap:10px}
+.sx-options.is-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sx-option{display:flex;align-items:center;gap:14px;min-height:60px;padding:14px 18px;border:1px solid #D8DDDF;border-radius:6px;background:#F7F7F3;font-size:1rem;font-weight:500;line-height:1.35;cursor:pointer;transition:border-color .15s,background .15s}
+.sx-option:hover{border-color:var(--field);background:var(--tint)}
+.sx-option:has(input:checked){border-color:#243B50;background:var(--tint)}
+.sx-option input{appearance:none;flex:none;display:grid;place-items:center;width:22px;height:22px;margin:0;border:2px solid #5A6272;border-radius:50%;background:#fff;cursor:pointer}
+.sx-option input:checked{border-color:#243B50;background:#243B50}
+.sx-option input:checked::after{content:"";width:8px;height:8px;border-radius:50%;background:#fff}
+.sx-pills{display:flex;flex-wrap:wrap;gap:8px}
+.sx-pill{min-height:44px;padding:0 18px;border:1px solid #B8BEC8;border-radius:999px;background:#FDFDFD;color:var(--ink);font-size:16px;font-weight:600;line-height:1;cursor:pointer;transition:border-color .15s,background .15s}
+.sx-pill:hover{border-color:var(--ink)}
+.sx-pill[aria-pressed=true]{border-color:#243B50;background:#243B50;color:#F5F1E8}
+.sx-sources{display:grid;gap:16px;margin-top:8px}
+.sx-source{display:grid;grid-template-columns:minmax(0,1fr) 220px auto;align-items:center;gap:8px 16px;padding:14px 18px;border-radius:6px;background:var(--tint)}
+.sx-source label{font-weight:700;font-size:1rem}
+.sx-source .sx-error{grid-column:1/-1}
+.sx-source.has-error input{border-color:#C23C3C;border-width:2px}
+
+/* The criteria box on Started a business */
+.sx-box{padding:24px;border-radius:6px;background:var(--tint);font-size:1rem;line-height:1.5}
+.sx-box b{display:block;margin-bottom:8px;font-size:13px;letter-spacing:.07em;text-transform:uppercase}
+.sx-box ul{margin:10px 0 0;padding-left:1.2em}
+.sx-box li+li{margin-top:4px}
+
+.sx-nav{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:36px}
+
+/* Review */
+.sx-receipt{margin-top:28px;padding:24px;border-radius:6px;background:var(--tint)}
+.sx-receipt .sx-cap{font-size:13px}
+.sx-receipt-title{margin-top:10px;font:700 1.5rem/1.2 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:-.02em}
+.sx-receipt-meta{margin-top:4px;font-size:1rem;color:var(--ink-3)}
+.sx-receipt dl{display:grid;gap:14px;margin:22px 0 0}
+.sx-receipt dt{font-size:.9375rem;color:var(--ink-3)}
+.sx-receipt dd{margin:2px 0 0;font-size:1.0625rem;font-weight:700;overflow-wrap:anywhere}
+.sx-receipt dd.is-words{font-weight:400;white-space:pre-line}
+.sx-lower{margin-top:20px;padding:18px 20px;border-radius:6px;background:#F8E9E6;font-size:1rem;line-height:1.5}
+.sx-lower p+p{margin-top:6px}
+.sx-attest{margin-top:24px;font-size:1rem;line-height:1.5}
+.sx-attest p+p{margin-top:8px;font-weight:700}
+.sx-off{margin-top:24px;padding:18px 20px;border-radius:6px;background:#F7F0DC;font-size:1rem;line-height:1.5}
+.sx-off b{display:block}
+
+/* Thanks */
+.sx-thanks{max-width:860px;margin:28px auto 0;padding:clamp(32px,5vw,64px);border-radius:6px;background:#FDFDFD;text-align:center}
+.sx-thanks .sx-cap{color:#00675C}
+.sx-thanks h2{margin:20px auto 0;max-width:12em;font:700 clamp(2.25rem,4.5vw,3.5rem)/1.04 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:-.03em;text-wrap:balance}
+.sx-why{max-width:520px;margin:36px auto 0;padding:28px;border-radius:6px;background:#243B50;color:#F5F1E8;text-align:left}
+.sx-why .sx-cap{color:#AFD2DF;font-size:13px}
+.sx-why b{display:block;margin-top:10px;font-size:1.375rem;line-height:1.2}
+.sx-why p:last-child{margin-top:10px;color:#BECCD5;font-size:1rem;line-height:1.5}
+.sx-thanks .sx-actions{justify-content:center}
+.sx-after{display:grid;gap:10px;max-width:520px;margin:36px auto 0;padding:0;list-style:none;text-align:left;font-size:1rem;line-height:1.5;color:var(--ink-3)}
+.sx-after b{color:var(--ink)}
+
+/* The preview switcher: sample data only, never on the real page */
+.sx-sample{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:36px;padding:14px 18px;border-radius:6px;background:#0f1c2d;color:#F5F1E8;font-size:15px}
+.sx-sample b{margin-right:6px}
+.sx-sample a{padding:6px 12px;border-radius:999px;background:#243B50;color:#F5F1E8;font-size:15px!important}
+.sx-sample a[aria-current]{background:#8FC5D9;color:#0f1c2d}
+
+@media (max-width:900px){
+  .sx-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sx-tile{min-height:0;gap:28px}
+  .sx-work{grid-template-columns:1fr;gap:16px}
+  .sx-context{min-height:0;padding:22px 22px 24px}
+  .sx-context-title{margin-top:12px;font-size:2rem}
+  .sx-context-text{margin-top:10px}
+  .sx-context-foot{display:none}
+}
+@media (max-width:600px){
+  .sx-shell{width:calc(100% - 40px)}
+  .sx-grid{grid-template-columns:1fr;gap:10px}
+  .sx-tile{gap:10px;padding:20px}
+  .sx-fields.is-two,.sx-options.is-pair{grid-template-columns:1fr}
+  .sx-source{grid-template-columns:1fr auto}
+  .sx-source label{grid-column:1/-1}
+  .sx-card{padding:24px 20px}
+  .sx-nav .btn{flex:1}
+  .sx-actions .btn{width:100%}
+}
