@@ -3,12 +3,14 @@
        4 x 2 wall, each tile in its own colour mode (ink on light grounds, white on dark grounds).
    fo: navy options section, a serif question at left and the six options in an open grid.
    ff: mint Finance Center band, the Dick Taylor collage, the sentence, and the boxed figures. */
-html body #main .fh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,760fr);grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(32px,5vw,82px);align-items:center;padding:64px 0 64px var(--x);background:#f6f1e6;color:#1d2c3d}
+html body #main .fh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,760fr);grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(32px,5vw,82px);align-items:center;padding:64px 0 64px var(--x);background:#f6f1e6;color:#1d2c3d}
 html body #main .fh .fh-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.07em;line-height:1.4;text-transform:uppercase;color:#00675C}
-html body #main .fh h1{margin:20px 0 0;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-size:clamp(32px,3.2vw,46px)!important;font-weight:700!important;letter-spacing:-.02em!important;line-height:1.08!important;text-transform:none!important;color:inherit;text-wrap:balance}
+html body #main .fh h1{margin:20px 0 0;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-size:clamp(27px,calc(100cqi / 15),46px)!important;font-weight:700!important;letter-spacing:-.02em!important;line-height:1.08!important;text-transform:none!important;color:inherit;text-wrap:balance}
 html body #main .fh h1::after{content:none}
-/* One sentence to a line: "grow." stays with its own sentence. A sentence too long for the column breaks evenly. */
-html body #main .fh h1 span{display:block;text-wrap:balance}
+/* One sentence to a line. The headline is sized from its column so "Lenders need proof you’re ready." fits on one
+   line; where the column is too narrow even at the smallest size, that sentence breaks after "proof" and nowhere else. */
+html body #main .fh .fh-copy{container-type:inline-size}
+html body #main .fh h1 span{display:block}
 html body #main .fh .fh-lead{margin:24px 0 0;max-width:27em;font-size:19px;line-height:1.55}
 html body #main .fh .ad-btn{margin-top:44px}
 .fh-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -96,6 +98,5 @@ html body #main .fd-faq--tiles details p{margin:0;font-size:17px;line-height:1.5
   html body #main .fd-faq--tiles summary{padding:18px 18px 18px 20px}
   html body #main .fd-faq--tiles details>div{padding:0 20px 22px}
 }
-/* Narrow two-column tablets: the headline steps down so its first sentence still fits on one line. */
-@media(min-width:761px) and (max-width:960px){html body #main .fh h1{font-size:27px!important}}
+@media(max-width:760px){html body #main .fh h1{font-size:32px!important}}
 @media(max-width:370px){html body #main .fh h1{font-size:28px!important}}
