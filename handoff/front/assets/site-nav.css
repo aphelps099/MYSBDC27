@@ -19,7 +19,7 @@
 /* The painted bar. */
 .site-nav::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:0;height:var(--bar);background:var(--nav-navy);transition:height var(--speed) var(--ease),background-color .3s ease,box-shadow .3s ease}
 .site-nav.is-scrolled::before{box-shadow:0 1px 0 #ffffff14,0 10px 30px #08101a2e}
-.site-nav:has(.site-nav-item:hover)::before,.site-nav:has(.site-nav-item:focus-within)::before{background:var(--nav-deep)}
+.site-nav:has(.site-nav-item.is-open)::before{background:var(--nav-deep)}
 .site-nav.panel-dismissed::before{background:var(--nav-navy)}
 .site-nav>:not(.site-menu){pointer-events:auto}
 
@@ -27,7 +27,7 @@
 .concept-page .site-nav{position:fixed;left:0;right:0}
 .concept-page .site-nav::before{background:transparent}
 .concept-page .site-nav.is-scrolled::before{background:var(--nav-navy)}
-.concept-page .site-nav:has(.site-nav-item:hover)::before,.concept-page .site-nav:has(.site-nav-item:focus-within)::before{background:var(--nav-deep)}
+.concept-page .site-nav:has(.site-nav-item.is-open)::before{background:var(--nav-deep)}
 .concept-page .site-nav.panel-dismissed:not(.is-scrolled)::before{background:transparent}
 
 /* Logo: always the network mark; it scales down with the bar. The link keeps its text name. */
@@ -40,7 +40,7 @@
 .site-nav-primary>a,.site-nav-item>a{position:relative;display:flex;align-items:center;padding-inline:17px;white-space:nowrap;transition:color .25s ease}
 .site-nav-item{display:flex;align-items:stretch}
 .site-nav-primary>a::after,.site-nav-item>a::after{content:"";position:absolute;left:17px;right:calc(17px + .14em);top:calc(50% + 15px);height:2px;background:var(--nav-pool);transform:scaleX(0);transform-origin:0 50%;transition:transform .38s var(--ease)}
-.site-nav-primary>a:hover::after,.site-nav-item:hover>a::after,.site-nav-item:focus-within>a::after,.site-nav-primary a[aria-current="page"]::after{transform:scaleX(1)}
+.site-nav-primary>a:hover::after,.site-nav-item:hover>a::after,.site-nav-item.is-open>a::after,.site-nav-primary a[aria-current="page"]::after{transform:scaleX(1)}
 .site-nav-primary:has(a:hover) a[aria-current="page"]:not(:hover)::after{transform:scaleX(0)}
 .site-nav-primary:has(.site-nav-item:hover) .site-nav-item:not(:hover)>a,.site-nav-primary:has(>a:hover)>a:not(:hover),.site-nav-primary:has(>a:hover) .site-nav-item>a,.site-nav-primary:has(.site-nav-item:hover)>a{color:#f6f1e6a6}
 
@@ -67,8 +67,7 @@
 .site-nav-panel{position:absolute;left:0;right:0;top:var(--bar);display:grid;grid-template-columns:minmax(0,52.2fr) minmax(0,19.9fr) minmax(0,19.9fr);column-gap:40px;align-items:start;padding:44px var(--nav-gutter) 60px;background:var(--nav-deep);color:var(--nav-cream);box-shadow:0 28px 40px #08101a33;font-size:16px;font-weight:400;letter-spacing:0;text-transform:none;
   visibility:hidden;opacity:0;transform:translateY(-10px);pointer-events:none;
   transition:opacity .2s ease,transform .2s ease,visibility 0s linear .2s,top var(--speed) var(--ease)}
-.site-nav-item:hover>.site-nav-panel,.site-nav-item:focus-within>.site-nav-panel{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:opacity .32s ease .06s,transform .5s var(--ease) .06s,visibility 0s linear .06s,top var(--speed) var(--ease)}
-.site-nav.panel-dismissed .site-nav-panel{visibility:hidden;opacity:0;pointer-events:none}
+.site-nav-item.is-open>.site-nav-panel{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:opacity .32s ease .06s,transform .5s var(--ease) .06s,visibility 0s linear .06s,top var(--speed) var(--ease)}
 .site-nav-panel-lede{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
 .site-nav-panel-lede p{margin:0;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:34px;font-weight:700;letter-spacing:-.02em;line-height:1.1;color:#C5E3EE}
 .site-nav .site-nav-panel-lede a{display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--nav-pool);text-underline-offset:8px;transition:text-decoration-color .25s ease}
@@ -91,7 +90,7 @@ main :is(h1,h2,h3,h4){text-wrap:balance}
    lowercase Clarendon, the same pairing as the open menu on smaller windows. The panel is a cream sheet dropping from
    the navy bar: navy type, deep pool column names, one red rule under the lead link. */
 .site-nav-panel{background:#f6f1e6;color:var(--nav-navy);box-shadow:0 28px 40px #08101a24}
-.site-nav:has(.site-nav-item:hover)::before,.site-nav:has(.site-nav-item:focus-within)::before{background:var(--nav-navy)}
+.site-nav:has(.site-nav-item.is-open)::before{background:var(--nav-navy)}
 .site-nav-panel-lede{gap:26px}
 .site-nav-panel-lede p{font-family:inherit;font-size:clamp(20px,1.9vw,27px);font-weight:600;letter-spacing:.09em;line-height:1.22;text-transform:uppercase;color:var(--nav-navy)}
 .site-nav .site-nav-panel-lede a{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em;text-transform:none;color:var(--nav-navy);text-decoration-color:var(--nav-berry);text-underline-offset:7px}
