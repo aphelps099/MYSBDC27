@@ -67,3 +67,8 @@ html body :is(.ad-link,.concept-link,.ps-more,.tr-link,.tc-reg,.sp-link,.pg-link
 html body :is(.ad-steps-link,.as-link):hover span::after{transform:translateX(4px)}
 html body :is(.ev-back,.nx-all,.st-back,.rg-back):hover::before{transform:scaleX(-1) translateX(4px)}
 @media(prefers-reduced-motion:reduce){html body :is(a,button,span)::after,html body :is(a,button)::before{transition:none}}
+
+/* Client quotes (approved December 22, 2026): the one place the site is not Proxima Nova. Quadrant Text italic is the
+   client's voice; everything the SBDC says stays sans. A quote takes the class "qv" on its text; the name and business
+   under it stay Proxima Nova. Not for headlines, figures or SBDC copy. */
+html body #main .qv.qv.qv{font-family:"Quadrant Text",Georgia,"Times New Roman",serif!important;font-style:italic!important;font-weight:400!important;letter-spacing:0!important;-webkit-text-stroke:0!important;font-synthesis:none}
