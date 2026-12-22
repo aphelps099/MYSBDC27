@@ -13,7 +13,7 @@
 /* ---------- Nav ---------- */
 /* Once scrolled, the bar turns cream with navy type and the navy logo. */
 .home-tone .site-nav.is-scrolled{color:#1d2c3d}
-.home-tone .site-nav.is-scrolled::before,.home-tone .site-nav.is-scrolled:has(.site-nav-item:hover)::before,.home-tone .site-nav.is-scrolled:has(.site-nav-item:focus-within)::before{background:#f6f1e6;box-shadow:0 10px 30px #1d2c3d14}
+.home-tone .site-nav.is-scrolled::before,.home-tone .site-nav.is-scrolled:has(.site-nav-item.is-open)::before{background:#f6f1e6;box-shadow:0 10px 30px #1d2c3d14}
 .home-tone .site-nav.is-scrolled .site-nav-brand::before{background-image:url(norcal-sbdc-logo-navy-400.png)}
 .home-tone .site-nav.is-scrolled .site-nav-primary>a::after,.home-tone .site-nav.is-scrolled .site-nav-item>a::after{background:#1d2c3d}
 .home-tone .site-nav.is-scrolled .site-nav-primary:has(.site-nav-item:hover) .site-nav-item:not(:hover)>a,.home-tone .site-nav.is-scrolled .site-nav-primary:has(>a:hover)>a:not(:hover),.home-tone .site-nav.is-scrolled .site-nav-primary:has(>a:hover) .site-nav-item>a,.home-tone .site-nav.is-scrolled .site-nav-primary:has(.site-nav-item:hover)>a{color:#1d2c3d99}

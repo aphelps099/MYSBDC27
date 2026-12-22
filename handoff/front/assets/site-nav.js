@@ -31,13 +31,30 @@
     languages.forEach(language => { if (language.open && !language.contains(event.target)) language.open = false; });
   });
 
-  // Escape closes the Advising panel even while the pointer or focus is still on it.
-  const panelItems = [...nav.querySelectorAll('.site-nav-item')];
-  const restorePanel = () => nav.classList.remove('panel-dismissed');
+  // A menu item with a panel opens it on click, not on hover, so the panel does not shut while the pointer travels to it.
+  // It closes on a second click, a click anywhere else, Escape, or when keyboard focus leaves it. "Explore …" inside the
+  // panel is the way to the section's own page. Without this script the item is a plain link to that page.
+  const panelItems = [...nav.querySelectorAll('.site-nav-item')].filter(item => item.querySelector('.site-nav-panel'));
+  const setPanel = (item, open) => {
+    item.classList.toggle('is-open', open);
+    item.querySelector(':scope > a').setAttribute('aria-expanded', String(open));
+    item.dispatchEvent(new CustomEvent('site-nav-panel', { detail: { open } }));
+  };
+  const closePanels = except => panelItems.forEach(item => { if (item !== except && item.classList.contains('is-open')) setPanel(item, false); });
   panelItems.forEach(item => {
-    item.addEventListener('mouseleave', restorePanel);
-    item.addEventListener('focusout', event => { if (!item.contains(event.relatedTarget)) restorePanel(); });
+    const link = item.querySelector(':scope > a');
+    link.setAttribute('aria-expanded', 'false');
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return;
+      if (getComputedStyle(item.querySelector('.site-nav-panel')).display === 'none') return;
+      event.preventDefault();
+      closePanels(item);
+      setPanel(item, !item.classList.contains('is-open'));
+    });
+    item.addEventListener('focusout', event => { if (event.relatedTarget && !item.contains(event.relatedTarget)) setPanel(item, false); });
   });
+  document.addEventListener('click', event => { if (!event.target.closest('.site-nav-item')) closePanels(); });
+  window.addEventListener('pageshow', () => closePanels());
 
   const menu = nav.querySelector('.site-menu');
   const toggle = nav.querySelector('.site-nav-toggle');
@@ -75,8 +92,8 @@
       if (menu && !menu.hidden) { setMenu(false); return; }
       const openLanguage = languages.find(language => language.open);
       if (openLanguage) { openLanguage.open = false; openLanguage.querySelector('summary').focus(); return; }
-      const openItem = panelItems.find(item => item.matches(':hover, :focus-within'));
-      if (openItem) nav.classList.add('panel-dismissed');
+      const openItem = panelItems.find(item => item.classList.contains('is-open'));
+      if (openItem) { setPanel(openItem, false); openItem.querySelector(':scope > a').focus(); }
       return;
     }
     if (event.key === 'Tab' && menu && !menu.hidden) {
@@ -104,10 +121,7 @@
       window.gsap.fromTo(bits, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.42, ease: 'power3.out', stagger: 0.028, delay: 0.08, clearProps: 'opacity,transform' });
     };
     const reset = () => { open = false; };
-    item.addEventListener('mouseenter', play);
-    item.addEventListener('focusin', play);
-    item.addEventListener('mouseleave', () => { if (!item.contains(document.activeElement)) reset(); });
-    item.addEventListener('focusout', event => { if (!item.contains(event.relatedTarget) && !item.matches(':hover')) reset(); });
+    item.addEventListener('site-nav-panel', event => { if (event.detail.open) play(); else reset(); });
   });
 })();
 

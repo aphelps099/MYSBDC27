@@ -7,6 +7,8 @@ html body #main .fh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,76
 html body #main .fh .fh-cap{margin:0;font-size:13px;font-weight:700;letter-spacing:.07em;line-height:1.4;text-transform:uppercase;color:#00675C}
 html body #main .fh h1{margin:20px 0 0;font-family:"proxima-nova",Arial,Helvetica,sans-serif!important;font-size:clamp(32px,3.2vw,46px)!important;font-weight:700!important;letter-spacing:-.02em!important;line-height:1.08!important;text-transform:none!important;color:inherit;text-wrap:balance}
 html body #main .fh h1::after{content:none}
+/* One sentence to a line: "grow." stays with its own sentence. A sentence too long for the column breaks evenly. */
+html body #main .fh h1 span{display:block;text-wrap:balance}
 html body #main .fh .fh-lead{margin:24px 0 0;max-width:27em;font-size:19px;line-height:1.55}
 html body #main .fh .ad-btn{margin-top:44px}
 .fh-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -94,3 +96,6 @@ html body #main .fd-faq--tiles details p{margin:0;font-size:17px;line-height:1.5
   html body #main .fd-faq--tiles summary{padding:18px 18px 18px 20px}
   html body #main .fd-faq--tiles details>div{padding:0 20px 22px}
 }
+/* Narrow two-column tablets: the headline steps down so its first sentence still fits on one line. */
+@media(min-width:761px) and (max-width:960px){html body #main .fh h1{font-size:27px!important}}
+@media(max-width:370px){html body #main .fh h1{font-size:28px!important}}
