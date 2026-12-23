@@ -85,3 +85,41 @@
 /* Half and half (December 3, later): the offices and the map share the stage equally. */
 .fo-page.sp-index .sp-stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .fo-page.sp-index .sp-hero-copy{padding-right:clamp(24px,5vw,72px)}
+
+/* Restyle (December 23, 2026): same page and mechanics, four parts redrawn. The title is large and in
+   sentence case; the ZIP field is a big underlined number beside a pill button; each area is a colour
+   tile with its phone number as the main line. The map, the pins and the ZIP lookup are unchanged. */
+.fo-page.sp-index .sp-hero-copy h1{font-size:clamp(40px,5vw,76px);font-weight:700;letter-spacing:-.03em;line-height:.95;text-transform:none;text-wrap:balance}
+.fo-page .fo-zip label{font-size:13px}
+.fo-page .fo-zip-row{align-items:flex-end;gap:18px}
+.fo-page .fo-zip input{flex:0 0 auto;width:3.6em;height:auto;padding:0 0 6px;border:0;border-bottom:4px solid var(--n);border-radius:0;background:transparent;font:700 clamp(36px,3.6vw,52px)/1 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:0}
+.fo-page .fo-zip input::placeholder{color:#35566d;opacity:1}
+.fo-page .fo-zip button{height:56px;padding:0 30px}
+@media(max-width:480px){.fo-page .fo-zip-row{align-items:flex-start}.fo-page .fo-zip input{width:3.6em}}
+.fo-page .c-block.fo-area{flex-direction:column;align-items:stretch;justify-content:flex-start;min-height:0;padding:28px 32px 26px}
+.fo-page .c-block.fo-area>div{flex:1 1 auto}
+.fo-page .c-block.fo-area:nth-child(3n+2){background:#C5E3EE}
+.fo-page .c-block.fo-area:nth-child(3n){background:#e8d5a5}
+.fo-page .c-block.fo-area.is-on,.fo-page .c-block.fo-area:target{background:#fffdf8}
+.fo-page .c-block.fo-area h2{font-size:clamp(28px,2.4vw,36px);font-weight:700!important;letter-spacing:-.02em;line-height:1;text-wrap:balance}
+.fo-page .fo-area :is(.fo-serves,.fo-addr){font-size:16px;font-weight:400;text-wrap:pretty}
+.fo-page .fo-area .fo-phone{margin-top:auto;padding-top:18px;font-size:24px;line-height:1.2}
+.fo-page .fo-area .fo-mail{font-size:16px}
+/* Area names follow the approved convention (December 2026): "NorCal SBDC | Redwood Coast", then "Hosted by …". */
+.fo-page .fo-bar{margin:0 .12em;font-weight:300}
+.fo-page .fo-net{white-space:nowrap}
+/* Quieter cards (December 23, later): one cream tile for every area, and four lines only: the name, its host,
+   the counties, then phone and email side by side. The city label and the street address stay in the markup
+   (the map label reads the city) but are not shown on the card. */
+.fo-page .c-block.fo-area,.fo-page .c-block.fo-area:nth-child(n){background:var(--c);padding:24px 28px 22px}
+.fo-page .c-block.fo-area.is-on,.fo-page .c-block.fo-area:target{background:#fffdf8}
+.fo-page .c-block.fo-area>div{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:0 24px}
+.fo-page .c-block.fo-area>div>*{grid-column:1/-1}
+.fo-page .fo-area .c-short,.fo-page .fo-area .fo-addr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fo-page .c-block.fo-area h2{margin-top:0!important;font-size:clamp(24px,2vw,30px)}
+.fo-page .fo-area .fo-host{margin-top:6px;font-size:16px;line-height:1.4;color:#3d4c5c}
+.fo-page .fo-area .fo-serves{margin-top:14px}
+.fo-page .fo-area .fo-phone{grid-column:1!important;margin-top:14px;padding-top:0;font-size:18px}
+.fo-page .fo-area .fo-mail{grid-column:2!important;margin-top:14px}
+.fo-page .fo-area .fo-phone:last-child{grid-column:1/-1!important}
+@media(max-width:480px){.fo-page .fo-area :is(.fo-phone,.fo-mail){grid-column:1/-1!important}.fo-page .fo-area .fo-mail{margin-top:0}}
