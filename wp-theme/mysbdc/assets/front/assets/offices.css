@@ -108,3 +108,18 @@
 /* Area names follow the approved convention (December 2026): "NorCal SBDC | Redwood Coast", then "Hosted by …". */
 .fo-page .fo-bar{margin:0 .12em;font-weight:300}
 .fo-page .fo-net{white-space:nowrap}
+/* Quieter cards (December 23, later): one cream tile for every area, and four lines only: the name, its host,
+   the counties, then phone and email side by side. The city label and the street address stay in the markup
+   (the map label reads the city) but are not shown on the card. */
+.fo-page .c-block.fo-area,.fo-page .c-block.fo-area:nth-child(n){background:var(--c);padding:24px 28px 22px}
+.fo-page .c-block.fo-area.is-on,.fo-page .c-block.fo-area:target{background:#fffdf8}
+.fo-page .c-block.fo-area>div{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:0 24px}
+.fo-page .c-block.fo-area>div>*{grid-column:1/-1}
+.fo-page .fo-area .c-short,.fo-page .fo-area .fo-addr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fo-page .c-block.fo-area h2{margin-top:0!important;font-size:clamp(24px,2vw,30px)}
+.fo-page .fo-area .fo-host{margin-top:6px;font-size:16px;line-height:1.4;color:#3d4c5c}
+.fo-page .fo-area .fo-serves{margin-top:14px}
+.fo-page .fo-area .fo-phone{grid-column:1!important;margin-top:14px;padding-top:0;font-size:18px}
+.fo-page .fo-area .fo-mail{grid-column:2!important;margin-top:14px}
+.fo-page .fo-area .fo-phone:last-child{grid-column:1/-1!important}
+@media(max-width:480px){.fo-page .fo-area :is(.fo-phone,.fo-mail){grid-column:1/-1!important}.fo-page .fo-area .fo-mail{margin-top:0}}
