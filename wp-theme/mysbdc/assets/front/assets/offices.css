@@ -105,3 +105,6 @@
 .fo-page .fo-area :is(.fo-serves,.fo-addr){font-size:16px;font-weight:400;text-wrap:pretty}
 .fo-page .fo-area .fo-phone{margin-top:auto;padding-top:18px;font-size:24px;line-height:1.2}
 .fo-page .fo-area .fo-mail{font-size:16px}
+/* Area names follow the approved convention (December 2026): "NorCal SBDC | Redwood Coast", then "Hosted by …". */
+.fo-page .fo-bar{margin:0 .12em;font-weight:300}
+.fo-page .fo-net{white-space:nowrap}
