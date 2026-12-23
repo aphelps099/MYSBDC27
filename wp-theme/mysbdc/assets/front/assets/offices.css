@@ -85,3 +85,24 @@
 /* Half and half (December 3, later): the offices and the map share the stage equally. */
 .fo-page.sp-index .sp-stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .fo-page.sp-index .sp-hero-copy{padding-right:clamp(24px,5vw,72px)}
+
+/* Restyle (December 23, 2026): same page and mechanics, four parts redrawn. The title is large and in
+   sentence case; the ZIP field is a big underlined number beside a pill button; each area is a colour
+   tile with its phone number as the main line. The map, the pins and the ZIP lookup are unchanged. */
+.fo-page.sp-index .sp-hero-copy h1{font-size:clamp(40px,5vw,76px);font-weight:700;letter-spacing:-.03em;line-height:.95;text-transform:none;text-wrap:balance}
+.fo-page .fo-zip label{font-size:13px}
+.fo-page .fo-zip-row{align-items:flex-end;gap:18px}
+.fo-page .fo-zip input{flex:0 0 auto;width:3.6em;height:auto;padding:0 0 6px;border:0;border-bottom:4px solid var(--n);border-radius:0;background:transparent;font:700 clamp(36px,3.6vw,52px)/1 "proxima-nova",Arial,Helvetica,sans-serif;letter-spacing:0}
+.fo-page .fo-zip input::placeholder{color:#35566d;opacity:1}
+.fo-page .fo-zip button{height:56px;padding:0 30px}
+@media(max-width:480px){.fo-page .fo-zip-row{align-items:flex-start}.fo-page .fo-zip input{width:3.6em}}
+.fo-page .c-block.fo-area{flex-direction:column;align-items:stretch;justify-content:flex-start;min-height:280px;padding:26px 26px 24px}
+.fo-page .c-block.fo-area>div{flex:1 1 auto}
+.fo-page .c-block.fo-area:nth-child(3n+2){background:#C5E3EE}
+.fo-page .c-block.fo-area:nth-child(3n){background:#e8d5a5}
+.fo-page .c-block.fo-area.is-on,.fo-page .c-block.fo-area:target{background:#fffdf8}
+.fo-page .c-block.fo-area h2{font-size:clamp(28px,2.4vw,36px);font-weight:700!important;letter-spacing:-.02em;line-height:1;text-wrap:balance}
+.fo-page .fo-area :is(.fo-serves,.fo-addr){font-size:16px;font-weight:400;text-wrap:pretty}
+.fo-page .fo-area .fo-phone{margin-top:auto;padding-top:18px;font-size:24px;line-height:1.2}
+.fo-page .fo-area .fo-mail{font-size:16px}
+@media(min-width:1180px){.fo-page #offices-heading+.c-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
