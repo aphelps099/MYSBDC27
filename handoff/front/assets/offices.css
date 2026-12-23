@@ -123,3 +123,4 @@
 .fo-page .fo-area .fo-mail{grid-column:2!important;margin-top:14px}
 .fo-page .fo-area .fo-phone:last-child{grid-column:1/-1!important}
 @media(max-width:480px){.fo-page .fo-area :is(.fo-phone,.fo-mail){grid-column:1/-1!important}.fo-page .fo-area .fo-mail{margin-top:0}}
+.fo-page.sp-index .sp-hero-copy h1{margin-top:0}
