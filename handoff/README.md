@@ -56,7 +56,7 @@ The reference-only composition lives in `assets/next-step-study.css`; the sheets
 ## Public website and document sharing
 
 The shared app header includes **SBDC website**, linking to `https://www.norcalsbdc.org/` in a
-new tab, beside the language control, with a thin outline and 6px corners. There is no header Help widget. Below 900px the website
+new tab, beside the language control, with a thin outline and 6px corners. There is no header Help widget. The language control is a round flag in a thin line, a little smaller than the account avatar, then the language code and a chevron (`.lang-btn`, `.lang-flag[data-lang]`, `.lang-code`); the seven flags are drawn in CSS. Below 900px the website
 link moves into the account menu. Keep the dashboard logo linked to Home.
 
 Home's **Upload a document** action opens `documents.html`. A matte navy context panel and
