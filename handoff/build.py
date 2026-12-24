@@ -51,7 +51,7 @@ def app(body, m):
   <a id="site-branding" href="{home}" aria-label="MySBDC home, NorCal SBDC"><span id="site-logo"><b>My</b>SBDC</span><span id="site-title">NorCal SBDC</span></a>
   <div id="site-utility-navigation">
     <a class="util-btn website-header-link" href="https://www.norcalsbdc.org/" target="_blank" rel="noopener noreferrer">SBDC website<span class="visually-hidden"> (opens in a new tab)</span></a>
-    <button class="util-btn" type="button" aria-label="Language: English. Change language">{icon('globe')}<span class="label">English</span></button>
+    <button class="util-btn lang-btn" type="button" aria-label="Language: English. Change language"><span class="lang-flag" data-lang="en" aria-hidden="true"><i></i></span><span class="lang-code">EN</span><svg class="lang-chev" aria-hidden="true" width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 1.5l5 5 5-5"/></svg></button>
     <div class="site-user-navigation">
       <details>
         <summary aria-label="Your account, Avery"><span class="avatar">AP</span><span class="name">Avery</span></summary>
