@@ -72,3 +72,7 @@ html body :is(.ev-back,.nx-all,.st-back,.rg-back):hover::before{transform:scaleX
    client's voice; everything the SBDC says stays sans. A quote takes the class "qv" on its text; the name and business
    under it stay Proxima Nova. Not for headlines, figures or SBDC copy. */
 html body #main .qv.qv.qv{font-family:"Quadrant Text",Georgia,"Times New Roman",serif!important;font-style:italic!important;font-weight:400!important;letter-spacing:0!important;-webkit-text-stroke:0!important;font-synthesis:none}
+
+/* The line above a program page's title is a caps label that also links back to the list:
+   it keeps the label's capitals and spacing, not the sentence case of a text link. */
+html body .pf-cap a:not(#_):not(#_):not(#_):not(#_){font-size:inherit!important;font-weight:inherit!important;letter-spacing:.07em!important;text-transform:uppercase!important}

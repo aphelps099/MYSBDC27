@@ -117,11 +117,14 @@
     const state = { v: 0 };
     el.setAttribute('aria-label', text);
     const fmt = (v) => m[1] + v.toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) + m[3];
+    // Hold the figure's finished width, so the box around it does not move while it counts.
+    el.style.minWidth = Math.ceil(el.getBoundingClientRect().width) + 'px';
+    el.style.fontVariantNumeric = 'tabular-nums';
     el.textContent = fmt(0);
     gsap.to(state, {
       v: final, duration: 1.8, ease: 'power2.out', scrollTrigger: onEnter(el, 'top 88%'),
       onUpdate: () => { el.textContent = fmt(state.v); },
-      onComplete: () => { el.textContent = text; }
+      onComplete: () => { el.textContent = text; el.style.minWidth = ''; }
     });
   });
   const figLine = main.querySelector('.pf-figs-bot .pf-ser');
