@@ -99,7 +99,7 @@
   }
 
   // What you get: items in turn.
-  main.querySelectorAll('.pf-grid').forEach((grid) => {
+  main.querySelectorAll('.pf-grid, .pk-items').forEach((grid) => {
     const st = onEnter(grid);
     [...grid.children].forEach((item, i) => {
       words(item.querySelector('h3'), { delay: i * 0.12, scrollTrigger: st });
@@ -108,7 +108,7 @@
   });
 
   // Figures: count up, keeping the prefix and suffix.
-  main.querySelectorAll('.pf-figs .pf-big').forEach((el) => {
+  main.querySelectorAll('.pf-figs .pf-big, .pk-figs .pf-big').forEach((el) => {
     const text = el.textContent.trim();
     const m = text.match(/^([^\d]*)([\d,.]+)(.*)$/);
     if (!m) return;
@@ -139,7 +139,7 @@
   }
 
   // Steps arrive in order.
-  main.querySelectorAll('.pf-steps').forEach((sec) => {
+  main.querySelectorAll('.pf-steps, .pk-steps').forEach((sec) => {
     const items = sec.querySelectorAll('li');
     if (items.length) from(items, { autoAlpha: 0, y: 26, duration: 0.9, ease, stagger: 0.16, scrollTrigger: onEnter(items[0], 'top 86%') });
   });

@@ -1,0 +1,38 @@
+/* Program pages on one grid (December 30, 2026; Finance Center and ProBiz, after the design canvas).
+   Every section between the opening and the close is a .pk band holding one or more .pk-row.
+   A row is twelve columns on the 1200px measure: the caps label in columns 1-3, the content from
+   column 4. Options, figures and steps sit in the same three content columns (.pk-c3). Bands only
+   change colour (cream, sand, navy): no boxes and no dividers. */
+html body.pf-page #main>section.pk{display:block;padding:var(--ry,80px) var(--rx,48px);background:#f6f1e6;color:#1d2c3d}
+html body.pf-page #main>section.pk.pk-sand{background:#e6dfd0}
+html body.pf-page #main>section.pk.pk-navy{background:#1d2c3d;color:#f6f1e6}
+html body.pf-page #main .pk-row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start}
+html body.pf-page #main .pk-row+.pk-row{margin-top:72px}
+html body.pf-page #main .pk-row>.pf-cap{grid-column:1/4;font-size:13px}
+html body.pf-page #main .pk-navy .pf-cap{color:#8fc5d9}
+html body.pf-page #main .pk-body{grid-column:4/13;min-width:0}
+html body.pf-page #main .pk-body.pk-body--6{grid-column:4/10}
+html body.pf-page #main .pk-side{grid-column:10/13;min-width:0}
+html body.pf-page #main .pk-st{font-size:clamp(26px,2.45vw,34px);line-height:1.18;letter-spacing:-.02em;max-width:30em;text-wrap:pretty}
+html body.pf-page #main .pk-sup{margin-top:20px;font-size:20px;line-height:1.5;max-width:34em;text-wrap:pretty}
+html body.pf-page #main .pk-c3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 24px;list-style:none}
+html body.pf-page #main .pk :is(.pk-c3,.pk-side) h3{font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:24px;font-weight:700;line-height:1.15;letter-spacing:-.01em;text-transform:none}
+html body.pf-page #main .pk-c3 p{margin-top:8px;font-size:17px;line-height:1.5}
+html body.pf-page #main .pk-figs .pf-big{font-size:clamp(52px,5.4vw,76px);font-weight:700;line-height:1;letter-spacing:-.04em;white-space:nowrap;font-variant-numeric:tabular-nums}
+html body.pf-page #main .pk-figs .pf-big+p{margin-top:14px;max-width:26ch}
+html body.pf-page #main .pk-steps b{display:block;margin-bottom:6px;font-size:clamp(84px,8vw,112px);font-weight:700;line-height:1;letter-spacing:-.05em}
+html body.pf-page #main .pk-who{margin-top:18px;font-size:17px;line-height:1.5;color:#c9d6de}
+html body.pf-page #main .pk .pf-link{margin-top:28px}
+html body.pf-page #main .pk-side img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+html body.pf-page #main .pk-side h3{margin-top:12px}
+html body.pf-page #main .pk-logos{display:block;width:100%;max-width:760px;height:auto}
+html body.pf-page #main>section.pk+.pf-close{margin-top:0}
+@media(max-width:760px){
+  html body.pf-page #main>section.pk{padding:56px 20px}
+  html body.pf-page #main :is(.pk-row,.pk-c3){grid-template-columns:minmax(0,1fr)}
+  html body.pf-page #main .pk-row>:is(*,.pk-body.pk-body--6,.pk-side){grid-column:1/-1}
+  html body.pf-page #main .pk-row>.pf-cap{margin-bottom:20px}
+  html body.pf-page #main .pk-row+.pk-row{margin-top:56px}
+  html body.pf-page #main .pk-c3{row-gap:32px}
+  html body.pf-page #main .pk-side{margin-top:32px}
+}
