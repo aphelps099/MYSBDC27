@@ -30,3 +30,4 @@ document.addEventListener('keydown',event=>{
   else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus()}
  }
 });
+const syncVideoMark=()=>control.classList.toggle('is-paused',video.paused);video.addEventListener('play',syncVideoMark);video.addEventListener('pause',syncVideoMark);syncVideoMark();

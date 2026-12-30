@@ -212,8 +212,8 @@
 
 /* ---------- Compact sections, after the Advising page (December 2026) ----------
    Options: a smaller collage beside six options in three columns, each under a 2px navy rule,
-   in Proxima medium. Steps: the Advising pattern (ad-steps--ruled in advising-page.css): caps
-   label and one link over three steps parted by navy dividers. */
+   in Proxima medium. Steps: the Advising pattern (advising-top.css): caps label and one link
+   over three steps with large numerals and no dividers, here on pool. */
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled{padding:80px var(--x);align-items:center}
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled>.fd-path{grid-column:1/5}
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled>div:last-child{grid-column:5/-1}
@@ -228,9 +228,11 @@
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options>div{padding-top:18px;border-top:2px solid var(--navy)}
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options h3{font-size:24px!important;line-height:1.15!important;letter-spacing:-.01em!important}
 .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options p{margin-top:6px;max-width:none;font-size:16px;font-weight:500;line-height:1.45;color:var(--navy)}
-.advising-concept main.ad.fd .ad-steps.ad-steps--ruled ol{margin-top:26px}
-.advising-concept main.ad.fd .ad-steps.ad-steps--ruled .ad-num{margin:0 0 16px;font-size:56px}
-.advising-concept main.ad.fd .ad-steps.ad-steps--ruled h3{font-size:22px!important;line-height:1.2!important;letter-spacing:-.01em!important}
+.advising-concept main.ad.fd .ad-steps.ad-steps--ruled ol{margin-top:14px;column-gap:clamp(28px,4vw,56px)}
+.advising-concept main.ad.fd .ad-steps.ad-steps--ruled li{padding:0;border:0}
+.advising-concept main.ad.fd .ad-steps.ad-steps--ruled .ad-num{margin:0 0 6px;font-size:clamp(84px,9.4vw,136px);line-height:1;letter-spacing:-.05em}
+.advising-concept main.ad.fd .ad-steps.ad-steps--ruled h3{font-size:clamp(22px,1.95vw,28px)!important;line-height:1.12!important;letter-spacing:-.02em!important}
+.advising-concept main.ad.fd .ad-steps.ad-steps--ruled li p{margin-top:10px;font-size:17px;line-height:1.5}
 @media(max-width:1000px){
   .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -243,7 +245,7 @@
   .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-path .fd-path-photo{left:-6%;height:74%}
   .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-path figcaption{top:0;max-width:88%}
   .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options{gap:30px 20px}
-  .advising-concept main.ad.fd .ad-steps.ad-steps--ruled ol{margin-top:20px}
+  .advising-concept main.ad.fd .ad-steps.ad-steps--ruled ol{margin-top:20px;row-gap:32px}
 }
 @media(max-width:520px){
   .advising-concept main.ad.fd .ad-topics.fd-topics--ruled .fd-options{grid-template-columns:minmax(0,1fr);gap:26px}

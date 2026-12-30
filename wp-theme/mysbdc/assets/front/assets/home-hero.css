@@ -27,3 +27,13 @@
   .hero-logo{width:150px;margin-bottom:24px}
   .hero-bottom p{font-size:19px;text-wrap:balance}
 }
+
+/* Video control: a small pause or play mark at half strength. The word shows, at full strength,
+   on hover or keyboard focus. The mark stays put; the word opens to its left. */
+.video-control{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-width:44px;padding:0;font-size:0;line-height:1;opacity:.5;cursor:pointer;transition:opacity .2s}
+.video-control[hidden]{display:none}
+.video-control::after{content:"";flex:none;box-sizing:border-box;width:10px;height:12px;border:solid currentColor;border-width:0 3px}
+.video-control.is-paused::after{width:0;border-width:6px 0 6px 10px;border-color:transparent transparent transparent currentColor}
+.video-control:is(:hover,:focus-visible){font-size:14px;opacity:1}
+.video-control:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(hover:none){.video-control:not(:focus-visible){font-size:0}}
