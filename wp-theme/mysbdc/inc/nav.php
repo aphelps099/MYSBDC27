@@ -83,7 +83,7 @@ function mysbdc_default_menu( $location ) {
 		),
 		'footer-work'    => array(
 			array( 'label' => __( 'Advising', 'mysbdc' ), 'url' => mysbdc_home_anchor( 'advising' ) ),
-			array( 'label' => __( 'Training', 'mysbdc' ), 'url' => 'https://www.norcalsbdc.org/events/' ),
+			array( 'label' => __( 'Training', 'mysbdc' ), 'url' => 'https://www.norcalsbdc.org/training/' ),
 			array( 'label' => __( 'Funding', 'mysbdc' ), 'url' => mysbdc_home_anchor( 'funding' ) ),
 			array( 'label' => __( 'Resources', 'mysbdc' ), 'url' => 'https://www.norcalsbdc.org/services/', 'external' => true ),
 		),
