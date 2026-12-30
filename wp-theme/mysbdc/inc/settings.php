@@ -27,7 +27,7 @@ const MYSBDC_APP_URL = 'https://my.norcalsbdc.org/';
  */
 function mysbdc_setting_defaults() {
 	return array(
-		'announcement_show'       => true,
+		'announcement_show'       => false,
 		'announcement_text'       => 'Practical workshops. Fresh ideas.',
 		'announcement_link_label' => 'Explore training',
 		'announcement_link_url'   => 'https://www.norcalsbdc.org/events/',
