@@ -36,3 +36,26 @@ html body.pf-page #main>section.pk+.pf-close{margin-top:0}
   html body.pf-page #main .pk-c3{row-gap:32px}
   html body.pf-page #main .pk-side{margin-top:32px}
 }
+
+/* Supporting pieces in a row. */
+html body.pf-page #main .pk-note{margin-top:40px;font-size:15px;line-height:1.5;max-width:46em;opacity:.8}
+html body.pf-page #main .pk-c3 .pk-kick{margin:0 0 8px;font-size:12px;opacity:.75}
+html body.pf-page #main .pk-c3 .pf-link{margin-top:18px}
+html body.pf-page #main .pk-body>.pk-c3+.pf-link{margin-top:36px}
+html body.pf-page #main .pk-body .pf-btn{margin-top:36px}
+html body.pf-page #main .pf-open .pf-claim.pk-lead{max-width:24em;font-size:clamp(19px,1.6vw,22px);font-weight:400;line-height:1.4;letter-spacing:0;text-wrap:pretty}
+
+/* The close, on every page of this grid: headline with the red rule and one button on cream, one
+   photo in natural colour on the right, after the Advising page. */
+html body.pf-page #main>section.pk-close{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;margin-top:0;padding:var(--ry,80px) var(--rx,48px);background:#f6f1e6;color:#1d2c3d}
+html body.pf-page #main .pk-close-copy{grid-column:1/8;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+html body.pf-page #main .pk-close h2{padding-bottom:10px;border-bottom:5px solid #C23C3C;font-family:"proxima-nova",Arial,Helvetica,sans-serif;font-size:clamp(40px,4.6vw,64px);font-weight:700;line-height:1;letter-spacing:-.02em;text-transform:none}
+html body.pf-page #main .pk-close .pf-btn{margin-top:44px}
+html body.pf-page #main .pk-close figure{grid-column:9/13;min-width:0}
+html body.pf-page #main .pk-close img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+html body.pf-page #main .pk-close figcaption{margin-top:14px;font-size:13px;font-weight:700;letter-spacing:.07em;line-height:1.4;text-transform:uppercase}
+@media(max-width:760px){
+  html body.pf-page #main>section.pk-close{grid-template-columns:minmax(0,1fr);padding:56px 20px}
+  html body.pf-page #main .pk-close :is(.pk-close-copy,figure){grid-column:1/-1}
+  html body.pf-page #main .pk-close figure{margin-top:40px}
+}
