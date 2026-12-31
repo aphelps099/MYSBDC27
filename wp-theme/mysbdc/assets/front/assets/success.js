@@ -5,8 +5,9 @@
    business (only when there is more than one), milestone, details, confirm, review, thanks.
    The chosen business travels with the entry; the business selected in the dashboard is not changed.
 
-   Sending is not built yet. Until MySBDC answers submit_open: true, the review step says so and
-   nothing leaves the page.
+   Submit sends the milestone to MySBDC (POST to the same address), which runs the dashboard's own
+   form: same Neoserra records, same emails. If MySBDC answers submit_open: false, the review step
+   says so and nothing leaves the page.
 
    ?sample=signed-out | no-business | not-open | one | many | error shows a state with sample
    data and no call to MySBDC (add &open=1 to walk through to the thanks screen). A copy of the
@@ -59,7 +60,7 @@
       { id: 11, name: 'Redwood Roasters', can_report: false, note: 'Not open yet. Milestones open once this business is working with an SBDC advisor.' }] },
   };
 
-  let me = null, business = null, milestone = null, step = 0, values = {};
+  let me = null, business = null, milestone = null, step = 0, values = {}, submissionId = '';
 
   /* ---------- Small helpers ---------- */
   const el = (tag, cls, text) => {
@@ -189,7 +190,7 @@
     const { head, band } = opening(HEAD, LEAD, true);
     band.append(el('p', 'sx-steps-line', 'Three short steps · Just four minutes of your time'));
     const over = el('div', 'sx-over');
-    over.append(businessLine(), tiles(m => { milestone = m; values = {}; step = 0; showForm(); }));
+    over.append(businessLine(), tiles(m => { milestone = m; values = {}; step = 0; submissionId = newId(); if (m.type === 'started' && business.already_started) return showAlreadyStarted(); showForm(); }));
     paint([band, over, why()], moved ? head : null);
   }
 
@@ -483,19 +484,94 @@
       const attest = el('div', 'sx-attest');
       attest.append(el('p', '', 'Please note: Responding to this survey means that you have benefited from working with the SBDC, and we have contributed towards your successes listed above.'), el('p', '', 'Selecting Submit milestone confirms this statement.'));
       card.append(attest);
-      const open = sample ? !!params.get('open') : false; // The real page cannot send until the submit step is built.
-      const send = button('Submit milestone', () => { if (open) showThanks(); });
+      const open = sample ? !!params.get('open') : me.submit_open === true;
+      const goBack = back('Back', () => { step = 1; showForm(); });
+      const send = button('Submit milestone', () => submit(card, send, goBack));
       if (!open) {
         send.disabled = true;
         const off = el('div', 'sx-off');
-        off.append(el('b', '', 'Sending from this page is not switched on yet.'), el('span', '', 'Nothing has been sent. Until it is, report this milestone in your MySBDC dashboard.'));
+        off.append(el('b', '', 'Sending from this page is not switched on.'), el('p', '', 'Nothing has been sent. Report this milestone in your MySBDC dashboard.'), link('Go to your dashboard', milestonesUrl()));
         card.append(off);
       }
-      nav.append(back('Back', () => { step = 1; showForm(); }), send);
+      nav.append(goBack, send);
     }
     card.append(nav);
     work.append(context, card);
     paint([el('p', 'sx-cap', 'Share your success'), businessLine(), work], head);
+  }
+  /* ---------- Sending ---------- */
+  /* One id per milestone, so that pressing Submit again after a lost connection cannot count it twice. */
+  function newId() {
+    const bytes = crypto.getRandomValues(new Uint8Array(16));
+    return Array.from(bytes, b => b.toString(16).padStart(2, '0')).join('');
+  }
+  function payload() {
+    const a = { feedback: String(values.feedback || '').trim(), signature: values.signature.trim() };
+    if (milestone.type === 'hired') { a.full_time_employees = String(+values.full_time_employees); a.part_time_employees = String(+values.part_time_employees); }
+    if (milestone.type === 'sales') a.gross_sales = toNumber(values.gross_sales).toFixed(2);
+    if (milestone.type === 'funding') {
+      a.invested_own_money = values.invested_own_money;
+      if (values.invested_own_money === '1') a.investment_amount = toNumber(values.investment_amount).toFixed(2);
+      a.additional_funding = {};
+      Object.keys(values.sources).forEach(key => { a.additional_funding[key] = toNumber(values.sources[key]).toFixed(2); });
+    }
+    if (milestone.type === 'started') { a.business_start_verification = '1'; a.organization_type = values.organization_type; a.date_established = values.date_established; }
+    return { submission_id: submissionId, business_id: business.id, milestone: milestone.key, answers: a };
+  }
+  function submit(card, send, goBack) {
+    if (send.disabled) return;
+    card.querySelector('.sx-problem')?.remove();
+    if (sample) return showThanks({ advisor_told: true });
+    const unlock = () => { send.disabled = goBack.disabled = false; send.textContent = 'Submit milestone'; };
+    send.disabled = goBack.disabled = true;
+    send.textContent = 'Sending…';
+    fetch(portal + '/wp-json/mysbdc/v1/me/milestones', {
+      method: 'POST', credentials: 'include', cache: 'no-store',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(payload()),
+    }).then(r => r.json()).then(answer => {
+      if (answer && answer.ok) { keepRecord(); return showThanks(answer); }
+      unlock();
+      problem(card, send, answer || {});
+    }).catch(() => { unlock(); problem(card, send, {}); });
+  }
+  /* What was just sent is now the figure on record, should another milestone follow. */
+  function keepRecord() {
+    const record = business.on_record = business.on_record || {};
+    if (milestone.type === 'hired') { record.full_time_employees = +values.full_time_employees; record.part_time_employees = +values.part_time_employees; }
+    if (milestone.type === 'sales') record.gross_sales = toNumber(values.gross_sales);
+    if (milestone.type === 'started') business.already_started = true;
+  }
+  function problem(card, send, answer) {
+    const box = el('div', 'sx-off sx-problem');
+    box.setAttribute('role', 'alert');
+    const say = (title, text, ...more) => box.append(el('b', '', title), el('p', '', text), ...more);
+    const dash = () => link('Go to your dashboard', milestonesUrl());
+    if (answer.reason === 'signed_out') {
+      const signIn = link('Sign in to MySBDC', portal + '/login/');
+      signIn.target = '_blank';
+      say('You have been signed out.', 'Nothing was sent. Sign in on the new tab, then come back here and select Submit milestone again.', signIn);
+    } else if (answer.reason === 'invalid') {
+      const list = el('ul');
+      (answer.errors || []).forEach(e => list.append(el('li', '', e.message)));
+      say('Some answers need another look.', 'Nothing was sent. Go back and check these:', list);
+    } else if (answer.reason === 'in_progress') {
+      say('Still sending.', 'Your first try is on its way. Wait a minute, then select Submit milestone again to see the result. It will not be counted twice.');
+    } else if (answer.reason === 'unconfirmed') {
+      send.disabled = true;
+      say('We could not confirm this milestone.', 'Part of it may have been received, so please do not send it again. Ask your advisor, or call (833) ASK-SBDC.');
+    } else if (['not_open', 'no_business', 'already_started', 'closed', 'failed'].includes(answer.reason)) {
+      say('This milestone could not be sent from here.', 'Nothing was sent. You can report it in your MySBDC dashboard.', dash());
+    } else {
+      say('We lost the connection to MySBDC.', 'Select Submit milestone to try again. It will not be counted twice.');
+    }
+    card.querySelector('.sx-nav').before(box);
+    box.scrollIntoView({ block: 'center' });
+  }
+  function showAlreadyStarted() {
+    const { head, nodes } = opening('This business is already on record as started.', 'If that is not right, ask your advisor to correct it. To report a different new business, add it to your MySBDC account first.');
+    const actions = el('div', 'sx-actions');
+    actions.append(button('Choose another milestone', () => showMilestones()), link('Go to your dashboard', dashboard()));
+    paint([...nodes, businessLine(), actions], head);
   }
   function showNotStarted() {
     const { head, nodes } = opening('Not a new business yet.', 'Come back when your business is registered and meets one of the criteria. Your advisor can help you get there.');
@@ -503,7 +579,7 @@
     actions.append(button('Choose another milestone', () => showMilestones()), link('Go to your dashboard', dashboard()));
     paint([...nodes, businessLine(), actions], head);
   }
-  function showThanks() {
+  function showThanks(answer) {
     const card = el('div', 'sx-thanks');
     const head = el('h2', '', 'Thanks for sharing your success.');
     const why = el('div', 'sx-why');
@@ -511,9 +587,12 @@
     const actions = el('div', 'sx-actions');
     actions.append(button('Add another milestone', () => showMilestones()), link('Go to your dashboard', dashboard()));
     const after = el('ul', 'sx-after');
-    const first = el('li'); first.append(el('b', '', 'Your advisor knows. '), 'We sent this milestone to your SBDC advisor.');
-    after.append(first);
-    card.append(el('p', 'sx-cap', 'Milestone received'), head, why, actions, after);
+    if (answer.advisor_told) {
+      const first = el('li'); first.append(el('b', '', 'Your advisor knows. '), 'We sent this milestone to your SBDC advisor.');
+      after.append(first);
+    }
+    card.append(el('p', 'sx-cap', 'Milestone received'), head, why, actions);
+    if (after.children.length) card.append(after);
     paint([card], head);
     confetti();
   }

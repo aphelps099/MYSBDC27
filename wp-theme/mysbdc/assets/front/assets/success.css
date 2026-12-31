@@ -134,6 +134,9 @@ button.sx-tile:is(:hover,:focus-visible){transform:translateY(-2px);box-shadow:0
 .sx-attest p+p{margin-top:8px;font-weight:700}
 .sx-off{margin-top:24px;padding:18px 20px;border-radius:6px;background:#F7F0DC;font-size:1rem;line-height:1.5}
 .sx-off b{display:block}
+.sx-off ul{margin:8px 0 0;padding-left:20px}
+.sx-off .st-link{display:inline-block;margin-top:12px}
+.sx-problem{background:#F8E9E6}
 
 /* Thanks */
 .sx-thanks{max-width:860px;margin:28px auto 0;padding:clamp(32px,5vw,64px);border-radius:6px;background:#FDFDFD;text-align:center}
